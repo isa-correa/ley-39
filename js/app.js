@@ -430,23 +430,29 @@
     /* Igual que en Examen: un desplegable por tema y, dentro, sus supuestos. */
     var h = '<div class="panel"><fieldset><legend>Temas</legend><p class="nota">Abre un tema y elige un ejercicio de clase o un supuesto. Respondes a todas y corriges al final. Si hay enunciado, lo tienes siempre a la vista.</p>';
     BANCO.forEach(function (t) {
-      var suyos = lista.filter(function (c) { return c.tema === t.id && !c.clase; });
-      if (!suyos.length) return;
+      var todos = lista.filter(function (c) { return c.tema === t.id; });
+      var suyos = todos.filter(function (c) { return !c.clase; });
+      if (!todos.length) return;
+      var porClase = {};
+      todos.forEach(function (c) { if (c.clase) (porClase[c.clase] = porClase[c.clase] || []).push(c); });
+      var gruposClase = Object.keys(porClase).sort(function (x, y) { return x - y; }).map(function (k) {
+        return ["Clase práctica nº " + k + " · " + ((CLASES[k] || {}).nombre || ""), porClase[k].sort(function (x, y) { return x.orden - y.orden; }), "c" + k];
+      });
       var ejercicios = suyos.filter(esEjercicio).sort(function (x, y) { return numero(x) - numero(y); });
       var examenes = suyos.filter(esExamenClase).sort(function (x, y) { return numero(x) - numero(y); });
       var refuerzo = suyos.filter(function (c) { return c.refuerzo; }).sort(function (x, y) { return numero(x) - numero(y); });
       var otros = suyos.filter(function (c) { return !esEjercicio(c) && !esExamenClase(c) && !c.refuerzo; });
       var clave = "s-" + t.id;
-      var elegido = suyos.filter(function (c) { return c.id === ajustes.caso; })[0];
+      var elegido = todos.filter(function (c) { return c.id === ajustes.caso; })[0];
       var abierto = !!temasAbiertos[clave]; /* Cerrado hasta que lo abras. */
-      var preguntas = suyos.reduce(function (a, c) { return a + idsCaso(c.id).length; }, 0);
+      var preguntas = todos.reduce(function (a, c) { return a + idsCaso(c.id).length; }, 0);
       h += '<div class="tema"><div class="tema-cab sin-check">';
-      h += '<button type="button" class="tema-abrir" data-a="tema-abrir" data-v="' + clave + '" aria-expanded="' + abierto + '" aria-controls="t-' + clave + '"><span>' + esc(t.nombre) + "<small>" + (ejercicios.length + examenes.length + refuerzo.length) + " ejercicios · " + otros.length + " supuestos · " + preguntas + " preguntas" + (elegido ? " · elegido: " + esc(titulo(elegido)) : "") + "</small><small>" + suyos.filter(function (c) { return sup[c.id]; }).length + " de " + suyos.length + " hechos</small></span>" + ICONOS.flecha + "</button></div>";
+      h += '<button type="button" class="tema-abrir" data-a="tema-abrir" data-v="' + clave + '" aria-expanded="' + abierto + '" aria-controls="t-' + clave + '"><span>' + esc(t.nombre) + "<small>" + (ejercicios.length + examenes.length + refuerzo.length + todos.filter(function (c) { return c.clase && c.corto; }).length) + " ejercicios · " + (otros.length + todos.filter(function (c) { return c.clase && !c.corto; }).length) + " supuestos · " + preguntas + " preguntas" + (elegido ? " · elegido: " + esc(titulo(elegido)) : "") + "</small><small>" + todos.filter(function (c) { return sup[c.id]; }).length + " de " + todos.length + " hechos</small></span>" + ICONOS.flecha + "</button></div>";
       h += '<div class="tema-dentro" id="t-' + clave + '"' + (abierto ? "" : " hidden") + ">";
-      [["Ejercicios de clase", ejercicios], ["Exámenes de clase", examenes], ["Supuestos prácticos", otros], ["Ejercicios nuevos (hechos por Claude)", refuerzo]].forEach(function (g) {
+      gruposClase.concat([["Ejercicios de clase", ejercicios], ["Exámenes de clase", examenes], ["Supuestos prácticos", otros], ["Ejercicios nuevos (hechos por Claude)", refuerzo]]).forEach(function (g) {
         if (!g[1].length) return;
         /* Subacordeón: cerrado hasta que lo abras, salvo que dentro esté el supuesto elegido. */
-        var gk = "g-" + clave + "-" + g[0].charAt(0) + g[0].length;
+        var gk = "g-" + clave + "-" + (g[2] || g[0].charAt(0) + g[0].length);
         var hechos = g[1].filter(function (c) { return sup[c.id]; }).length;
         var gAbierto = !!temasAbiertos[gk] || g[1].some(function (c) { return c.id === ajustes.caso; });
         h += '<div class="grupo"><button type="button" class="grupo-abrir" data-a="tema-abrir" data-v="' + gk + '" aria-expanded="' + gAbierto + '" aria-controls="' + gk + '"><span>' + g[0] + "<small>" + g[1].length + " · " + plural(hechos, "hecho", "hechos") + "</small></span>" + ICONOS.flecha + "</button>";
@@ -455,22 +461,6 @@
           h += '<label class="check' + (ajustes.caso === c.id ? " marcado" : "") + '"><input type="radio" name="caso" data-a="caso" value="' + c.id + '"' + (ajustes.caso === c.id ? " checked" : "") + "><span>" + esc(titulo(c)) + "<small>" + textoUltima(sup[c.id]) + "</small></span><b>" + idsCaso(c.id).length + "</b></label>";
         });
         h += "</div></div>";
-      });
-      h += "</div></div>";
-    });
-    /* Contenido ordenado por clase: un desplegable por "Clase práctica N", con títulos que dicen tema y artículos. */
-    var porClase = {};
-    lista.forEach(function (c) { if (c.clase) (porClase[c.clase] = porClase[c.clase] || []).push(c); });
-    Object.keys(porClase).sort(function (x, y) { return x - y; }).forEach(function (k) {
-      var items = porClase[k].sort(function (x, y) { return x.orden - y.orden; });
-      var clave = "s-clase-" + k;
-      var abierto = !!temasAbiertos[clave] || items.some(function (c) { return c.id === ajustes.caso; });
-      var preguntas = items.reduce(function (a, c) { return a + idsCaso(c.id).length; }, 0);
-      var hechos = items.filter(function (c) { return sup[c.id]; }).length;
-      h += '<div class="tema"><div class="tema-cab sin-check"><button type="button" class="tema-abrir" data-a="tema-abrir" data-v="' + clave + '" aria-expanded="' + abierto + '" aria-controls="t-' + clave + '"><span>Clase práctica ' + k + " · " + esc((CLASES[k] || {}).nombre || "") + "<small>" + items.length + " ejercicios y supuestos · " + preguntas + " preguntas</small><small>" + hechos + " de " + items.length + " hechos</small></span>" + ICONOS.flecha + "</button></div>";
-      h += '<div class="tema-dentro" id="t-' + clave + '"' + (abierto ? "" : " hidden") + ">";
-      items.forEach(function (c) {
-        h += '<label class="check' + (ajustes.caso === c.id ? " marcado" : "") + '"><input type="radio" name="caso" data-a="caso" value="' + c.id + '"' + (ajustes.caso === c.id ? " checked" : "") + "><span>" + esc(titulo(c)) + "<small>" + textoUltima(sup[c.id]) + "</small></span><b>" + idsCaso(c.id).length + "</b></label>";
       });
       h += "</div></div>";
     });
