@@ -1,0 +1,1264 @@
+{
+ "c11-i1-001": {
+  "bloque": "social",
+  "precepto": "Art. 9.2 CE",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es correcta: el art. 9.2 CE manda promover las condiciones para una igualdad real y efectiva.",
+   "Esta es la incorrecta, y por eso es la que hay que marcar. Lo que obliga a promover la igualdad **real y efectiva** es el **art. 9.2** de la Constitución, no el art. 14 (que proclama la igualdad ante la ley)."
+  ],
+  "ojo": "**Art. 14 CE**: igualdad ante la ley. **Art. 9.2 CE**: igualdad real y efectiva (obligación de los poderes públicos)."
+ },
+ "c11-i1-002": {
+  "bloque": "social",
+  "precepto": "Art. 50 LO 3/2007",
+  "correcta": 0,
+  "justificaciones": [
+   "Esta es la incorrecta, y por eso es la que hay que marcar. El distintivo lo crea el Ministerio de **Trabajo** (hoy, el competente en la materia), no el de Hacienda (**art. 50.1**).",
+   "No. Es correcta: las Administraciones deben evaluar periódicamente la efectividad de la igualdad (**art. 51.g**)."
+  ]
+ },
+ "c11-i1-003": {
+  "bloque": "social",
+  "precepto": "Art. 46 LO 3/2007",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los planes de igualdad son un **conjunto ordenado de medidas evaluables** para remover obstáculos a la igualdad efectiva (**art. 46.1**).",
+   "No. No todas las empresas están obligadas: solo las que fija la ley o el convenio (**art. 45**)."
+  ]
+ },
+ "c11-i1-004": {
+  "bloque": "social",
+  "precepto": "Art. 11.2 LO 3/2007",
+  "correcta": 0,
+  "justificaciones": [
+   "Esta es la incorrecta, y por eso es la que hay que marcar. Las acciones positivas **sí pueden** adoptarlas también las personas privadas (**art. 11.2**).",
+   "No. Es correcta: los actos y cláusulas discriminatorias son nulos y generan responsabilidad."
+  ]
+ },
+ "c11-i1-005": {
+  "bloque": "social",
+  "precepto": "Arts. 18 y 31 LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El informe periódico del Gobierno se da a **las Cortes Generales**, no al Ministerio de Igualdad (**art. 18**).",
+   "Es esta. Las **Entidades Locales** integran el derecho de igualdad en sus competencias y colaboran con las demás Administraciones."
+  ]
+ },
+ "c11-i1-006": {
+  "bloque": "social",
+  "precepto": "Arts. 64 y 73 LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El Plan de la AGE se aprueba al inicio de cada legislatura y se evalúa **anualmente**, no cada semestre (**art. 64**).",
+   "Es esta. Las empresas pueden asumir **voluntariamente** acciones de responsabilidad social para promover la igualdad (**art. 73**)."
+  ]
+ },
+ "c11-i1-007": {
+  "bloque": "social",
+  "precepto": "Art. 1.1 LO 1/2004",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es correcta: la violencia de género también alcanza a la ejercida para causar daño sobre familiares o allegados menores.",
+   "Esta es la incorrecta, y por eso es la que hay que marcar. La ley protege a las mujeres frente a su pareja o expareja **aunque no hayan convivido** (**art. 1.1**): la frase añade un requisito de convivencia que no existe."
+  ]
+ },
+ "c11-i1-008": {
+  "bloque": "social",
+  "precepto": "Art. 3 LO 1/2004",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La publicidad vejatoria es **publicidad ilícita**, no \"acoso\" (**LO 1/2004, arts. 10 y 12**).",
+   "Es esta. La **Delegación del Gobierno contra la Violencia de Género** elabora el informe anual de evaluación y lo remite a las Cortes Generales."
+  ]
+ },
+ "c11-i1-009": {
+  "bloque": "social",
+  "precepto": "Art. 12 LO 1/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Esta es la incorrecta, y por eso es la que hay que marcar. La acción de cesación la ejercen la **Delegación Especial del Gobierno**, el Instituto de la Mujer, el **Ministerio Fiscal** y las asociaciones de mujeres, no la Comisión interministerial (**art. 12**).",
+   "No. Es correcta: las Administraciones educativas eliminan los estereotipos sexistas de los materiales educativos."
+  ]
+ },
+ "c11-i1-010": {
+  "bloque": "social",
+  "precepto": "Art. 21.4 LO 1/2004",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es correcta: se incluye un programa específico de empleo para las víctimas inscritas como demandantes (**art. 22**).",
+   "Esta es la incorrecta, y por eso es la que hay que marcar. Las ausencias se consideran **justificadas** cuando así lo determinen los servicios sociales de atención o de salud, y la ley no dice que no se remuneren (**art. 21.4**)."
+  ]
+ },
+ "c11-i1-011": {
+  "bloque": "social",
+  "precepto": "Art. 9 Ley 39/2006",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No participan solo la AGE y las Comunidades: también las **Entidades Locales** (**art. 11**).",
+   "Es esta. La **AGE garantiza un contenido mínimo común** de derechos para todo el territorio (**arts. 7 y 9**)."
+  ]
+ },
+ "c11-i1-012": {
+  "bloque": "social",
+  "precepto": "Art. 32.2 Ley 39/2006",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La AGE **asume íntegramente** el coste del nivel mínimo y fija anualmente los recursos en los Presupuestos (**art. 32**).",
+   "No. El nivel mínimo lo determina el Gobierno, pero oído el **Consejo Territorial**, no el Ministerio de Igualdad (**art. 9.1**)."
+  ]
+ },
+ "c11-i1-013": {
+  "bloque": "social",
+  "precepto": "Arts. 8.2 y 10.3 Ley 39/2006",
+  "correcta": 0,
+  "justificaciones": [
+   "Esta es la incorrecta, y por eso es la que hay que marcar. Las prestaciones económicas son incompatibles con los servicios, pero la excepción que menciona (el centro de día) no es la que establece la norma: la excepción compatible es la **teleasistencia** con otros servicios.",
+   "No. Es correcta: los servicios son incompatibles entre sí, salvo la teleasistencia, que es compatible con prevención, ayuda a domicilio y centro de día y de noche."
+  ],
+  "ojo": "No memorices la lista de excepciones. Fíjate en quién la fija: **Consejo Territorial** y real decreto."
+ },
+ "c11-i1-014": {
+  "bloque": "social",
+  "precepto": "Ley 3/2024 (Grado III+)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Quien tiene reconocido el **Grado III+ (dependencia extrema)** accede a una prestación económica vinculada al servicio (solo ayuda a domicilio) o a la de **asistencia personal** (**Ley 3/2024**).",
+   "No. No se crea un Grado IV: el nuevo escalón es el **Grado III+**, dentro de la gran dependencia."
+  ],
+  "ojo": "Ley 3/2024 (ELA): no hay \"Grado IV\". Lo nuevo es el **Grado III+**."
+ },
+ "c11-i1-015": {
+  "bloque": "social",
+  "precepto": "Arts. 4.3 y 37 RDL 1/2013",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La acreditación del grado de discapacidad tiene validez en **todo el territorio nacional** (**art. 4.3**).",
+   "Es esta. Los **servicios públicos de empleo** orientan y colocan a las personas con discapacidad que buscan empleo, en igualdad de condiciones."
+  ]
+ },
+ "c11-i1-016": {
+  "bloque": "social",
+  "precepto": "Art. 9 Ley 15/2022",
+  "correcta": 0,
+  "justificaciones": [
+   "Esta es la incorrecta, y por eso es la que hay que marcar. Quien debe velar particularmente por la igualdad de trato en el acceso al empleo y en las condiciones de trabajo es la **Inspección de Trabajo y Seguridad Social**, no el Ministerio de Empleo (**art. 9.4**).",
+   "No. Es correcta: el empleador no puede preguntar por las condiciones de salud del aspirante."
+  ]
+ },
+ "c11-i1-017": {
+  "bloque": "social",
+  "precepto": "Arts. 27 y 30 Ley 15/2022",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La inversión de la carga de la prueba **no se aplica a los procesos penales** (**art. 30.3**).",
+   "Es esta. Quien causa discriminación **repara el daño**: indemniza y restituye a la víctima a la situación anterior si es posible (**art. 27**)."
+  ]
+ },
+ "c11-i1-018": {
+  "bloque": "social",
+  "precepto": "Ley 4/2023",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es correcta: se promueven campañas de sensibilización y respeto a la diversidad.",
+   "Esta es la incorrecta, y por eso es la que hay que marcar. Los poderes públicos **evitan** la segregación de las víctimas del colectivo LGTBI: no fomentan que se las diferencie."
+  ]
+ },
+ "c11-i1-019": {
+  "bloque": "social",
+  "precepto": "Art. 43 Ley 4/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Esta es la incorrecta, y por eso es la que hay que marcar. La persona mayor de dieciséis años puede pedir la rectificación **por sí misma**, pero **sin necesidad de informes médicos** que justifiquen el cambio (**art. 43**).",
+   "No. Es correcta: se expide un nuevo DNI ajustado a la inscripción, con el mismo número."
+  ]
+ },
+ "c11-i1-020": {
+  "bloque": "social",
+  "precepto": "Ley 3/2024",
+  "correcta": 0,
+  "justificaciones": [
+   "Esta es la incorrecta, y por eso es la que hay que marcar. La Ley 3/2024 alcanza a enfermedades o procesos neurológicos **irreversibles** y de alta complejidad, no \"reversibles\".",
+   "No. Es correcta: el Gobierno crea y regula el Registro Estatal de Enfermedades Neurodegenerativas."
+  ]
+ },
+ "c11-i2-001": {
+  "bloque": "social",
+  "precepto": "Art. 2.2 Ley 39/2006",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La discapacidad es una situación de interacción entre deficiencias y barreras (RDL 1/2013).",
+   "No. La autonomía es la capacidad de decidir y controlar la propia vida (**art. 2.1**).",
+   "Es esta. **Dependencia**: estado permanente de quien necesita atención de otras personas o ayudas importantes para las actividades básicas de la vida diaria (**art. 2.2**).",
+   "No. La asistencia personal es un servicio prestado por un asistente (**art. 2.7**)."
+  ]
+ },
+ "c11-i2-002": {
+  "bloque": "social",
+  "precepto": "Art. 7.1 LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El acoso por razón de sexo es en función del sexo, sin naturaleza sexual (**art. 7.2**).",
+   "Es esta. **Acoso sexual**: comportamiento de naturaleza **sexual** que ataca la dignidad y crea un entorno intimidatorio, degradante u ofensivo (**art. 7.1**).",
+   "No. La discriminación directa es un trato menos favorable por razón de sexo (**art. 6.1**).",
+   "No. La indirecta es una disposición aparentemente neutra que perjudica (**art. 6.2**)."
+  ]
+ },
+ "c11-i2-003": {
+  "bloque": "social",
+  "precepto": "Art. 2.6 Ley 39/2006",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La asistencia personal la presta un asistente que colabora en la vida cotidiana (**art. 2.7**).",
+   "Es esta. **Cuidados profesionales**: los presta una institución, entidad o profesional autónomo en el hogar o en un centro (**art. 2.6**).",
+   "No. Los cuidados no profesionales los da la familia o el entorno (**art. 2.5**).",
+   "No. Las necesidades de apoyo son las de personas con discapacidad intelectual o mental (**art. 2.4**)."
+  ]
+ },
+ "c11-i2-004": {
+  "bloque": "social",
+  "precepto": "Art. 26.1.b Ley 39/2006",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Dependencia leve no es un grado de la ley.",
+   "No. El Grado I (moderada) es ayuda al menos una vez al día (**art. 26.1.a**).",
+   "Es esta. **Grado II. Dependencia severa**: ayuda **dos o tres veces al día** sin necesitar apoyo permanente de un cuidador (**art. 26.1.b**).",
+   "No. El Grado III (gran dependencia) es varias veces al día con apoyo continuo (**art. 26.1.c**)."
+  ],
+  "ojo": "**Grado I** moderada: **1 vez** al día. **Grado II** severa: **2 o 3 veces**. **Grado III** gran dependencia: **varias** veces y apoyo continuo."
+ },
+ "c11-i2-005": {
+  "bloque": "social",
+  "precepto": "Art. 2.e RDL 1/2013",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La directa es tratar peor a la propia persona con discapacidad.",
+   "No. La indirecta es una disposición aparentemente neutra que perjudica.",
+   "Es esta. **Discriminación por asociación**: se discrimina a alguien por su **relación con otra persona** con discapacidad (**art. 2.e**).",
+   "No. El acoso es una conducta no deseada relacionada con la discapacidad."
+  ]
+ },
+ "c11-i2-006": {
+  "bloque": "social",
+  "precepto": "Art. 2.k RDL 1/2013",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La vida independiente es ejercer el poder de decisión sobre la propia existencia (**art. 2.h**).",
+   "No. La normalización es poder llevar una vida en igualdad de condiciones (**art. 2.i**).",
+   "No. La inclusión social es el principio de cohesión y oportunidades (**art. 2.j**).",
+   "Es esta. **Accesibilidad universal**: entornos, productos y servicios comprensibles y utilizables por todas las personas, de forma autónoma y natural (**art. 2.k**)."
+  ]
+ },
+ "c11-i2-007": {
+  "bloque": "social",
+  "precepto": "Art. 2 RDL 1/2013",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El diseño universal es concebir entornos utilizables por todos desde el origen (**art. 2.l**).",
+   "No. Los ajustes razonables son adaptaciones concretas en un caso.",
+   "Es esta. **Diálogo civil**: las organizaciones representativas de las personas con discapacidad y de sus familias participan en las políticas oficiales.",
+   "No. La transversalidad es incluir la discapacidad en todas las políticas."
+  ]
+ },
+ "c11-i2-008": {
+  "bloque": "social",
+  "precepto": "Art. 6.2 Ley 15/2022",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Discriminación por error**: se funda en una apreciación incorrecta de las características de la persona (**art. 6**).",
+   "No. La múltiple es por varias causas a la vez.",
+   "No. El acoso discriminatorio es una conducta que ataca la dignidad.",
+   "No. La interseccional es cuando varias causas interactúan y generan una discriminación específica."
+  ]
+ },
+ "c11-i2-009": {
+  "bloque": "social",
+  "precepto": "Art. 6 Ley 15/2022",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La indirecta es una disposición aparentemente neutra que perjudica.",
+   "No. La discriminación por asociación es por la relación con otra persona.",
+   "Es esta. **Acoso**: conducta por una causa de discriminación que ataca la dignidad y crea un entorno intimidatorio, hostil, degradante, humillante u ofensivo (**art. 6**).",
+   "No. La múltiple es por varias causas a la vez."
+  ]
+ },
+ "c11-i2-010": {
+  "bloque": "social",
+  "precepto": "Art. 6.1.b Ley 15/2022",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La directa es un trato menos favorable por una causa.",
+   "Es esta. **Discriminación indirecta**: disposición, criterio o práctica aparentemente neutros que causan una desventaja particular (**art. 6**).",
+   "No. La discriminación por asociación es por la relación con otra persona.",
+   "No. El acoso es una conducta que ataca la dignidad."
+  ]
+ },
+ "c11-i2-011": {
+  "bloque": "social",
+  "precepto": "Art. 6 Ley 15/2022",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La inducción a discriminar es ordenar o instigar a discriminar.",
+   "No. Las represalias son un trato adverso por haber reclamado.",
+   "Es esta. **Medidas de acción positiva**: diferencias de trato para prevenir o compensar la discriminación, razonables, proporcionadas y mientras dure la desventaja.",
+   "No. La segregación escolar es separar al alumnado por una causa de discriminación."
+  ]
+ },
+ "c11-i2-012": {
+  "bloque": "social",
+  "precepto": "Art. 3 Ley 4/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Intersexualidad**: nacer con características biológicas, anatómicas o fisiológicas que no encajan con las nociones sociales de cuerpo masculino o femenino.",
+   "No. La orientación sexual es la atracción hacia otras personas.",
+   "No. La identidad sexual es la vivencia interna del sexo.",
+   "No. La expresión de género es la manifestación externa de la identidad."
+  ]
+ },
+ "c11-i2-013": {
+  "bloque": "social",
+  "precepto": "Art. 3 Ley 4/2023",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La intersexualidad es una condición biológica.",
+   "No. La orientación sexual es la atracción hacia otras personas.",
+   "Es esta. **Identidad sexual**: vivencia interna e individual del sexo tal como cada persona lo siente, haya o no coincidencia con el sexo asignado al nacer.",
+   "No. La expresión de género es la manifestación externa."
+  ],
+  "ojo": "**Identidad** = lo que siento por dentro. **Expresión** = lo que muestro por fuera."
+ },
+ "c11-i2-014": {
+  "bloque": "social",
+  "precepto": "Art. 3 Ley 4/2023",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La intersexualidad es una condición biológica.",
+   "No. La orientación sexual es la atracción hacia otras personas.",
+   "No. La identidad sexual es la vivencia interna.",
+   "Es esta. **Expresión de género**: manifestación que cada persona hace de su identidad sexual."
+  ]
+ },
+ "c11-i2-015": {
+  "bloque": "social",
+  "precepto": "Art. 3 Ley 4/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **LGTBIfobia**: toda actitud o conducta de rechazo, prejuicio o discriminación hacia las personas LGTBI por serlo o ser percibidas como tales.",
+   "No. La homofobia es el rechazo solo a personas homosexuales.",
+   "No. El acoso discriminatorio es una conducta concreta que ataca la dignidad.",
+   "No. La transfobia es el rechazo solo a personas trans."
+  ]
+ },
+ "c11-sup15-001": {
+  "bloque": "social",
+  "precepto": "Art. 3 LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La igualdad no es tratar siempre de forma idéntica: permite acciones positivas.",
+   "Es esta. **Ausencia de toda discriminación directa o indirecta** por razón de sexo (**art. 3**).",
+   "No. La ley permite las acciones positivas (**art. 11**).",
+   "No. No se limita a la igualdad formal: busca la igualdad real y efectiva."
+  ]
+ },
+ "c11-sup15-002": {
+  "bloque": "social",
+  "precepto": "Art. 8 LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El acoso por razón de sexo es un comportamiento que ataca la dignidad (**art. 7.2**).",
+   "No. La indirecta exige una disposición aparentemente neutra (**art. 6.2**).",
+   "Es esta. **Discriminación directa**: todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad lo es (**art. 8**).",
+   "No. \"Acoso\" a secas no es el concepto de esta ley para el trato por maternidad."
+  ]
+ },
+ "c11-sup15-003": {
+  "bloque": "social",
+  "precepto": "Art. 7.1 LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El acoso por razón de sexo no es de naturaleza sexual, sino por el sexo (**art. 7.2**).",
+   "Es esta. **Acoso sexual**: comentarios de naturaleza sexual que crean un entorno intimidatorio y ofensivo (**art. 7.1**).",
+   "No. La discriminación indirecta es una disposición neutra que perjudica.",
+   "No. La acción positiva es una medida a favor de un colectivo, no una conducta ofensiva."
+  ]
+ },
+ "c11-sup15-004": {
+  "bloque": "social",
+  "precepto": "Disp. adic. 1.ª LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. 8 y 2 es un 80 % de un sexo.",
+   "Es esta. **6 mujeres y 4 hombres**: composición equilibrada es que cada sexo no pase del **60 %** ni baje del **40 %**.",
+   "No. 7 y 3 es un 70 % de un sexo, por encima del 60 %.",
+   "No. 9 y 1 es un 90 % de un sexo."
+  ],
+  "ojo": "Presencia equilibrada: **entre el 40 % y el 60 %** de cada sexo."
+ },
+ "c11-sup15-005": {
+  "bloque": "social",
+  "precepto": "Art. 19 LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sí debe analizarse el impacto de género.",
+   "No. No es solo para leyes orgánicas: abarca proyectos de disposiciones generales y planes relevantes.",
+   "Es esta. Debe incorporarse el **informe de impacto de género** en los proyectos de disposiciones generales que van al Consejo de Ministros (**art. 19**).",
+   "No. No depende de que afecte solo a mujeres."
+  ]
+ },
+ "c11-sup15-006": {
+  "bloque": "social",
+  "precepto": "LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Un Observatorio no recaba las estadísticas internas de un Ministerio.",
+   "No. La Comisión Interministerial coordina entre ministerios, no dentro de cada uno.",
+   "Es esta. Las **Unidades de Igualdad** de cada Ministerio: recaban estadísticas y asesoran a los órganos del departamento.",
+   "No. El Consejo de Participación de la Mujer es un órgano de asesoramiento y participación."
+  ]
+ },
+ "c11-sup15-007": {
+  "bloque": "social",
+  "precepto": "Art. 24 LO 1/2004",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Sí tiene derechos específicos como funcionaria.",
+   "Es esta. Tiene derecho a la **reducción o reordenación de su tiempo de trabajo**, movilidad y excedencia (**art. 24**).",
+   "No. No solo la excedencia: también reducción, reordenación y movilidad.",
+   "No. No solo la movilidad: también reducción, reordenación y excedencia."
+  ]
+ },
+ "c11-sup15-008": {
+  "bloque": "social",
+  "precepto": "Art. 25 LO 1/2004",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No son faltas injustificadas.",
+   "No. No hace falta sentencia condenatoria.",
+   "Es esta. Se consideran **justificadas** en los términos que fije la legislación específica (**art. 25**).",
+   "No. No suponen la suspensión automática de funciones."
+  ]
+ },
+ "c11-sup15-009": {
+  "bloque": "social",
+  "precepto": "Art. 23 LO 1/2004",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No hace falta una sentencia firme: bastan la orden de protección o el informe del Ministerio Fiscal.",
+   "Es esta. La **orden de protección** o una resolución judicial que acuerde una medida cautelar a favor de la víctima (**art. 23**).",
+   "No. El informe médico por sí solo no es el título de acreditación.",
+   "No. La denuncia por sí sola no basta para acreditar."
+  ]
+ },
+ "c11-sup15-010": {
+  "bloque": "social",
+  "precepto": "Ley 15/2022",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La discriminación por asociación es por la relación con otra persona.",
+   "No. La indirecta es una disposición aparentemente neutra que perjudica.",
+   "Es esta. **Discriminación múltiple**: la persona es discriminada de manera simultánea o consecutiva por dos o más causas de la ley (**art. 6.3.a**).",
+   "No. La discriminación por error es una apreciación equivocada de una característica."
+  ]
+ },
+ "c11-sup15-011": {
+  "bloque": "social",
+  "precepto": "Art. 6 Ley 15/2022",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La interseccional tampoco tiene una sola causa: concurren o interactúan varias (**art. 6.3.b**).",
+   "Es esta. En la **interseccional**, varias causas concurren o **interactúan** y generan una forma específica de discriminación (**art. 6.3.b**).",
+   "No. La múltiple no exige tres causas: bastan dos o más (**art. 6.3.a**).",
+   "No. No son idénticas: en la múltiple las causas se suman (simultáneas o consecutivas), en la interseccional interactúan y crean una forma específica de discriminación."
+  ]
+ },
+ "c11-sup15-012": {
+  "bloque": "social",
+  "precepto": "Art. 2.l RDL 1/2013",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La normalización es poder acceder a los mismos lugares y servicios que cualquier persona.",
+   "Es esta. **Diseño universal**: concebir los entornos desde el origen para que los usen todas las personas, sin adaptaciones ni diseño especializado (**art. 2.l**).",
+   "No. La accesibilidad universal es la condición que deben cumplir los entornos, no la forma de concebirlos desde el origen.",
+   "No. La acción positiva es una medida para compensar desventajas."
+  ],
+  "ojo": "**Diseño universal** = se piensa para todos **desde el principio**. **Accesibilidad universal** = la **condición** que debe cumplirse."
+ },
+ "c11-sup15-013": {
+  "bloque": "social",
+  "precepto": "Art. 26.1.a Ley 39/2006",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Grado I, dependencia moderada**: ayuda para varias actividades básicas **al menos una vez al día** (**art. 26.1.a**).",
+   "No. El Grado II es dos o tres veces al día.",
+   "No. El Grado III es varias veces al día con apoyo continuo.",
+   "No. El Grado III+ es dependencia extrema, de la Ley 3/2024."
+  ]
+ },
+ "c11-sup15-014": {
+  "bloque": "social",
+  "precepto": "Art. 22 Ley 39/2006",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La asistencia jurídica gratuita no es un servicio del catálogo de dependencia.",
+   "Es esta. El **servicio de teleasistencia** (**art. 22**) forma parte del catálogo de servicios.",
+   "No. El empleo protegido es de la normativa de discapacidad.",
+   "No. La mediación familiar no es un servicio del catálogo de dependencia."
+  ]
+ },
+ "c11-sup15-015": {
+  "bloque": "social",
+  "precepto": "Ley 3/2024",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El plazo máximo no es de seis meses, sino de tres.",
+   "Es esta. Con carácter general, **tres meses** desde la solicitud (**Ley 3/2024**).",
+   "No. No solo se inicia de oficio: también a solicitud.",
+   "No. Sí establece especialidades: reduce los plazos."
+  ]
+ },
+ "c11-i3-001": {
+  "bloque": "social",
+  "precepto": "Agenda 2030",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es verdadero: la igualdad de género es el **ODS 5**, no el ODS 11 (que trata de ciudades sostenibles).",
+   "Es esta. Falso. la igualdad de género es el **ODS 5**, no el ODS 11 (que trata de ciudades sostenibles)."
+  ]
+ },
+ "c11-i3-002": {
+  "bloque": "social",
+  "precepto": "Art. 2.2 LO 3/2007",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Verdadero. las obligaciones de la ley alcanzan a toda persona, física o jurídica, que esté o actúe en territorio español (**art. 2.2**).",
+   "No. No es falso: las obligaciones de la ley alcanzan a toda persona, física o jurídica, que esté o actúe en territorio español (**art. 2.2**)."
+  ]
+ },
+ "c11-i3-003": {
+  "bloque": "social",
+  "precepto": "Art. 3 LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es verdadero: la ley dice \"especialmente las derivadas de la **maternidad, la asunción de obligaciones familiares y el estado civil**\" (**art. 3**), no de \"desigualdad laboral\".",
+   "Es esta. Falso. la ley dice \"especialmente las derivadas de la **maternidad, la asunción de obligaciones familiares y el estado civil**\" (**art. 3**), no de \"desigualdad laboral\"."
+  ]
+ },
+ "c11-i3-004": {
+  "bloque": "social",
+  "precepto": "Art. 17 LO 3/2007",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Verdadero. el Gobierno aprueba **periódicamente** un Plan Estratégico de Igualdad de Oportunidades (**art. 17**).",
+   "No. No es falso: el Gobierno aprueba **periódicamente** un Plan Estratégico de Igualdad de Oportunidades (**art. 17**)."
+  ]
+ },
+ "c11-i3-005": {
+  "bloque": "social",
+  "precepto": "Art. 60.1 LO 3/2007",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Verdadero. se da **preferencia durante un año** en los cursos de formación a quien se reincorpora de permisos o excedencias de cuidado (**art. 60.1**).",
+   "No. No es falso: se da **preferencia durante un año** en los cursos de formación a quien se reincorpora de permisos o excedencias de cuidado (**art. 60.1**)."
+  ]
+ },
+ "c11-i3-006": {
+  "bloque": "social",
+  "precepto": "Art. 12.1 LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es verdadero: **cualquier persona** puede pedir la tutela judicial de la igualdad, no solo los españoles (**art. 12.1**).",
+   "Es esta. Falso. **cualquier persona** puede pedir la tutela judicial de la igualdad, no solo los españoles (**art. 12.1**)."
+  ]
+ },
+ "c11-i3-007": {
+  "bloque": "social",
+  "precepto": "Art. 3 LO 1/2004",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es verdadero: el Plan Nacional de Sensibilización y Prevención se pone en marcha, pero la ley no dice que se apruebe \"periódicamente\" (**art. 3.1**).",
+   "Es esta. Falso. el Plan Nacional de Sensibilización y Prevención se pone en marcha, pero la ley no dice que se apruebe \"periódicamente\" (**art. 3.1**)."
+  ]
+ },
+ "c11-i3-008": {
+  "bloque": "social",
+  "precepto": "Art. 21.2 LO 1/2004",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es verdadero: la ley da situación legal de desempleo en la **suspensión y la extinción** del contrato de trabajo, en los términos de la Seguridad Social, no \"automáticamente\" por la excedencia (**art. 21.2**).",
+   "Es esta. Falso. la ley da situación legal de desempleo en la **suspensión y la extinción** del contrato de trabajo, en los términos de la Seguridad Social, no \"automáticamente\" por la excedencia (**art. 21.2**)."
+  ]
+ },
+ "c11-i3-009": {
+  "bloque": "social",
+  "precepto": "Art. 1 LO 1/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Verdadero. la Ley 1/2004 aborda la violencia de género de forma **integral y multidisciplinar** (medidas educativas, sanitarias, laborales, penales, asistenciales).",
+   "No. No es falso: la Ley 1/2004 aborda la violencia de género de forma **integral y multidisciplinar** (medidas educativas, sanitarias, laborales, penales, asistenciales)."
+  ]
+ },
+ "c11-i3-010": {
+  "bloque": "social",
+  "precepto": "LO 1/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Verdadero. las Administraciones promueven homenajes y acciones de difusión del compromiso colectivo frente a la violencia contra las mujeres y del respeto a las víctimas.",
+   "No. No es falso: las Administraciones promueven homenajes y acciones de difusión del compromiso colectivo frente a la violencia contra las mujeres y del respeto a las víctimas."
+  ]
+ },
+ "c11-i3-011": {
+  "bloque": "social",
+  "precepto": "Art. 8 Ley 39/2006",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Verdadero. se crea el **Consejo Territorial** como instrumento de cooperación del Sistema (**art. 8.1**).",
+   "No. No es falso: se crea el **Consejo Territorial** como instrumento de cooperación del Sistema (**art. 8.1**)."
+  ]
+ },
+ "c11-i3-012": {
+  "bloque": "social",
+  "precepto": "Arts. 14.4, 17 y 18 Ley 39/2006",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es verdadero: lo **excepcional**, con condiciones de convivencia y habitabilidad, es la **prestación para cuidados en el entorno familiar** (**arts. 14.4 y 18**). La vinculada al servicio se reconoce solo si no hay servicio público o concertado accesible (**art. 17**).",
+   "Es esta. Falso. lo **excepcional**, con condiciones de convivencia y habitabilidad, es la **prestación para cuidados en el entorno familiar** (**arts. 14.4 y 18**). La vinculada al servicio se reconoce solo si no hay servicio público o concertado accesible (**art. 17**)."
+  ]
+ },
+ "c11-i3-013": {
+  "bloque": "social",
+  "precepto": "Art. 8.2.c Ley 39/2006",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Verdadero. el **Consejo Territorial** acuerda las condiciones y cuantía de las prestaciones económicas y el Gobierno las aprueba por real decreto (**art. 8.2.c**).",
+   "No. No es falso: el **Consejo Territorial** acuerda las condiciones y cuantía de las prestaciones económicas y el Gobierno las aprueba por real decreto (**art. 8.2.c**)."
+  ]
+ },
+ "c11-i3-014": {
+  "bloque": "social",
+  "precepto": "Art. 33 Ley 39/2006",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es verdadero: para fijar la cuantía de las **prestaciones económicas** sí se tiene en cuenta la capacidad económica del beneficiario (**art. 33**).",
+   "Es esta. Falso. para fijar la cuantía de las **prestaciones económicas** sí se tiene en cuenta la capacidad económica del beneficiario (**art. 33**)."
+  ]
+ },
+ "c11-i3-015": {
+  "bloque": "social",
+  "precepto": "Art. 42.2 RDL 1/2013",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Verdadero. en las ofertas de empleo público se **reserva un cupo** para personas con discapacidad (**art. 42.2**).",
+   "No. No es falso: en las ofertas de empleo público se **reserva un cupo** para personas con discapacidad (**art. 42.2**)."
+  ]
+ },
+ "c11-i3-016": {
+  "bloque": "social",
+  "precepto": " RDL 1/2013",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es verdadero: la norma de discapacidad busca garantizar el acceso y la participación en igualdad, no prohibir a las personas con discapacidad asistir a espectáculos o actividades recreativas.",
+   "Es esta. Falso. la norma de discapacidad busca garantizar el acceso y la participación en igualdad, no prohibir a las personas con discapacidad asistir a espectáculos o actividades recreativas."
+  ]
+ },
+ "c11-i3-017": {
+  "bloque": "social",
+  "precepto": "Art. 5 Ley 15/2022",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es verdadero: el asesoramiento jurídico gratuito es en el momento **inmediatamente previo** a la denuncia, no posterior (**art. 5.4**).",
+   "Es esta. Falso. el asesoramiento jurídico gratuito es en el momento **inmediatamente previo** a la denuncia, no posterior (**art. 5.4**)."
+  ]
+ },
+ "c11-i3-018": {
+  "bloque": "social",
+  "precepto": "Art. 27 Ley 15/2022",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Verdadero. las personas empleadoras responden también cuando la discriminación, incluido el acoso, se produce en su ámbito y no cumplieron sus obligaciones.",
+   "No. No es falso: las personas empleadoras responden también cuando la discriminación, incluido el acoso, se produce en su ámbito y no cumplieron sus obligaciones."
+  ]
+ },
+ "c11-i3-019": {
+  "bloque": "social",
+  "precepto": "Ley 4/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Verdadero. la estrategia LGTBI la elabora el **Ministerio de Igualdad** y la aprueba el **Consejo de Ministros** por acuerdo.",
+   "No. No es falso: la estrategia LGTBI la elabora el **Ministerio de Igualdad** y la aprueba el **Consejo de Ministros** por acuerdo."
+  ]
+ },
+ "c11-i3-020": {
+  "bloque": "social",
+  "precepto": "Art. 15 Ley 4/2023",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es verdadero: el plan de medidas y el protocolo contra el acoso LGTBI se exigen a las empresas de **más de cincuenta personas trabajadoras**, no a todas.",
+   "Es esta. Falso. el plan de medidas y el protocolo contra el acoso LGTBI se exigen a las empresas de **más de cincuenta personas trabajadoras**, no a todas."
+  ]
+ },
+ "c11-i3-021": {
+  "bloque": "social",
+  "precepto": "Art. 44.10 Ley 4/2023",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es verdadero: la resolución se recurre en alzada ante la **Dirección General de Seguridad Jurídica y Fe Pública**, no ante el Ministro de Igualdad (**art. 44.10**).",
+   "Es esta. Falso. la resolución se recurre en alzada ante la **Dirección General de Seguridad Jurídica y Fe Pública**, no ante el Ministro de Igualdad (**art. 44.10**)."
+  ]
+ },
+ "c11-i3-022": {
+  "bloque": "social",
+  "precepto": "Ley 4/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Verdadero. las víctimas de violencia del colectivo LGTBI pueden pedir a su empleador reordenar el tiempo de trabajo, movilidad y cambio de centro, que atiende según sus posibilidades organizativas.",
+   "No. No es falso: las víctimas de violencia del colectivo LGTBI pueden pedir a su empleador reordenar el tiempo de trabajo, movilidad y cambio de centro, que atiende según sus posibilidades organizativas."
+  ]
+ },
+ "c11-i3-023": {
+  "bloque": "social",
+  "precepto": "RD 1026/2024",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Verdadero. el protocolo frente al acoso y la violencia LGTBI se aplica a toda persona que trabaje en la empresa, sea cual sea su vínculo, dentro de su ámbito organizativo.",
+   "No. No es falso: el protocolo frente al acoso y la violencia LGTBI se aplica a toda persona que trabaje en la empresa, sea cual sea su vínculo, dentro de su ámbito organizativo."
+  ]
+ },
+ "c11-i3-024": {
+  "bloque": "social",
+  "precepto": "Ley 3/2024",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Verdadero. las personas incluidas en la Ley 3/2024 con dependencia reconocida en **cualquier grado** se consideran con discapacidad igual o superior al **33 %**.",
+   "No. No es falso: las personas incluidas en la Ley 3/2024 con dependencia reconocida en **cualquier grado** se consideran con discapacidad igual o superior al **33 %**."
+  ]
+ },
+ "c11-i3-025": {
+  "bloque": "social",
+  "precepto": "Ley 3/2024",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es verdadero: la Ley 3/2024 incluye a las personas con **ELA** y a quienes padezcan **otras enfermedades neurológicas irreversibles de alta complejidad**, sin exigir un 85 % de discapacidad.",
+   "Es esta. Falso. la Ley 3/2024 incluye a las personas con **ELA** y a quienes padezcan **otras enfermedades neurológicas irreversibles de alta complejidad**, sin exigir un 85 % de discapacidad."
+  ]
+ },
+ "c11-i4-001": {
+  "bloque": "social",
+  "precepto": "LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El Consejo de Participación de la Mujer es un órgano de asesoramiento y participación.",
+   "Es esta. **Comisión Interministerial de Igualdad entre mujeres y hombres**: coordina las políticas de los departamentos ministeriales para garantizar la igualdad.",
+   "No. Las Unidades de igualdad actúan dentro de cada Ministerio.",
+   "No. El Observatorio Estatal de Violencia sobre la Mujer analiza y asesora en violencia de género."
+  ]
+ },
+ "c11-i4-002": {
+  "bloque": "social",
+  "precepto": "LO 3/2007",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Consejo de Participación de la Mujer**: órgano de asesoramiento y cauce de participación de las mujeres en la igualdad efectiva.",
+   "No. La Comisión Interministerial coordina las políticas de los ministerios.",
+   "No. Las Unidades de igualdad son internas de cada Ministerio.",
+   "No. El Observatorio Estatal se ocupa de la violencia sobre la mujer."
+  ]
+ },
+ "c11-i4-003": {
+  "bloque": "social",
+  "precepto": "LO 1/2004",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El Consejo de Participación de la Mujer asesora y canaliza la participación.",
+   "No. El Observatorio Estatal asesora, evalúa y colabora, pero no formula las políticas del Gobierno.",
+   "Es esta. **Delegación del Gobierno contra la Violencia de Género**: formula las políticas públicas contra la violencia de género y elabora la Macroencuesta.",
+   "No. La Comisión Interministerial coordina políticas de igualdad, no de violencia de género."
+  ]
+ },
+ "c11-i4-004": {
+  "bloque": "social",
+  "precepto": "Art. 8 Ley 39/2006",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El Observatorio Estatal de la Discapacidad recoge y difunde información sobre discapacidad.",
+   "Es esta. **Consejo Territorial de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia**: instrumento de cooperación (**art. 8.1**).",
+   "No. El Consejo Nacional de la Discapacidad es consultivo y de colaboración con el movimiento asociativo.",
+   "No. El Consejo Estatal de ONG de Acción Social es órgano de participación del tercer sector."
+  ]
+ },
+ "c11-i4-005": {
+  "bloque": "social",
+  "precepto": "Art. 55 RDL 1/2013",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El Observatorio Estatal de la Discapacidad es un instrumento técnico de información.",
+   "No. El Consejo Estatal de Personas Mayores es de otro ámbito.",
+   "Es esta. **Consejo Nacional de la Discapacidad**: órgano colegiado interministerial, consultivo, que institucionaliza la colaboración del movimiento asociativo (**art. 55**).",
+   "No. El Consejo Estatal de ONG de Acción Social es del tercer sector."
+  ]
+ },
+ "c11-i4-006": {
+  "bloque": "social",
+  "precepto": "Art. 54 RDL 1/2013",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Observatorio Estatal de la Discapacidad**: instrumento técnico de la AGE que recoge, sistematiza y difunde información sobre discapacidad.",
+   "No. El Consejo Estatal de Personas Mayores es de otro ámbito.",
+   "No. El Consejo Nacional de la Discapacidad es un órgano consultivo, no el instrumento técnico de información.",
+   "No. El Consejo Territorial es de cooperación en dependencia."
+  ]
+ },
+ "c11-i4-007": {
+  "bloque": "social",
+  "precepto": "Ley 15/2022",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La estrategia para las personas trans es de la Ley 4/2023.",
+   "No. El Comité consultivo es del sistema de dependencia.",
+   "Es esta. **Estrategia estatal para la igualdad de trato y la no discriminación**: instrumento principal de colaboración territorial de la AGE para la Ley 15/2022.",
+   "No. La Autoridad Independiente es la que protege y promueve la igualdad de trato."
+  ]
+ },
+ "c11-i4-008": {
+  "bloque": "social",
+  "precepto": "Ley 15/2022",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La estrategia para las personas trans es un instrumento de política, no una autoridad.",
+   "No. El Comité consultivo es del sistema de dependencia.",
+   "No. La estrategia estatal es un instrumento de colaboración, no una autoridad.",
+   "Es esta. **Autoridad Independiente para la Igualdad de Trato y la No Discriminación**: protege y promueve la igualdad de trato por las causas de la ley."
+  ]
+ },
+ "c11-i4-009": {
+  "bloque": "social",
+  "precepto": "Ley 4/2023",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La estrategia para las personas trans es un instrumento de inclusión.",
+   "Es esta. **Consejo de participación de las personas LGTBI**: órgano de participación ciudadana en derechos y libertades del colectivo.",
+   "No. La estrategia estatal de igualdad de trato es de la Ley 15/2022.",
+   "No. La Autoridad Independiente protege la igualdad de trato en general."
+  ]
+ },
+ "c11-i4-010": {
+  "bloque": "social",
+  "precepto": "Ley 4/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Estrategia estatal para la igualdad de trato y no discriminación de las personas LGTBI**: instrumento principal de colaboración territorial de la Ley 4/2023.",
+   "No. La estrategia de inclusión social de personas trans tiene un objeto más concreto.",
+   "No. La estrategia general de igualdad de trato es de la Ley 15/2022.",
+   "No. El Consejo de participación es un órgano de participación, no una estrategia."
+  ]
+ },
+ "c11-i5-001": {
+  "bloque": "social",
+  "precepto": "Art. 17 LO 3/2007",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No es anual: la ley no fija esa periodicidad.",
+   "No. No es cuatrienal: ese plazo es el de las estrategias de la Ley 15/2022 y de la Ley 4/2023.",
+   "No. Al inicio de cada legislatura se aprueba el Plan de la AGE (**art. 64**), no este Plan Estratégico.",
+   "Es esta. **Periódicamente**: el Gobierno aprueba el Plan Estratégico de Igualdad de Oportunidades \"periódicamente\" (**art. 17**), sin fijar plazo"
+  ],
+  "ojo": "**Plan Estratégico** (art. 17): periódicamente. **Plan de la AGE** (art. 64): al inicio de cada legislatura."
+ },
+ "c11-i5-002": {
+  "bloque": "social",
+  "precepto": "Art. 60.1 LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. «6 meses» no es lo que fija la norma en este punto.",
+   "Es esta. **1 año**: preferencia durante un año en los cursos de formación tras reincorporarse (**art. 60.1**)",
+   "No. «2 años» no es lo que fija la norma en este punto.",
+   "No. «18 meses» no es lo que fija la norma en este punto."
+  ]
+ },
+ "c11-i5-003": {
+  "bloque": "social",
+  "precepto": "Art. 60.2 LO 3/2007",
+  "correcta": 3,
+  "justificaciones": [
+   "No. «60%» no es lo que fija la norma en este punto.",
+   "No. «30%» no es lo que fija la norma en este punto.",
+   "No. «50%» no es lo que fija la norma en este punto.",
+   "Es esta. **40%**: se reserva al menos un 40 % de las plazas a empleadas públicas para facilitar su acceso a puestos directivos (**art. 60.2**)"
+  ]
+ },
+ "c11-i5-004": {
+  "bloque": "social",
+  "precepto": "Art. 64 LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. «Anual» no es lo que fija la norma en este punto.",
+   "No. «Cuatrienal» no es lo que fija la norma en este punto.",
+   "Es esta. **Al inicio de cada legislatura**: el Plan de la AGE se aprueba al inicio de cada legislatura (**art. 64**)",
+   "No. \"Periódicamente\" es la fórmula del Plan Estratégico de Igualdad de Oportunidades (**art. 17**), no la del Plan de la AGE."
+  ]
+ },
+ "c11-i5-005": {
+  "bloque": "social",
+  "precepto": "Art. 64 LO 3/2007",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Anualmente**: el Consejo de Ministros evalúa el Plan de la AGE anualmente (**art. 64**)",
+   "No. «Cada dos años» no es lo que fija la norma en este punto.",
+   "No. «Semestralmente» no es lo que fija la norma en este punto.",
+   "No. «Cada cambio de plan» no es lo que fija la norma en este punto."
+  ]
+ },
+ "c11-i5-006": {
+  "bloque": "social",
+  "precepto": "Art. 21.3 LO 1/2004",
+  "correcta": 2,
+  "justificaciones": [
+   "No. «70%» no es lo que fija la norma en este punto.",
+   "No. «80%» no es lo que fija la norma en este punto.",
+   "Es esta. **100%**: bonificación del 100 % de las cuotas empresariales a la Seguridad Social por contingencias comunes (**art. 21.3**)",
+   "No. «50%» no es lo que fija la norma en este punto."
+  ]
+ },
+ "c11-i5-007": {
+  "bloque": "social",
+  "precepto": "Macroencuesta LO 1/2004",
+  "correcta": 1,
+  "justificaciones": [
+   "No. «Anual» no es lo que fija la norma en este punto.",
+   "Es esta. **Trienal**: la Macroencuesta de violencia contra la mujer se realiza con periodicidad mínima trienal",
+   "No. «Cuatrienal» no es lo que fija la norma en este punto.",
+   "No. «Cada dos años» no es lo que fija la norma en este punto."
+  ]
+ },
+ "c11-i5-008": {
+  "bloque": "social",
+  "precepto": "Art. 26.1.a Ley 39/2006",
+  "correcta": 2,
+  "justificaciones": [
+   "No. \"Varias\" veces al día es la gran dependencia (**art. 26.1.c**).",
+   "No. \"Dos o tres veces\" es la dependencia severa (**art. 26.1.b**).",
+   "Es esta. **Al menos una vez al día**: en el Grado I (dependencia moderada) la ayuda se necesita al menos una vez al día (**art. 26.1.a**)",
+   "No. «Más de tres veces al día» no es lo que fija la norma en este punto."
+  ]
+ },
+ "c11-i5-009": {
+  "bloque": "social",
+  "precepto": "Art. 26.1.b Ley 39/2006",
+  "correcta": 1,
+  "justificaciones": [
+   "No. \"Varias\" veces al día es la gran dependencia (**art. 26.1.c**).",
+   "Es esta. **Dos o tres veces**: en el Grado II (dependencia severa) la ayuda se necesita dos o tres veces al día (**art. 26.1.b**)",
+   "No. \"Al menos una vez al día\" es la dependencia moderada (**art. 26.1.a**).",
+   "No. «Más de tres veces al día» no es lo que fija la norma en este punto."
+  ]
+ },
+ "c11-i5-010": {
+  "bloque": "social",
+  "precepto": "Art. 26.1.c Ley 39/2006",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Varias**: en el Grado III (gran dependencia) la ayuda se necesita varias veces al día, con apoyo indispensable y continuo (**art. 26.1.c**)",
+   "No. \"Dos o tres veces\" es la dependencia severa (**art. 26.1.b**).",
+   "No. \"Al menos una vez al día\" es la dependencia moderada (**art. 26.1.a**).",
+   "No. «Más de tres veces al día» no es lo que fija la norma en este punto."
+  ],
+  "ojo": "Grados: **I** = 1 vez al día · **II** = 2 o 3 veces · **III** = varias veces y apoyo continuo."
+ },
+ "c11-i5-011": {
+  "bloque": "social",
+  "precepto": "Art. 4.2 RDL 1/2013",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El 75 % no es el umbral general.",
+   "No. El 40 % no es el umbral general.",
+   "Es esta. **33%**: tienen la consideración de personas con discapacidad quienes tengan reconocido un grado igual o superior al 33 % (**art. 4.2**)",
+   "No. El 40 % no es el umbral general."
+  ]
+ },
+ "c11-i5-012": {
+  "bloque": "social",
+  "precepto": "Art. 43.2 RDL 1/2013",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Al menos el 70%**: la plantilla de los centros especiales de empleo la forman al menos un 70 % de personas con discapacidad (**art. 43.2**)",
+   "No. «Al menos el 80%» no es lo que fija la norma en este punto.",
+   "No. «Al menos el 50%» no es lo que fija la norma en este punto.",
+   "No. «El 100%» no es lo que fija la norma en este punto."
+  ]
+ },
+ "c11-i5-013": {
+  "bloque": "social",
+  "precepto": "Art. 42.1 RDL 1/2013",
+  "correcta": 3,
+  "justificaciones": [
+   "No. «7%» no es lo que fija la norma en este punto.",
+   "No. «5%» no es lo que fija la norma en este punto.",
+   "No. Sí existe obligación: la reserva del 2 % (**art. 42.1**).",
+   "Es esta. **2%**: la cuota de reserva es del 2 % para empresas de 50 o más trabajadores (**art. 42.1**)"
+  ]
+ },
+ "c11-i5-014": {
+  "bloque": "social",
+  "precepto": "Art. 35 Ley 15/2022",
+  "correcta": 2,
+  "justificaciones": [
+   "No. «Anual» no es lo que fija la norma en este punto.",
+   "No. «Trienal» no es lo que fija la norma en este punto.",
+   "Es esta. **Cuatrienal**: la Estrategia estatal tiene carácter cuatrienal (**Ley 15/2022**)",
+   "No. «Cada dos años» no es lo que fija la norma en este punto."
+  ]
+ },
+ "c11-i5-015": {
+  "bloque": "social",
+  "precepto": "Ley 4/2023",
+  "correcta": 2,
+  "justificaciones": [
+   "No. «Anual» no es lo que fija la norma en este punto.",
+   "No. «Trienal» no es lo que fija la norma en este punto.",
+   "Es esta. **Semestral**: el Consejo presenta una memoria semestral (cada seis meses) sobre su actividad",
+   "No. «Trimestral» no es lo que fija la norma en este punto."
+  ]
+ },
+ "c11-i5-016": {
+  "bloque": "social",
+  "precepto": "Ley 4/2023",
+  "correcta": 2,
+  "justificaciones": [
+   "No. «Anual» no es lo que fija la norma en este punto.",
+   "No. «Trienal» no es lo que fija la norma en este punto.",
+   "Es esta. **Cuatrienal**: la Estrategia estatal LGTBI tiene carácter cuatrienal (**Ley 4/2023**)",
+   "No. «Cada dos años» no es lo que fija la norma en este punto."
+  ]
+ },
+ "c11-i5-017": {
+  "bloque": "social",
+  "precepto": "Art. 43 Ley 4/2023",
+  "correcta": 3,
+  "justificaciones": [
+   "No. «13 años» no es lo que fija la norma en este punto.",
+   "No. «18 años» no es lo que fija la norma en este punto.",
+   "No. «12 años» no es lo que fija la norma en este punto.",
+   "Es esta. **16 años**: desde los 16 años la persona puede pedir por sí misma la rectificación (**art. 43.1**)"
+  ],
+  "ojo": "De **14 a 16**: con sus representantes legales. **Desde 16**: por sí misma."
+ },
+ "c11-i5-018": {
+  "bloque": "social",
+  "precepto": "Art. 44.8 Ley 4/2023",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sí viene establecido: tres meses (**art. 44.8**).",
+   "No. Un mes es el plazo para resolver tras la segunda comparecencia (**art. 44.9**), no para citarla.",
+   "Es esta. **3 meses desde la primera comparecencia**: la persona encargada del Registro cita a la segunda comparecencia en el plazo máximo de tres meses desde la primera (**art. 44.8**)",
+   "No. «6 meses desde la recepción de la solicitud» no es lo que fija la norma en este punto."
+  ]
+ },
+ "c11-i5-019": {
+  "bloque": "social",
+  "precepto": "Art. 44.9 Ley 4/2023",
+  "correcta": 3,
+  "justificaciones": [
+   "No. «6 meses» no es lo que fija la norma en este punto.",
+   "No. Tres meses es el plazo para citar a la segunda comparecencia, no para resolver.",
+   "No. Tres meses desde la primera comparecencia es el plazo para la segunda cita (**art. 44.8**), no para resolver.",
+   "Es esta. **Un mes a contar desde la fecha de la segunda comparecencia**: se resuelve en el plazo de un mes desde la fecha de la segunda comparecencia (**art. 44.9**)"
+  ]
+ },
+ "c11-i5-020": {
+  "bloque": "social",
+  "precepto": "Art. 78 Ley 4/2023",
+  "correcta": 1,
+  "justificaciones": [
+   "No. «12 meses» no es lo que fija la norma en este punto.",
+   "Es esta. **6 meses**: el plazo máximo para notificar la resolución del procedimiento sancionador es de seis meses (**art. 78**)",
+   "No. «2 meses» no es lo que fija la norma en este punto.",
+   "No. «3 meses» no es lo que fija la norma en este punto."
+  ]
+ },
+ "c11-i5-021": {
+  "bloque": "social",
+  "precepto": "Ley 3/2024",
+  "correcta": 2,
+  "justificaciones": [
+   "No. «6 meses» no es lo que fija la norma en este punto.",
+   "No. «2 meses» no es lo que fija la norma en este punto.",
+   "Es esta. **3 meses**: el procedimiento de urgencia de revisión del grado de discapacidad en ELA y similares se resuelve en tres meses (**Ley 3/2024**)",
+   "No. «1 mes» no es lo que fija la norma en este punto."
+  ]
+ },
+ "c11-i5-022": {
+  "bloque": "social",
+  "precepto": "Ley 3/2024",
+  "correcta": 1,
+  "justificaciones": [
+   "No. «6 meses» no es lo que fija la norma en este punto.",
+   "Es esta. **3 meses**: la calificación y revisión del grado de dependencia y de las prestaciones en ELA y similares se resuelve en tres meses (**Ley 3/2024**)",
+   "No. «2 meses» no es lo que fija la norma en este punto.",
+   "No. «1 mes» no es lo que fija la norma en este punto."
+  ]
+ },
+ "c11-sup16-001": {
+  "bloque": "social",
+  "precepto": "Art. 51 LO 3/2007",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Sí es criterio: facilitar la conciliación de la vida personal, familiar y laboral (**art. 51.b**).",
+   "No. Sí es criterio: fomentar la formación en igualdad (**art. 51.c**).",
+   "No. Sí es criterio: promover la presencia equilibrada en los órganos de selección y valoración (**art. 51.d**).",
+   "Esta es la que NO constituye un criterio de actuación, y por eso es la que hay que marcar. La ley pide **presencia equilibrada** (entre el 40 % y el 60 %), no una representación del 50 % de cada sexo en todos los órganos (**art. 51.d**)."
+  ]
+ },
+ "c11-sup16-002": {
+  "bloque": "social",
+  "precepto": "Art. 53 LO 3/2007",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La LO 3/2007 exige composición equilibrada en la **representación de la AGE en las comisiones de valoración de méritos** (**art. 53**).",
+   "No. No se limita a los tribunales de oposiciones: alcanza a las comisiones de valoración.",
+   "No. No solo a los órganos colegiados.",
+   "No. Sí es aplicable a los organismos públicos vinculados o dependientes de la AGE."
+  ]
+ },
+ "c11-sup16-003": {
+  "bloque": "social",
+  "precepto": "Art. 11 LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No está prohibida: no es discriminación directa si es razonable y proporcionada.",
+   "Es esta. Puede constituir una **medida de acción positiva**: corregir desigualdades de hecho es lo que permite el **art. 11**.",
+   "No. No exige ley orgánica.",
+   "No. No exige acuerdo del Consejo de Ministros."
+  ]
+ },
+ "c11-sup16-004": {
+  "bloque": "social",
+  "precepto": "Art. 17 LO 1/2004",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No hace falta sentencia condenatoria.",
+   "Es esta. Tienen garantizados los derechos de la ley **sin discriminación**, con independencia de su origen, religión o cualquier otra condición (**art. 17.1**).",
+   "No. No depende de la falta de ingresos.",
+   "No. No exige residencia previa de cinco años."
+  ]
+ },
+ "c11-sup16-005": {
+  "bloque": "social",
+  "precepto": "Art. 24 LO 1/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La **excedencia** por razón de violencia de género, junto con la reducción o reordenación del tiempo de trabajo y la movilidad (**art. 24**).",
+   "No. No se pierde la condición de funcionaria.",
+   "No. La jubilación anticipada no es un derecho de esta ley.",
+   "No. La suspensión del contrato es de las trabajadoras, no de las funcionarias."
+  ]
+ },
+ "c11-sup16-006": {
+  "bloque": "social",
+  "precepto": "Art. 20 LO 1/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Asistencia jurídica gratuita** para las víctimas que acrediten insuficiencia de recursos para litigar, según la Ley 1/1996 (**art. 20**).",
+   "No. No es solo asesoramiento privado.",
+   "No. No se limita a la violencia física.",
+   "No. No exige discapacidad reconocida."
+  ]
+ },
+ "c11-sup16-007": {
+  "bloque": "social",
+  "precepto": "Art. 2 Ley 15/2022",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La denegación injustificada de **ajustes razonables** es **discriminación directa**.",
+   "No. No es indirecta: aquí se niega expresamente el ajuste.",
+   "No. Sí se considera discriminatorio.",
+   "No. No es acoso: es la propia negativa a hacer el ajuste razonable."
+  ]
+ },
+ "c11-sup16-008": {
+  "bloque": "social",
+  "precepto": "Art. 6 Ley 15/2022",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Discriminación por error**: se atribuye erróneamente una característica que la persona no tiene.",
+   "No. La múltiple concurre por varias causas a la vez.",
+   "No. La indirecta es una disposición aparentemente neutra que perjudica.",
+   "No. La acción positiva es una medida a favor de un colectivo."
+  ]
+ },
+ "c11-sup16-009": {
+  "bloque": "social",
+  "precepto": "Art. 2.k RDL 1/2013",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No se limita a barreras arquitectónicas.",
+   "Es esta. **Accesibilidad universal**: entornos, procesos, bienes y servicios comprensibles y utilizables por todas las personas, de forma autónoma y natural (**art. 2.k**).",
+   "No. No se aplica solo a edificios públicos.",
+   "No. No afecta solo a personas con discapacidad reconocida."
+  ]
+ },
+ "c11-sup16-010": {
+  "bloque": "social",
+  "precepto": "Ley 15/2022",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Informar y sensibilizar en igualdad de género es de otros organismos.",
+   "Es esta. **Proteger y promover la igualdad de trato y la no discriminación**: es la función de la Autoridad Independiente.",
+   "No. La atención a víctimas de violencia por LGTBIfobia es de otros servicios.",
+   "No. El impulso de las políticas para el colectivo LGTBI es de otros órganos."
+  ]
+ },
+ "c11-sup16-011": {
+  "bloque": "social",
+  "precepto": "Art. 44 Ley 4/2023",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El Ministerio de Igualdad no resuelve el procedimiento.",
+   "No. La Autoridad Independiente no resuelve el procedimiento.",
+   "Es esta. La resolución la dicta la **persona encargada de la Oficina del Registro Civil** en la que se presentó la solicitud (**art. 44**).",
+   "No. La Secretaría de Estado de Justicia no resuelve en primera instancia."
+  ]
+ },
+ "c11-sup16-012": {
+  "bloque": "social",
+  "precepto": "Ley 4/2023",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No solo permite cambiar el nombre: modifica la mención registral del sexo.",
+   "Es esta. La rectificación permite **ejercer los derechos inherentes a la nueva condición**.",
+   "No. Sí tiene efectos constitutivos: la persona ejerce los derechos de su nueva condición.",
+   "No. No solo tiene efectos ante la Administración, sino en general."
+  ]
+ },
+ "c11-sup16-013": {
+  "bloque": "social",
+  "precepto": "Ley 4/2023",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No desde que presenta la solicitud.",
+   "No. No basta la resolución: hace falta inscribirla.",
+   "Es esta. Desde la **inscripción de la rectificación en el Registro Civil**.",
+   "No. No hay que esperar seis meses."
+  ]
+ },
+ "c11-sup16-014": {
+  "bloque": "social",
+  "precepto": "Ley 3/2024",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Sí puede solicitarse a instancia de la persona interesada.",
+   "Es esta. La revisión del grado de discapacidad solicitada por una persona incluida en la ley debe resolverse en **tres meses**.",
+   "No. El procedimiento de dependencia no tiene un plazo de un año: son tres meses.",
+   "No. La ley no se aplica solo a quien ya tiene Grado III."
+  ]
+ },
+ "c11-sup16-015": {
+  "bloque": "social",
+  "precepto": "Ley 3/2024",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El Grado I no encaja con una dependencia completa.",
+   "No. El Grado II tampoco encaja con una dependencia completa.",
+   "No. El Grado III ya lo tiene reconocido: lo nuevo es el III+.",
+   "Es esta. Puede dar lugar al **Grado III+ de dependencia extrema** (**Ley 3/2024**)."
+  ]
+ }
+}
