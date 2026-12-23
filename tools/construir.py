@@ -190,6 +190,13 @@ for p in salida:
 for t, ps in por_test.items():
     ps.sort(key=lambda p: p["n"])
     casos.append({"id": "test-" + ps[0]["id"].split("-")[1], "titulo": t, "texto": "", "corto": True, "ids": [p["id"] for p in ps]})
+# Clases prácticas 1 a 5 (Ley 39): se les pone clase, orden y título descriptivo.
+from clases_ley39 import MAPA, NOMBRES
+for c in casos:
+    if c["id"] in MAPA:
+        c["clase"], c["orden"], c["titulo"] = MAPA[c["id"]]
+faltan = [k for k in MAPA if k not in {c["id"] for c in casos}]
+assert not faltan, faltan
 def tema(id_, nombre, bloques, pred):
     ps = [p for p in salida if pred(p)]
     cs = [c for c in casos if pred({"caso": c["id"], "bloque": None})]
