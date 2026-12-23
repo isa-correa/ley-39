@@ -1,0 +1,445 @@
+{
+ "of-15-001": {
+  "bloque": "organos",
+  "precepto": "Art. 11 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La desconcentración pasa la competencia entera a un órgano de abajo de la misma cadena de mando (**art. 8.2**). Aquí el órgano sigue siendo el dueño de la competencia y solo pide ayuda para hacer una tarea técnica.",
+   "Es esta. El **art. 11.1** deja encargar a otro órgano las actividades **materiales o técnicas** cuando no tienes los medios para hacerlas. Tú sigues siendo el dueño de la competencia. Es como encargar el trabajo a quien tiene la herramienta.",
+   "No. La avocación es lo contrario de delegar: el superior se queda con un asunto que le tocaba a un órgano de abajo (**art. 10**). Aquí no sube ningún asunto, solo se pide ayuda técnica.",
+   "No. La delegación de competencias (**art. 9**) pasa a otro órgano el ejercicio de una competencia, es decir, la decisión jurídica. La encomienda es solo para tareas materiales o técnicas."
+  ],
+  "ojo": "Truco: si el enunciado habla de “medios técnicos” o de una “actividad material”, es encomienda de gestión. Si habla de decidir o resolver, es delegación."
+ },
+ "of-15-002": {
+  "bloque": "organos",
+  "precepto": "Art. 17.4 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **art. 17.4** dice que no se puede deliberar ni acordar nada que no esté en el orden del día. Solo hay una salida: que estén presentes **todos** los miembros y que la **mayoría** vote que el asunto es urgente.",
+   "No. El Secretario no es “el de menor antigüedad”. Lo fijan las normas de cada órgano y, si no dicen nada, lo decide el propio órgano por acuerdo (**art. 19.4**).",
+   "No. La condición que añade es falsa. La regla general es la contraria: los órganos colegiados pueden reunirse a distancia **salvo que** su reglamento lo prohíba expresa y excepcionalmente (**art. 17.1**).",
+   "No. Los acuerdos se adoptan por **mayoría de votos**, no por unanimidad (**art. 17.5**)."
+  ],
+  "ojo": "Truco: lo que no está en el orden del día no se decide. La única excepción pide dos cosas a la vez: todos presentes y urgencia aprobada por mayoría."
+ },
+ "of-15-003": {
+  "bloque": "organos",
+  "precepto": "Art. 12 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Dice “cualquier órgano”, y no es tan libre. La firma solo se delega en órganos o unidades que **dependen** de quien delega, y siempre dentro de los límites del **art. 9** (**art. 12.1**).",
+   "No. La delegación de firma sirve para **resoluciones y actos administrativos** (**art. 12.1**), no para leyes. Además, las disposiciones de carácter general no se pueden delegar (**art. 9.2.b**).",
+   "No. Para que la delegación de firma sea válida **no hace falta publicarla** (**art. 12.2**). Quien sí se publica es la delegación de competencias.",
+   "Es esta. El **art. 12.3** dice que en lo que se firma por delegación se hace constar esa circunstancia y la autoridad de procedencia."
+  ],
+  "ojo": "Truco de publicación: la delegación de competencias se publica (art. 9.3). La delegación de firma y la suplencia no necesitan publicarse (arts. 12.2 y 13.2)."
+ },
+ "of-15-004": {
+  "bloque": "organos",
+  "precepto": "Art. 8 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Con la desconcentración se traslada **la titularidad y el ejercicio** de la competencia a un órgano de abajo (**art. 8.2**).",
+   "No. La encomienda de gestión no cede la titularidad de la competencia (**art. 8.1 y art. 11.2**).",
+   "No. La suplencia no cambia la competencia: es solo que otra persona hace temporalmente el trabajo del titular (**art. 8.1 y art. 13.2**).",
+   "No. La delegación de firma no altera la competencia del que delega (**art. 8.1 y art. 12.2**)."
+  ],
+  "ojo": "Truco: de las cinco figuras (delegación de competencias, encomienda, delegación de firma, suplencia y desconcentración), solo la desconcentración cambia quién es el dueño de la competencia."
+ },
+ "of-15-005": {
+  "bloque": "organos",
+  "precepto": "Art. 9.1 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No hacen falta dos aprobaciones. Basta la del órgano ministerial del que depende **quien delega**.",
+   "Es esta. En la AGE, la delegación debe aprobarse antes por el **órgano ministerial de quien dependa el órgano delegante** (**art. 9.1**, segundo párrafo).",
+   "No. La ley no nombra a la Subsecretaría. Habla del órgano ministerial del que depende el órgano que delega.",
+   "No. Se mira al que delega, no al que recibe la delegación."
+  ],
+  "ojo": "Truco: aprueba el “jefe” del que se desprende de la competencia, no el del que la recibe."
+ },
+ "of-15-006": {
+  "bloque": "organos",
+  "precepto": "Art. 24.5 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Contra las resoluciones sobre recusación no cabe ningún recurso, tampoco el contencioso (**art. 24.5**).",
+   "No. No cabe alzada. La ley cierra la puerta a cualquier recurso directo (**art. 24.5**).",
+   "No. Tampoco cabe reposición (**art. 24.5**).",
+   "Es esta. No cabe recurso, pero puedes **alegar la recusación** cuando recurras el acto que ponga fin al procedimiento (**art. 24.5**)."
+  ],
+  "ojo": "Truco: la decisión sobre la recusación no se recurre sola. Se guarda la queja para el recurso contra la resolución final."
+ },
+ "of-15-007": {
+  "bloque": "organos",
+  "precepto": "Art. 11.2 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Tampoco se ceden los elementos sustantivos del ejercicio de la competencia.",
+   "No. No hay transferencia de nada: ni de la titularidad ni de los elementos sustantivos.",
+   "Es esta. Según el **art. 11.2**, la encomienda no cede **ni la titularidad ni los elementos sustantivos** del ejercicio de la competencia.",
+   "No. No se transfiere la titularidad, y tampoco los elementos sustantivos."
+  ],
+  "ojo": "En la encomienda no se cede nada: encargas la tarea y sigues mandando tú. El órgano que encomienda sigue dictando los actos jurídicos que dan soporte a esa actividad."
+ },
+ "of-15-008": {
+  "bloque": "organos",
+  "precepto": "Art. 23.4 y 23.5 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El **art. 23.4** dice que actuar con un motivo de abstención **no implica necesariamente, y en todo caso,** que el acto sea inválido.",
+   "Es esta. El **art. 23.5** dice que no abstenerse cuando toca da lugar a **la responsabilidad que proceda**.",
+   "No. La ley no dice que el acto sea siempre anulable. Dice que no implica necesariamente invalidez (**art. 23.4**).",
+   "No. “Necesariamente” es justo la palabra que la ley niega en el **art. 23.4**. La responsabilidad sí es segura, la invalidez no."
+  ],
+  "ojo": "Palabra trampa: “necesariamente”. Intervenir teniendo un motivo de abstención no anula el acto de forma automática. Lo seguro es la responsabilidad de quien no se abstuvo."
+ },
+ "of-15-009": {
+  "bloque": "organos",
+  "precepto": "Art. 22.2 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El Acuerdo del Consejo de Ministros sirve para crear grupos o comisiones de trabajo, que no tienen efectos frente a terceros (**art. 22.3**). Un órgano con competencias decisorias necesita otra forma.",
+   "No. La ley no habla de una orden del Ministerio de la Presidencia, sino de una orden ministerial **conjunta** de los ministerios implicados.",
+   "No. El Real Decreto es solo para los interministeriales cuyo presidente tiene rango **superior** a Director general. Aquí el presidente no lo supera.",
+   "Es esta. Para los interministeriales cuyo presidente **no** supera el rango de Director general, la norma de creación es una **orden ministerial conjunta** (**art. 22.2**)."
+  ],
+  "ojo": "Truco: interministerial con presidente por encima de Director general, Real Decreto. Interministerial con presidente de ese rango o menos, orden ministerial conjunta. De un solo ministerio, orden ministerial."
+ },
+ "of-15-010": {
+  "bloque": "organos",
+  "precepto": "Art. 13 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. En lo que se dicta por suplencia **sí hay que hacer constar** esa circunstancia y quién es el titular al que se suple (**art. 13.4**).",
+   "No. Sí pueden ser suplidos, incluso cuando se ha declarado su abstención o recusación (**art. 13.1**).",
+   "No. La suplencia no cambia la competencia, pero para su validez **no es necesaria su publicación** (**art. 13.2**).",
+   "Es esta. Si no se designa suplente, la competencia la ejerce quien designe el órgano inmediato superior del que dependa (**art. 13.1**, segundo párrafo)."
+  ]
+ },
+ "of-15-011": {
+  "bloque": "organos",
+  "precepto": "Art. 23.2.b de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La tía es pariente de **tercer grado** del interesado, y su marido lo es por afinidad en ese mismo grado. La ley solo cuenta la afinidad **hasta el segundo grado**, así que no hay motivo (**art. 23.2.b**).",
+   "No. El cuarto grado vale para la consanguinidad, no para la afinidad. En la afinidad el tope es el segundo grado.",
+   "No. El marido de la tía no está en el segundo grado de afinidad, sino en el tercero.",
+   "No. La ley sí recoge la afinidad como motivo, hasta el segundo grado (**art. 23.2.b**)."
+  ],
+  "ojo": "Truco para contar grados: padres e hijos, 1. Abuelos, hermanos y nietos, 2. Tíos y sobrinos, 3. Primos, 4. Consanguinidad (sangre) hasta el 4.º, afinidad (por matrimonio) solo hasta el 2.º."
+ },
+ "of-15-012": {
+  "bloque": "organos",
+  "precepto": "Art. 24.4 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La Inspección de Servicios no tiene esa función en el art. 24.",
+   "No. El instructor es justo el recusado: no puede juzgar su propia recusación.",
+   "Es esta. Si el recusado niega la causa, **resuelve su inmediato superior** en el plazo de tres días, tras los informes y comprobaciones que vea oportunos (**art. 24.4**).",
+   "No. La ley no dice que sea el Subsecretario, sino el **inmediato superior** del recusado."
+  ],
+  "ojo": "Truco: nadie es juez de sí mismo. El recusado avisa a su inmediato superior al día siguiente y, si lo niega, ese superior resuelve en tres días."
+ },
+ "of-15-013": {
+  "bloque": "organos",
+  "precepto": "Art. 9.2, 9.3 y 9.4 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Un Director general puede resolver por delegación. No es incompetente por jerarquía si la delegación es válida.",
+   "Es esta. La resolución es correcta si hay delegación y esta se ha **publicado en el BOE** (**art. 9.3**), y la resolución debe decir que se dicta por delegación (**art. 9.4**).",
+   "No. El **art. 9.2** lista lo que no se puede delegar: relaciones con la Jefatura del Estado y similares, disposiciones de carácter general, resolver recursos contra los propios actos y lo que diga una ley. Sancionar no está en la lista.",
+   "No. Sancionar sí se puede delegar, así que no hay ni nulidad ni anulabilidad por ese motivo."
+  ],
+  "ojo": "Trampa: te hacen creer que “sancionar” no se delega. No existe esa prohibición. Lo que se exige es que la delegación esté publicada y que la resolución lo indique."
+ },
+ "of-15-014": {
+  "bloque": "organos",
+  "precepto": "Art. 14.2 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No hay que presentar otra solicitud. El órgano que se estime incompetente **remite directamente** las actuaciones al competente y avisa al interesado (**art. 14.1**).",
+   "No. “Obligatoriamente” es falso: la ley dice que los interesados **podrán** dirigirse a un órgano u otro (**art. 14.2**).",
+   "No. El órgano incompetente no archiva el procedimiento. Lo que hace es enviarlo al órgano que considere competente (**art. 14.1**).",
+   "Es esta. El interesado **puede** dirigirse al órgano que conoce del asunto para que decline su competencia y remita las actuaciones (**art. 14.2**)."
+  ],
+  "ojo": "Truco: son dos opciones del interesado, no obligaciones. O pide al que lo tiene que lo suelte, o pide al que cree competente que reclame el asunto (requerimiento de inhibición)."
+ },
+ "of-15-015": {
+  "bloque": "organos",
+  "precepto": "Art. 24.5 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Contra la resolución sobre la recusación **no cabe recurso**, pero se puede alegar al recurrir el acto final del procedimiento (**art. 24.5**).",
+   "No. No cabe reposición contra esa resolución (**art. 24.5**).",
+   "No. No cabe alzada contra esa resolución (**art. 24.5**).",
+   "No. El recurso extraordinario de revisión es para actos firmes y por causas muy concretas (**art. 125 de la Ley 39/2015**). Aquí no cabe ningún recurso."
+  ],
+  "ojo": "Es la misma regla que en la pregunta 6, con otras palabras: sin recurso directo, pero se puede alegar en el recurso contra la resolución final."
+ },
+ "of-15-016": {
+  "bloque": "organos",
+  "precepto": "Art. 24.1 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No se limita al trámite de audiencia.",
+   "Es esta. La recusación puede promoverse **en cualquier momento** de la tramitación del procedimiento (**art. 24.1**).",
+   "No. No hay corte antes de la audiencia: vale en cualquier momento, también después.",
+   "No. No es solo al empezar. Puedes hacerlo mientras dure la tramitación."
+  ],
+  "ojo": "Truco: “cualquier momento”, pero siempre por escrito y diciendo la causa (art. 24.2)."
+ },
+ "of-15-017": {
+  "bloque": "organos",
+  "precepto": "Art. 23.2 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "Es motivo de abstención, así que no se marca. El parentesco de consanguinidad hasta el cuarto grado con un interesado está en el **art. 23.2.b**.",
+   "Es motivo de abstención, así que no se marca. Compartir despacho profesional aparece en el **art. 23.2.b**. La ley lo dice respecto de asesores y representantes de los interesados, y la pregunta lo simplifica.",
+   "Esta es la que NO es motivo, y por eso es la que hay que marcar. La ley habla de servicios profesionales prestados **en los dos últimos años** (**art. 23.2.e**). Hace cinco años ya no cuenta.",
+   "Es motivo de abstención, así que no se marca. La afinidad dentro del segundo grado está en el **art. 23.2.b**."
+  ],
+  "ojo": "Número trampa: dos años. Aquí han puesto cinco. Y lee bien el enunciado: pide la que NO es motivo."
+ },
+ "of-15-018": {
+  "bloque": "organos",
+  "precepto": "Art. 5.1 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. “Poderes públicos” es una expresión general de la Constitución, no el nombre de estas unidades.",
+   "No. Los órganos superiores son otra cosa: los ministros y secretarios de Estado, en la organización de la AGE.",
+   "No. “Unidades vinculantes” no existe en la ley.",
+   "Es esta. Las unidades con funciones que tienen **efectos jurídicos frente a terceros**, o cuya actuación es **preceptiva**, son **órganos administrativos** (**art. 5.1**)."
+  ],
+  "ojo": "Dos pistas, basta con una: efectos jurídicos frente a terceros, o actuación obligatoria. Si se cumple alguna, es órgano administrativo."
+ },
+ "of-20-001": {
+  "bloque": "sector",
+  "precepto": "Art. 48.8 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El consentimiento de las partes hace que el convenio **se perfeccione**, pero no basta para que sea **eficaz**. Si lo firma la AGE, falta la inscripción (**art. 48.8**).",
+   "No. Los convenios se perfeccionan por el **consentimiento de las partes**, no por publicarse. La publicación en el BOE viene después, en 10 días hábiles (**art. 48.8**).",
+   "Es esta. Si lo suscribe la AGE o un organismo suyo, el convenio es eficaz cuando se **inscribe en el Registro Electrónico estatal de Órganos e Instrumentos de Cooperación**, en 5 días hábiles desde la firma (**art. 48.8**).",
+   "No. En el BOE es obligatorio publicarlo. En el boletín de la comunidad autónoma o de la provincia, la publicación es solo **facultativa** (**art. 48.8**)."
+  ],
+  "ojo": "No mezcles dos cosas. Perfección: consentimiento de las partes. Eficacia, si firma la AGE: inscripción en el Registro en 5 días hábiles. Publicación en el BOE: 10 días hábiles."
+ },
+ "of-20-002": {
+  "bloque": "sector",
+  "precepto": "Art. 47.1 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Un protocolo general de actuación solo recoge declaraciones de intención, sin compromisos jurídicos concretos y exigibles. Aquí se cofinancia un proyecto: hay compromisos (**art. 47.1**, segundo párrafo).",
+   "No. “Pacto bilateral” no es una figura que reconozca la ley.",
+   "No. El consorcio es una entidad del sector público institucional, no un acuerdo para cofinanciar un proyecto.",
+   "Es esta. Un **convenio** es un acuerdo **con efectos jurídicos** adoptado entre administraciones o entidades para un fin común (**art. 47.1**)."
+  ],
+  "ojo": "Truco: efectos jurídicos y compromisos concretos, convenio. Solo declaración de buenas intenciones, protocolo general de actuación (y entonces no es convenio)."
+ },
+ "of-20-003": {
+  "bloque": "sector",
+  "precepto": "Art. 49.h de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El tope general es de **cuatro años**, no de tres (**art. 49.h.1.º**).",
+   "No. La prórroga puede ser de hasta **cuatro años** adicionales, no dos (**art. 49.h.2.º**).",
+   "No. Sí se puede prorrogar, también si tiene compromisos económicos. Hace falta acuerdo unánime de los firmantes antes de que acabe el plazo (**art. 49.h.2.º**).",
+   "Es esta. Duración determinada, de **máximo cuatro años**, salvo que una norma prevea un plazo superior (**art. 49.h.1.º**)."
+  ],
+  "ojo": "Números: 4 años de vigencia y hasta 4 años más de prórroga. Dos cuatros."
+ },
+ "of-20-004": {
+  "bloque": "sector",
+  "precepto": "Art. 89.2 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No se marca. Pueden tener potestades administrativas según sus estatutos, también para ordenar aspectos secundarios de su funcionamiento (**art. 89.2**). Solo se queda fuera la expropiatoria.",
+   "No se marca. El **art. 89.2** solo excluye la potestad expropiatoria. Las demás potestades administrativas que necesite para sus fines las fijan sus estatutos.",
+   "Esta es la que NO puede tener, y por eso es la que hay que marcar. Los organismos públicos tienen las potestades administrativas necesarias para sus fines, **salvo la potestad expropiatoria** (**art. 89.2**).",
+   "No se marca. Pueden ordenar aspectos secundarios de su funcionamiento, siempre que sus estatutos lo prevean (**art. 89.2**)."
+  ],
+  "ojo": "Una sola excepción: la expropiatoria. Si la ves en las opciones de una pregunta sobre potestades de organismos públicos, es casi seguro la respuesta."
+ },
+ "of-20-005": {
+  "bloque": "sector",
+  "precepto": "Art. 84.1 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "Se integra, así que no se marca. Es una de las entidades del sector público institucional estatal (**art. 84.1.c**).",
+   "Esta es la que NO se integra, y por eso es la que hay que marcar. La Administración General del Estado es la Administración de toda la vida. El sector público institucional son las entidades que dependen o se vinculan a ella (**art. 84.1**).",
+   "Se integra, así que no se marca. Las universidades públicas no transferidas están en la lista (**art. 84.1.g**).",
+   "Se integra, así que no se marca. Las fundaciones del sector público están en la lista (**art. 84.1.e**)."
+  ],
+  "ojo": "Lista completa del art. 84.1: organismos públicos (autónomos, EPE y agencias), autoridades administrativas independientes, sociedades mercantiles, consorcios, fundaciones, fondos sin personalidad y universidades públicas no transferidas."
+ },
+ "of-20-006": {
+  "bloque": "sector",
+  "precepto": "Art. 87.3 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La transformación se hace por Real Decreto, aunque modifique la ley de creación, **salvo** si se transforma en agencia estatal. Entonces hace falta ley (**art. 87.3**).",
+   "No. Una orden ministerial no sirve para transformar una entidad pública (**art. 87.3**).",
+   "Es esta. Para transformar una entidad en **agencia estatal** se exige **ley** (**art. 87.3**).",
+   "No. En la AGE la norma sería un Real Decreto, no un “Decreto”. Además, para llegar a agencia estatal hace falta una ley."
+  ],
+  "ojo": "Truco: transformación, Real Decreto. Excepción: si el resultado es una agencia estatal, ley."
+ },
+ "of-20-007": {
+  "bloque": "sector",
+  "precepto": "Art. 109 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Tienen **personalidad jurídica propia**. Y su supervisión es de carácter **externo** sobre sectores económicos (**art. 109.1**).",
+   "No. Sí tienen funciones de **regulación o supervisión externa** sobre sectores o actividades económicas (**art. 109.1**).",
+   "Es esta. Necesitan **independencia funcional o especial autonomía** respecto de la AGE, y eso lo fija una norma con rango de ley (**art. 109.1**).",
+   "No. Actúan con **independencia** de cualquier interés empresarial o comercial, no con interés empresarial (**art. 109.2**)."
+  ],
+  "ojo": "Un ejemplo que te sonará: la CNMC, que vigila desde fuera los mercados y la competencia con independencia del Gobierno."
+ },
+ "of-20-008": {
+  "bloque": "sector",
+  "precepto": "Art. 84.1 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "Sí forman parte, así que no se marca. Las fundaciones del sector público están en el **art. 84.1.e**.",
+   "Sí forman parte, así que no se marca. Los consorcios están en el **art. 84.1.d**.",
+   "Sí forman parte, así que no se marca. Las universidades públicas no transferidas están en el **art. 84.1.g**.",
+   "Esta es la que NO forma parte, y por eso es la que hay que marcar. Lo que existe son las **autoridades** administrativas independientes (**art. 84.1.b**). Las “sociedades administrativas independientes” no existen."
+  ],
+  "ojo": "Trampa de palabra: la ley dice “autoridades” administrativas independientes, no “sociedades”. Las sociedades que sí existen son las sociedades mercantiles estatales."
+ },
+ "of-20-009": {
+  "bloque": "sector",
+  "precepto": "Art. 49.h de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El tope general es de cuatro años, no de dos, y la prórroga puede ser de hasta cuatro años, no dos (**art. 49.h**).",
+   "No. Sí se puede prorrogar, por acuerdo unánime de los firmantes (**art. 49.h.2.º**).",
+   "No. Los convenios deben tener una duración **determinada** (**art. 49.h.1.º**).",
+   "Es esta. Máximo **cuatro años**, salvo que una norma prevea más, y prórroga unánime de hasta **cuatro años adicionales** (**art. 49.h**)."
+  ],
+  "ojo": "Es la misma regla de la pregunta 3: 4 años y hasta 4 más de prórroga, antes de que acabe el plazo y por unanimidad."
+ },
+ "of-20-010": {
+  "bloque": "sector",
+  "precepto": "Art. 51 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "Sí es causa, así que no se marca. Los convenios se extinguen por el cumplimiento de las actuaciones que constituyen su objeto (**art. 51.1**).",
+   "Sí es causa, así que no se marca. Es la causa de resolución del **art. 51.2.a**.",
+   "Esta es la que NO es causa, y por eso es la que hay que marcar. La ley habla del **acuerdo unánime de todos los firmantes** (**art. 51.2.b**). Una decisión de una sola parte no extingue el convenio.",
+   "Sí es causa, así que no se marca. El incumplimiento de obligaciones por alguno de los firmantes está en el **art. 51.2.c**, con requerimiento previo."
+  ],
+  "ojo": "Truco: para extinguir por acuerdo, “unánime de todos”. Nunca basta la voluntad de uno solo, ni siquiera de la AGE."
+ },
+ "of-20-011": {
+  "bloque": "sector",
+  "precepto": "Art. 108 ter.4 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El Consejo Rector aprueba la propuesta de contrato inicial de gestión **en tres meses** desde que se constituye la agencia (**art. 108 ter.4**).",
+   "No. El plazo es de tres meses, no de seis.",
+   "No. El plazo es de tres meses, no de un año.",
+   "No. El plazo es de tres meses, no de ocho."
+  ],
+  "ojo": "Plazos de este artículo, todos de tres meses: propuesta del contrato inicial desde que se constituye la agencia, y aprobación por orden conjunta de los ministerios desde que se presenta."
+ },
+ "of-20-012": {
+  "bloque": "sector",
+  "precepto": "Art. 99 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Los organismos autónomos se rigen por Derecho administrativo, también en lo patrimonial. Una de las normas que se citan es la Ley 33/2003, de Patrimonio de las Administraciones Públicas (**art. 99**).",
+   "Es esta. Se rigen por esta ley, por **su ley de creación**, sus estatutos y el **Derecho administrativo** general y especial. Solo si falta norma administrativa se aplica el derecho común (**art. 99**).",
+   "No. El **art. 99** no remite al derecho laboral común como su régimen. Remite al derecho administrativo.",
+   "No. El régimen privado o mercantil es propio de las sociedades mercantiles estatales (**art. 113**), no de los organismos autónomos."
+  ],
+  "ojo": "Truco: organismo autónomo, Derecho administrativo. Entidad pública empresarial, Derecho privado salvo potestades y formación de voluntad (art. 104). Sociedad mercantil estatal, Derecho privado con excepciones (art. 113)."
+ },
+ "of-20-013": {
+  "bloque": "sector",
+  "precepto": "Art. 103.1 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Son entidades de **Derecho público**, no privadas (**art. 103.1**).",
+   "No. Tienen **personalidad jurídica propia** (**art. 103.1**).",
+   "Es esta. Son entidades de Derecho público con **personalidad jurídica propia, patrimonio propio y autonomía de gestión** (**art. 103.1**).",
+   "No. Se financian con **ingresos de mercado**, no mayoritariamente con los Presupuestos Generales del Estado (**art. 103.1**)."
+  ],
+  "ojo": "Pista: “empresarial” quiere decir que viven de lo que cobran por sus servicios, con ingresos de mercado."
+ },
+ "of-20-014": {
+  "bloque": "sector",
+  "precepto": "Art. 82.1 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No es un registro interno: es un registro **público**. Y no depende del Tribunal de Cuentas, sino de la IGAE (**art. 82.1**).",
+   "No. La integración, gestión y publicación del Inventario dependen de la **IGAE**, no de la Autoridad Independiente de Responsabilidad Fiscal (**art. 82.1**).",
+   "Es esta. Es un **registro público administrativo** que garantiza la información pública y la ordenación de las entidades del sector público institucional. Lo gestiona la **Intervención General de la Administración del Estado** (**art. 82.1**).",
+   "No. No es un registro interno, y no depende de la Subdirección General de Datos del Empleo Público (**art. 82.1**)."
+  ],
+  "ojo": "Truco: Inventario de entidades = registro público y gestión de la IGAE."
+ },
+ "of-20-015": {
+  "bloque": "sector",
+  "precepto": "Arts. 84.1.e y 130 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Las fundaciones del sector público son parte del sector público institucional (**art. 84.1.e**). Se rigen por esta ley, por la Ley 50/2002 de Fundaciones y por el derecho privado, salvo en presupuesto, contabilidad, control y contratación (**art. 130**).",
+   "No. Las comunidades autónomas son Administraciones territoriales, no sector público institucional. Y se rigen por la Constitución y sus Estatutos de Autonomía.",
+   "No. Las entidades locales son también Administraciones territoriales, no entran en el sector público institucional.",
+   "No. Las sociedades mercantiles estatales sí forman parte del sector, pero no se rigen “exclusivamente” por el Código de Comercio. Se rigen por esta ley y el derecho privado, con excepciones en materias como presupuesto, contabilidad, personal, control y contratación (**art. 113**)."
+  ],
+  "ojo": "Cuidado con “exclusivamente”: casi nunca se rige una entidad pública solo por derecho privado."
+ },
+ "of-20-016": {
+  "bloque": "sector",
+  "precepto": "Art. 120.4 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Si cambia la Administración a la que está adscrito el consorcio, se modifican los estatutos en un plazo no superior a **seis meses**, desde el inicio del ejercicio presupuestario siguiente al cambio (**art. 120.4**).",
+   "No. El plazo es de seis meses, no de diez.",
+   "No. El plazo es de seis meses, no de tres.",
+   "No. El plazo es de seis meses, no de ocho."
+  ],
+  "ojo": "Dato para memorizar: seis meses, contados desde el inicio del ejercicio presupuestario siguiente (no desde el cambio)."
+ },
+ "of-20-017": {
+  "bloque": "sector",
+  "precepto": "Art. 93.2 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No se aprueban por orden ministerial. Los estatutos de los organismos públicos los aprueba el Consejo de Ministros por **Real Decreto** (**art. 93.2**).",
+   "Es esta. Los estatutos se aprueban por **Real Decreto del Consejo de Ministros**, a propuesta conjunta del Ministerio de Hacienda y del ministerio al que el organismo esté vinculado o del que dependa (**art. 93.2**).",
+   "No. Una orden ministerial no basta. Hace falta Real Decreto (**art. 93.2**).",
+   "No. No los aprueba la presidencia del organismo por resolución. Los aprueba el Consejo de Ministros (**art. 93.2**)."
+  ],
+  "ojo": "Truco: organismo público, estatutos por Real Decreto. Y deben aprobarse y publicarse antes de que el organismo empiece a funcionar (art. 93.3)."
+ },
+ "of-20-018": {
+  "bloque": "sector",
+  "precepto": "Art. 53.1 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El plazo es de **tres meses**, no de seis (**art. 53.1**).",
+   "No. Se remite al **Tribunal de Cuentas**, no al Ministerio de Hacienda (**art. 53.1**).",
+   "Es esta. Los convenios con compromisos económicos superiores a **600.000 euros** se remiten electrónicamente al **Tribunal de Cuentas** dentro de los **tres meses** siguientes a la firma. Este es de un millón, así que lo supera (**art. 53.1**).",
+   "No. Ni es el Ministerio de Hacienda ni son seis meses (**art. 53.1**)."
+  ],
+  "ojo": "Tres datos: más de 600.000 euros, al Tribunal de Cuentas, en tres meses. También se comunican las modificaciones, prórrogas y extinción (art. 53.2)."
+ },
+ "of-20-019": {
+  "bloque": "sector",
+  "precepto": "Art. 123.2.b de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Los consorcios se crean por **convenio** (**art. 123.1**), no por resolución. Y la competencia para firmarlo no se puede delegar en la agencia (**art. 123.2.b**).",
+   "No. Cuando participa la AGE o un organismo suyo, la **creación se autoriza por ley**. El Real Decreto no es el instrumento (**art. 123.2.a**).",
+   "No. La autorización previa del convenio la da el **Consejo de Ministros**, no el titular del departamento ministerial (**art. 123.2.b**).",
+   "Es esta. La competencia para suscribir el convenio de creación **no se puede delegar** y corresponde al titular del departamento ministerial participante (**art. 123.2.b**)."
+  ],
+  "ojo": "Orden de los pasos: una ley autoriza la creación, el Consejo de Ministros autoriza el convenio, firma el ministro y no puede delegar esa firma."
+ }
+}
