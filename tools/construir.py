@@ -31,7 +31,11 @@ BLOQUES = [("fuentes", "Fuentes del Derecho"), ("interesados", "Interesados y re
            ("organos", "Órganos y competencia (Ley 40/2015, arts. 1 a 24)"),
            ("responsabilidad", "Potestad sancionadora y responsabilidad patrimonial (Ley 40/2015, arts. 25 a 37)"),
            ("sector", "Sector público institucional y convenios (Ley 40/2015)"),
-           ("interadministrativas", "Relaciones interadministrativas (Ley 40/2015, arts. 140 a 158)")]
+           ("interadministrativas", "Relaciones interadministrativas (Ley 40/2015, arts. 140 a 158)"),
+           ("jca-ambito", "Ámbito y objeto del orden contencioso (LJCA, arts. 1 a 5)"),
+           ("jca-organos", "Órganos y competencias (LJCA, arts. 6 a 14)"),
+           ("jca-partes", "Partes: capacidad, legitimación y representación (LJCA, arts. 18 a 24)"),
+           ("jca-proceso", "Proceso contencioso: objeto, plazos, procedimiento y ejecución (LJCA, arts. 25 a 139)")]
 # Segundo tema: Ley 9/2017 de Contratos del Sector Público y materias afines.
 BLOQUES_C = [("lcsp-general", "Contratos: objeto, ámbito y tipos (LCSP, arts. 1 a 27)"),
              ("lcsp-disposiciones", "Contratos: disposiciones generales, invalidez y recurso especial (LCSP, arts. 28 a 60)"),
@@ -189,19 +193,23 @@ def es_c(p):
     return p["caso"] in CASOS_C if p.get("caso") else p["bloque"] in bc
 # Ley 39, Ley 40 y Fuentes del Derecho son tres temas (tres acordeones). Los supuestos prácticos van con la Ley 39.
 B40 = {"organos", "responsabilidad", "sector", "interadministrativas"}
+BJC = {"jca-ambito", "jca-organos", "jca-partes", "jca-proceso"}
 BFU = {"fuentes"}
 def es_fu(p):
     return not p.get("caso") and p["bloque"] in BFU
 def es_40(p):
     return not p.get("caso") and p["bloque"] in B40
+def es_jc(p):
+    return not p.get("caso") and p["bloque"] in BJC
 def es_39(p):
-    return not es_c(p) and not es_fu(p) and not es_40(p)
+    return not es_c(p) and not es_fu(p) and not es_40(p) and not es_jc(p)
 def escribir(t, ruta):
     with open(ruta, "w", encoding="utf8") as f:
         f.write("window.BANCO = window.BANCO || [];\nwindow.BANCO.push(" + json.dumps(t, ensure_ascii=False, separators=(",", ":")) + ");\n")
     print(len(t["preguntas"]), "preguntas ·", len(t["casos"]), "casos ·", ruta)
-escribir(tema("ley39", "Ley 39/2015, del Procedimiento Administrativo Común (LPAC)", [b for b in BLOQUES if b[0] not in B40 | BFU], es_39), "data/ley39.js")
+escribir(tema("ley39", "Ley 39/2015, del Procedimiento Administrativo Común (LPAC)", [b for b in BLOQUES if b[0] not in B40 | BFU | BJC], es_39), "data/ley39.js")
 escribir(tema("ley40", "Ley 40/2015, de Régimen Jurídico del Sector Público (LRJSP)", [b for b in BLOQUES if b[0] in B40], es_40), "data/ley40.js")
+escribir(tema("jca", "Ley 29/1998, de la Jurisdicción Contencioso-administrativa (LJCA)", [b for b in BLOQUES if b[0] in BJC], es_jc), "data/jca.js")
 escribir(tema("fuentes", "Fuentes del Derecho", [b for b in BLOQUES if b[0] in BFU], es_fu), "data/fuentes.js")
 escribir(tema("contratos", "Contratos, subvenciones y políticas sociales", BLOQUES_C, es_c), "data/contratos.js")
 print(len(salida), "preguntas en la app de", len(D["preguntas"]), "·", len(casos), "casos")

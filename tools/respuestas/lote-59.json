@@ -1,0 +1,1909 @@
+{
+ "of-16-001": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 3.b LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No se marca. Sí lo controla: los contratos administrativos están en el **art. 2.b**.",
+   "No se marca. Sí lo controla: las disposiciones generales de rango inferior a la ley (**art. 1.1**).",
+   "No se marca. Sí lo controla: los actos de personal del Congreso, el Senado y otros órganos (**art. 1.3.a**).",
+   "Esta es la que NO controla, y por eso es la que hay que marcar. El recurso **contencioso-disciplinario militar** queda fuera (**art. 3.b**)."
+  ],
+  "ojo": "Excluidos del art. 3: cuestiones de otros órdenes (civil, penal, social), contencioso-disciplinario militar, y conflictos de jurisdicción o de atribuciones."
+ },
+ "of-16-002": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 1.1 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La alzada es un recurso administrativo contra actos, no contra reglamentos. Contra un reglamento no cabe recurso administrativo (**art. 112.3 Ley 39/2015**).",
+   "No. Es excepcional y solo contra actos firmes (**art. 125 Ley 39/2015**), no contra reglamentos.",
+   "No. La reposición es contra actos que ponen fin a la vía, no contra disposiciones generales (**art. 123 Ley 39/2015**).",
+   "Es esta. Contra un reglamento solo cabe el recurso **contencioso-administrativo**, directo o indirecto (**art. 1.1 y 25.1 LJCA**)."
+  ],
+  "ojo": "Contra disposiciones generales: no hay recurso administrativo, solo contencioso."
+ },
+ "of-16-003": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 2.a LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Conoce de la **protección jurisdiccional de los derechos fundamentales** frente a actos del Gobierno (**art. 2.a**).",
+   "No. Los conflictos de jurisdicción están **excluidos** (**art. 3.c**).",
+   "No. Los conflictos de atribuciones entre órganos de una misma Administración están **excluidos** (**art. 3.c**).",
+   "No. La regulación de empleo es del orden **social**, no del contencioso (**art. 3.a**)."
+  ]
+ },
+ "of-16-004": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 4.1 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Las cuestiones civiles y mercantiles prejudiciales **sí** las resuelve (**art. 4.1**).",
+   "No. Las administrativas son suyas por naturaleza.",
+   "No. Las contables y financieras no están excluidas (**art. 4.1**).",
+   "Es esta. Puede resolver las cuestiones prejudiciales e incidentales **salvo las de carácter constitucional y penal** (**art. 4.1**)."
+  ],
+  "ojo": "Su decisión solo vale para ese proceso y no vincula a otros órdenes (art. 4.2)."
+ },
+ "of-16-005": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 2.b LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Las leyes no las controla este orden, solo el Tribunal Constitucional. Solo los **Decretos legislativos** que exceden la delegación (**art. 1.1**).",
+   "No. Está **excluido** (**art. 3.b**).",
+   "No. Los contratos **privados** no son suyos. Solo los **administrativos** y los actos de preparación y adjudicación de los demás (**art. 2.b**).",
+   "Es esta. Los **contratos administrativos** y los actos de preparación y adjudicación de los demás contratos sujetos a la legislación de contratación (**art. 2.b**)."
+  ],
+  "ojo": "Contratos privados: solo preparación y adjudicación. El resto va al orden civil."
+ },
+ "of-16-006": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 3.c LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No se marca. Sí corresponden: actos de las Corporaciones de Derecho público en ejercicio de funciones públicas (**art. 2.c**).",
+   "No se marca. Sí corresponden (**art. 2.b**).",
+   "Esta es la que NO corresponde, y por eso es la que hay que marcar. Los **conflictos de atribuciones entre órganos de una misma Administración** están excluidos (**art. 3.c**).",
+   "No se marca. Sí corresponde: responsabilidad patrimonial, sea cual sea la actividad (**art. 2.e**)."
+  ]
+ },
+ "of-16-007": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 6 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No se marca. Sí tiene competencias: la Sala de lo Contencioso de la Audiencia Nacional (**art. 6**).",
+   "No se marca. Sí tiene: Sala Tercera del Tribunal Supremo (**art. 6**).",
+   "Esta es la que carece de ellas, y por eso es la que hay que marcar. Las **Audiencias Provinciales** son del orden civil y penal, no contencioso (**art. 6**).",
+   "No se marca. Sí tienen: los TSJ (**art. 6**)."
+  ],
+  "ojo": "Órganos del contencioso: Juzgados, Juzgados Centrales, TSJ, Audiencia Nacional y Tribunal Supremo."
+ },
+ "of-16-008": {
+  "bloque": "jca-ambito",
+  "precepto": "Arts. 1 y 2 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sí conoce de los actos discrecionales: lo discrecional también se controla, aunque con límites (**art. 1.1**).",
+   "No. Conoce de los **Decretos legislativos** cuando exceden la delegación, no de los Decretos leyes (**art. 1.1**).",
+   "Es esta. Conoce de las cuestiones sobre **contratos administrativos** (**art. 2.b**).",
+   "No. Sí conoce de la **responsabilidad patrimonial** (**art. 2.e**)."
+  ]
+ },
+ "of-16-009": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 2.a LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Protección de los **derechos fundamentales** frente a actos del Gobierno (**art. 2.a**).",
+   "No. Las cuestiones atribuidas al orden social están excluidas (**art. 3.a**).",
+   "No. Los conflictos de jurisdicción están excluidos (**art. 3.c**).",
+   "No. Los conflictos de atribuciones entre órganos de una misma Administración están excluidos (**art. 3.c**)."
+  ]
+ },
+ "of-16-010": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 3.b LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La responsabilidad patrimonial **sí** es del contencioso (**art. 2.e**).",
+   "No. Las cuestiones prejudiciales **sí** las resuelve (**art. 4.1**).",
+   "Es esta. El **recurso contencioso-disciplinario militar** queda excluido (**art. 3.b**).",
+   "No. Los contratos administrativos **sí** son suyos (**art. 2.b**)."
+  ]
+ },
+ "of-16-011": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 1.1 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No siempre: los Decretos legislativos son normas con rango de ley, y solo se controlan en un caso (**art. 1.1**).",
+   "No. Hay un caso en que sí (**art. 1.1**).",
+   "Es esta. Solo cuando **exceden los límites de la delegación** (**art. 1.1**).",
+   "No. La inconstitucionalidad es cosa del Tribunal Constitucional, no de este orden."
+  ],
+  "ojo": "Truco: Decretos legislativos, solo si se pasan de la delegación."
+ },
+ "of-16-012": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 3.b LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Esta es la que NO corresponde, y por eso es la que hay que marcar. El **contencioso-disciplinario militar** está excluido (**art. 3.b**).",
+   "No se marca. Sí corresponde: derechos fundamentales (**art. 2.a**).",
+   "No se marca. Sí corresponde (**art. 2.b**).",
+   "No se marca. Sí corresponde (**art. 2.e**)."
+  ]
+ },
+ "of-16-013": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 3.c LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No se marca. Sí es competencia suya (**art. 2.b**).",
+   "Esta es la que NO es competencia suya, y por eso es la que hay que marcar. **Conflictos de atribuciones entre órganos de una misma Administración** (**art. 3.c**).",
+   "No se marca. Sí es competencia suya (**art. 2.e**).",
+   "No se marca. Sí es competencia suya (**art. 2.a**)."
+  ]
+ },
+ "of-16-014": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 2.e LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La **responsabilidad patrimonial** de las Administraciones es del contencioso (**art. 2.e**).",
+   "No. Es una materia de otro orden, no está en el art. 2.",
+   "No. Los conflictos colectivos son del orden **social** (**art. 3.a**).",
+   "No. La financiación privada es de derecho privado, no está en el art. 2."
+  ]
+ },
+ "of-17-001": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 19.1.h LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Los ciudadanos pueden actuar directamente cuando tengan interés legítimo (**art. 19.1.a**).",
+   "No. Las personas jurídicas están legitimadas si tienen derecho o interés legítimo, no solo por acción popular (**art. 19.1.a**).",
+   "No. No hace falta pasar por asociaciones (**art. 19.1.a**).",
+   "Es esta. Cualquier ciudadano, en ejercicio de la **acción popular**, en los casos previstos por las leyes (**art. 19.1.h**)."
+  ]
+ },
+ "of-17-002": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 23.3 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Hay una excepción para funcionarios (**art. 23.3**).",
+   "No. En órganos unipersonales siempre hace falta abogado (**art. 23.1**). La excepción es otra.",
+   "No. Ante órganos colegiados es obligatorio procurador y abogado (**art. 23.2**). La excepción es por materia, no por tipo de órgano.",
+   "Es esta. Los funcionarios pueden comparecer **por sí mismos** en defensa de sus derechos estatutarios, en cuestiones de personal **sin separación de inamovibles** (**art. 23.3**)."
+  ]
+ },
+ "of-17-003": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 20.a LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No se marca. Sí está legitimada (**art. 19.1.a**).",
+   "No se marca. Sí lo están, para actos que afecten a su autonomía (**art. 19.1.e**).",
+   "Esta es la que NO lo está, y por eso es la que hay que marcar. Los **órganos de la misma Administración** no pueden recurrir su actividad, salvo que una ley lo autorice (**art. 20.a**).",
+   "No se marca. Sí lo está, para intervenir en los procesos que determine la ley (**art. 19.1.f**)."
+  ]
+ },
+ "of-17-004": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 20.a LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los órganos de la misma Administración y los miembros de sus órganos colegiados **no pueden recurrir**, salvo ley que lo autorice (**art. 20.a**).",
+   "No se marca. Sí está legitimado (**art. 19.1.f**).",
+   "No se marca. Sí está legitimado (**art. 19.1.h**).",
+   "No se marca. Sí están legitimadas (**art. 19.1.a**)."
+  ]
+ },
+ "of-17-005": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 23.2 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Ante un órgano **colegiado** (la Sala de la Audiencia Nacional) es obligatorio **procurador y abogado** (**art. 23.2**).",
+   "No. El abogado también es obligatorio (**art. 23.2**).",
+   "No. No basta con abogado: hace falta además procurador (**art. 23.2**).",
+   "No. Sirve para todos los órganos colegiados, no solo el Supremo (**art. 23.2**)."
+  ]
+ },
+ "of-17-006": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 23.2 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Ante órganos colegiados: **procurador y abogado** (**art. 23.2**).",
+   "No. La representación va al procurador, no al abogado (**art. 23.2**).",
+   "No. Falta el abogado (**art. 23.2**).",
+   "No. No pueden actuar por sí mismos, salvo la excepción de funcionarios (**art. 23.3**)."
+  ]
+ },
+ "of-17-007": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 19.1 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Las Comunidades Autónomas solo impugnan lo que afecte al ámbito de su autonomía (**art. 19.1.d**).",
+   "No. El Fiscal está legitimado para intervenir **en los procesos que determine la ley**, no en todo caso (**art. 19.1.f**).",
+   "Es esta. **Cualquier ciudadano**, por acción popular, en los casos previstos por ley (**art. 19.1.h**).",
+   "No. En los litigios de acoso sexual la única legitimada es **la persona acosada** (**art. 19.1.i**)."
+  ]
+ },
+ "of-17-008": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 23 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Solo en cuestiones de personal sin separación de inamovibles (**art. 23.3**).",
+   "No. En órganos colegiados deben dársela al procurador, no es optativo (**art. 23.2**).",
+   "Es esta. Ante Juzgados (órganos unipersonales) las partes serán asistidas **siempre por abogado** (**art. 23.1**).",
+   "No. Sí pueden, en los casos del **art. 23.3**."
+  ]
+ },
+ "of-17-009": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 25.1 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La alzada no cabe contra disposiciones generales (**art. 112.3 Ley 39/2015**).",
+   "No. Es excepcional y solo contra actos firmes (**art. 125 Ley 39/2015**).",
+   "No. La reposición es contra actos, no contra disposiciones generales (**art. 123 Ley 39/2015**).",
+   "Es esta. Cabe el recurso **contencioso-administrativo** contra disposiciones generales (**art. 25.1**)."
+  ]
+ },
+ "of-17-010": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 25 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No se marca. Sí es impugnable: contra la inactividad (**art. 25.2**).",
+   "No se marca. Sí lo es: la vía de hecho (**art. 25.2**).",
+   "No se marca. Sí lo son (**art. 25.1**).",
+   "Esta es la que NO lo es, y por eso es la que hay que marcar. Hace falta que el acto **ponga fin a la vía administrativa** (**art. 25.1**), salvo trámites cualificados."
+  ]
+ },
+ "of-17-011": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 26 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Sí es admisible (**art. 26.1**).",
+   "Es esta. La impugnación indirecta es admisible **aunque se haya desestimado** el recurso directo contra la disposición (**art. 26.2**).",
+   "No. Es admisible **también** en ese caso (**art. 26.2**).",
+   "No. No depende de que sea conforme: se impugna precisamente porque se alega que no lo es (**art. 26.1**)."
+  ],
+  "ojo": "Recurso indirecto: se impugna el acto de aplicación diciendo que el reglamento es ilegal."
+ },
+ "of-17-012": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 25.1 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Son admisibles las **disposiciones de carácter general** (**art. 25.1**).",
+   "No. Solo los que ponen fin a la vía administrativa, con excepciones (**art. 25.1**).",
+   "No. No todos los presuntos (**art. 25.1**).",
+   "No. No todos los expresos ni los presuntos (**art. 25.1**)."
+  ]
+ },
+ "of-17-013": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 25 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Si no ponen fin a la vía administrativa, en general no (**art. 25.1**).",
+   "No. Es \"vía de hecho\", no \"vía de derecho\" (**art. 25.2**).",
+   "No. No cualquier actuación (**art. 25**).",
+   "Es esta. Las **disposiciones de carácter general** (**art. 25.1**)."
+  ]
+ },
+ "of-17-014": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 23.2 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es **deberán** conferir representación al procurador, no \"podrán\" (**art. 23.2**).",
+   "No. El abogado no es opcional: **deben ser asistidas** por abogado (**art. 23.2**).",
+   "Es esta. Ante órganos colegiados: **deberán** conferir representación a procurador y **ser asistidas** por abogado (**art. 23.2**).",
+   "No. Se invierten las figuras: el procurador representa, el abogado asiste (**art. 23.2**)."
+  ]
+ },
+ "of-17-015": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 19.1.f LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **Ministerio Fiscal**, para intervenir en los procesos que determine la ley (**art. 19.1.f**).",
+   "No. En acoso sexual solo está legitimada la persona acosada (**art. 19.1.i**).",
+   "No. Los Diputados o Senadores no figuran entre los legitimados del **art. 19**.",
+   "No. La Administración autora de un acto no puede recurrirlo (**art. 20**)."
+  ]
+ },
+ "of-17-016": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 23 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. En órganos unipersonales el abogado es obligatorio, no \"podrán\" (**art. 23.1**).",
+   "Es esta. En órganos colegiados: **procurador y abogado** (**art. 23.2**).",
+   "No. Solo en cuestiones de personal que no impliquen separación de inamovibles (**art. 23.3**).",
+   "No. Si dan la representación al abogado, las notificaciones se le hacen a él (**art. 23.1**)."
+  ]
+ },
+ "of-17-017": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 20.b LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Ser funcionario no impide recurrir: pueden hacerlo, incluso por sí mismos en ciertos casos (**art. 23.3**).",
+   "Es esta. Los particulares que obren **por delegación o como meros agentes o mandatarios** de la Administración no pueden recurrir su actividad (**art. 20.b**).",
+   "No. Quien tiene interés legítimo sí puede (**art. 19.1.a**).",
+   "No. Anular una disposición general es justo lo que permite el recurso (**art. 25.1**)."
+  ]
+ },
+ "of-18-001": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 46.1 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Un mes no es el plazo (**art. 46.1**).",
+   "Es esta. **Dos meses**, desde el día siguiente a la notificación de la resolución expresa (**art. 46.1**).",
+   "No. Seis meses es para cuando el acto **no es expreso** (**art. 46.1**).",
+   "No. No se cuenta desde que se dictó, sino desde que se **notifica** o publica (**art. 46.1**)."
+  ],
+  "ojo": "Dos meses si es expreso. Seis meses si es presunto. Siempre desde el día siguiente."
+ },
+ "of-18-002": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 45 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Se inicia por **escrito de interposición**, o por demanda si no hay terceros interesados (**art. 45.1 y 45.5**).",
+   "No. En general se inicia por escrito de interposición, no por demanda (**art. 45.1**).",
+   "No. \"Diligencia individual\" no existe en este trámite (**art. 45**).",
+   "No. No se usa modelo normalizado de solicitud (**art. 45**)."
+  ]
+ },
+ "of-18-003": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 46.1 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Dos meses** desde el día siguiente al de la publicación (**art. 46.1**).",
+   "No. Seis meses es para los actos presuntos (**art. 46.1**).",
+   "No. Un mes no es plazo (**art. 46.1**).",
+   "No. Tres meses no existe aquí (**art. 46.1**)."
+  ]
+ },
+ "of-18-004": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 46.1 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Seis meses solo para el acto no expreso (**art. 46.1**).",
+   "No. Tres meses no es plazo (**art. 46.1**).",
+   "Es esta. **Dos meses**, desde el día siguiente a la publicación o notificación (**art. 46.1**).",
+   "No. Cinco meses no es plazo (**art. 46.1**)."
+  ]
+ },
+ "of-18-005": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 46.5 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Seis meses no es el plazo del recurso de lesividad (**art. 46.5**).",
+   "No. Cuatro meses no es plazo (**art. 46.5**).",
+   "Es esta. **Dos meses** desde el día siguiente a la declaración de lesividad (**art. 46.5**).",
+   "No. Hay plazo: dos meses (**art. 46.5**)."
+  ],
+  "ojo": "Lesividad: dos meses, y se inicia por demanda."
+ },
+ "of-18-006": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 45.4 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Ese escrito reducido es el inicio normal, no el de lesividad (**art. 45.1**).",
+   "Es esta. El recurso de lesividad se inicia por **demanda** (**art. 45.4**).",
+   "No. La declaración de lesividad es el paso previo, administrativo, no inicia el proceso (**art. 107 Ley 39/2015**).",
+   "No. Una denuncia no inicia un contencioso (**art. 45**)."
+  ]
+ },
+ "of-18-007": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 50.1 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Enviar el expediente la hace comparecer, pero el emplazamiento ya ocurrió (**art. 50.2**).",
+   "No. No depende de que el recurrente le avise (**art. 50.1**).",
+   "No. No se hace notificando a la Abogacía del Estado (**art. 50.1**).",
+   "Es esta. Se entiende emplazada **por la reclamación del expediente** (**art. 50.1**)."
+  ],
+  "ojo": "Reclamar el expediente = emplazar. Enviarlo = personarse."
+ },
+ "of-18-008": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 46.1 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Un mes no es el plazo (**art. 46.1**).",
+   "Es esta. Contra una disposición general, **dos meses** desde el día siguiente a su publicación (**art. 46.1**).",
+   "No. Tres meses no (**art. 46.1**).",
+   "No. Seis meses es para el acto presunto (**art. 46.1**)."
+  ]
+ },
+ "of-18-009": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 104.2 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Dos meses** desde la comunicación de la sentencia o desde el plazo que fije (**art. 104.2**).",
+   "No. Tres meses es más de lo que dice la ley (**art. 104.2**).",
+   "No. Un mes es menos (**art. 104.2**).",
+   "No. Quince días no es plazo (**art. 104.2**)."
+  ]
+ },
+ "of-18-010": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 48.3 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es **20 días**, no un mes (**art. 48.3**).",
+   "Es esta. **Veinte días improrrogables**, desde que la comunicación entra en el registro general del órgano requerido (**art. 48.3**).",
+   "No. No es prorrogable (**art. 48.3**).",
+   "No. Ni un mes ni prorrogable (**art. 48.3**)."
+  ],
+  "ojo": "El expediente: 20 días y sin prórroga."
+ },
+ "of-18-011": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 46 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Son **dos meses**, no tres (**art. 46.1**).",
+   "No. En vía de hecho es de **diez días** tras terminar el plazo de requerimiento, o veinte si no hubo requerimiento (**art. 46.3**).",
+   "Es esta. Lesividad: **dos meses** desde la declaración (**art. 46.5**).",
+   "No. Entre Administraciones también son **dos meses** (**art. 46.6**)."
+  ]
+ },
+ "of-18-012": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 74.1 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No hay que esperar a las conclusiones, vale hasta la sentencia (**art. 74.1**).",
+   "Es esta. **Cualquier momento anterior a la sentencia** (**art. 74.1**).",
+   "No. Aunque se haya admitido la demanda, se puede desistir (**art. 74.1**).",
+   "No. Es antes de la sentencia, no hasta que se notifica (**art. 74.1**)."
+  ]
+ },
+ "of-19-001": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 11.1.a LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Un Juzgado de Paz no es del orden contencioso (**art. 6**).",
+   "No. El TSJ no conoce de actos de Ministros (**art. 11.1.a**).",
+   "Es esta. Los actos de los **Ministros** y Secretarios de Estado los conoce la **Audiencia Nacional** (**art. 11.1.a**).",
+   "No. El Supremo es para Consejo de Ministros y Comisiones Delegadas (**art. 12.1.a**)."
+  ]
+ },
+ "of-19-002": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 8.3 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los **Juzgados** conocen de la Administración periférica del Estado, y solo se exceptúan los de **cuantía superior a 60.000 euros**. Con exactamente 60.000 no se supera (**art. 8.3**).",
+   "No. Los Juzgados Centrales son para órganos centrales (**art. 9**).",
+   "No. El TSJ solo si superase los 60.000 euros (**art. 10.1.i**) u otros casos.",
+   "No. El Supremo es para el Consejo de Ministros y otros altos órganos (**art. 12**)."
+  ],
+  "ojo": "El límite es \"superior a 60.000\": 60.000 exactos no lo supera."
+ },
+ "of-19-003": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 9.1.d LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Los Juzgados provinciales conocen de periférica y local, no de un Ministro (**art. 8**).",
+   "Es esta. Responsabilidad patrimonial de **Ministros** hasta **30.050 euros**: **Juzgados Centrales** (**art. 9.1.d**).",
+   "No. El TSJ no conoce de actos de Ministros (**art. 10**).",
+   "No. La Audiencia Nacional es para cuantías superiores a 30.050 (**art. 11.1.a**)."
+  ],
+  "ojo": "Truco: Ministro + responsabilidad patrimonial. Hasta 30.050, Juzgados Centrales. Más, Audiencia Nacional."
+ },
+ "of-19-004": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 9.1.d LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No son Juzgados provinciales (**art. 8**).",
+   "Es esta. **25.000 euros** no supera 30.050: **Juzgados Centrales** (**art. 9.1.d**).",
+   "No. La Audiencia Nacional solo si lo reclamado excede de 30.050 (**art. 11.1.a**).",
+   "No. El Supremo no conoce de esto (**art. 12**)."
+  ]
+ },
+ "of-19-006": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 12.1.a LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La Audiencia Nacional conoce de actos de Ministros, no del Consejo de Ministros (**art. 11.1.a**).",
+   "No. Los Juzgados Centrales son para materias menores (**art. 9**).",
+   "No. Los Juzgados no conocen de órganos del Gobierno central (**art. 8**).",
+   "Es esta. Los actos y disposiciones del **Consejo de Ministros** y Comisiones Delegadas: **Tribunal Supremo** (**art. 12.1.a**)."
+  ]
+ },
+ "of-19-007": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 11.1.a LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El Supremo no conoce de personal de funcionarios de carrera de Ministros (**art. 12**).",
+   "Es esta. **Audiencia Nacional**, en única instancia (**art. 11.1.a**).",
+   "No. Los Juzgados Centrales conocen de personal de Ministros **salvo** nacimiento o extinción (**art. 9.1.a**).",
+   "No. Los Juzgados Centrales no resuelven en segunda instancia (**art. 9**)."
+  ],
+  "ojo": "Personal de Ministros y Secretarios de Estado: Juzgados Centrales, salvo nacimiento o extinción de la relación de servicio, que va a la Audiencia Nacional."
+ },
+ "of-19-008": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 10.1.e LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No son materia de los Juzgados Centrales (**art. 9**).",
+   "Es esta. Las resoluciones del **TEAC en tributos cedidos**: **TSJ** (**art. 10.1.e**).",
+   "No. La Audiencia Nacional conoce del resto del TEAC, **salvo** tributos cedidos (**art. 11.1.d**).",
+   "No. El Supremo no (**art. 12**)."
+  ],
+  "ojo": "TEAC: Audiencia Nacional, excepto tributos cedidos, que van al TSJ."
+ },
+ "of-19-009": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 11.1.a LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Excluido: los Juzgados Centrales no conocen de nacimiento o extinción (**art. 9.1.a**).",
+   "Es esta. **Audiencia Nacional** (**art. 11.1.a**).",
+   "No. El TSJ no conoce de actos de Ministros (**art. 10**).",
+   "No. El Supremo no (**art. 12**)."
+  ]
+ },
+ "of-19-010": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 8.6 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los **Juzgados de lo Contencioso** autorizan la entrada en domicilios para ejecutar actos de la Administración (**art. 8.6**).",
+   "No. Los Juzgados Centrales no tienen esta competencia (**art. 9**).",
+   "No. El TSJ no (**art. 10**).",
+   "No. La Audiencia Nacional no (**art. 11**)."
+  ]
+ },
+ "of-19-011": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 12.1.a LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El recurso de la CNMC en defensa de la unidad de mercado va a la **Audiencia Nacional** (**art. 11.1.h**).",
+   "Es esta. Actos y disposiciones de las **Comisiones Delegadas del Gobierno**: **Supremo** (**art. 12.1.a**).",
+   "No. Los actos de entidades locales van a Juzgados o TSJ (**art. 8.1 y 10.1.a**).",
+   "No. La inadmisión de asilo la ven los Juzgados Centrales (**art. 9.1.e**)."
+  ]
+ },
+ "of-19-012": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 11.1.h LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No son de los Juzgados Centrales (**art. 9**).",
+   "No. No son de los TSJ (**art. 10**).",
+   "No. No es del Supremo (**art. 12**).",
+   "Es esta. Los recursos de la **CNMC en defensa de la unidad de mercado**: **Audiencia Nacional** (**art. 11.1.h**)."
+  ]
+ },
+ "of-19-013": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 11.1.a LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Los Juzgados no conocen de actos de Ministros (**art. 8**).",
+   "No. Hasta 30.050 euros sí serían los Juzgados Centrales; aquí se **excede** (**art. 9.1.d**).",
+   "No. El TSJ no conoce de Ministros (**art. 10**).",
+   "Es esta. Más de 30.050 euros: **Audiencia Nacional** (**art. 11.1.a**)."
+  ]
+ },
+ "of-19-014": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 12.1.b LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Actos y disposiciones del **Fiscal General del Estado** y del **CGPJ**: **Tribunal Supremo** (**art. 12.1.b**).",
+   "No. La Audiencia Nacional no (**art. 11**).",
+   "No. Los Juzgados no (**art. 8**).",
+   "No. Los TSJ no (**art. 10**)."
+  ]
+ },
+ "of-19-015": {
+  "bloque": "jca-organos",
+  "precepto": "Arts. 10.1.g y 11.1.c LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los Juzgados no conocen de convenios entre Administraciones (**art. 8**).",
+   "No. No siempre: depende del ámbito territorial. Si es de varias Comunidades, la Audiencia Nacional (**art. 11.1.c**).",
+   "Es esta. **TSJ**, si las competencias se ejercen en una Comunidad (**art. 10.1.g**), o **Audiencia Nacional** si no son de los TSJ (**art. 11.1.c**).",
+   "No. El Supremo no conoce de convenios (**art. 12**)."
+  ]
+ },
+ "of-19-016": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 9.1.d LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Los Juzgados provinciales no conocen de Ministros (**art. 8**).",
+   "Es esta. Hasta 30.050 euros: **Juzgados Centrales** (**art. 9.1.d**).",
+   "No. Los TSJ no (**art. 10**).",
+   "No. La Audiencia Nacional solo si se excede (**art. 11.1.a**)."
+  ]
+ },
+ "of-19-017": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 10.1.b LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Los Juzgados no conocen de disposiciones generales (**art. 8**).",
+   "Es esta. Las **disposiciones generales de las CCAA** (y de las Entidades locales): **TSJ** (**art. 10.1.b**).",
+   "No. El Supremo no (**art. 12**).",
+   "No. Los Juzgados Centrales son estatales (**art. 9**)."
+  ]
+ },
+ "of-19-018": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 10.1.g LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Convenios** entre Administraciones cuyas competencias se ejercen en el ámbito de **una Comunidad**: **TSJ** (**art. 10.1.g**).",
+   "No. Los convenios no atribuidos a los TSJ van a la Audiencia Nacional (**art. 11.1.c**).",
+   "No. El CGPJ es del Supremo (**art. 12.1.b**).",
+   "No. La CNMC en unidad de mercado va a la Audiencia Nacional (**art. 11.1.h**)."
+  ]
+ },
+ "of-19-019": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 9.1.e LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Banco de España, CNMV y FROB: **Audiencia Nacional** (**art. 11.1.g**).",
+   "No. Los actos de entidades locales van a Juzgados o TSJ (**art. 8.1 y 10.1.a**).",
+   "No. Extranjería de la Administración periférica es de los Juzgados (**art. 8.4**).",
+   "Es esta. La **inadmisión de peticiones de asilo político**: **Juzgados Centrales**, en primera instancia (**art. 9.1.e**)."
+  ]
+ },
+ "of-19-020": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 7.3 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La declaración de incompetencia adopta la forma de **auto** (**art. 7.3**).",
+   "No. No es sentencia (**art. 7.3**).",
+   "No. \"Resolución motivada\" es genérico: la ley dice auto (**art. 7.3**).",
+   "No. Una diligencia es un trámite menor (**art. 7.3**)."
+  ],
+  "ojo": "Incompetencia: auto, y antes de la sentencia."
+ },
+ "of-19-021": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 9.1.d LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Secretario de Estado, responsabilidad patrimonial, hasta **30.050 euros**: **Juzgados Centrales** (**art. 9.1.d**).",
+   "No. El TSJ no conoce de actos de Secretarios de Estado (**art. 10**).",
+   "No. Los Juzgados provinciales no conocen de órganos centrales (**art. 8**).",
+   "No. La Audiencia Nacional solo si lo reclamado excede de 30.050 (**art. 11.1.a**)."
+  ]
+ },
+ "of-19-022": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 11.1.h LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La CNMC en defensa de la unidad de mercado: **Audiencia Nacional** (**art. 11.1.h**).",
+   "No. El Supremo no (**art. 12**).",
+   "No. Los TSJ no (**art. 10**).",
+   "No. Los Juzgados Centrales no (**art. 9**)."
+  ]
+ },
+ "of-19-023": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 12.1.b LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La Audiencia Nacional no (**art. 11**).",
+   "No. Los TSJ no (**art. 10**).",
+   "No. Los Juzgados Centrales no (**art. 9**).",
+   "Es esta. **CGPJ y Fiscal General del Estado**: **Tribunal Supremo**, en única instancia (**art. 12.1.b**)."
+  ]
+ },
+ "of-19-024": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 11.1.a LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los Juzgados Centrales solo hasta 30.050 euros (**art. 9.1.d**).",
+   "No. Los TSJ no conocen de Ministros (**art. 10**).",
+   "Es esta. Más de 30.050 euros: **Audiencia Nacional** (**art. 11.1.a**).",
+   "No. El Supremo no (**art. 12**)."
+  ]
+ },
+ "of-19-025": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 9.1.a LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Las Comisiones Delegadas del Gobierno van al **Supremo** (**art. 12.1.a**).",
+   "Es esta. **Personal** de actos de Ministros y Secretarios de Estado (con las excepciones de nacimiento o extinción de la relación de servicio) (**art. 9.1.a**).",
+   "No. El TEAC va a la **Audiencia Nacional**, salvo tributos cedidos que van al TSJ (**art. 11.1.d y 10.1.e**).",
+   "No. El Tribunal Administrativo Central de Recursos Contractuales va a la **Audiencia Nacional** (**art. 11.1.f**)."
+  ]
+ },
+ "vo-16-001": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 1.1 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No en todo caso (**art. 1.1**).",
+   "No. Hay un caso en que sí (**art. 1.1**).",
+   "Es esta. Cuando **excedan los límites de la delegación** (**art. 1.1**).",
+   "No. La inconstitucionalidad es del Tribunal Constitucional, no de este orden."
+  ]
+ },
+ "vo-16-003": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 1.3.c LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Los contratos administrativos sí, pero de los demás solo la **preparación y adjudicación**, no su modificación o extinción (**art. 2.b**).",
+   "No. Solo funciones **públicas**, no privadas (**art. 2.c**).",
+   "No. De las Cámaras solo conocen actos de **personal, administración y gestión patrimonial**, no los legislativos (**art. 1.3.a**).",
+   "Es esta. La actuación de la **Administración electoral**, en los términos de la LOREG (**art. 1.3.c**)."
+  ]
+ },
+ "vo-16-004": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 3.c LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No se marca. Sí corresponden (**art. 2.b**).",
+   "No se marca. Sí corresponden (**art. 2.c**).",
+   "Esta es la que NO corresponde, y por eso es la que hay que marcar. **Conflictos de atribuciones entre órganos de una misma Administración** (**art. 3.c**).",
+   "No se marca. Sí corresponden, en los términos de la LOPJ (**art. 1.3.b**)."
+  ]
+ },
+ "vo-16-005": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 2.a LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Derechos fundamentales** frente a actos del Gobierno (**art. 2.a**).",
+   "No. Esas cuestiones son de otros órdenes (**art. 3.a**).",
+   "No. Los conflictos de jurisdicción están excluidos (**art. 3.c**).",
+   "No. Los conflictos de atribuciones también (**art. 3.c**)."
+  ]
+ },
+ "vo-16-007": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 20.a LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **No** pueden recurrir los órganos de la propia Administración y los miembros de sus órganos colegiados, salvo ley que lo autorice (**art. 20.a**).",
+   "No se marca. Sí está legitimado (**art. 19.1.f**).",
+   "No se marca. Sí lo está (**art. 19.1.h**).",
+   "No se marca. Sí lo están (**art. 19.1.a**)."
+  ]
+ },
+ "vo-16-009": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 20.b LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Ser funcionario no lo impide (**art. 23.3**).",
+   "Es esta. No pueden quienes obren **por delegación o como meros agentes o mandatarios** de la Administración (**art. 20.b**).",
+   "No. Basta un **interés legítimo**, no hace falta derecho subjetivo (**art. 19.1.a**).",
+   "No. Pedir la anulación de una disposición general es lo normal (**art. 25.1**)."
+  ]
+ },
+ "vo-16-012": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 23 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. En unipersonales el abogado es obligatorio, no \"podrán\" (**art. 23.1**).",
+   "Es esta. En órganos colegiados: **procurador y abogado** (**art. 23.2**).",
+   "No. Solo en cuestiones de personal que no impliquen separación de inamovibles (**art. 23.3**).",
+   "No. Si dan la representación al abogado, las notificaciones se le hacen a él (**art. 23.1**)."
+  ]
+ },
+ "vo-16-014": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 25 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Las **disposiciones de carácter general** (**art. 25.1**).",
+   "No. Solo las que **ponen fin a la vía administrativa**, salvo trámites cualificados (**art. 25.1**).",
+   "No. Es \"vía de hecho\", no \"vía de derecho\" (**art. 25.2**).",
+   "No. No todos los presuntos: solo los que ponen fin a la vía (**art. 25.1**)."
+  ]
+ },
+ "vo-16-015": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 26 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Sí es admisible (**art. 26.1**).",
+   "Es esta. Admisible **aunque se haya desestimado** el recurso contra la disposición (**art. 26.2**).",
+   "No. Tampoco en ese caso se impide (**art. 26.2**).",
+   "No. Se impugna precisamente alegando que la disposición no es conforme a Derecho (**art. 26.1**)."
+  ]
+ },
+ "vo-16-016": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 46.1 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Dos meses** desde el día siguiente a la notificación o publicación (**art. 46.1**).",
+   "No. Un mes no es plazo (**art. 46.1**).",
+   "No. Seis meses es para el acto no expreso (**art. 46.1**).",
+   "No. No son tres meses, y se cuenta desde el día **siguiente**, no desde el mismo día (**art. 46.1**)."
+  ]
+ },
+ "vo-16-017": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 46.3 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No son dos meses, son **veinte días** (**art. 46.3**).",
+   "Es esta. Sin requerimiento: **veinte días** desde que se inició la actuación (**art. 46.3**).",
+   "No. Treinta días no es plazo (**art. 46.3**).",
+   "No. Con requerimiento son **diez días** tras acabar el plazo del art. 30, y sin requerimiento veinte, no quince (**art. 46.3**)."
+  ],
+  "ojo": "Vía de hecho: 10 días tras el requerimiento, 20 días si no lo hubo."
+ },
+ "vo-16-018": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 46.5 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Seis meses no (**art. 46.5**).",
+   "No. Cuatro meses no (**art. 46.5**).",
+   "Es esta. **Dos meses** desde el día siguiente a la declaración de lesividad (**art. 46.5**).",
+   "No. Hay plazo (**art. 46.5**)."
+  ]
+ },
+ "vo-16-019": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 50.2 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Interponer el recurso no es personarse la Administración (**art. 50.2**).",
+   "No. Reclamar el expediente la **emplaza**, no la persona (**art. 50.1**).",
+   "Es esta. La Administración se entiende **personada por el envío del expediente** (**art. 50.2**).",
+   "No. Las alegaciones previas no son ese momento (**art. 50.2**)."
+  ],
+  "ojo": "Reclamar el expediente = emplazar. Enviarlo = personarse."
+ },
+ "vo-16-020": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 49.1 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son **cinco días**, no siete (**art. 49.1**).",
+   "Es esta. **Cinco días** desde su adopción (**art. 49.1**). A los emplazados se les da **nueve días** para personarse.",
+   "No. Nueve días es el plazo para personarse, no para notificar (**art. 49.1**).",
+   "No. Diez días no (**art. 49.1**)."
+  ],
+  "ojo": "Notificar: 5 días. Personarse los interesados: 9 días."
+ },
+ "vo-16-021": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 48.3 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son **20 días**, no un mes (**art. 48.3**).",
+   "Es esta. **Veinte días improrrogables** (**art. 48.3**).",
+   "No. No es prorrogable (**art. 48.3**).",
+   "No. Ni un mes ni prorrogable (**art. 48.3**)."
+  ]
+ },
+ "vo-16-023": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 74.1 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Vale hasta la sentencia, no hasta las conclusiones (**art. 74.1**).",
+   "Es esta. **Cualquier momento anterior a la sentencia** (**art. 74.1**).",
+   "No. Aceptada la demanda se puede desistir (**art. 74.1**).",
+   "No. Es antes de la sentencia, no hasta que se notifica (**art. 74.1**)."
+  ]
+ },
+ "vo-16-024": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 67.1 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El plazo para practicar la prueba es de **treinta días**, no veinte (**art. 60.4**).",
+   "No. No siempre hay vista: es a petición de las partes (**art. 62.1**).",
+   "No. Si hay varios demandados, el allanamiento de uno es posible y el proceso sigue con los demás (**art. 75.3**).",
+   "Es esta. La sentencia se dicta en **diez días** desde que el pleito se declara concluso (**art. 67.1**)."
+  ]
+ },
+ "vo-16-025": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 78 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El abreviado se inicia por **demanda**, no por escrito reducido (**art. 78.2**).",
+   "No. El límite es de **30.000 euros**, no 50.000 (**art. 78.1**).",
+   "No. Vale también para extranjería, asilo, dopaje y cuantía hasta 30.000 (**art. 78.1**).",
+   "Es esta. Puede tener por objeto **disciplina deportiva en materia de dopaje** (**art. 78.1**)."
+  ],
+  "ojo": "Abreviado: personal, extranjería, inadmisión de asilo, dopaje y cuantía hasta 30.000."
+ },
+ "vo-16-026": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 104.2 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Dos meses** (**art. 104.2**).",
+   "No. Seis meses es demasiado (**art. 104.2**).",
+   "No. Un mes es poco (**art. 104.2**).",
+   "No. Quince días no (**art. 104.2**)."
+  ]
+ },
+ "vo-16-028": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 6 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Esta es la que NO forma parte, y por eso es la que hay que marcar. Las **Audiencias Provinciales** no tienen Sala de lo Contencioso (**art. 6**).",
+   "No se marca. Sí forma parte (**art. 6**).",
+   "No se marca. Sí forma parte (**art. 6**).",
+   "No se marca. Sí forma parte (**art. 6**)."
+  ]
+ },
+ "vo-16-029": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 8.5 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El planeamiento urbanístico **está excluido** de los Juzgados (**art. 8.1**).",
+   "No. Las disposiciones generales de CCAA y entidades locales son del TSJ (**art. 10.1.b**).",
+   "Es esta. Los actos de las **Juntas Electorales de Zona** (**art. 8.5**).",
+   "No. La inadmisión de asilo es de los Juzgados Centrales (**art. 9.1.e**)."
+  ]
+ },
+ "vo-16-030": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 8.2 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No se marca. Sí conocen (**art. 8.6**).",
+   "Esta es la que NO conocen, y por eso es la que hay que marcar. Los actos del **Consejo de Gobierno** de una CCAA van al TSJ (**art. 8.2 y 10.1.a**).",
+   "No se marca. Sí conocen (**art. 8.4**).",
+   "No se marca. Sí conocen: entradas e inspecciones acordadas por la CNMC (**art. 8.6**)."
+  ]
+ },
+ "vo-16-031": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 9.1.d LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Secretario de Estado, hasta **30.050 euros**: **Juzgados Centrales** (**art. 9.1.d**).",
+   "No. El TSJ no (**art. 10**).",
+   "No. Los Juzgados provinciales no (**art. 8**).",
+   "No. La Audiencia Nacional solo si se excede (**art. 11.1.a**)."
+  ]
+ },
+ "vo-16-032": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 8.6 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Los Juzgados Centrales no (**art. 9**).",
+   "Es esta. **Juzgados de lo Contencioso** (**art. 8.6**).",
+   "No. Los TSJ no (**art. 10**).",
+   "No. La Audiencia Nacional no (**art. 11**)."
+  ]
+ },
+ "vo-16-033": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 9.1.b con 8.2.b LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Ese importe no es el límite (**art. 8.2.b**).",
+   "No. Tampoco (**art. 8.2.b**).",
+   "No. Treinta mil es el límite de responsabilidad patrimonial (**art. 9.1.d**), no de multas.",
+   "Es esta. Multas **no superiores a 60.000 euros** (**art. 9.1.b con 8.2.b**)."
+  ],
+  "ojo": "Dos cifras que no hay que mezclar: 60.000 para multas, 30.050 para responsabilidad patrimonial."
+ },
+ "vo-16-034": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 10.1.g LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Convenios** entre Administraciones en el ámbito de una CA: **TSJ** (**art. 10.1.g**).",
+   "No. Los actos de las Juntas Electorales de Zona son de los Juzgados (**art. 8.5**).",
+   "No. CGPJ: **Supremo** (**art. 12.1.b**).",
+   "No. La CNMC en unidad de mercado: **Audiencia Nacional** (**art. 11.1.h**)."
+  ]
+ },
+ "vo-16-035": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 10.1.b LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Los Juzgados no conocen de disposiciones generales (**art. 8**).",
+   "Es esta. Disposiciones generales de entidades locales y CCAA: **TSJ** (**art. 10.1.b**).",
+   "No. El Supremo no (**art. 12**).",
+   "No. Los Juzgados Centrales no (**art. 9**)."
+  ]
+ },
+ "vo-16-036": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 10.1.n LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Las entradas en domicilios son de los **Juzgados** (**art. 8.6**).",
+   "No. Disciplina deportiva es de los **Juzgados Centrales** (**art. 9.1.f**).",
+   "No. CGPJ y Fiscal General: **Supremo** (**art. 12.1.b**).",
+   "Es esta. **Cualesquiera otras actuaciones** no atribuidas a otros órganos: **TSJ** (**art. 10.1.n**)."
+  ],
+  "ojo": "El TSJ es el órgano residual del contencioso."
+ },
+ "vo-16-037": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 9.1.d LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Hasta **30.050 euros**: **Juzgados Centrales** (**art. 9.1.d**).",
+   "No. El TSJ no (**art. 10**).",
+   "No. La Audiencia Nacional solo si se excede (**art. 11.1.a**).",
+   "No. El Supremo no (**art. 12**)."
+  ]
+ },
+ "vo-16-038": {
+  "bloque": "jca-organos",
+  "precepto": "Arts. 10.1.g y 11.1.c LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los Juzgados no conocen de convenios entre Administraciones (**art. 8**).",
+   "No. No en todo caso: los convenios que no son de los TSJ van a la Audiencia Nacional (**art. 11.1.c**).",
+   "Es esta. **TSJ**, si las competencias se ejercen en una Comunidad (**art. 10.1.g**). **Audiencia Nacional** en los demás (**art. 11.1.c**).",
+   "No. El Supremo no conoce de convenios (**art. 12**)."
+  ]
+ },
+ "vo-16-039": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 11.1.a LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Los Juzgados provinciales no conocen de Ministros (**art. 8**).",
+   "No. Los Juzgados Centrales llegan solo hasta 60.000 euros (**art. 9.1.b con 8.2.b**).",
+   "No. El Supremo es para el Consejo de Ministros (**art. 12.1.a**).",
+   "Es esta. Multas de Ministros o Secretarios de Estado **superiores a 60.000 euros**: **Audiencia Nacional** (**art. 11.1.a**)."
+  ]
+ },
+ "vo-16-040": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 9.1.d LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Comisiones Delegadas: **Supremo** (**art. 12.1.a**).",
+   "Es esta. Responsabilidad patrimonial de Ministros hasta **30.050 euros**: **Juzgados Centrales** (**art. 9.1.d**).",
+   "No. TEAC en tributos cedidos: **TSJ** (**art. 10.1.e**).",
+   "No. CNMC en unidad de mercado: **Audiencia Nacional** (**art. 11.1.h**)."
+  ]
+ },
+ "vo-16-042": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 11.1.a LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El Supremo no conoce de actos de Ministros (**art. 12**).",
+   "Es esta. Las **disposiciones generales y actos de Ministros y Secretarios de Estado**: **Audiencia Nacional** (**art. 11.1.a**). Incluye nacimiento o extinción de la relación de servicio.",
+   "No. Los Juzgados provinciales no (**art. 8**).",
+   "No. Los Juzgados Centrales no conocen de nacimiento o extinción (**art. 9.1.a**)."
+  ]
+ },
+ "vo-22-001": {
+  "bloque": "jca-ambito",
+  "precepto": "Arts. 2 y 3 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Son los elementos **reglados**, no los discrecionales (**art. 2.a**).",
+   "No. Los conflictos de jurisdicción y de atribuciones están **excluidos** (**art. 3.c**).",
+   "No. Los contratos **privados** no: solo los **administrativos**, y la preparación y adjudicación de los demás (**art. 2.b**).",
+   "Es esta. Los actos y disposiciones de las **Corporaciones de Derecho público** en ejercicio de funciones públicas (**art. 2.c**)."
+  ]
+ },
+ "vo-22-002": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 3.b LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No se marca. Sí corresponden (**art. 2.b**).",
+   "Esta es la que NO corresponde, y por eso es la que hay que marcar. El **contencioso-disciplinario militar** (**art. 3.b**).",
+   "No se marca. Sí corresponde (**art. 2.e**).",
+   "No se marca. Sí corresponden (**art. 2.c**)."
+  ]
+ },
+ "vo-22-003": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 5.2 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Se oye al **Ministerio Fiscal**, no al Defensor del Pueblo, y son diez días (**art. 5.2**).",
+   "Es esta. Audiencia de las partes y del **Ministerio Fiscal**, por plazo común de **diez días** (**art. 5.2**).",
+   "No. No se oye al Defensor del Pueblo (**art. 5.2**).",
+   "No. Es diez días, no cinco (**art. 5.2**)."
+  ]
+ },
+ "vo-22-004": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 8.4 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El planeamiento urbanístico está excluido de los Juzgados (**art. 8.1**).",
+   "Es esta. Las resoluciones de **extranjería** de la Administración periférica del Estado o de las CCAA (**art. 8.4**).",
+   "No. Está excluido del orden contencioso (**art. 3.b**).",
+   "No. Está excluido del orden contencioso (**art. 3.c**)."
+  ]
+ },
+ "vo-22-005": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 10.1.b LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los Juzgados no conocen de disposiciones generales (**art. 8**).",
+   "No. Los Juzgados Centrales son estatales (**art. 9**).",
+   "Es esta. Disposiciones generales de entidades locales: **TSJ** (**art. 10.1.b**).",
+   "No. El Supremo no (**art. 12**)."
+  ]
+ },
+ "vo-22-006": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 11.1.a LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El Supremo es para Consejo de Ministros y Comisiones Delegadas (**art. 12.1.a**).",
+   "Es esta. Disposiciones generales y actos de **Ministros**: **Audiencia Nacional** (**art. 11.1.a**).",
+   "No. El TSJ no conoce de Ministros (**art. 10**).",
+   "No. Los Juzgados no (**art. 8**)."
+  ]
+ },
+ "vo-22-007": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 19.1 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Solo en los procesos que **determine la ley** (**art. 19.1.f**).",
+   "No. Solo los que **afecten al ámbito de su autonomía** (**art. 19.1.e**).",
+   "Es esta. **Acción popular**, en los casos previstos por las leyes (**art. 19.1.h**).",
+   "No. En acoso sexual la única legitimada es **la persona acosada** (**art. 19.1.i**)."
+  ]
+ },
+ "vo-22-008": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 20.c LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La ley dice \"salvo que **una Ley** lo autorice\", no una disposición general (**art. 20.a**).",
+   "No. La ley dice \"**por delegación**\" o como meros agentes, no por encomienda de gestión (**art. 20.b**).",
+   "Es esta. Las **Entidades de Derecho público** dependientes o vinculadas no pueden recurrir la actividad de la Administración de la que dependen (**art. 20.c**), salvo estatuto específico de autonomía.",
+   "No. Es verdad, pero es una regla de legitimación, no una prohibición del art. 20 (**art. 19.2**)."
+  ]
+ },
+ "vo-22-009": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 21.3 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los beneficiados por la disposición son parte demandada si sus derechos pueden quedar afectados (**art. 21.1.b**), pero no es lo que dice esta regla.",
+   "No. No hace falta que la actuación recurrida proceda de ella (**art. 21.3**).",
+   "Es esta. Es parte demandada **la Administración autora de la disposición**, **aunque no proceda de ella la actuación recurrida** (**art. 21.3**).",
+   "No. No es un potencial beneficio, son derechos afectados (**art. 21.1.b**)."
+  ]
+ },
+ "vo-22-010": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 23 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. En colegiados es **deberán** procurador y abogado (**art. 23.2**).",
+   "No. En unipersonales **podrán** apoderar a procurador, y el abogado es siempre (**art. 23.1**).",
+   "No. Es al revés: **sin** separación de inamovibles (**art. 23.3**).",
+   "Es esta. Si dan la representación al abogado, **las notificaciones van a él** (**art. 23.1**)."
+  ]
+ },
+ "vo-22-011": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 25 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No se marca. Es correcta: admisible (**art. 25.1**).",
+   "Esta es la incorrecta, y por eso es la que hay que marcar. Solo los que **ponen fin a la vía administrativa** (**art. 25.1**).",
+   "No se marca. Es correcta: contra la inactividad (**art. 25.2**).",
+   "No se marca. Es correcta: vía de hecho (**art. 25.2**)."
+  ]
+ },
+ "vo-22-012": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 27.1 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Debe plantear la **cuestión de ilegalidad** ante el tribunal competente para el recurso directo (**art. 27.1**).",
+   "No. La cuestión de confianza es del ámbito parlamentario.",
+   "No. La cuestión de inconstitucionalidad es para leyes, ante el Tribunal Constitucional.",
+   "No. El nombre exacto es \"cuestión de **ilegalidad**\", no \"de legalidad\" (**art. 27.1**)."
+  ],
+  "ojo": "Ilegalidad (reglamentos), inconstitucionalidad (leyes)."
+ },
+ "vo-22-013": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 45.4 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El recurso de **lesividad** se inicia siempre **por demanda** (**art. 45.4**).",
+   "No. La responsabilidad patrimonial sigue la regla general: escrito de interposición (**art. 45.1**).",
+   "No. Es al revés: **sin** terceros interesados puede iniciarse por demanda (**art. 45.5**).",
+   "No. Hay excepciones: la lesividad (**art. 45.4**)."
+  ]
+ },
+ "vo-22-014": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 46.6 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Son **veinte días**, no quince (**art. 46.3**).",
+   "No. Se cuenta desde el día **siguiente** a la notificación, no desde ese mismo día (**art. 46.4**).",
+   "No. Son **dos meses**, no tres (**art. 46.5**).",
+   "Es esta. Entre Administraciones: **dos meses**, salvo ley que diga otra cosa (**art. 46.6**)."
+  ]
+ },
+ "vo-22-015": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 50.1 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Por el recurso del interesado no (**art. 50.1**).",
+   "No. Por la notificación no (**art. 50.1**).",
+   "Es esta. Por **la reclamación del expediente** (**art. 50.1**).",
+   "No. El traslado de la demanda es posterior (**art. 54**)."
+  ]
+ },
+ "vo-22-016": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 54.1 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Cinco días no (**art. 54.1**).",
+   "No. Diez días no (**art. 54.1**).",
+   "No. Quince días no (**art. 54.1**).",
+   "Es esta. **Veinte días** para contestar la demanda (**art. 54.1**)."
+  ]
+ },
+ "vo-22-017": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 60.4 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Diez días no (**art. 60.4**).",
+   "No. Quince días no (**art. 60.4**).",
+   "No. Veinte días no (**art. 60.4**).",
+   "Es esta. **Treinta días** para practicar la prueba (**art. 60.4**)."
+  ]
+ },
+ "vo-22-018": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 78.1 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La **inadmisión de peticiones de asilo político** va por abreviado (**art. 78.1**).",
+   "No. Solo la disciplina deportiva en materia de **dopaje**, no cualquier sanción federativa (**art. 78.1**).",
+   "No. Es hasta **30.000 euros**; por encima no (**art. 78.1**).",
+   "No. \"Cualquier\" es demasiado: no incluye nacimiento o extinción de la relación de funcionarios de carrera, que no son de los Juzgados (**art. 8.2.a**)."
+  ]
+ },
+ "au-32-001": {
+  "bloque": "jca-ambito",
+  "precepto": "Arts. 1 y 3 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No se marca. Es verdadera (**art. 1.1**).",
+   "No se marca. Es verdadera (**art. 1.1**).",
+   "No se marca. Es verdadera (**art. 1.1**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Los **conflictos de jurisdicción** están excluidos (**art. 3.c**)."
+  ]
+ },
+ "au-32-002": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 4.1 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Salvo las de carácter **constitucional y penal** (**art. 4.1**).",
+   "No. Las civiles sí se resuelven (**art. 4.1**).",
+   "No. Las civiles y sociales sí (**art. 4.1**).",
+   "No. Las civiles y mercantiles sí (**art. 4.1**)."
+  ]
+ },
+ "au-32-004": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 1.3.c LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Las Normas Forales fiscales van al **Tribunal Constitucional** (**art. 3.d**).",
+   "Es esta. La actuación de la **Administración electoral** (**art. 1.3.c**).",
+   "No. Está excluido (**art. 3.c**).",
+   "No. Está excluido (**art. 3.b**)."
+  ]
+ },
+ "au-32-005": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 1.1 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El Fiscal General no controla la legalidad de la Administración.",
+   "Es esta. Los **Juzgados y Tribunales** del orden contencioso (**art. 1.1**).",
+   "No. El CGPJ gobierna a los jueces, no controla a la Administración.",
+   "No. Las Cortes controlan políticamente al Gobierno, no la legalidad."
+  ]
+ },
+ "au-32-006": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 1.1 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No se marca. Sí cabe: es una disposición de rango inferior a la ley (**art. 1.1**).",
+   "No se marca. Sí cabe (**art. 1.1**).",
+   "No se marca. Sí cabe (**art. 1.1**).",
+   "Esta es la opción que NO cabe, y por eso es la que hay que marcar. Un **Decreto-ley** tiene rango de ley, y solo lo controla el Tribunal Constitucional."
+  ],
+  "ojo": "Decreto-ley: rango de ley, TC. Decreto legislativo: solo si se pasa de la delegación."
+ },
+ "au-32-007": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 3.b LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No se marca. Sí corresponde (**art. 2.c**).",
+   "No se marca. Sí corresponde (**art. 2.e**).",
+   "Esta es la que NO corresponde, y por eso es la que hay que marcar. El **contencioso-disciplinario militar** (**art. 3.b**).",
+   "No se marca. Sí corresponde (**art. 2.a**)."
+  ]
+ },
+ "au-32-008": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 5.2 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Tres días no (**art. 5.2**).",
+   "No. Cinco días no (**art. 5.2**).",
+   "Es esta. **Diez días**, oyendo a las partes y al Ministerio Fiscal (**art. 5.2**).",
+   "No. Veinte días no (**art. 5.2**)."
+  ]
+ },
+ "au-32-009": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 3.d LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El orden laboral no (**art. 3.d**).",
+   "No. Están excluidas del orden contencioso (**art. 3.d**).",
+   "Es esta. Las Normas Forales fiscales las conoce en exclusiva el **Tribunal Constitucional** (**art. 3.d**).",
+   "No. El orden civil no (**art. 3.d**)."
+  ]
+ },
+ "au-32-010": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 1.3.b LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Excluidos (**art. 3.c**).",
+   "Es esta. La **actividad administrativa de los órganos de gobierno de los Juzgados y Tribunales**, en los términos de la LOPJ (**art. 1.3.b**).",
+   "No. Excluido (**art. 3.b**).",
+   "No. Excluidos (**art. 3.c**)."
+  ]
+ },
+ "au-33-001": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 23.2 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. En órganos colegiados: **procurador y abogado**, obligatorios los dos (**art. 23.2**).",
+   "No. El abogado no es opcional (**art. 23.2**).",
+   "No. No es \"podrán\" (**art. 23.2**).",
+   "No. Esa es la regla de los órganos **unipersonales** (**art. 23.1**)."
+  ]
+ },
+ "au-33-002": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 19.1.j LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Es cierto, pero no es la única (**art. 19.1.j**).",
+   "No. Es cierto, pero no es la única (**art. 19.1.j**).",
+   "No. Es cierto, pero no es la única (**art. 19.1.j**).",
+   "Es esta. Partidos políticos, sindicatos y asociaciones, con **autorización expresa** del afectado (**art. 19.1.j**)."
+  ]
+ },
+ "au-33-003": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 25 LJCA y art. 114 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Contra un acto que pone fin a la vía: **reposición** (potestativa) o directamente **contencioso** (**art. 123 Ley 39/2015 y 25.1 LJCA**).",
+   "No. La alzada y el extraordinario de revisión no son lo que cabe contra un acto que ya pone fin a la vía (**art. 112 y 125 Ley 39/2015**).",
+   "No. Se puede además interponer reposición potestativa (**art. 123 Ley 39/2015**).",
+   "No. La reposición es potestativa, no obligatoria (**art. 123 Ley 39/2015**)."
+  ]
+ },
+ "au-33-004": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 18 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Quienes la tengan según la **Ley de Enjuiciamiento Civil**, y además menores en lo que puedan hacer sin asistencia (**art. 18**).",
+   "No. Los menores también, en ciertos casos (**art. 18**).",
+   "No. No en todo caso, solo en lo que el ordenamiento les permita (**art. 18**).",
+   "No. Los grupos de afectados solo cuando **una ley** lo declare expresamente, no por reglamento (**art. 18**)."
+  ]
+ },
+ "au-33-005": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 23.1 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El abogado no es \"podrán\": es obligatorio (**art. 23.1**).",
+   "Es esta. En órganos **unipersonales**: **podrán** procurador, y abogado **siempre** (**art. 23.1**).",
+   "No. Esa es la regla de los colegiados (**art. 23.2**).",
+   "No. Falla el abogado (**art. 23.1**)."
+  ]
+ },
+ "au-33-006": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 20.b LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los particulares que obren **por delegación o como meros agentes o mandatarios** (**art. 20.b**).",
+   "No. Las Entidades de Derecho público sí pueden recurrir lo que afecte a sus fines (**art. 19.1.g**).",
+   "No. La acción popular está permitida en los casos de ley (**art. 19.1.h**).",
+   "No. Los vecinos pueden, según la legislación local (**art. 19.2**)."
+  ]
+ },
+ "au-33-007": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 18 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No en todo caso (**art. 18**).",
+   "No. Sí pueden, si la ley lo declara (**art. 18**).",
+   "No. No depende del número de personas (**art. 18**).",
+   "Es esta. Solo cuando **la ley lo declare expresamente** (**art. 18**)."
+  ]
+ },
+ "au-33-008": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 23.3 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No siempre (**art. 23.3**).",
+   "No. No lo decide el tribunal, lo dice la ley (**art. 23.3**).",
+   "No. Hay un caso en que sí (**art. 23.3**).",
+   "Es esta. En cuestiones de personal que **no impliquen separación de inamovibles** (**art. 23.3**)."
+  ]
+ },
+ "au-33-009": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 23.1 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Ante órganos unipersonales hace falta abogado (**art. 23.1**).",
+   "No. El procurador es solo posible, no obligatorio (**art. 23.1**).",
+   "Es esta. Ante órganos unipersonales: **abogado siempre**, procurador opcional (**art. 23.1**).",
+   "No. Es el abogado el obligatorio, no el procurador (**art. 23.1**)."
+  ]
+ },
+ "au-33-010": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 25 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. No es admisible contra actos que **no pongan fin a la vía administrativa** (**art. 25.1**).",
+   "No. Las disposiciones generales sí son recurribles (**art. 25.1**).",
+   "No. La inactividad sí (**art. 25.2**).",
+   "No. La vía de hecho sí (**art. 25.2**)."
+  ]
+ },
+ "au-33-011": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 23.1 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Las notificaciones van al abogado (**art. 23.1**).",
+   "No. Solo al abogado (**art. 23.1**).",
+   "Es esta. Se notifican **al abogado** (**art. 23.1**).",
+   "No. No hay procurador de oficio en este supuesto (**art. 23.1**)."
+  ]
+ },
+ "au-33-012": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 19.1.f LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los órganos de la misma Administración no pueden recurrir su actividad (**art. 20.a**).",
+   "No. Los miembros de sus órganos colegiados tampoco, salvo ley (**art. 20.a**).",
+   "Es esta. El **Ministerio Fiscal**, en los procesos que determine la ley (**art. 19.1.f**).",
+   "No. Los particulares que obren por delegación no pueden (**art. 20.b**)."
+  ]
+ },
+ "au-33-013": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 19.1 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No basta con capacidad de obrar: hace falta derecho o interés legítimo (**art. 19.1.a**).",
+   "No. Solo en los procesos que determine la ley (**art. 19.1.f**).",
+   "No. En acoso discriminatorio la única legitimada es la persona acosada (**art. 19.1.i**).",
+   "Es esta. **Acción popular**, en los casos que prevean las leyes (**art. 19.1.h**)."
+  ]
+ },
+ "au-33-014": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 30 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Cinco días no (**art. 30**).",
+   "Es esta. Si no se atiende en **diez días** desde el requerimiento, puede recurrir directamente (**art. 30**).",
+   "No. Veinte días es el plazo de recurso cuando no hubo requerimiento (**art. 46.3**).",
+   "No. Treinta días no (**art. 30**)."
+  ]
+ },
+ "au-33-015": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 25 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No se marca. Es admisible (**art. 25.1**).",
+   "No se marca. Es admisible (**art. 25.1**).",
+   "No se marca. Es admisible (**art. 25.2**).",
+   "Esta es la incorrecta, y por eso es la que hay que marcar. Es vía de **hecho**, no \"de derecho\" (**art. 25.2**)."
+  ]
+ },
+ "au-34-001": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 78.1 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No se marca. Sí van por abreviado (**art. 78.1**).",
+   "No se marca. Sí van (**art. 78.1**).",
+   "Esta es la opción que NO va por abreviado, y por eso es la que hay que marcar. El límite es **30.000 euros**: lo que exceda no es abreviado (**art. 78.1**).",
+   "No se marca. Sí va (**art. 78.1**)."
+  ]
+ },
+ "au-34-002": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 46.3 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Un mes no (**art. 46.3**).",
+   "No. Quince días no (**art. 46.3**).",
+   "No. Tres meses no (**art. 46.3**).",
+   "Es esta. **Diez días** desde que acaba el plazo de diez del requerimiento (**art. 46.3**)."
+  ]
+ },
+ "au-34-003": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 46.5 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Dos meses** desde el día siguiente a la declaración de lesividad (**art. 46.5**).",
+   "No. Seis meses no (**art. 46.5**).",
+   "No. Tres meses no (**art. 46.5**).",
+   "No. Cuatro meses no (**art. 46.5**)."
+  ]
+ },
+ "au-34-004": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 46.1 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Seis meses solo para actos no expresos (**art. 46.1**).",
+   "Es esta. **Dos meses** (**art. 46.1**).",
+   "No. Quince días no (**art. 46.1**).",
+   "No. Un mes no (**art. 46.1**)."
+  ]
+ },
+ "au-34-005": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 50.2 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Esa diligencia es el emplazamiento, no la personación (**art. 50.1**).",
+   "No. No depende de que comparezca el Abogado del Estado (**art. 50.2**).",
+   "Es esta. Se entienden personadas **por el envío del expediente** (**art. 50.2**).",
+   "No. Reclamar el expediente es el **emplazamiento** (**art. 50.1**)."
+  ],
+  "ojo": "Reclamar el expediente = emplazar. Enviarlo = personarse."
+ },
+ "au-34-006": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 48.7 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No son esos importes (**art. 48.7**).",
+   "No. No son esos importes (**art. 48.7**).",
+   "Es esta. Multa coercitiva de **300 a 1.200 euros** (**art. 48.7**), reiterada cada 20 días.",
+   "No. No son esos importes (**art. 48.7**)."
+  ]
+ },
+ "au-34-007": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 43 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No debe declararlo nulo, sino lesivo (**art. 43**).",
+   "No. \"Contrario al orden público\" no es el trámite (**art. 43**).",
+   "No. No es optativo: la ley dice \"deberá\" (**art. 43**).",
+   "Es esta. **Deberá** declararlo **lesivo para el interés público** (**art. 43**)."
+  ]
+ },
+ "au-34-008": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 45.1 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La demanda es para lesividad o casos sin terceros (**art. 45.4 y 45.5**).",
+   "No. Una denuncia no inicia el recurso (**art. 45**).",
+   "Es esta. Con carácter general, **escrito reducido** a citar el acto y pedir que se tenga por interpuesto (**art. 45.1**).",
+   "No. Ese contenido es el de la demanda (**art. 56**)."
+  ]
+ },
+ "au-34-009": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 46.3 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Sin requerimiento: **veinte días** desde que se inició la actuación (**art. 46.3**).",
+   "No. Treinta días no (**art. 46.3**).",
+   "No. Quince días no (**art. 46.3**).",
+   "No. Diez días son si hubo requerimiento (**art. 46.3**)."
+  ]
+ },
+ "au-34-010": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 52 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Treinta días no (**art. 52**).",
+   "Es esta. **Veinte días** para formular la demanda (**art. 52**).",
+   "No. Quince días no (**art. 52**).",
+   "No. Diez días no (**art. 52**)."
+  ]
+ },
+ "au-34-011": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 54.1 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Diez días no (**art. 54.1**).",
+   "Es esta. **Veinte días** (**art. 54.1**).",
+   "No. Quince días no (**art. 54.1**).",
+   "No. Cinco días no (**art. 54.1**)."
+  ],
+  "ojo": "Demanda 20 días, contestación 20 días."
+ },
+ "au-34-012": {
+  "bloque": "jca-proceso",
+  "precepto": "Título V LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No se marca. Sí es especial: cuestión de ilegalidad (Título V, cap. II).",
+   "No se marca. Sí es especial: suspensión administrativa previa de acuerdos (Título V, cap. III).",
+   "No se marca. Sí es especial: garantía de la unidad de mercado (Título V, cap. IV).",
+   "Esta es la opción que NO es especial, y por eso es la que hay que marcar. El procedimiento en primera o única instancia es el **ordinario** (Título IV)."
+  ]
+ },
+ "au-34-013": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 50.1 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Por interponer el recurso no (**art. 50.1**).",
+   "Es esta. Se entiende emplazada **por la reclamación del expediente** (**art. 50.1**).",
+   "No. Remitirlo es **personarse** (**art. 50.2**).",
+   "No. Recibirlo es un trámite posterior (**art. 50**)."
+  ]
+ },
+ "au-34-014": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 48.3 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Son 20 días, no 10 (**art. 48.3**).",
+   "No. No se prorroga (**art. 48.3**).",
+   "Es esta. **Veinte días improrrogables** (**art. 48.3**).",
+   "No. Ni diez ni prorrogables (**art. 48.3**)."
+  ]
+ },
+ "au-34-015": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 114 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. \"Funcional\" no es un carácter de este procedimiento (**art. 114**).",
+   "Es esta. Tiene carácter **preferente** (**art. 114 y ss.**).",
+   "No. \"Jerárquico\" no es un carácter de este procedimiento (**art. 114**).",
+   "No. No es suspensivo por sí mismo."
+  ]
+ },
+ "au-35-001": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 9.1.d LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La Audiencia Nacional solo si se excede de 30.050 (**art. 11.1.a**).",
+   "No. Los Juzgados provinciales no conocen de Ministros (**art. 8**).",
+   "Es esta. Hasta **30.050 euros**: **Juzgados Centrales** (**art. 9.1.d**).",
+   "No. El Supremo no (**art. 12**)."
+  ]
+ },
+ "au-35-002": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 11.1.a LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Audiencia Nacional** (**art. 11.1.a**).",
+   "No. Los Juzgados Centrales conocen de materias concretas (personal, responsabilidad hasta 30.050, multas hasta 60.000), no de todo (**art. 9**).",
+   "No. El Supremo es para el Consejo de Ministros (**art. 12.1.a**).",
+   "No. Los TSJ no (**art. 10**)."
+  ]
+ },
+ "au-35-003": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 9.1.d LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El TSJ no (**art. 10**).",
+   "Es esta. Hasta **30.050 euros**: **Juzgados Centrales** (**art. 9.1.d**).",
+   "No. La Audiencia Nacional solo si se excede (**art. 11.1.a**).",
+   "No. Los Juzgados provinciales no (**art. 8**)."
+  ]
+ },
+ "au-35-004": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 12.2.b LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La Audiencia Nacional no (**art. 11**).",
+   "No. Los TSJ no (**art. 10**).",
+   "No. Los Juzgados Centrales no (**art. 9**).",
+   "Es esta. Casación y revisión contra resoluciones del **Tribunal de Cuentas**: **Tribunal Supremo** (**art. 12.2.b**)."
+  ]
+ },
+ "au-35-005": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 11.4 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. CGPJ: **Supremo** (**art. 12.1.b**).",
+   "No. Consejo de Ministros: **Supremo** (**art. 12.1.a**).",
+   "No. TEAC en tributos cedidos: **TSJ** (**art. 10.1.e**).",
+   "Es esta. Las **cuestiones de competencia entre Juzgados Centrales** (**art. 11.4**)."
+  ]
+ },
+ "au-35-006": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 8.4 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El Supremo no (**art. 12**).",
+   "Es esta. **Juzgados de lo Contencioso** (**art. 8.4**).",
+   "No. Los Juzgados Centrales no conocen de extranjería de la periférica (**art. 9**).",
+   "No. La Audiencia Provincial no es del orden contencioso (**art. 6**)."
+  ]
+ },
+ "au-35-008": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 12.1.a LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El TSJ no (**art. 10**).",
+   "No. La Audiencia Nacional es para Ministros y Secretarios de Estado (**art. 11.1.a**).",
+   "Es esta. **Tribunal Supremo** (**art. 12.1.a**).",
+   "No. Las Audiencias Provinciales no son del orden contencioso (**art. 6**)."
+  ]
+ },
+ "au-35-009": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 10.1.n LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los Juzgados tienen competencias concretas (**art. 8**).",
+   "No. Los Juzgados Centrales tampoco (**art. 9**).",
+   "Es esta. **TSJ**, que es el órgano residual (**art. 10.1.n**).",
+   "No. La Audiencia Nacional no (**art. 11**)."
+  ]
+ },
+ "au-35-010": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 8.6 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los Juzgados de Primera Instancia son del orden civil (**art. 8.6**).",
+   "No. Los de Instrucción son del orden penal (**art. 8.6**).",
+   "Es esta. **Juzgados de lo Contencioso** (**art. 8.6**).",
+   "No. El TSJ no (**art. 10**)."
+  ]
+ },
+ "au-35-011": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 8.5 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los de Primera Instancia son civiles (**art. 8.5**).",
+   "No. Los Centrales no (**art. 9**).",
+   "Es esta. **Juzgados de lo Contencioso** (**art. 8.5**).",
+   "No. El TSJ no (**art. 10**)."
+  ]
+ },
+ "au-35-012": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 12.1.a LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La Audiencia Nacional es para Ministros y Secretarios de Estado (**art. 11.1.a**).",
+   "No. El TSJ no (**art. 10**).",
+   "Es esta. **Tribunal Supremo** (**art. 12.1.a**).",
+   "No. Los Juzgados Centrales llegan solo a multas de Ministros hasta 60.000 euros (**art. 9.1.b**)."
+  ]
+ },
+ "au-35-017": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 11.1.h LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Los Juzgados Centrales no (**art. 9**).",
+   "No. Los TSJ no (**art. 10**).",
+   "No. El Supremo no (**art. 12**).",
+   "Es esta. **Audiencia Nacional** (**art. 11.1.h**)."
+  ]
+ },
+ "au-35-018": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 12.1.b LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. CGPJ y Fiscal General: **Tribunal Supremo** (**art. 12.1.b**).",
+   "No. La Audiencia Nacional no (**art. 11**).",
+   "No. Los Juzgados no (**art. 8**).",
+   "No. Los TSJ no (**art. 10**)."
+  ]
+ },
+ "au-35-020": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 9.1.e LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La Junta Electoral Central es del **Supremo** (**art. 12.3.a**).",
+   "No. Los actos de entidades locales son de Juzgados o TSJ (**art. 8.1 y 10.1.a**).",
+   "No. Extranjería de la periférica es de los Juzgados (**art. 8.4**).",
+   "Es esta. La **inadmisión de peticiones de asilo político** (**art. 9.1.e**)."
+  ]
+ }
+}

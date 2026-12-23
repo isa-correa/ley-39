@@ -8,7 +8,7 @@ Se publica tal cual en GitHub Pages: no necesita compilar nada. Solo hay que sub
 
 1. `tools/normalizar.py` limpia el JSON de origen y crea `tools/preguntas.json`.
 2. Las respuestas razonadas van en `tools/respuestas/*.json`, por id de pregunta (método en `tools/trabajo/INSTRUCCIONES.md`). Una pregunta repetida en otro test hereda la respuesta de la primera.
-3. `python3 tools/construir.py` valida y genera `data/ley39.js`, `data/ley40.js`, `data/fuentes.js` y `data/contratos.js`. Solo entran las preguntas con respuesta.
+3. `python3 tools/construir.py` valida y genera `data/ley39.js`, `data/ley40.js`, `data/jca.js`, `data/fuentes.js` y `data/contratos.js`. Solo entran las preguntas con respuesta.
 
 Sube el número `?v=` en `index.html` cuando cambien los datos, para que el móvil no use la versión antigua guardada.
 
