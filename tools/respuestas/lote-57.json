@@ -1,0 +1,867 @@
+{
+ "of-21-001": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 67.1 de la Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Seis meses no es el plazo: es **un año** (**art. 67.1**).",
+   "Es esta. El derecho a reclamar prescribe **al año** del hecho o de que se note su efecto lesivo (**art. 67.1**).",
+   "No. Dos años es más de lo que da la ley: prescribe al año (**art. 67.1**).",
+   "No. Sí prescribe: al año (**art. 67.1**)."
+  ],
+  "ojo": "Reclamar por responsabilidad patrimonial: un año. Si el daño es físico o psíquico, el año cuenta desde la curación o desde que se sabe el alcance de las secuelas."
+ },
+ "of-21-002": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 81.2 de la Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Resuelve el Ministro, o el Consejo de Ministros solo en los casos que fija la ley (**art. 92**). La cuantía no cambia eso.",
+   "No. La fuerza mayor excluye la indemnización siempre (**art. 32.1 Ley 40/2015**).",
+   "Es esta. Con 50.000 euros o más, el dictamen del Consejo de Estado es **preceptivo** (**art. 81.2**).",
+   "No. Sí puede pagarse en pagos periódicos si hay acuerdo con el interesado (**art. 34.4 Ley 40/2015**)."
+  ]
+ },
+ "of-21-003": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 81 de la Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El umbral es de **50.000 euros**, no de 30.000 (**art. 81.2**).",
+   "No. El dictamen se pronuncia sobre la relación de causalidad y también sobre la valoración del daño y la cuantía (**art. 81.2**).",
+   "No. Pedir informe al servicio que causó la lesión es **preceptivo**, no solo posible (**art. 81.1**).",
+   "Es esta. Si se reclama por el funcionamiento anormal de la Administración de Justicia, es preceptivo el informe del Consejo General del Poder Judicial (**art. 81.3**)."
+  ]
+ },
+ "of-21-004": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 91.3 de la Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Si no se resuelve en seis meses, se entiende **desestimada** la reclamación: el silencio es negativo (**art. 91.3**).",
+   "No. 12.000 euros no llega a 50.000, así que el dictamen no es preceptivo (**art. 81.2**). Los 10.000 no son un umbral de la ley.",
+   "No. Para iniciar de oficio es necesario que no haya prescrito el derecho a reclamar (**art. 65.1**).",
+   "No. El plazo para reclamar es de **un año**, no de seis meses (**art. 67.1**)."
+  ]
+ },
+ "of-21-007": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 91.3 de la Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El plazo es de **seis meses**, no de tres, y el silencio no estima (**art. 91.3**).",
+   "Es esta. Seis meses, y si no hay resolución expresa se entiende **desestimada** (**art. 91.3**).",
+   "No. Son seis meses, no tres (**art. 91.3**).",
+   "No. Son seis meses, pero el silencio es **desestimatorio**, no estimatorio (**art. 91.3**)."
+  ],
+  "ojo": "Responsabilidad patrimonial: seis meses y silencio negativo. Es de las pocas veces que el silencio no estima."
+ },
+ "of-21-008": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 81.3 de la Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El Consejo General del Poder Judicial lo emite en un máximo de **dos meses** (**art. 81.3**).",
+   "No. El plazo es de dos meses, no de seis (**art. 81.3**).",
+   "No. El plazo es de dos meses, no de tres (**art. 81.3**).",
+   "No. El plazo es de dos meses, no de uno (**art. 81.3**)."
+  ]
+ },
+ "of-21-010": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 65.2 de la Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Se les dan **diez días** para alegar, aportar documentos y proponer prueba (**art. 65.2**).",
+   "No. El plazo es de diez días, no de veinte (**art. 65.2**).",
+   "No. El plazo es de diez días, no de quince (**art. 65.2**).",
+   "No. El plazo es de diez días, no de cinco (**art. 65.2**)."
+  ]
+ },
+ "of-21-011": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 81.1 de la Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El informe del servicio no puede pasar de **diez días** (**art. 81.1**).",
+   "No. El plazo máximo es de diez días, no de un mes (**art. 81.1**).",
+   "No. El plazo máximo es de diez días, no de veinte (**art. 81.1**).",
+   "No. El plazo máximo es de diez días, no de quince (**art. 81.1**)."
+  ]
+ },
+ "of-21-012": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 81.2 de la Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El informe de la Abogacía del Estado no depende de la cuantía. El dictamen del Consejo de Estado sí (**art. 81.2**).",
+   "Es esta. Con 40.000 euros no se llega a los 50.000, así que el dictamen del Consejo de Estado **no es obligatorio**, queda a criterio del órgano (**art. 81.2**).",
+   "No. El informe del servicio causante de la lesión es preceptivo, no facultativo (**art. 81.1**).",
+   "No. Para que sea preceptivo hacen falta 50.000 euros o más (**art. 81.2**)."
+  ]
+ },
+ "of-21-013": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 67.1 de la Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No son dieciocho meses: es **un año** (**art. 67.1**).",
+   "No. No son seis meses: es **un año** (**art. 67.1**).",
+   "Es esta. Prescribe al año de producido el hecho o de manifestarse su efecto lesivo (**art. 67.1**).",
+   "No. No son nueve meses: es **un año** (**art. 67.1**)."
+  ]
+ },
+ "of-21-014": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 81.2 de la Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es preceptivo con indemnizaciones de **50.000 euros o más** (**art. 81.2**).",
+   "No. 30.050 euros es el umbral de competencia judicial (**art. 9 LJCA**), no el del dictamen.",
+   "No. 30.000 no es umbral de esta ley. El del dictamen es 50.000 (**art. 81.2**).",
+   "No. No en todos los casos: solo desde 50.000 euros (**art. 81.2**)."
+  ]
+ },
+ "of-21-015": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 67.1 de la Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El año cuenta desde que se **notifica** la resolución administrativa o la sentencia definitiva (**art. 67.1**).",
+   "No. No cuenta desde que se interpone la demanda (**art. 67.1**).",
+   "No. Tiene que ser la sentencia **definitiva**, no una declarativa (**art. 67.1**).",
+   "No. Admitir la demanda a trámite no abre ningún plazo (**art. 67.1**)."
+  ]
+ },
+ "of-22-001": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 32.5 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Al revés: hay que haber obtenido sentencia firme desestimatoria de un recurso contra la actuación administrativa (**art. 32.5**).",
+   "Es esta. Uno de los requisitos es que la norma tenga por objeto conferir derechos a los particulares (**art. 32.5.a**).",
+   "No. La cuantía del daño no tiene umbral en el art. 32.5.",
+   "No. Una condena por delito fiscal no es requisito (**art. 32.5**)."
+  ],
+  "ojo": "Norma contraria al Derecho de la UE: confiere derechos, incumplimiento suficientemente caracterizado y causalidad directa. Los tres a la vez."
+ },
+ "of-22-002": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 34.1 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Cinco años antes de la **publicación** de la sentencia (**art. 34.1**).",
+   "No. Son cinco años, no cuatro, y desde la publicación (**art. 34.1**).",
+   "No. Son cinco años, pero antes de la **publicación**, no de la notificación (**art. 34.1**).",
+   "No. Son cinco años, no cuatro (**art. 34.1**)."
+  ]
+ },
+ "of-22-003": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 36.1 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Se reclama directamente a la **Administración** de la que dependan (**art. 36.1**).",
+   "No. No se exige directamente al empleado: la Administración se lo reclama después, de oficio (**art. 36.2**).",
+   "No. No depende de la cuantía: siempre es a la Administración (**art. 36.1**).",
+   "No. No se reclama a quien nombró al empleado (**art. 36.1**)."
+  ]
+ },
+ "of-22-004": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 33.1 y 33.3 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Será competente la que más financie el servicio y la responsabilidad frente al particular es **solidaria** (**art. 33.1 y 33.3**).",
+   "No. No es mancomunada y la competencia no se decide por intensidad de intervención (**art. 33**).",
+   "No. No es mancomunada: es solidaria (**art. 33.1**).",
+   "No. La responsabilidad es solidaria, pero la competencia por defecto es de la que más financie, no por intensidad (**art. 33.3**)."
+  ]
+ },
+ "of-22-005": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 33.1 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es mancomunada: es **solidaria** (**art. 33.1**).",
+   "Es esta. Responden frente al particular, en todo caso, de forma solidaria (**art. 33.1**).",
+   "No. No depende de a quién se dirija el interesado: es solidaria siempre (**art. 33.1**).",
+   "No. No es subsidiaria: es solidaria (**art. 33.1**)."
+  ],
+  "ojo": "Actuación conjunta: solidaria frente al particular. Entre ellas pueden repartirse la responsabilidad después."
+ },
+ "of-22-006": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 32.1 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El caso fortuito no excluye la indemnización por sí solo (**art. 32.1**).",
+   "Es esta. La **fuerza mayor** excluye siempre la responsabilidad (**art. 32.1**).",
+   "No. Los daños de contratistas pueden dar lugar a responsabilidad en ciertos casos (**art. 32.9**).",
+   "No. La “fuerza fortuita” no es lo que excluye la ley: es la fuerza mayor (**art. 32.1**)."
+  ]
+ },
+ "of-22-007": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 34.3 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No se cuenta desde que se determinan las secuelas (**art. 34.3**).",
+   "No. No se cuenta desde el alta médica (**art. 34.3**).",
+   "No. No se cuenta desde la sanación (**art. 34.3**).",
+   "Es esta. Se calcula con referencia al día en que la lesión **efectivamente se produjo**, y luego se actualiza (**art. 34.3**)."
+  ]
+ },
+ "of-22-008": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 36.4 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La audiencia dura **diez días** (**art. 36.4.c**).",
+   "No. Quince días son las alegaciones y la prueba, no la audiencia (**art. 36.4.a y b**).",
+   "No. Cinco días son la propuesta y la resolución (**art. 36.4.d y e**).",
+   "No. La audiencia dura diez días, no un mes (**art. 36.4.c**)."
+  ],
+  "ojo": "Procedimiento contra el empleado: alegaciones 15, prueba 15, audiencia 10, propuesta 5, resolución 5."
+ },
+ "of-22-009": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 32.2 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Es evaluable **económicamente**, no administrativamente, y no solo respecto de una persona (**art. 32.2**).",
+   "No. No es “excepcional” ni se refiere a una persona o a un grupo cualquiera (**art. 32.2**).",
+   "No. No se individualiza respecto del empleado que lo causó (**art. 32.2**).",
+   "Es esta. Efectivo, evaluable económicamente e individualizado con relación a una persona o grupo de personas (**art. 32.2**)."
+  ]
+ },
+ "of-22-010": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 36.4 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Las alegaciones duran **quince días** (**art. 36.4.a**).",
+   "No. La prueba dura **quince días** (**art. 36.4.b**).",
+   "Es esta. La audiencia dura **diez días** (**art. 36.4.c**).",
+   "No. La resolución se dicta en **cinco días** (**art. 36.4.e**)."
+  ]
+ },
+ "of-22-011": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 32.2 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No se marca. Sí ha de ser individualizado (**art. 32.2**).",
+   "Esta es la que NO es requisito, y por eso es la que hay que marcar. El grado de culpabilidad no es requisito del daño: se pondera después para cobrar al empleado (**art. 36.2**).",
+   "No se marca. Sí ha de ser evaluable económicamente (**art. 32.2**).",
+   "No se marca. Sí ha de ser efectivo (**art. 32.2**)."
+  ]
+ },
+ "of-22-012": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 34.4 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No se limita a responsabilidad médica (**art. 34.4**).",
+   "No. No siempre: hace falta acuerdo con el interesado (**art. 34.4**).",
+   "Es esta. Solo si hay **acuerdo con el interesado** y resulta más adecuado para reparar y conviene al interés público (**art. 34.4**).",
+   "No. Sí es posible, con ese acuerdo (**art. 34.4**)."
+  ]
+ },
+ "of-22-013": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 36.4.a de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Cinco días son la propuesta y la resolución, no las alegaciones (**art. 36.4**).",
+   "No. Diez días es la audiencia (**art. 36.4.c**).",
+   "Es esta. Las alegaciones duran **quince días** (**art. 36.4.a**).",
+   "No. Veinte días no aparece en este procedimiento (**art. 36.4**)."
+  ]
+ },
+ "of-22-014": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 32.7 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La Ley 40/2015 solo remite: la regula otra norma (**art. 32.7**).",
+   "No. La Ley 39/2015 tampoco la regula (**art. 32.7**).",
+   "No. El Código Civil no es la norma que cita este artículo (**art. 32.7**).",
+   "Es esta. Se rige por la **Ley Orgánica 6/1985 del Poder Judicial** (**art. 32.7**)."
+  ]
+ },
+ "of-22-015": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 9.d de la Ley 29/1998 (LJCA)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los Tribunales Superiores de Justicia conocen de actos de entidades locales y autonómicos (**art. 10 LJCA**), no de Ministros.",
+   "No. El Tribunal Supremo conoce de los actos del Consejo de Ministros (**art. 12.1.a LJCA**).",
+   "Es esta. Los **Juzgados Centrales** conocen de resoluciones de Ministros y Secretarios de Estado si lo reclamado no pasa de 30.050 euros (**art. 9.d LJCA**).",
+   "No. La Audiencia Nacional conoce cuando se pasa de 30.050 euros (**art. 11 LJCA**)."
+  ],
+  "ojo": "Hasta 30.050 euros: Juzgados Centrales. Por encima: Audiencia Nacional (si resuelve un Ministro) o Tribunal Supremo (si resuelve el Consejo de Ministros)."
+ },
+ "of-22-016": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 36.2 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No la pide el lesionado: la Administración la exige de oficio (**art. 36.2**).",
+   "Es esta. De oficio, en vía administrativa, tras instruir un procedimiento (**art. 36.2**).",
+   "No. Sí hay que instruir un procedimiento (**art. 36.2 y 36.4**).",
+   "No. Es en vía administrativa, no penal (**art. 36.2**). Lo penal es otra cosa (**art. 37**)."
+  ]
+ },
+ "of-22-017": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 33.4 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El plazo es de **quince días**, no de un mes (**art. 33.4**).",
+   "No. El plazo es de quince días, no de diez (**art. 33.4**).",
+   "Es esta. La Administración competente consulta a las demás y estas tienen **quince días** para exponer lo que consideren procedente (**art. 33.4**).",
+   "No. El plazo es de quince días, no de dos meses (**art. 33.4**)."
+  ]
+ },
+ "of-22-018": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 36.4 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Alegaciones: quince días (**art. 36.4.a**).",
+   "No. Audiencia: diez días (**art. 36.4.c**).",
+   "No. Prueba: quince días (**art. 36.4.b**).",
+   "Es esta. La propuesta de resolución se formula en **cinco días** desde que acaba la audiencia (**art. 36.4.d**)."
+  ]
+ },
+ "of-22-019": {
+  "bloque": "responsabilidad",
+  "precepto": "Arts. 36.5 y 37.2 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La resolución declaratoria de responsabilidad **pone fin a la vía administrativa** (**art. 36.5**).",
+   "No. La audiencia dura diez días (**art. 36.4.c**).",
+   "No. La prueba dura quince días (**art. 36.4.b**).",
+   "No. No suspende siempre: solo si los hechos penales hacen falta para fijar la responsabilidad (**art. 37.2**)."
+  ]
+ },
+ "of-22-020": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 33.1 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Eso es lo que pasa cuando no hay actuación conjunta, o para fijar la competencia (**art. 33.2 y 33.3**).",
+   "Es esta. Frente al particular, las Administraciones intervinientes responden en todo caso de forma **solidaria** (**art. 33.1**).",
+   "No. No es mancomunada: es solidaria (**art. 33.1**).",
+   "No. Ese reparto por criterios es para otros supuestos de concurrencia (**art. 33.2**)."
+  ]
+ },
+ "of-22-021": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 32.1 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Anular un acto no da derecho a indemnización por sí solo (**art. 32.1**).",
+   "Es esta. Hay derecho cuando la lesión es consecuencia del funcionamiento **normal o anormal** de los servicios públicos (**art. 32.1**).",
+   "No. Si hay deber jurídico de soportarlo, no se indemniza (**art. 32.1**).",
+   "No. La fuerza mayor excluye la indemnización (**art. 32.1**)."
+  ]
+ },
+ "vo-14-001": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 65.1 de la Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La notificación no es potestativa: se notifica el acuerdo de iniciación a los lesionados (**art. 65.2**).",
+   "No. El plazo es de diez días fijos, no de 5 a 15 (**art. 65.2**).",
+   "No. El procedimiento se instruye aunque los lesionados no se personen (**art. 65.2**).",
+   "Es esta. Para iniciar de oficio es necesario que no haya prescrito el derecho a reclamar del interesado (**art. 65.1**)."
+  ]
+ },
+ "vo-14-002": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 65.2 de la Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Diez días para alegar, aportar documentos y proponer prueba (**art. 65.2**).",
+   "No. El plazo es de diez días, no de veinte (**art. 65.2**).",
+   "No. El plazo es de diez días, no de quince (**art. 65.2**).",
+   "No. El plazo es de diez días, no de cinco (**art. 65.2**)."
+  ]
+ },
+ "vo-14-003": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 61.4 de la Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No se marca. Sí debe hacerlo: evaluar el daño económicamente si se puede (**art. 61.4**).",
+   "No se marca. Sí debe hacerlo: individualizar la lesión en una persona o grupo (**art. 61.4**).",
+   "No se marca. Sí debe hacerlo: indicar el momento en que la lesión se produjo (**art. 61.4**).",
+   "Esta es la que NO debe contener, y por eso es la que hay que marcar. La petición no tiene que señalar el órgano competente para resolver (**art. 61.4**)."
+  ]
+ },
+ "vo-14-004": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 67.1 de la Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No son cuatro años: es **un año** (**art. 67.1**).",
+   "No. No son tres meses: es **un año** (**art. 67.1**).",
+   "Es esta. Prescribe **al año** (**art. 67.1**).",
+   "No. No son seis meses: es **un año** (**art. 67.1**)."
+  ]
+ },
+ "vo-14-005": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 67.1 de la Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Un año desde que se **notifica** la sentencia definitiva (**art. 67.1**).",
+   "No. No cuenta desde que se interpone la demanda (**art. 67.1**).",
+   "No. Tampoco desde que se admite a trámite (**art. 67.1**).",
+   "No. Tiene que ser la sentencia **definitiva**, no una declarativa (**art. 67.1**)."
+  ]
+ },
+ "vo-14-006": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 67.1 de la Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. En daños físicos o psíquicos el año empieza con la **curación** o la determinación del alcance de las secuelas (**art. 67.1**).",
+   "No. No son cinco años: es un año (**art. 67.1**).",
+   "No. No cuenta desde el día siguiente al hecho en todo caso: en daños personales cuenta desde la curación (**art. 67.1**).",
+   "No. Tampoco desde el mismo día del hecho en todo caso (**art. 67.1**)."
+  ]
+ },
+ "vo-14-007": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 81.1 de la Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El plazo máximo es de diez días, no quince (**art. 81.1**).",
+   "No. El plazo máximo es de diez días, no veinte (**art. 81.1**).",
+   "No. El plazo máximo es de diez días, no un mes (**art. 81.1**).",
+   "Es esta. No puede pasar de **diez días** (**art. 81.1**)."
+  ]
+ },
+ "vo-14-008": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 81.2 de la Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El umbral es de 50.000 euros, no de 150.000 (**art. 81.2**).",
+   "No. El umbral es de 50.000 euros, no de 40.000 (**art. 81.2**).",
+   "Es esta. **50.000 euros o más** (**art. 81.2**).",
+   "No. El umbral es de 50.000 euros, no de 100.000 (**art. 81.2**)."
+  ]
+ },
+ "vo-14-009": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 81.3 de la Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El plazo máximo es de dos meses, no uno (**art. 81.3**).",
+   "No. El plazo máximo es de dos meses, no tres (**art. 81.3**).",
+   "No. El plazo máximo es de dos meses, no cuatro (**art. 81.3**).",
+   "Es esta. Dos meses como máximo (**art. 81.3**)."
+  ]
+ },
+ "vo-14-010": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 91.3 de la Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No son tres meses ni se produce caducidad: son seis y se entiende desestimada (**art. 91.3**).",
+   "Es esta. Seis meses, y sin resolución expresa se entiende **desestimada** (**art. 91.3**).",
+   "No. Es seis meses, pero el silencio no estima: desestima (**art. 91.3**).",
+   "No. La norma sí fija plazo: seis meses (**art. 91.3**)."
+  ]
+ },
+ "vo-14-011": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 92 de la Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No lo resuelve el superior jerárquico del órgano causante (**art. 92**).",
+   "Es esta. En la AGE resuelve el Ministro respectivo o el Consejo de Ministros en los casos que fija la ley (**art. 92**).",
+   "No. El Subsecretario de Presidencia no tiene esa competencia (**art. 92**).",
+   "No. No lo resuelve el propio órgano que causó el daño (**art. 92**)."
+  ]
+ },
+ "vo-14-012": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 35.1 de la Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No se marca. Sí hay que motivarlos: urgencia, ampliación de plazos y actuaciones complementarias (**art. 35.1.e**).",
+   "No se marca. Sí hay que motivarlos: los que rechacen pruebas propuestas (**art. 35.1.f**).",
+   "No se marca. Sí hay que motivarlos: los que resuelvan sancionadores o de responsabilidad patrimonial (**art. 35.1.h**).",
+   "Esta es la que NO hay que motivar, y por eso es la que hay que marcar. Hay que motivar los que **se separen** del criterio anterior, no los que lo confirman (**art. 35.1.c**)."
+  ]
+ },
+ "vo-14-013": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 96.6 de la Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La audiencia solo se da cuando la resolución vaya a ser desfavorable (**art. 96.6.d**).",
+   "Es esta. Desde que se pide el dictamen del Consejo de Estado hasta que llega, el plazo para resolver se suspende **automáticamente** (**art. 96.6.g**).",
+   "No. Puede iniciarse de oficio o a solicitud (**art. 96.1**), y en responsabilidad patrimonial se acuerda de oficio una vez iniciado (**art. 96.4**).",
+   "No. Son treinta días desde el **día siguiente a la notificación** del acuerdo, no desde que se inicie (**art. 96.6**)."
+  ]
+ },
+ "vo-14-014": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 114.1.e de la Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La resolución de responsabilidad patrimonial **pone fin a la vía administrativa**, cualquiera que sea el tipo de procedimiento (**art. 114.1.e**).",
+   "No. El plazo cuenta desde que se inicia el procedimiento, no desde el daño, y es de seis meses (**art. 91.3**).",
+   "No. No es un año desde el daño: son seis meses desde que se inicia el procedimiento (**art. 91.3**).",
+   "No. Pone fin a la vía administrativa en todo caso, no solo en el simplificado (**art. 114.1.e**)."
+  ]
+ },
+ "vo-14-015": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 12.1.a de la Ley 29/1998 (LJCA)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los Juzgados de lo Contencioso no conocen de actos del Consejo de Ministros (**art. 12.1.a LJCA**).",
+   "No. Los Juzgados Centrales solo conocen de resoluciones de Ministros y Secretarios de Estado de hasta 30.050 euros (**art. 9.d LJCA**).",
+   "Es esta. Contra actos del Consejo de Ministros conoce siempre el **Tribunal Supremo** (**art. 12.1.a LJCA**).",
+   "No. La Audiencia Nacional conoce de actos de Ministros, no del Consejo de Ministros (**art. 11.1.a LJCA**)."
+  ]
+ },
+ "vo-14-016": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 9.d de la Ley 29/1998 (LJCA)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La Audiencia Nacional conoce cuando se pasa de 30.050 euros (**art. 11 LJCA**).",
+   "Es esta. Los **Juzgados Centrales**, si no excede de 30.050 euros (**art. 9.d LJCA**).",
+   "No. El Tribunal Supremo conoce de actos del Consejo de Ministros (**art. 12.1.a LJCA**).",
+   "No. Los Tribunales Superiores de Justicia conocen de actos autonómicos y locales (**art. 10 LJCA**)."
+  ]
+ },
+ "vo-14-017": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 32.1 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La “fuerza fortuita” no es lo que excluye: es la fuerza mayor (**art. 32.1**).",
+   "No. Los daños por contratistas pueden dar lugar a responsabilidad (**art. 32.9**).",
+   "Es esta. La **fuerza mayor** excluye siempre (**art. 32.1**).",
+   "No. El caso fortuito no excluye por sí solo (**art. 32.1**)."
+  ],
+  "ojo": "Fuerza mayor: se excluye. Caso fortuito: no. Se confunden mucho."
+ },
+ "vo-14-018": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 32.2 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No se individualiza respecto del empleado causante (**art. 32.2**).",
+   "Es esta. Efectivo, evaluable económicamente e individualizado respecto de una persona o grupo de personas (**art. 32.2**).",
+   "No. Es evaluable económicamente, no “administrativamente” (**art. 32.2**).",
+   "No. No es “excepcional”: es efectivo (**art. 32.2**)."
+  ]
+ },
+ "vo-14-019": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 32.5.a de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La norma ha de tener por objeto conferir derechos a los particulares (**art. 32.5.a**).",
+   "No. Al contrario: el particular tiene que haber obtenido sentencia firme desestimatoria (**art. 32.5**).",
+   "No. Una condena por delito fiscal no es requisito (**art. 32.5**).",
+   "No. No hay umbral de cuantía (**art. 32.5**)."
+  ]
+ },
+ "vo-14-020": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 33.1 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No depende de a quién se dirija el interesado: es solidaria (**art. 33.1**).",
+   "No. No es subsidiaria: es solidaria (**art. 33.1**).",
+   "Es esta. Responden de forma **solidaria** frente al particular (**art. 33.1**).",
+   "No. No es mancomunada: es solidaria (**art. 33.1**)."
+  ]
+ },
+ "vo-14-021": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 33.1 y 33.3 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Competente la que más financie el servicio, y responsabilidad solidaria (**art. 33.1 y 33.3**).",
+   "No. La competencia no se fija por intensidad, y no es mancomunada (**art. 33**).",
+   "No. No es mancomunada, y el interés público tutelado no fija la competencia aquí (**art. 33**).",
+   "No. La competencia por defecto es la de mayor financiación, no por intensidad (**art. 33.3**)."
+  ]
+ },
+ "vo-14-023": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 34.3 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No es el día de completa sanación (**art. 34.3**).",
+   "No. No es el alta médica (**art. 34.3**).",
+   "No. No es cuando se determinan las secuelas (**art. 34.3**).",
+   "Es esta. Se calcula con referencia al día en que la lesión **efectivamente se produjo** (**art. 34.3**)."
+  ]
+ },
+ "vo-14-024": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 34.1 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Son cinco años, no cuatro (**art. 34.1**).",
+   "No. Son cinco años, pero desde la **publicación**, no la notificación (**art. 34.1**).",
+   "No. Ni cuatro años ni notificación (**art. 34.1**).",
+   "Es esta. Cinco años anteriores a la **publicación** de la sentencia (**art. 34.1**)."
+  ]
+ },
+ "vo-14-025": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 34.4 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Siempre hace falta acuerdo con el interesado (**art. 34.4**).",
+   "Es esta. Puede sustituirse por compensación en especie, pero solo con **acuerdo del interesado** (**art. 34.4**).",
+   "No. No tiene por qué ser siempre en efectivo y en pago único (**art. 34.4**).",
+   "No. Los pagos periódicos y la compensación en especie son posibles con acuerdo (**art. 34.4**)."
+  ]
+ },
+ "vo-14-026": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 36.4 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La resolución se dicta en **cinco días** (**art. 36.4.e**).",
+   "No. Las alegaciones duran quince días (**art. 36.4.a**).",
+   "No. La prueba dura quince días (**art. 36.4.b**).",
+   "No. La audiencia dura diez días (**art. 36.4.c**)."
+  ]
+ },
+ "vo-14-027": {
+  "bloque": "responsabilidad",
+  "precepto": "Arts. 36.4, 36.5 y 37.2 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La prueba dura quince días, no diez (**art. 36.4.b**).",
+   "Es esta. La resolución declaratoria **pone fin a la vía administrativa** (**art. 36.5**).",
+   "No. La audiencia dura diez días, no quince (**art. 36.4.c**).",
+   "No. No suspende siempre: solo si los hechos penales son necesarios (**art. 37.2**)."
+  ]
+ },
+ "vo-14-028": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 36.4 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Las alegaciones duran quince días (**art. 36.4.a**).",
+   "No. La prueba dura quince días (**art. 36.4.b**).",
+   "Es esta. La audiencia dura diez días (**art. 36.4.c**).",
+   "No. La resolución es en cinco días (**art. 36.4.e**)."
+  ]
+ },
+ "vo-20-001": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 61.4 de la Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No se marca. Es verdadera: para iniciar de oficio no puede haber prescrito el derecho a reclamar (**art. 65.1**).",
+   "No se marca. Es verdadera: diez días para alegar y proponer prueba (**art. 65.2**).",
+   "No se marca. Es verdadera: se instruye aunque los lesionados no se personen (**art. 65.2**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La petición debe indicar el **momento** en que la lesión se produjo, no el “emplazamiento” (**art. 61.4**)."
+  ]
+ },
+ "vo-20-002": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 67.2 de la Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No se exige adjuntar facturas ni certificado médico como contenido necesario (**art. 67.2**).",
+   "No. La evaluación económica es “si fuera posible”, no “en todo caso” (**art. 67.2**).",
+   "No. Hay que concretar los medios de prueba, no aplazarlo (**art. 67.2**).",
+   "Es esta. Lesiones, presunta relación de causalidad, evaluación económica si es posible y momento de la lesión (**art. 67.2**)."
+  ]
+ },
+ "vo-20-003": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 67.1 de la Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Prescribe **al año**, también si el daño lo causa una entidad local (**art. 67.1**).",
+   "No. No son seis meses (**art. 67.1**).",
+   "No. No son dos meses (**art. 67.1**).",
+   "No. Sí hay plazo: un año (**art. 67.1**)."
+  ]
+ },
+ "vo-20-004": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 81 de la Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No se marca. Es verdadera: informe preceptivo del servicio, máximo diez días (**art. 81.1**).",
+   "No se marca. Es verdadera: informe del CGPJ en dos meses para la Administración de Justicia (**art. 81.3**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. El dictamen del Consejo de Estado no es preceptivo en todas las reclamaciones a la AGE: solo desde **50.000 euros** (**art. 81.2**).",
+   "No se marca. Es verdadera: el dictamen se emite en dos meses (**art. 81.2**)."
+  ]
+ },
+ "vo-20-005": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 81.2 de la Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es “igual o superior” a 50.000, no “superior” (**art. 81.2**).",
+   "Es esta. Cuantía **igual o superior a 50.000 euros** (**art. 81.2**).",
+   "No. 30.050 euros es otro umbral (jurisdiccional), no el del dictamen (**art. 81.2**).",
+   "No. Ni 30.050 ni “superior”: es igual o superior a 50.000 (**art. 81.2**)."
+  ]
+ },
+ "vo-20-006": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 96.4 de la Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Los indicios de anormal funcionamiento no son el criterio de la ley (**art. 96.4**).",
+   "Es esta. Si considera **inequívoca** la relación de causalidad, la valoración del daño y el cálculo de la indemnización (**art. 96.4**).",
+   "No. “Concluyente” no es la palabra de la ley, y falta valoración y cuantía (**art. 96.4**).",
+   "No. “Explícita” no es la palabra de la ley: es inequívoca (**art. 96.4**)."
+  ]
+ },
+ "vo-20-007": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 91.3 de la Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Son seis meses, no tres (**art. 91.3**).",
+   "No. El silencio es contrario a la indemnización, no favorable (**art. 91.3**).",
+   "Es esta. Seis meses desde que se inició el procedimiento sin resolución expresa notificada: se entiende contraria a la indemnización (**art. 91.3**).",
+   "No. Falta que no se haya **notificado** la resolución: no basta con que no se haya dictado (**art. 91.3**)."
+  ]
+ },
+ "vo-20-008": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 92 de la Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No es el Ministro de Función Pública, sino el Ministro **respectivo** (**art. 92**).",
+   "No. No es una Comisión Delegada del Gobierno: es el Consejo de Ministros (**art. 92**).",
+   "No. La excepción es “cuando una **ley** así lo disponga”, no una disposición general (**art. 92**).",
+   "Es esta. El Ministro respectivo o el Consejo de Ministros en los casos del art. 32.3 de la Ley 40/2015, o cuando una ley así lo disponga (**art. 92**)."
+  ]
+ },
+ "vo-20-009": {
+  "bloque": "responsabilidad",
+  "precepto": "Arts. 11.1.a y 12.1.a LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. De los actos del Consejo de Ministros conoce el Tribunal Supremo (**art. 12.1.a LJCA**).",
+   "No. La “Sala Central” no existe: hasta 30.050 euros son los Juzgados Centrales (**art. 9.d LJCA**).",
+   "No. Los Juzgados no conocen cuando se pasa de 30.050 euros (**arts. 9.d y 11.1.a LJCA**).",
+   "Es esta. De resoluciones de Ministros por encima de 30.050 euros conoce la Sala de la **Audiencia Nacional** (**art. 11.1.a LJCA**)."
+  ]
+ },
+ "vo-20-010": {
+  "bloque": "responsabilidad",
+  "precepto": "Arts. 32 y 34 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Solo se indemniza lo que el particular **no tenga** el deber jurídico de soportar (**art. 34.1**).",
+   "Es esta. El daño ha de ser efectivo, evaluable económicamente e individualizado con relación a una persona o grupo (**art. 32.2**).",
+   "No. Anular un acto no presupone por sí misma derecho a indemnización (**art. 32.1**).",
+   "No. Sí procede indemnizar si el particular obtuvo sentencia firme desestimatoria y alegó la inconstitucionalidad (**art. 32.4**)."
+  ]
+ },
+ "vo-20-011": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 32.8 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El Ministerio de Justicia tramita el procedimiento, pero no fija el importe (**art. 32.8**).",
+   "No. El Ministro de Hacienda no interviene en esto (**art. 32.8**).",
+   "No. El Consejo de Estado solo es oído, no fija el importe (**art. 32.8**).",
+   "Es esta. El **Consejo de Ministros** fija el importe, con audiencia del Consejo de Estado (**art. 32.8**)."
+  ]
+ },
+ "vo-20-012": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 32.5 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No se marca. Sí es requisito: que la norma confiera derechos a los particulares (**art. 32.5.a**).",
+   "No se marca. Sí es requisito: incumplimiento suficientemente caracterizado (**art. 32.5.b**).",
+   "No se marca. Sí es requisito: causalidad directa con el incumplimiento del Derecho de la UE (**art. 32.5.c**).",
+   "Esta es la que NO es requisito, y por eso es la que hay que marcar. Que la relación de causalidad sea “inequívoca” es un criterio del procedimiento simplificado (**art. 96.4 Ley 39/2015**)."
+  ]
+ },
+ "vo-20-013": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 33.1 y 33.3 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Competente la Administración que más financie el servicio, y responsabilidad solidaria (**art. 33.1 y 33.3**).",
+   "No. No es mancomunada ni se fija por intensidad (**art. 33**).",
+   "No. No es mancomunada ni por interés público tutelado (**art. 33**).",
+   "No. La competencia por defecto es la de mayor financiación (**art. 33.3**)."
+  ]
+ },
+ "vo-20-014": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 34.1 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No son seis meses (**art. 34.1**).",
+   "No. No son dos años (**art. 34.1**).",
+   "No. No son tres meses (**art. 34.1**).",
+   "Es esta. Cinco años anteriores a la publicación de la sentencia, salvo que ella disponga otra cosa (**art. 34.1**)."
+  ]
+ },
+ "vo-20-015": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 35 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sí se aplican: los arts. 32 y siguientes valen también en relaciones de Derecho privado (**art. 35**).",
+   "No. Valen también si actúan a través de una entidad de Derecho privado (**art. 35**).",
+   "Es esta. Se aplican tanto si actúan directamente como a través de una entidad de Derecho privado (**art. 35**).",
+   "No. Sí lo prevé: el art. 35 (**art. 35**)."
+  ]
+ },
+ "vo-20-016": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 36.2 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sí pueden exigirla directamente a la Administración (**art. 36.1**).",
+   "No. Para el procedimiento por daños en bienes de la Administración hace falta dolo, culpa o negligencia graves (**art. 36.3**).",
+   "Es esta. Se ponderan el resultado dañoso, el grado de culpabilidad, la responsabilidad profesional y su relación con el resultado (**art. 36.2**).",
+   "No. La resolución sí pone fin a la vía administrativa (**art. 36.5**)."
+  ]
+ },
+ "vo-20-017": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 36.4 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Las alegaciones duran quince días (**art. 36.4.a**).",
+   "No. La prueba dura quince días (**art. 36.4.b**).",
+   "Es esta. La audiencia dura diez días (**art. 36.4.c**).",
+   "No. La propuesta se formula en cinco días (**art. 36.4.d**)."
+  ]
+ },
+ "vo-20-018": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 37.2 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sí puede suspenderlos si los hechos penales son necesarios (**art. 37.2**).",
+   "No. No los suspende siempre: es la excepción (**art. 37.2**).",
+   "Es esta. No suspende, salvo que determinar los hechos en el orden penal sea necesario para fijar la responsabilidad patrimonial (**art. 37.2**).",
+   "No. Una de las opciones es correcta."
+  ]
+ }
+}
