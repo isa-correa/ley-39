@@ -1,0 +1,1067 @@
+{
+ "c08-sa39-001": {
+  "bloque": "responsabilidad",
+  "precepto": "Arts. 62 a 64, 85, 89, 90 y 95 Ley 39/2015 y arts. 25 a 31 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Los principios de la potestad sancionadora no están en la Ley 39.",
+   "Es esta. El **procedimiento** (especialidades) va en la **Ley 39/2015** y los **principios** en la **Ley 40/2015** (arts. 25 a 31).",
+   "No. Está al revés: los principios no están en la Ley 39 ni el procedimiento en la Ley 40.",
+   "No. La Ley 40 no regula las especialidades del procedimiento."
+  ],
+  "ojo": "Regla fácil: **Ley 40 = qué principios** (legalidad, tipicidad, proporcionalidad...). **Ley 39 = cómo se tramita.**"
+ },
+ "c08-sa39-002": {
+  "bloque": "iniciacion",
+  "precepto": "Art. 63.1 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Se inician **siempre de oficio**, por acuerdo del órgano competente (**art. 63.1**).",
+   "No. La denuncia no inicia el procedimiento: solo da conocimiento al órgano (**art. 62**).",
+   "No. Nunca a solicitud del interesado: el sancionador lo inicia la Administración.",
+   "No. Ni por denuncia ni a solicitud: siempre de oficio."
+  ]
+ },
+ "c08-sa39-003": {
+  "bloque": "iniciacion",
+  "precepto": "Art. 63.1 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La separación no es entre iniciación e instrucción.",
+   "No. La separación no es entre iniciación y sanción.",
+   "Es esta. Se separan la fase **instructora** y la **sancionadora**, en **órganos distintos** (**art. 63.1**).",
+   "No. Esos órganos no pueden ser el mismo: la ley exige que sean distintos."
+  ],
+  "ojo": "Quien **instruye** no puede ser quien **resuelve**. Quien inicia sí puede ser quien resuelve."
+ },
+ "c08-sa39-004": {
+  "bloque": "iniciacion",
+  "precepto": "Art. 63.2 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Ni siquiera por extraordinaria y urgente necesidad.",
+   "No. El orden público no es excepción.",
+   "No. La protección del patrimonio público tampoco es excepción.",
+   "Es esta. **En ningún caso** sin procedimiento (**art. 63.2**)."
+  ]
+ },
+ "c08-sa39-005": {
+  "bloque": "iniciacion",
+  "precepto": "Art. 63.3 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Persistir de forma continuada no impide un nuevo procedimiento una vez resuelto el primero.",
+   "No. No basta la resolución: debe ser **ejecutiva**.",
+   "Es esta. Hasta que haya una primera resolución sancionadora **con carácter ejecutivo** (**art. 63.3**).",
+   "No. No hace falta que sea firme a todos los efectos, basta que sea ejecutiva."
+  ],
+  "ojo": "No se pide **firme**, se pide **ejecutiva** (no cabe recurso ordinario en vía administrativa, art. 90.3)."
+ },
+ "c08-sa39-006": {
+  "bloque": "iniciacion",
+  "precepto": "Art. 64.1 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. A los **interesados**, y en todo caso al **inculpado** (**art. 64.1**).",
+   "No. No todos los denunciantes: la comunicación al denunciante depende de lo que digan las normas del procedimiento.",
+   "No. Tampoco a los que lo soliciten expresamente: depende de las normas reguladoras.",
+   "No. Esa no es la regla: el denunciante no es interesado por denunciar (**art. 62.5**)."
+  ]
+ },
+ "c08-sa39-007": {
+  "bloque": "iniciacion",
+  "precepto": "Art. 64.2.f Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Sí debe identificarse a los presuntos responsables (**art. 64.2.a**).",
+   "No. Sí debe identificarse al instructor y el régimen de recusación (**art. 64.2.c**).",
+   "No. Sí debe indicarse el derecho a alegaciones y audiencia (**art. 64.2.f**).",
+   "Esta es la que NO debe figurar, y por eso es la que hay que marcar. Sin alegaciones, el acuerdo **podrá** considerarse **propuesta de resolución**, no resolución (**art. 64.2.f**)."
+  ],
+  "ojo": "Sin alegaciones, el acuerdo de iniciación **puede ser propuesta de resolución**, pero solo si tiene un pronunciamiento preciso sobre la responsabilidad."
+ },
+ "c08-sa39-008": {
+  "bloque": "iniciacion",
+  "precepto": "Art. 64.3 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sí se puede dictar el acuerdo de iniciación.",
+   "No. La calificación no se difiere a la propuesta de resolución.",
+   "Es esta. Excepcionalmente, la calificación se hace después con un **pliego de cargos**, que se notifica a los interesados (**art. 64.3**).",
+   "No. No se califica provisionalmente como leve."
+  ]
+ },
+ "c08-sa39-009": {
+  "bloque": "iniciacion",
+  "precepto": "Art. 62.1 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es correcta: la presenta cualquiera, tenga o no obligación legal.",
+   "Esta es la incorrecta, y por eso es la que hay que marcar. La denuncia sirve para hechos que justifiquen iniciar **de oficio cualquier procedimiento administrativo**, no solo uno sancionador (**art. 62.1**).",
+   "No. Es correcta: debe expresar la identidad de quien la presenta (**art. 62.2**).",
+   "No. Es correcta: presentarla no da la condición de interesado (**art. 62.5**)."
+  ]
+ },
+ "c08-sa39-010": {
+  "bloque": "iniciacion",
+  "precepto": "Art. 62.3 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. No está obligada a iniciar, pero la decisión de no iniciar debe **motivarse** y notificarse al denunciante (**art. 62.3**).",
+   "No. Sí debe motivarse la decisión de no iniciar.",
+   "No. No está obligada a iniciar, y la comunicación al denunciante sí se hace.",
+   "No. No está obligada a iniciar: la denuncia no vincula."
+  ]
+ },
+ "c08-sa39-011": {
+  "bloque": "iniciacion",
+  "precepto": "Art. 62.4 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sí es requisito: ser el primero en aportar elementos de prueba.",
+   "No. Sí es requisito: que la Administración no tuviera elementos suficientes para ordenar la incoación.",
+   "Esta es la que NO es requisito, y por eso es la que hay que marcar. La exención alcanza a la **multa y a las sanciones no pecuniarias**, no solo a las pecuniarias (**art. 62.4**).",
+   "No. Sí es requisito: reparar el perjuicio causado."
+  ],
+  "ojo": "Para eximir: **primero en aportar pruebas · la Administración no tenía elementos suficientes · repara el perjuicio**. Además debe cesar y no destruir pruebas."
+ },
+ "c08-sa39-012": {
+  "bloque": "iniciacion",
+  "precepto": "Art. 62.4, párrafo 2 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Reducirá** la sanción, pero la ley **no fija porcentaje mínimo** (**art. 62.4**).",
+   "No. El 20 % es el mínimo de las reducciones por reconocer la responsabilidad o pagar (**art. 85**), no de esta.",
+   "No. No hay un 40 % legal.",
+   "No. No hay un 50 % legal."
+  ],
+  "ojo": "No mezcles: la reducción del **art. 85** (reconocer y pagar) tiene un **mínimo del 20 %**. La del denunciante (**art. 62.4**) no tiene mínimo."
+ },
+ "c08-sa39-013": {
+  "bloque": "instruccion",
+  "precepto": "Art. 55 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es correcta: son anteriores al inicio.",
+   "Esta es la incorrecta, y por eso es la que hay que marcar. Las actuaciones previas son **potestativas** (\"podrá abrir\"), también en los sancionadores (**art. 55.1**).",
+   "No. Es correcta: sirven para conocer el caso y ver si conviene iniciar.",
+   "No. Es correcta: las realizan los órganos con funciones de investigación, averiguación e inspección (**art. 55.2**)."
+  ]
+ },
+ "c08-sa39-014": {
+  "bloque": "actividad",
+  "precepto": "Art. 56.1 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El órgano que inicia no es quien adopta medidas una vez iniciado.",
+   "No. Instruir no basta: una vez iniciado manda el que resuelve.",
+   "Es esta. Iniciado el procedimiento, el órgano competente **para resolver** (**art. 56.1**).",
+   "No. Eso es una mezcla: el que instruye no adopta medidas provisionales una vez iniciado."
+  ],
+  "ojo": "**Antes** de iniciar: órgano que inicia o instruye. **Iniciado**: órgano que resuelve."
+ },
+ "c08-sa39-015": {
+  "bloque": "actividad",
+  "precepto": "Art. 56.2 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Antes de iniciar no es el que resuelve.",
+   "Es esta. Antes de iniciar, el órgano competente **para iniciar o instruir** (**art. 56.2**).",
+   "No. El que resuelve actúa una vez iniciado el procedimiento.",
+   "No. Resolver no entra en las competencias previas al inicio."
+  ]
+ },
+ "c08-sa39-016": {
+  "bloque": "recursos",
+  "precepto": "Arts. 56.2 y 114.2.b Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Quince días, y como los actos del **Secretario de Estado ponen fin a la vía**, cabe **reposición potestativa** (**arts. 56.2 y 114.2.b**).",
+   "No. No cabe alzada: lo dictado por un Secretario de Estado agota la vía.",
+   "No. El plazo es de quince días, no diez.",
+   "No. Sí cabe recurso: el art. 56.2 dice que el acuerdo podrá ser objeto del recurso que proceda."
+  ]
+ },
+ "c08-sa39-017": {
+  "bloque": "instruccion",
+  "precepto": "Art. 77.5 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sí es exigible: que sean funcionarios con condición de autoridad.",
+   "No. Sí es exigible: que los hechos hayan sido constatados por ellos.",
+   "Esta es la que NO es exigible, y por eso es la que hay que marcar. No hace falta que los hechos estén **calificados como infracción** (**art. 77.5**).",
+   "No. Sí es exigible: la presunción cede si se prueba lo contrario."
+  ]
+ },
+ "c08-sa39-018": {
+  "bloque": "instruccion",
+  "precepto": "Art. 77.6 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No es facultativo: el informe que se pide como prueba es **preceptivo** (**art. 77.6**).",
+   "No. No es vinculante: el informe-prueba de otro órgano es preceptivo, pero no obliga.",
+   "Es esta. Se entiende **preceptivo** (**art. 77.6**).",
+   "No. La ley no dice que sea vinculante."
+  ],
+  "ojo": "**Preceptivo** no es lo mismo que **vinculante**: hay que pedirlo, pero no obliga a resolver en ese sentido."
+ },
+ "c08-sa39-019": {
+  "bloque": "finalizacion",
+  "precepto": "Art. 85.1 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Iniciado el procedimiento, si el infractor **reconoce su responsabilidad**, se puede resolver con la sanción que proceda (**art. 85.1**).",
+   "No. El pago voluntario antes de la resolución **termina** el procedimiento, no lo resuelve imponiendo la sanción (**art. 85.2**).",
+   "No. Si la infracción ha prescrito, se archiva (**art. 89.1.e**).",
+   "No. Si no existen los hechos, se archiva (**art. 89.1.a**)."
+  ]
+ },
+ "c08-sa39-020": {
+  "bloque": "finalizacion",
+  "precepto": "Art. 85.3 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El pago voluntario no es condición, es otra vía de terminación.",
+   "Es esta. Que la sanción tenga **únicamente carácter pecuniario** (**art. 85.3**).",
+   "No. Se exige desistir o renunciar a acciones o recursos **en vía administrativa**, no judicial.",
+   "No. No hace falta norma reglamentaria: el 20 % mínimo lo fija la ley."
+  ],
+  "ojo": "Reducción del 20 % como mínimo: sanción **solo pecuniaria** y **desistimiento o renuncia en vía administrativa**."
+ },
+ "c08-sa39-021": {
+  "bloque": "finalizacion",
+  "precepto": "Art. 89.1 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Sí da lugar al archivo: los hechos no acreditados (**art. 89.1.b**).",
+   "No. Sí da lugar al archivo: no hay o no se identifica al responsable (**art. 89.1.d**).",
+   "No. Sí da lugar al archivo: el responsable está exento (**art. 89.1.d**).",
+   "Esta es la que NO da lugar al archivo, y por eso es la que hay que marcar. Si el infractor reconoce su responsabilidad, se resuelve con la sanción (**art. 85.1**), no se archiva."
+  ]
+ },
+ "c08-sa39-022": {
+  "bloque": "instruccion",
+  "precepto": "Art. 89.2 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No se eleva sin más: hay que notificarla.",
+   "No. No es solo informativo: abre plazo de alegaciones.",
+   "Es esta. Se **notifica a los interesados**, con **plazo para alegar** y presentar documentos (**art. 89.2**).",
+   "No. Se notifica a todos los interesados, no solo al inculpado."
+  ]
+ },
+ "c08-sa39-023": {
+  "bloque": "finalizacion",
+  "precepto": "Art. 90.2 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **No se pueden aceptar hechos distintos**, pero sí una **valoración jurídica diferente** (**art. 90.2**).",
+   "No. La valoración jurídica sí puede ser distinta.",
+   "No. Los hechos no pueden ser distintos.",
+   "No. Los hechos distintos no se pueden aceptar."
+  ]
+ },
+ "c08-sa39-024": {
+  "bloque": "finalizacion",
+  "precepto": "Art. 90.2 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No se resuelve sin más trámite.",
+   "No. Se notifica al **inculpado**, no a todos los interesados, y el plazo es de quince días.",
+   "No. Es al inculpado, pero el plazo es de **quince** días, no diez.",
+   "Es esta. Se notifica **al inculpado** para alegaciones en **quince días** (**art. 90.2**)."
+  ]
+ },
+ "c08-sa39-025": {
+  "bloque": "finalizacion",
+  "precepto": "Arts. 90.3 y 98.1.b Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No basta notificarla.",
+   "Es esta. Cuando **no quepa ningún recurso ordinario en vía administrativa** (**art. 90.3**).",
+   "No. La reposición también es un recurso ordinario en vía administrativa, y mientras quepa, no es ejecutiva.",
+   "No. No hace falta esperar a la vía judicial."
+  ],
+  "ojo": "Mientras quepa **cualquier** recurso administrativo (alzada o reposición), la sanción **no es ejecutiva**."
+ },
+ "c08-sa39-026": {
+  "bloque": "finalizacion",
+  "precepto": "Art. 90.4 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es correcta: la resolución es inmediatamente ejecutiva.",
+   "No. Es correcta: pone fin a la vía administrativa (**art. 114.1.f**).",
+   "Esta es la incorrecta, y por eso es la que hay que marcar. Aceptar la resolución **no implica** reconocer voluntariamente la responsabilidad (**art. 90.4**).",
+   "No. Es correcta: cabe terminación convencional."
+  ]
+ },
+ "c08-sa39-027": {
+  "bloque": "iniciacion",
+  "precepto": "Art. 96.5 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Si hay elementos para calificar la infracción como **leve**, y **sin que quepa oposición** del interesado (**art. 96.5**).",
+   "No. Aquí no existe la oposición: en sancionadores leves se tramita así sin que pueda oponerse.",
+   "No. Solo vale para infracciones leves.",
+   "No. Sí se puede tramitar de forma simplificada."
+  ],
+  "ojo": "En responsabilidad patrimonial cabe oposición. En **sancionador leve**, no."
+ },
+ "c08-sa39-028": {
+  "bloque": "recursos",
+  "precepto": "Arts. 112 y 122 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El plazo para resolver el recurso de alzada es de tres meses, no uno.",
+   "Es esta. El Director General tiene superior: **alzada**, y se resuelve y notifica en **tres meses** (**art. 122.2**).",
+   "No. No cabe reposición: la resolución no pone fin a la vía.",
+   "No. Ni reposición ni un mes."
+  ]
+ },
+ "c08-sa39-029": {
+  "bloque": "plazos",
+  "precepto": "Art. 21.3.a Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No cuenta desde la denuncia.",
+   "No. No cuenta desde la notificación al inculpado.",
+   "Es esta. Desde la **fecha del acuerdo de iniciación** (**art. 21.3.a**).",
+   "No. La denuncia no marca el inicio del cómputo."
+  ],
+  "ojo": "De oficio: cuenta desde el **acuerdo de iniciación**, no desde su notificación."
+ },
+ "c08-sa39-030": {
+  "bloque": "plazos",
+  "precepto": "Arts. 21.3 y 25.1.b Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Si la norma no fija plazo, es de **tres meses**, no seis.",
+   "No. La prescripción es otra cosa.",
+   "Es esta. Pasados tres meses sin resolver ni notificar, **caduca** el procedimiento (**arts. 21.3 y 25.1.b**).",
+   "No. En un procedimiento de intervención no hay silencio desestimatorio: hay caducidad."
+  ]
+ },
+ "c08-sa39-031": {
+  "bloque": "finalizacion",
+  "precepto": "Art. 95.3 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La caducidad no produce por sí sola la prescripción.",
+   "No. Sí se puede iniciar otro si no ha prescrito.",
+   "No. El procedimiento caducado no interrumpe la prescripción, así que no cuentan los dos años desde junio de 2026.",
+   "Es esta. El plazo de prescripción sigue corriendo desde el **1 de septiembre de 2024**: vence el **1 de septiembre de 2026** (**arts. 95.3 y 30 Ley 40**)."
+  ],
+  "ojo": "**Caducidad ≠ prescripción**: el procedimiento caducado **no interrumpe** la prescripción. Hay que iniciar otro antes de que prescriba."
+ },
+ "c08-sa39-032": {
+  "bloque": "finalizacion",
+  "precepto": "Art. 95.3 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Un informe técnico del procedimiento caducado puede aprovecharse.",
+   "No. Un acta anterior al inicio puede aprovecharse.",
+   "Es esta. **Alegaciones, prueba y audiencia** deben repetirse **en todo caso** (**art. 95.3**).",
+   "No. Las comprobaciones que no han cambiado pueden incorporarse."
+  ]
+ },
+ "c08-sa39-033": {
+  "bloque": "actos",
+  "precepto": "Art. 35.1.h Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. También hay que motivar la propuesta de resolución.",
+   "No. Además de la resolución, la propuesta.",
+   "Es esta. **La propuesta de resolución y la resolución** (**art. 35.1.h**).",
+   "No. En los sancionadores sí hay que motivar esos dos actos."
+  ]
+ },
+ "c08-sa39-034": {
+  "bloque": "recursos",
+  "precepto": "Arts. 8.2.b y 9.1.b LJCA y art. 114.2.b Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Multa de **hasta 60.000 euros** y cese de actividad de **hasta seis meses** por un órgano central: **Juzgado Central** (**art. 9.1.b y 8.2.b LJCA**).",
+   "No. La Sala de la Audiencia Nacional conoce de lo que excede esos límites (**art. 11.1.a LJCA**).",
+   "No. Los TSJ no conocen de actos del Estado de órganos centrales.",
+   "No. Los actos del Secretario de Estado agotan la vía: no hace falta alzada previa."
+  ],
+  "ojo": "Límites del Juzgado Central en sanciones de órgano central: multa **hasta 60.000 euros**, cese o privación de derechos **hasta 6 meses**."
+ },
+ "c08-sa39-035": {
+  "bloque": "recursos",
+  "precepto": "Art. 12.1.a LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Los Juzgados Centrales conocen de los actos de Ministros y Secretarios de Estado con límites, pero no de los del Consejo de Ministros.",
+   "No. El TSJ no conoce de actos del Consejo de Ministros.",
+   "No. La Audiencia Nacional conoce de Ministros y Secretarios de Estado, no del Consejo de Ministros.",
+   "Es esta. Los actos del **Consejo de Ministros** van a la **Sala del Tribunal Supremo** (**art. 12.1.a LJCA**)."
+  ],
+  "ojo": "**Consejo de Ministros → Supremo.** **Ministros y Secretarios de Estado → Audiencia Nacional** (o Juzgado Central si la sanción es pequeña)."
+ },
+ "c08-sa40-001": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 25.1 y 25.2 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La atribución del ejercicio no exige rango de ley.",
+   "No. Reconocer la potestad exige ley, no basta un reglamento.",
+   "Es esta. **Ley** para reconocer la potestad (**art. 25.1**) y **ley o reglamento** para atribuir su ejercicio a los órganos (**art. 25.2**).",
+   "No. Está al revés: la ley exige rango de ley para reconocer la potestad, no para atribuir su ejercicio."
+  ],
+  "ojo": "Reconocer la potestad: **solo ley**. Atribuir su ejercicio a un órgano: **ley o reglamento**."
+ },
+ "c08-sa40-002": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 25.3 y 25.4 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los principios se extienden a la **potestad disciplinaria** sobre el personal al servicio de las Administraciones (**art. 25.3**).",
+   "No. No se aplican a las relaciones reguladas por la legislación de contratos (**art. 25.4**).",
+   "No. No se aplican a las relaciones reguladas por la legislación patrimonial (**art. 25.4**).",
+   "No. Solo se aplican a la disciplinaria, no a la contractual ni a la patrimonial."
+  ]
+ },
+ "c08-sa40-003": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 26.1 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es el momento de iniciar el procedimiento.",
+   "Es esta. Las vigentes **en el momento de producirse los hechos** (**art. 26.1**).",
+   "No. No es el momento de imponer la sanción.",
+   "No. No es el momento en que la sanción produzca efectos."
+  ]
+ },
+ "c08-sa40-004": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 26 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La legalidad exige una norma con rango de ley, no resuelve este problema temporal.",
+   "Es esta. **Irretroactividad**: no se aplica una norma sancionadora desfavorable posterior a los hechos (**art. 26**).",
+   "No. La tipicidad exige que la infracción esté definida en la ley.",
+   "No. La proporcionalidad se refiere a la adecuación de la sanción."
+  ]
+ },
+ "c08-sa40-005": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 26.2 Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Sí alcanza a la tipificación de la infracción.",
+   "No. Sí alcanza a la tipificación de la sanción.",
+   "No. Sí alcanza a los plazos de prescripción de infracciones y sanciones.",
+   "Esta es la que NO alcanza, y por eso es la que hay que marcar. La retroactividad favorable no llega al **plazo máximo para resolver** (**art. 26.2**)."
+  ],
+  "ojo": "Retroactividad favorable: **tipificación de infracción · tipificación de sanción · plazos de prescripción**. Nada de plazos de procedimiento."
+ },
+ "c08-sa40-006": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 27.1 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La legalidad se refiere a quién reconoce la potestad sancionadora (art. 25).",
+   "No. La proporcionalidad se refiere a la gravedad de la sanción.",
+   "Es esta. **Tipicidad**: solo son infracciones las previstas **como tales por una ley** (**art. 27.1**).",
+   "No. La irretroactividad es temporal."
+  ]
+ },
+ "c08-sa40-007": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 27.4 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La legalidad no es el principio que impide la analogía.",
+   "No. La proporcionalidad no se refiere a la analogía.",
+   "Es esta. La prohibición de analogía forma parte de la **tipicidad** (**art. 27.4**).",
+   "No. La irretroactividad es temporal."
+  ]
+ },
+ "c08-sa40-008": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 27.3 Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Un reglamento no puede crear infracciones nuevas.",
+   "No. Un reglamento no puede crear sanciones nuevas.",
+   "No. Un reglamento no puede crear ni infracciones ni sanciones, aunque desarrolle una ley.",
+   "Es esta. Solo **especificaciones o graduaciones** de las infracciones y sanciones que ya fija la ley (**art. 27.3**)."
+  ]
+ },
+ "c08-sa40-009": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 28.1 Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Sin dolo o culpa no hay sanción, aunque el hecho se haya producido.",
+   "No. La realización objetiva no basta: se exige dolo o culpa.",
+   "No. No es solo dolo o culpa **grave**: basta **culpa**.",
+   "Es esta. Solo puede ser sancionado quien responda **a título de dolo o culpa** (**art. 28.1**)."
+  ],
+  "ojo": "No hay **responsabilidad objetiva** en sancionador: exige **dolo o culpa**. Cuidado: es culpa, no \"culpa grave\"."
+ },
+ "c08-sa40-010": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 28.3 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es solidaria, pero con una excepción.",
+   "No. No es mancomunada: la regla general es la responsabilidad **solidaria** (**art. 28.3**).",
+   "Es esta. **Solidaria**, salvo que sea **posible individualizar** la sanción pecuniaria por grado de participación (**art. 28.3**).",
+   "No. La regla general es la solidaria, no la mancomunada."
+  ]
+ },
+ "c08-sa40-011": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 29.1 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Las sanciones administrativas **nunca** pueden implicar privación de libertad, ni directa ni subsidiaria (**art. 29.1**).",
+   "No. Ni directa ni subsidiariamente.",
+   "No. Tampoco subsidiariamente.",
+   "No. Ni siquiera con una ley que lo autorice."
+  ]
+ },
+ "c08-sa40-012": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 29.2 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La legalidad se refiere al reconocimiento de la potestad.",
+   "Es esta. **Proporcionalidad**: la infracción no puede salir más rentable que cumplir (**art. 29.2**).",
+   "No. La responsabilidad es el principio de culpa (art. 28).",
+   "No. La tipicidad es el principio de definición legal de la infracción."
+  ]
+ },
+ "c08-sa40-013": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 29.3 Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Sí es criterio: la culpabilidad o intencionalidad.",
+   "No. Sí es criterio: la continuidad o persistencia.",
+   "No. Sí es criterio: la naturaleza de los perjuicios.",
+   "Esta es la que NO es criterio tal como está redactada, y por eso es la que hay que marcar. La reincidencia es por comisión **en el término de un año**, no de dos, y declarada por resolución firme en vía administrativa (**art. 29.3.d**)."
+  ],
+  "ojo": "Criterios de graduación: **culpabilidad · continuidad · perjuicios · reincidencia en un año**."
+ },
+ "c08-sa40-014": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 29.5 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Solo la de la infracción **más grave** (**art. 29.5**).",
+   "No. No se suman las sanciones de todas.",
+   "No. No se aplican todas en su grado superior.",
+   "No. No es la más leve, es la más grave."
+  ]
+ },
+ "c08-sa40-015": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 29.4 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es el grado **inferior**, no el superior.",
+   "Es esta. Podrá imponer la sanción **en el grado inferior** (**art. 29.4**).",
+   "No. No es \"deberá\" ni superior.",
+   "No. No puede dejar de sancionar por esta razón."
+  ]
+ },
+ "c08-sa40-016": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 30.1 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Dos años es el plazo de las infracciones graves, no de las muy graves.",
+   "Es esta. Las muy graves y las sanciones por ellas prescriben a los **tres años** (**art. 30.1**).",
+   "No. No es dos años para las infracciones y tres para las sanciones: ambos son tres (**art. 30.1**).",
+   "No. No es tres años para las infracciones y dos para las sanciones: ambos son tres (**art. 30.1**)."
+  ],
+  "ojo": "Si la ley no fija plazos: infracciones **muy graves 3 años · graves 2 años · leves 6 meses**. Sanciones: **3 años · 2 años · 1 año**."
+ },
+ "c08-sa40-017": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 30.2 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Cuenta desde que **terminó** la conducta, no desde que empezó.",
+   "Es esta. En infracciones continuadas o permanentes, **seis meses desde que finalizó** la conducta (**art. 30.2**).",
+   "No. Un año es la sanción leve, no la infracción leve, y cuenta desde que finalizó.",
+   "No. No es un año ni desde que empezó."
+  ]
+ },
+ "c08-sa40-018": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 30.3 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Seis meses es el plazo de la infracción leve, no el de la sanción leve.",
+   "No. Cuenta desde que sea **ejecutable**, no desde la notificación.",
+   "Es esta. **Un año** desde el día siguiente a aquel en que sea **ejecutable** la resolución (**art. 30.3**).",
+   "No. Es de un año pero cuenta desde que sea ejecutable, no desde la notificación."
+  ]
+ },
+ "c08-sa40-019": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 30.1 y 30.2 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los tres años serían para una infracción muy grave.",
+   "No. Es la **iniciación**, no la resolución, lo que interrumpe.",
+   "Es esta. Grave: **dos años**. Lo que interrumpe es **iniciar el procedimiento con conocimiento del interesado**, antes de que prescriba (**art. 30.2**).",
+   "No. La resolución no interrumpe: es la iniciación."
+  ]
+ },
+ "c08-sa40-020": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 30.2 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Si queda paralizado **más de un mes** por causa no imputable al presunto responsable, se **reinicia** el plazo de prescripción (**art. 30.2**).",
+   "No. No son dos meses: basta una paralización de **más de un mes** (**art. 30.2**).",
+   "No. No son tres meses: basta una paralización de **más de un mes** (**art. 30.2**).",
+   "No. No son seis meses: basta una paralización de **más de un mes** (**art. 30.2**)."
+  ]
+ },
+ "c08-sup9-001": {
+  "bloque": "iniciacion",
+  "precepto": "Art. 63.1 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. En sancionadores nunca se inicia a solicitud.",
+   "Es esta. **De oficio**, por acuerdo del órgano competente (**art. 63.1**), aunque hubiera denuncia.",
+   "No. La denuncia solo da conocimiento: no es una forma de iniciación.",
+   "No. Tampoco a instancia de parte."
+  ]
+ },
+ "c08-sup9-002": {
+  "bloque": "iniciacion",
+  "precepto": "Art. 64 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Se notifica a los interesados, no solo al inculpado.",
+   "No. Los hechos probados y la calificación jurídica van en la propuesta de resolución, no en el acuerdo de iniciación.",
+   "Es esta. Identifica al instructor y el **régimen de recusación** (**art. 64.2.c**).",
+   "No. Sí se comunica al denunciante cuando las normas del procedimiento lo prevean (**art. 64.1**)."
+  ]
+ },
+ "c08-sup9-003": {
+  "bloque": "actividad",
+  "precepto": "Art. 23.2.e Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No hace falta que siga prestando servicios: basta haberlos prestado en los últimos dos años.",
+   "Es esta. Es causa de abstención haber prestado servicios profesionales a la persona interesada **en los dos últimos años** (**art. 23.2.e**).",
+   "No. No son cinco años: la causa de abstención es haber prestado servicios en los **dos** últimos años.",
+   "No. Es causa de abstención, y la recusación se funda en las mismas causas."
+  ]
+ },
+ "c08-sup9-004": {
+  "bloque": "actividad",
+  "precepto": "Art. 24.1 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No hay plazo especial concedido en el acuerdo.",
+   "Es esta. **En cualquier momento** de la tramitación (**art. 24.1**).",
+   "No. No hay plazo de diez días.",
+   "No. Tampoco se corta al formular la propuesta de resolución."
+  ]
+ },
+ "c08-sup9-005": {
+  "bloque": "finalizacion",
+  "precepto": "Art. 89.1 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Sí se puede en los casos del art. 89.1.",
+   "No. No solo por prescripción de la infracción: hay más supuestos.",
+   "No. Reconocer la responsabilidad no lleva al archivo: lleva a imponer la sanción (**art. 85.1**).",
+   "Es esta. Entre otros, cuando los hechos probados **no constituyan manifiestamente infracción** (**art. 89.1.c**)."
+  ]
+ },
+ "c08-sup9-006": {
+  "bloque": "actos",
+  "precepto": "Art. 35.1.h Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Debe motivarse siempre, no solo si se rechazó una prueba.",
+   "No. La gravedad de la sanción propuesta no cambia la obligación de motivar.",
+   "No. No es opcional: la propuesta de resolución sancionadora **debe motivarse** siempre (**art. 35.1.h**).",
+   "Es esta. Hay que motivarla **con sucinta referencia de hechos y fundamentos de derecho** (**art. 35.1.h**)."
+  ]
+ },
+ "c08-sup9-007": {
+  "bloque": "finalizacion",
+  "precepto": "Art. 90.2 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La resolución no queda vinculada por la calificación jurídica de la propuesta.",
+   "No. No hay que retrotraer: se puede resolver notificando antes.",
+   "Es esta. Si ve mayor gravedad, **lo notifica al inculpado** y le da **quince días** de alegaciones (**art. 90.2**).",
+   "No. El plazo es de quince días, no diez."
+  ]
+ },
+ "c08-sup9-008": {
+  "bloque": "finalizacion",
+  "precepto": "Art. 85.3 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La reducción de al menos el 20 % solo vale cuando la sanción es **únicamente pecuniaria**, y aquí también se proponía **inhabilitación** (**art. 85.3**).",
+   "No. No procede la reducción al haber sanción no pecuniaria.",
+   "No. Tampoco: la condición de renuncia opera cuando hay reducción, que aquí no procede.",
+   "No. El pago voluntario es otra vía y solo funciona si la sanción es solo pecuniaria."
+  ]
+ },
+ "c08-sup9-009": {
+  "bloque": "iniciacion",
+  "precepto": "Art. 62.4 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No debía eximirle: nada indica que fuera la primera en aportar las pruebas.",
+   "No. No se trata de una facultad.",
+   "Es esta. Faltando la condición de exención, pero aportando pruebas de **valor añadido significativo**, **debió reducir** la multa y la inhabilitación (**art. 62.4**).",
+   "No. Reducir es obligatorio (\"deberá\"), no facultativo."
+  ]
+ },
+ "c08-sup9-010": {
+  "bloque": "plazos",
+  "precepto": "Arts. 21.3.a y 30.4 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Cuatro meses y dos días no es el plazo.",
+   "Es esta. Sin plazo propio son **tres meses**, desde el acuerdo de iniciación (2 de julio): **2 de octubre de 2025** (**art. 21.3.a**).",
+   "No. No cuenta desde un día más.",
+   "No. Cuenta desde el acuerdo (2 de julio), no desde la notificación (4 de julio)."
+  ]
+ },
+ "c08-sup9-011": {
+  "bloque": "plazos",
+  "precepto": "Arts. 25.1.b y 95 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sí se puede iniciar uno nuevo si no ha prescrito.",
+   "No. Caducar no es prescribir.",
+   "Es esta. **Caducidad**, y se puede iniciar otro procedimiento si la infracción no ha prescrito (**arts. 25.1.b y 95.3**).",
+   "No. No hay declaración de no culpabilidad."
+  ]
+ },
+ "c08-sup9-012": {
+  "bloque": "actos",
+  "precepto": "Art. 43.2 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El 26 de septiembre fue la puesta a disposición.",
+   "Es esta. La notificación electrónica se entiende practicada **al acceder** a su contenido: el **5 de octubre** (**art. 43.2**).",
+   "No. Los diez días naturales sin acceder dan lugar a rechazo, pero aquí accedió antes.",
+   "No. No son diez días hábiles."
+  ]
+ },
+ "c08-sup9-013": {
+  "bloque": "actividad",
+  "precepto": "Art. 9 Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No hay incompetencia: se puede delegar.",
+   "No. En procedimientos sancionadores sí se puede delegar.",
+   "No. Ni nula ni anulable: bien dictada.",
+   "Es esta. Delegación permitida y **publicada** en el boletín oficial correspondiente (**art. 9.3**)."
+  ]
+ },
+ "c08-sup9-014": {
+  "bloque": "finalizacion",
+  "precepto": "Art. 90.3 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No es ejecutiva desde la fecha en que se dictó.",
+   "No. No hace falta esperar a que no quepa el recurso extraordinario de revisión.",
+   "Es esta. Cuando **no quepa recurso ordinario en vía administrativa** (**art. 90.3**).",
+   "No. Tampoco desde la puesta a disposición."
+  ]
+ },
+ "c08-sup9-015": {
+  "bloque": "recursos",
+  "precepto": "Art. 114.2.b Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Lo dictado por un **Secretario de Estado pone fin a la vía administrativa**: acude directamente a lo contencioso (**art. 114.2.b**).",
+   "No. No cabe alzada: agota la vía.",
+   "No. La reposición es potestativa, no previa obligatoria.",
+   "No. No hay que esperar a la firmeza."
+  ]
+ },
+ "c08-sup9-016": {
+  "bloque": "recursos",
+  "precepto": "Art. 11.1.a LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Excede los límites del Juzgado Central: multas de más de 60.000 euros y privación de derechos de más de seis meses.",
+   "Es esta. Acto de un **Secretario de Estado**: Sala de la **Audiencia Nacional** (**art. 11.1.a LJCA**).",
+   "No. El Supremo conoce de los actos del Consejo de Ministros.",
+   "No. El TSJ no conoce de actos de órganos centrales del Estado."
+  ]
+ },
+ "c08-sup9-017": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 30.1 Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No hay plazo de cinco años en la ley: para una infracción muy grave son **tres** años.",
+   "No. No es un año: es la sanción leve.",
+   "No. Dos años es para las graves.",
+   "Es esta. Sanciones por infracciones **muy graves**: **tres años** (**art. 30.1**)."
+  ]
+ },
+ "c08-sup9-018": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 30.3 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Desde el día siguiente a aquel en que sea **ejecutable** la resolución o pase el plazo para recurrirla (**art. 30.3**).",
+   "No. No cuenta desde que se dictó.",
+   "No. No cuenta desde la notificación.",
+   "No. No cuenta desde la puesta a disposición."
+  ]
+ },
+ "c08-sup9-019": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 27.1 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sí se vulneraría la tipicidad: las infracciones las tipifica una ley.",
+   "No. Tampoco nuevas sanciones: están delimitadas por la ley (**art. 27.2**).",
+   "Es esta. **En ningún caso**: solo una **ley** tipifica infracciones (**art. 27.1**).",
+   "No. Tampoco alterar la naturaleza o límites que fija la ley."
+  ]
+ },
+ "c08-sup9-020": {
+  "bloque": "actividad",
+  "precepto": "Art. 9.2.b Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **No se puede delegar** la adopción de disposiciones de carácter general (**art. 9.2.b**).",
+   "No. Ni siquiera con autorización: está excluida.",
+   "No. No es cuestión de publicación.",
+   "No. La dependencia jerárquica no permite delegar lo que la ley excluye."
+  ]
+ },
+ "c08-sup10-001": {
+  "bloque": "interesados",
+  "precepto": "Art. 14.2.b Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Sí están obligadas las entidades sin personalidad jurídica (**art. 14.2.b**).",
+   "Es esta. Las **entidades sin personalidad jurídica** están obligadas a relacionarse por medios electrónicos (**art. 14.2.b**).",
+   "No. Que sea sancionador no es la razón.",
+   "No. La falta de aviso no invalida la notificación (**art. 41.6**)."
+  ]
+ },
+ "c08-sup10-002": {
+  "bloque": "instruccion",
+  "precepto": "Art. 55 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Las actuaciones previas valen para cualquier procedimiento, no solo sancionadores.",
+   "No. No se limitan a identificar a los responsables: también los hechos y las circunstancias.",
+   "Es esta. Las realizan los órganos con funciones de **investigación, averiguación e inspección** (**art. 55.2**).",
+   "No. Son **anteriores** a la iniciación."
+  ]
+ },
+ "c08-sup10-003": {
+  "bloque": "actividad",
+  "precepto": "Art. 56.2 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. También puede el Presidente, que inicia.",
+   "No. También puede el Comisario, que instruye.",
+   "Es esta. Antes de iniciar: el que **inicia o instruye**, es decir, el Presidente o el Comisario (**art. 56.2**).",
+   "No. Sí se pueden adoptar medidas antes de iniciar, si hay urgencia inaplazable."
+  ]
+ },
+ "c08-sup10-004": {
+  "bloque": "actividad",
+  "precepto": "Art. 56.2 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El plazo no es de diez días, es de **quince** desde la adopción de la medida (**art. 56.2**).",
+   "Es esta. **Quince días** (**art. 56.2**).",
+   "No. El plazo no es de veinte días, es de **quince** desde la adopción de la medida (**art. 56.2**).",
+   "No. El acuerdo es posterior a la medida, no previo."
+  ]
+ },
+ "c08-sup10-005": {
+  "bloque": "recursos",
+  "precepto": "Arts. 56.2 y 114.2.d Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No cabe alzada: lo dictado por el máximo órgano de dirección del organismo agota la vía (**art. 114.2.d**).",
+   "Es esta. Pone fin a la vía y cabe **reposición potestativa** (**arts. 56.2 y 114.2.d**).",
+   "No. El recurso de queja no existe aquí.",
+   "No. Sí cabe recurso: lo dice el art. 56.2."
+  ]
+ },
+ "c08-sup10-006": {
+  "bloque": "iniciacion",
+  "precepto": "Art. 63.1 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Es correcta: se notifica a los interesados y en todo caso al inculpado.",
+   "No. Es correcta: siempre de oficio.",
+   "No. Es correcta: el pliego de cargos permite calificar después.",
+   "Esta es la incorrecta, y por eso es la que hay que marcar. La separación es entre **instrucción y resolución**, no entre inicio y resolución (**art. 63.1**)."
+  ]
+ },
+ "c08-sup10-007": {
+  "bloque": "iniciacion",
+  "precepto": "Art. 64.2.f Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Sí debe figurar la identificación de los presuntos responsables.",
+   "No. Sí debe figurar el instructor y el régimen de recusación.",
+   "No. Sí debe figurar el derecho a alegaciones y audiencia.",
+   "Esta es la que NO debe figurar, y por eso es la que hay que marcar. Sin alegaciones, el acuerdo **podrá** ser propuesta de resolución, no la resolución (**art. 64.2.f**)."
+  ]
+ },
+ "c08-sup10-008": {
+  "bloque": "instruccion",
+  "precepto": "Art. 77.6 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Preceptivo** (**art. 77.6**).",
+   "No. No es vinculante: el informe se pide como prueba, pero no obliga a resolver en ese sentido.",
+   "No. No es facultativo: el informe que se pide como prueba es **preceptivo** (**art. 77.6**).",
+   "No. Vinculante es otra cosa: el informe-prueba es preceptivo, pero no obliga a resolver en ese sentido."
+  ]
+ },
+ "c08-sup10-009": {
+  "bloque": "instruccion",
+  "precepto": "Art. 77.2 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Solo a petición de los interesados, no de oficio.",
+   "No. No son quince días, ni de oficio.",
+   "No. De oficio no se abre el período extraordinario.",
+   "Es esta. **A petición de los interesados** y hasta **diez días** (**art. 77.2**)."
+  ]
+ },
+ "c08-sup10-010": {
+  "bloque": "iniciacion",
+  "precepto": "Art. 96.5 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Solo se tramita de forma simplificada una infracción **leve**; aquí es muy grave (**art. 96.5**).",
+   "No. Tampoco las graves: solo las leves.",
+   "No. En leves no cabe oposición; aquí no es leve.",
+   "No. Sí se prevé, pero solo para infracciones leves."
+  ]
+ },
+ "c08-sup10-011": {
+  "bloque": "finalizacion",
+  "precepto": "Art. 85.2 y 85.3 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Reconocer la responsabilidad es otra vía distinta del pago.",
+   "No. Termina el procedimiento, pero salvo en lo relativo a reponer la situación y a la indemnización (**art. 85.2**).",
+   "Es esta. Se aplica una **reducción mínima del 20 %** (**art. 85.3**).",
+   "No. La renuncia es solo en vía administrativa, no judicial."
+  ]
+ },
+ "c08-sup10-012": {
+  "bloque": "finalizacion",
+  "precepto": "Art. 89.1 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Archiva si ha prescrito la **infracción**, no la sanción.",
+   "No. Es al revés: archiva cuando **no** constituyan infracción.",
+   "Es esta. Cuando el responsable **aparece exento de responsabilidad** (**art. 89.1.d**).",
+   "No. Reconocerla lleva a la sanción (**art. 85.1**), no al archivo."
+  ]
+ },
+ "c08-sup10-013": {
+  "bloque": "actos",
+  "precepto": "Art. 35.1.h Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. También la propuesta de resolución.",
+   "Es esta. **Propuesta y resolución** (**art. 35.1.h**).",
+   "No. No es solo si se separa del informe.",
+   "No. No depende de haber rechazado una prueba."
+  ]
+ },
+ "c08-sup10-014": {
+  "bloque": "finalizacion",
+  "precepto": "Art. 90.2 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La resolución puede dar una **valoración jurídica distinta**, y si es menos grave no hace falta notificar (**art. 90.2**).",
+   "No. El plazo de alegaciones es de quince y solo aplica si es más grave.",
+   "No. Solo aplica si es más grave, no menos.",
+   "No. Es al revés: no se aceptan hechos distintos, sí otra valoración."
+  ]
+ },
+ "c08-sup10-015": {
+  "bloque": "plazos",
+  "precepto": "Art. 21.3.a Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Tres meses** desde el acuerdo de iniciación, el 10 de marzo (**art. 21.3**).",
+   "No. Cuenta desde el acuerdo, no desde la notificación.",
+   "No. Sin plazo propio no son seis meses, son **tres meses** (**art. 21.3**).",
+   "No. Ni seis meses ni desde la notificación."
+  ]
+ },
+ "c08-sup10-016": {
+  "bloque": "plazos",
+  "precepto": "Art. 25.1.b y 95.4 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El denunciante no es el interesado que entiende desestimadas sus pretensiones.",
+   "Es esta. **Caducidad**, salvo que afecte al **interés general** o convenga sustanciarla para su esclarecimiento (**art. 95.4**).",
+   "No. La caducidad no produce prescripción.",
+   "No. No es en todo caso: la ley permite no aplicarla."
+  ]
+ },
+ "c08-sup10-017": {
+  "bloque": "iniciacion",
+  "precepto": "Art. 62.4 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Haber participado no justifica la sanción si se cumplen las condiciones.",
+   "No. Ser persona individual no es la razón.",
+   "No. No basta reducir: se debía eximir.",
+   "Es esta. Primero en aportar pruebas, reparó el perjuicio, cesó y no destruyó pruebas: **debió eximirle del pago de la multa** (**art. 62.4**)."
+  ]
+ },
+ "c08-sup10-018": {
+  "bloque": "recursos",
+  "precepto": "Arts. 114.2.d y 124.1 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No cabe alzada: la resolución del Presidente agota la vía.",
+   "Es esta. **Reposición potestativa**, en **un mes** (**art. 124.1**).",
+   "No. No cabe alzada ni tres meses para interponerla.",
+   "No. La reposición es de un mes, no tres."
+  ]
+ },
+ "c08-sup10-019": {
+  "bloque": "finalizacion",
+  "precepto": "Arts. 90.3 y 98.1.b Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Cuando no quepa recurso en vía administrativa, **incluido el potestativo de reposición** (**art. 98.1.b**).",
+   "No. La reposición también cuenta: mientras quepa, no es ejecutiva.",
+   "No. No es ejecutiva desde que se dicta.",
+   "No. Tampoco desde la notificación."
+  ]
+ },
+ "c08-sup10-020": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 30.3 Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La sanción no cuenta desde la comisión de la infracción.",
+   "No. Es la sanción, y cuenta desde que sea ejecutable.",
+   "No. La infracción grave son dos años, no tres.",
+   "Es esta. Sanción por infracción **grave**: **dos años**, desde el día siguiente a aquel en que sea **ejecutable** la resolución (**art. 30.1 y 30.3**)."
+  ]
+ }
+}
