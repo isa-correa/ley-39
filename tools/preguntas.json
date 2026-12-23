@@ -10878,6 +10878,136 @@
    ]
   },
   {
+   "id": "of-23-001",
+   "origen": "oficiales",
+   "test": "Tema 6 (3) - Potestad sancionadora (Leyes 39 y 40)",
+   "n": 1,
+   "enunciado": "Según la Ley 39/2015, de 1 de octubre, en los procedimientos iniciados de oficio en que la Administración ejercite potestades sancionadoras, el vencimiento del plazo máximo establecido sin que se haya dictado y notificado resolución expresa produce:",
+   "opciones": [
+    "La prescripción de la actuación.",
+    "La caducidad del procedimiento.",
+    "La estimación de las pretensiones por silencio administrativo.",
+    "La desestimación de las pretensiones por silencio administrativo."
+   ]
+  },
+  {
+   "id": "of-23-002",
+   "origen": "oficiales",
+   "test": "Tema 6 (3) - Potestad sancionadora (Leyes 39 y 40)",
+   "n": 2,
+   "enunciado": "De acuerdo con la Ley 39/2015, el órgano instructor resolverá la finalización de un procedimiento de carácter sancionador, con archivo de las actuaciones, sin que sea necesaria la formulación de la propuesta de resolución:",
+   "opciones": [
+    "Cuando la persona o personas interesadas hayan celebrado un acuerdo con la Administración.",
+    "Cuando se concluyera, en cualquier momento, que ha prescrito la infracción.",
+    "Cuando los hechos pudiesen constituir una infracción de carácter leve.",
+    "Cuando el infractor reconozca su responsabilidad."
+   ]
+  },
+  {
+   "id": "of-23-003",
+   "origen": "oficiales",
+   "test": "Tema 6 (3) - Potestad sancionadora (Leyes 39 y 40)",
+   "n": 3,
+   "enunciado": "Según el artículo 96 de la Ley 39/2015, en el caso del procedimientos sancionadores, se podrá adoptar la tramitación simplificada del procedimiento cuando:",
+   "opciones": [
+    "Exista reconocimiento de la responsabilidad por parte del presunto infractor.",
+    "Se haya producido el pago voluntario por el presunto responsable en cualquier momento anterior a la resolución.",
+    "No se hayan formulado alegaciones por parte del presunto infractor en el trámite de audiencia.",
+    "El órgano competente para iniciarlo considere que existen elementos de juicio suficientes para calificar la infracción como leve."
+   ]
+  },
+  {
+   "id": "of-23-004",
+   "origen": "oficiales",
+   "test": "Tema 6 (3) - Potestad sancionadora (Leyes 39 y 40)",
+   "n": 4,
+   "enunciado": "La Ley 39/2015 indica en su artículo 63 que el inicio del procedimiento sancionador se caracteriza por lo siguiente:",
+   "opciones": [
+    "Se iniciará de oficio o a instancia de parte por acuerdo del órgano competente.",
+    "Se podrá imponer una sanción económica con carácter previo al inicio del procedimiento.",
+    "Si el inculpado al inicio del procedimiento presenta un pliego de cargos, la posible multa se le reduce a la mitad.",
+    "Se encomiendan a distintos órganos la fase instructora y la fase sancionadora."
+   ]
+  },
+  {
+   "id": "of-23-005",
+   "origen": "oficiales",
+   "test": "Tema 6 (3) - Potestad sancionadora (Leyes 39 y 40)",
+   "n": 5,
+   "enunciado": "De acuerdo con lo establecido en el artículo 63 de la Ley 39/2015, los procedimientos de naturaleza sancionadora:",
+   "opciones": [
+    "Se iniciarán siempre de oficio por acuerdo del órgano competente y establecerán la debida separación entre la fase instructora y la sancionadora, salvo acuerdo motivado del órgano competente para resolver.",
+    "Se iniciarán siempre a instancia de parte y establecerán la debida separación entre la fase instructora y la sancionadora, salvo acuerdo motivado del órgano competente para resolver.",
+    "Se iniciarán de oficio o a instancia de parte y establecerán la debida separación entre la fase instructora y la sancionadora, que se encomendará a órganos distintos.",
+    "Se iniciarán siempre de oficio por acuerdo del órgano competente y establecerán la debida separación entre la fase instructora y la sancionadora, que se encomendará a órganos distintos."
+   ]
+  },
+  {
+   "id": "of-23-006",
+   "origen": "oficiales",
+   "test": "Tema 6 (3) - Potestad sancionadora (Leyes 39 y 40)",
+   "n": 6,
+   "enunciado": "En los procedimientos sancionadores, el artículo 85 de la Ley 39/2015 establece que si el infractor reconoce su responsabilidad se podrá aplicar reducciones de, al menos, el:",
+   "opciones": [
+    "10 % sobre el importe de la sanción pecuniaria propuesta.",
+    "15 % sobre el importe de la sanción pecuniaria propuesta.",
+    "20 % sobre el importe de la sanción pecuniaria propuesta.",
+    "25 % sobre el importe de la sanción pecuniaria propuesta."
+   ]
+  },
+  {
+   "id": "of-23-007",
+   "origen": "oficiales",
+   "test": "Tema 6 (3) - Potestad sancionadora (Leyes 39 y 40)",
+   "n": 7,
+   "enunciado": "En los procedimientos de naturaleza sancionadora, en caso de que la que la normativa reguladora no establezca plazos de prescripción, ¿en qué plazo prescribirán las infracciones graves?",
+   "opciones": [
+    "Cinco años.",
+    "Tres años.",
+    "Dos años.",
+    "Un año."
+   ]
+  },
+  {
+   "id": "of-23-008",
+   "origen": "oficiales",
+   "test": "Tema 6 (3) - Potestad sancionadora (Leyes 39 y 40)",
+   "n": 8,
+   "enunciado": "Si la ley específica en la materia no regula el plazo de prescripción, ¿cuándo prescribiría una infracción calificada como leve?",
+   "opciones": [
+    "A los seis meses desde su comisión.",
+    "Al año de su comisión.",
+    "A los dos años desde su comisión.",
+    "A los tres años desde su comisión."
+   ]
+  },
+  {
+   "id": "of-23-009",
+   "origen": "oficiales",
+   "test": "Tema 6 (3) - Potestad sancionadora (Leyes 39 y 40)",
+   "n": 9,
+   "enunciado": "Si la ley específica en la materia no regula el plazo de prescripción, ¿cuándo prescribirá la sanción impuesta por la comisión de una infracción muy grave?",
+   "opciones": [
+    "A los seis meses.",
+    "Al año.",
+    "A los dos años.",
+    "A los tres años."
+   ]
+  },
+  {
+   "id": "of-23-010",
+   "origen": "oficiales",
+   "test": "Tema 6 (3) - Potestad sancionadora (Leyes 39 y 40)",
+   "n": 10,
+   "enunciado": "Conforme al artículo 29 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, la graduación de la sanción administrativa considerará especialmente los siguientes criterios:",
+   "opciones": [
+    "La inexistencia de intencionalidad y no reincidencia en la comisión de infracciones administrativas.",
+    "La no reincidencia en la comisión de infracciones administrativas.",
+    "El grado de culpabilidad o la inexistencia de intencionalidad.",
+    "El grado de culpabilidad o la existencia de intencionalidad."
+   ]
+  },
+  {
    "id": "vo-01-001",
    "origen": "votaciones",
    "test": "Clase 1 - Bloque III",
@@ -17115,6 +17245,812 @@
     "Siempre suspende los procedimientos de responsabilidad patrimonial que se instruyan.",
     "No suspenderá los procedimientos de reconocimiento de responsabilidad patrimonial, salvo que la determinación de los hechos en el orden jurisdiccional penal sea necesaria para la fijación de la responsabilidad patrimonial.",
     "Todas son incorrectas."
+   ]
+  },
+  {
+   "id": "vo-15-001",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 1,
+   "enunciado": "Señale la respuesta incorrecta en relación con la tramitación de los procedimientos de naturaleza sancionadora:",
+   "opciones": [
+    "El acuerdo de iniciación se comunicará al instructor del procedimiento y se notificará a los interesados, entendiendo en todo caso por tal al inculpado.",
+    "Los procedimientos de naturaleza sancionadora se iniciarán siempre de oficio.",
+    "En ningún caso se podrá imponer una sanción sin que se haya tramitado el oportuno procedimiento.",
+    "La incoación del procedimiento sancionador se comunicará siempre al denunciante."
+   ]
+  },
+  {
+   "id": "vo-15-002",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 2,
+   "enunciado": "El acuerdo de iniciación de un procedimiento sancionador deberá contener, entre otros. Señale la respuesta INCORRECTA:",
+   "opciones": [
+    "Identificación de la persona o personas presuntamente responsables.",
+    "Indicación del derecho a formular alegaciones y a la audiencia en el procedimiento y de los plazos para su ejercicio.",
+    "Los hechos que motivan la incoación del procedimiento, su posible calificación y las sanciones que pudieran corresponder.",
+    "Indicación del órgano competente para conocer del recurso que se interponga contra la resolución."
+   ]
+  },
+  {
+   "id": "vo-15-003",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 3,
+   "enunciado": "Señale la respuesta correcta en relación con la tramitación de los procedimientos de naturaleza sancionadora:",
+   "opciones": [
+    "La calificación inicial de los hechos que motivan la incoación del procedimiento deberá realizarse, en todo caso, en el acuerdo de iniciación.",
+    "El acuerdo de iniciación deberá indicar la posibilidad de que el presunto responsable pueda reconocer voluntariamente su responsabilidad.",
+    "Con carácter general, la fase instructora y la fase sancionadora se encomendarán al mismo órgano.",
+    "Los procedimientos de naturaleza sancionadora podrán iniciarse de oficio o a solicitud del interesado."
+   ]
+  },
+  {
+   "id": "vo-15-004",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 4,
+   "enunciado": "Conforme a la Ley 39/2015, de 1 de octubre, las actuaciones previas:",
+   "opciones": [
+    "Se deben realizar siempre que el procedimiento se inicie de oficio.",
+    "Se deben realizar siempre que el procedimiento se inicie a instancia de parte.",
+    "Se pueden realizar para conocer las circunstancias del caso concreto y la conveniencia o no de iniciar el procedimiento.",
+    "Solo podrán realizarse en procedimientos de naturaleza sancionadora."
+   ]
+  },
+  {
+   "id": "vo-15-005",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 5,
+   "enunciado": "Según el artículo 62 de la Ley 39/2015, señale la respuesta correcta en relación con el inicio del procedimiento por denuncia:",
+   "opciones": [
+    "Cuando esta invoque un perjuicio en el patrimonio de las Administraciones la no iniciación deberá ser motivada.",
+    "Siempre que el denunciante haya participado en la comisión de la infracción, deberá reducirse el importe de la multa.",
+    "Las denuncias podrán ser anónimas o expresar la identidad de la persona o personas que las presentan.",
+    "La presentación de una denuncia confiere la condición de interesado en el procedimiento."
+   ]
+  },
+  {
+   "id": "vo-15-006",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 6,
+   "enunciado": "Antes de la iniciación del procedimiento, podrá adoptar las medidas provisionales que resulten necesarias y proporcionadas:",
+   "opciones": [
+    "El órgano competente para iniciar o para resolver el procedimiento.",
+    "Las medidas provisionales solo podrán adoptarse una vez iniciado el procedimiento administrativo.",
+    "El órgano competente para iniciar o instruir el procedimiento.",
+    "El órgano administrativo competente para resolver el procedimiento."
+   ]
+  },
+  {
+   "id": "vo-15-007",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 7,
+   "enunciado": "Señale la respuesta correcta respecto a la prueba en el procedimiento sancionador:",
+   "opciones": [
+    "Los documentos formalizados por funcionarios públicos harán prueba de los hechos, salvo que se acredite lo contrario.",
+    "En los procedimientos sancionadores, el instructor acordará un período de prueba por un plazo no superior a diez días.",
+    "Los hechos declarados probados por resoluciones judiciales penales firmes vincularán a las Administraciones Públicas.",
+    "Cuando consista en la emisión de un informe de un órgano administrativo se entenderá que este tiene carácter vinculante."
+   ]
+  },
+  {
+   "id": "vo-15-008",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 8,
+   "enunciado": "En el procedimiento administrativo de naturaleza sancionadora, los presuntos responsables tendrán derecho:",
+   "opciones": [
+    "A la tramitación del procedimiento adoptando la forma simplificada cuando se trate de infracciones graves.",
+    "A que se practiquen cuantas pruebas propongan sin que quepa su rechazo por el instructor del procedimiento.",
+    "A actuar asistido de asesor, solo cuando se le impute una infracción de carácter muy grave.",
+    "A la presunción de no existencia de responsabilidad administrativa mientras no se demuestre lo contrario."
+   ]
+  },
+  {
+   "id": "vo-15-009",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 9,
+   "enunciado": "Según el artículo 85 de la Ley 39/2015, iniciado un procedimiento sancionador, se podrá resolver con la imposición de la sanción que proceda:",
+   "opciones": [
+    "Cuando en la instrucción se ponga de manifiesto la inexistencia de los hechos que pudieran constituir la infracción.",
+    "Si, en cualquier momento anterior a la resolución, se produce el pago voluntario por el presunto responsable.",
+    "Cuando se concluyera, en cualquier momento, que ha prescrito la infracción.",
+    "Si el infractor reconoce su responsabilidad."
+   ]
+  },
+  {
+   "id": "vo-15-010",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 10,
+   "enunciado": "Señale la respuesta incorrecta. El instructor del procedimiento sancionador resolverá la finalización del mismo con archivo de las actuaciones sin necesidad de formular propuesta de resolución:",
+   "opciones": [
+    "Cuando los hechos no resulten acreditados.",
+    "Cuando no se haya podido identificar a la persona responsable.",
+    "Cuando los hechos probados no constituyan, de modo manifiesto, infracción administrativa.",
+    "En ningún caso el instructor puede finalizar el procedimiento sin propuesta de resolución."
+   ]
+  },
+  {
+   "id": "vo-15-011",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 11,
+   "enunciado": "En el caso de procedimientos de carácter sancionador, una vez concluida la instrucción del procedimiento, el órgano instructor:",
+   "opciones": [
+    "Formulará una resolución que deberá ser notificada a los interesados, entendiendo en todo caso como tal a los denunciantes.",
+    "Formulará una propuesta de resolución que deberá ser notificada a los interesados.",
+    "Formulará una propuesta de resolución que debe notificarse a los interesados, entendiendo en todo caso como tal al denunciante.",
+    "Formulará una propuesta de resolución que deberá elevar al órgano competente para resolver."
+   ]
+  },
+  {
+   "id": "vo-15-012",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 12,
+   "enunciado": "Según el artículo 90 de la Ley 39/2015, cuando el órgano competente para resolver considere que la infracción o la sanción revisten mayor gravedad que la determinada en la propuesta de resolución:",
+   "opciones": [
+    "Ordenará la retroacción del procedimiento al momento inmediatamente anterior a la formulación de la propuesta.",
+    "Se notificará al inculpado para que aporte cuantas alegaciones estime convenientes en el plazo de quince días.",
+    "Podrá resolver, de forma motivada, imponiendo la sanción que proceda, sin necesidad de notificarlo al inculpado.",
+    "Ordenará el archivo de las actuaciones sin perjuicio, en su caso, de la incoación de un nuevo procedimiento."
+   ]
+  },
+  {
+   "id": "vo-15-013",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 13,
+   "enunciado": "La resolución que ponga fin a procedimiento sancionador:",
+   "opciones": [
+    "Será ejecutiva cuando no quepa contra ella ningún recurso ordinario en vía administrativa.",
+    "Será ejecutiva, salvo que quepa contra la misma recurso contencioso-administrativo, en cuyo caso, quedará suspendida.",
+    "Será ejecutiva únicamente cuando finalice el proceso contencioso-administrativo.",
+    "Será ejecutiva siempre."
+   ]
+  },
+  {
+   "id": "vo-15-014",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 14,
+   "enunciado": "Señale la respuesta incorrecta en relación con los procedimientos complementarios en materia sancionadora a los que se refiere el artículo 90.4:",
+   "opciones": [
+    "Este procedimiento será susceptible de terminación convencional.",
+    "La resolución del procedimiento pondrá fin a la vía administrativa.",
+    "La aceptación por el infractor de la resolución que pudiera recaer implicará el reconocimiento de su responsabilidad.",
+    "La resolución del procedimiento será inmediatamente ejecutiva."
+   ]
+  },
+  {
+   "id": "vo-15-015",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 15,
+   "enunciado": "Indique cuándo podrá acordarse la tramitación simplificada en un procedimiento de naturaleza sancionadora:",
+   "opciones": [
+    "En ningún caso podrá acordarse la tramitación simplificada de un procedimiento de naturaleza sancionadora.",
+    "Cuando el órgano competente para resolverlo estime que hay elementos de juicio suficientes para calificar la infracción como leve o grave.",
+    "Cuando el órgano competente para iniciarlo estime que hay elementos de juicio suficientes para calificar la infracción como leve.",
+    "Cuando el órgano competente para resolverlo lo estime conveniente, sin que quepa oposición expresa por parte del interesado."
+   ]
+  },
+  {
+   "id": "vo-15-016",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 16,
+   "enunciado": "Según el artículo 114 de la Ley 39/2015 ponen fin a la vía administrativa:",
+   "opciones": [
+    "Los acuerdos que tengan la consideración de iniciadores del procedimiento.",
+    "La resolución de los procedimientos complementarios en materia sancionadora a los que se refiere el artículo 90.4.",
+    "La propuesta de resolución administrativa de los procedimientos en materia sancionadora.",
+    "Las resoluciones definitivas recaídas en procedimientos de naturaleza sancionadora."
+   ]
+  },
+  {
+   "id": "vo-15-017",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 17,
+   "enunciado": "Según la Ley 39/2015, de 1 de octubre, en los procedimientos iniciados de oficio en que la Administración ejercite potestades sancionadoras, el vencimiento del plazo máximo establecido sin que se haya dictado y notificado resolución expresa produce:",
+   "opciones": [
+    "La caducidad del procedimiento.",
+    "La desestimación de las pretensiones por silencio administrativo.",
+    "La estimación de las pretensiones por silencio administrativo.",
+    "La prescripción de la actuación."
+   ]
+  },
+  {
+   "id": "vo-15-018",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 18,
+   "enunciado": "Según el artículo 35 de la Ley 39/2015, serán motivados, con sucinta referencia de hechos y fundamentos de derecho:",
+   "opciones": [
+    "Los actos que acuerden el desistimiento en procedimientos iniciados por el interesado.",
+    "Las propuestas de resolución en los procedimientos de carácter sancionador.",
+    "Las propuestas de resolución en los procedimientos de carácter sancionador o de responsabilidad patrimonial.",
+    "Los actos que admitan pruebas propuestas por la persona interesada."
+   ]
+  },
+  {
+   "id": "vo-15-019",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 19,
+   "enunciado": "Según la Ley 39/2015, ¿da lugar la caducidad de un procedimiento a la prescripción de las acciones?",
+   "opciones": [
+    "No por sí sola, pero debe tenerse en cuenta que los procedimientos caducados no interrumpen el plazo de prescripción.",
+    "Sí, con carácter general.",
+    "Solamente en los procedimientos de naturaleza sancionadora.",
+    "No, porque se requiere que haya transcurrido un plazo de 6 meses desde su declaración para que opere la prescripción."
+   ]
+  },
+  {
+   "id": "vo-15-020",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 20,
+   "enunciado": "Según la Ley 39/2015, de 1 de octubre, en los procedimientos iniciados de oficio en que la Administración ejercite potestades sancionadoras, el vencimiento del plazo máximo establecido sin que se haya dictado y notificado resolución expresa produce:",
+   "opciones": [
+    "La caducidad del procedimiento.",
+    "La estimación de las pretensiones por silencio administrativo.",
+    "La desestimación de las pretensiones por silencio administrativo.",
+    "La prescripción de la actuación."
+   ]
+  },
+  {
+   "id": "vo-15-021",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 21,
+   "enunciado": "Según la Ley 29/1998, ¿qué órgano del orden jurisdiccional contencioso-administrativo sería el encargado de conocer el recurso contencioso-administrativo interpuesto contra una resolución sancionadora dictada por el Consejo de Ministros?",
+   "opciones": [
+    "La Sala de lo Contencioso-Administrativo del Tribunal Superior de Justicia.",
+    "La Sala de lo Contencioso-Administrativo de la Audiencia Nacional.",
+    "La Sala de lo Contencioso-Administrativo del Tribunal Supremo.",
+    "Los Juzgados Centrales de lo Contencioso-Administrativo."
+   ]
+  },
+  {
+   "id": "vo-15-022",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 22,
+   "enunciado": "Según la Ley 29/1998, ¿qué órgano del orden jurisdiccional contencioso-administrativo sería el encargado de conocer el recurso interpuesto contra una resolución sancionadora dictada por un Ministro por la que se impone un multa de 50.000 euros?",
+   "opciones": [
+    "La Sala de lo Contencioso-Administrativo del Tribunal Superior de Justicia.",
+    "La Sala de lo Contencioso-Administrativo de la Audiencia Nacional.",
+    "La Sala de lo Contencioso-Administrativo del Tribunal Supremo.",
+    "Los Juzgados Centrales de lo Contencioso-Administrativo."
+   ]
+  },
+  {
+   "id": "vo-15-023",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 23,
+   "enunciado": "Según la Ley 29/1998, ¿qué órgano del orden jurisdiccional contencioso-administrativo sería el encargado de conocer el recurso interpuesto contra una resolución sancionadora dictada por un Secretario de Estado por la que se impone la cesación de una actividad por periodo de 1 año?",
+   "opciones": [
+    "La Sala de lo Contencioso-Administrativo del Tribunal Supremo.",
+    "La Sala de lo Contencioso-Administrativo del Tribunal Superior de Justicia.",
+    "La Sala de lo Contencioso-Administrativo de la Audiencia Nacional.",
+    "Los Juzgados Centrales de lo Contencioso-Administrativo."
+   ]
+  },
+  {
+   "id": "vo-15-024",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 24,
+   "enunciado": "Los principios de la potestad sancionadora de las Administraciones Públicas se regulan en:",
+   "opciones": [
+    "En la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.",
+    "La Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal.",
+    "La Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.",
+    "El Real Decreto 33/1986, por el que se aprueba el Reglamento de Régimen Disciplinario de los Funcionarios del Estado."
+   ]
+  },
+  {
+   "id": "vo-15-025",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 25,
+   "enunciado": "Respecto a la potestad sancionadora de las Administraciones Públicas, la Ley 40/2015 establece que:",
+   "opciones": [
+    "Las disposiciones de la Ley 40/2015 no son extensivas al ejercicio por las Administraciones de su potestad disciplinaria.",
+    "Las disposiciones de la Ley 40/2015 son extensivas respecto de quienes estén vinculados a ellas por la Ley de contratos.",
+    "Su ejercicio corresponde a los órganos administrativos que la tengan atribuida, por disposición de rango legal o reglamentario.",
+    "Se ejercerá cuando haya sido reconocida por una norma reglamentaria."
+   ]
+  },
+  {
+   "id": "vo-15-026",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 26,
+   "enunciado": "¿Cuándo podrán las disposiciones sancionadoras producir efectos retroactivos?",
+   "opciones": [
+    "En ningún caso, ya que lo prohíbe la Constitución.",
+    "Cuando perjudiquen al presunto infractor.",
+    "Cuando favorezcan al presunto infractor.",
+    "En ningún caso, porque lo prohíbe la Ley 40/2015."
+   ]
+  },
+  {
+   "id": "vo-15-027",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 27,
+   "enunciado": "Indique a qué principio de la potestad sancionadora de la Administración responde la afirmación “las normas definidoras de infracciones y sanciones no serán susceptibles de aplicación analógica”:",
+   "opciones": [
+    "Irretroactividad.",
+    "Responsabilidad.",
+    "Tipicidad.",
+    "Proporcionalidad."
+   ]
+  },
+  {
+   "id": "vo-15-028",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 28,
+   "enunciado": "Según el artículo 28.3 de la Ley 40/2015, cuando el cumplimiento de una obligación establecida por una norma con rango de Ley corresponda a varias personas conjuntamente, estas responderán de las infracciones que se cometan:",
+   "opciones": [
+    "Individualmente.",
+    "De forma solidaria.",
+    "De forma mancomunada.",
+    "De forma subsidiaria."
+   ]
+  },
+  {
+   "id": "vo-15-029",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 29,
+   "enunciado": "Según el artículo 27 de la Ley 40/2015, las disposiciones reglamentarias de desarrollo:",
+   "opciones": [
+    "Podrán alterar la naturaleza o límites de las infracciones o sanciones que la Ley contempla.",
+    "No podrán contribuir a la más correcta identificación de las conductas o a la más precisa determinación de las sanciones.",
+    "Podrán introducir especificaciones o graduaciones al cuadro de las infracciones o sanciones establecidas legalmente.",
+    "Podrán constituir nuevas infracciones o sanciones."
+   ]
+  },
+  {
+   "id": "vo-15-030",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 30,
+   "enunciado": "Según el artículo 29.6 de la Ley 40/2015, será sancionable como infracción continuada la realización de una pluralidad de acciones u omisiones que infrinjan:",
+   "opciones": [
+    "El mismo o semejantes preceptos administrativos, en ejecución de un plan preconcebido o aprovechando distinta ocasión.",
+    "Distintos preceptos administrativos, en ejecución de un plan preconcebido o aprovechando distinta ocasión.",
+    "El mismo o semejantes preceptos administrativos, en ejecución de un plan preconcebido o aprovechando idéntica ocasión.",
+    "Distintos preceptos administrativos, en ejecución de un plan preconcebido o aprovechando idéntica ocasión."
+   ]
+  },
+  {
+   "id": "vo-15-031",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 31,
+   "enunciado": "Conforme al artículo 29 de la Ley 40/2015, cuando lo justifique la debida adecuación entre la sanción que deba aplicarse con la gravedad del hecho constitutivo de la infracción y las circunstancias concurrentes, el órgano competente para resolver:",
+   "opciones": [
+    "Podrá imponer la sanción en el grado inferior.",
+    "Podrá imponer la sanción en el grado superior.",
+    "Deberá imponer la sanción en grado superior.",
+    "No se especifica el grado a imponer."
+   ]
+  },
+  {
+   "id": "vo-15-032",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 32,
+   "enunciado": "Señala el artículo 25.3 de la Constitución Española específicamente que:",
+   "opciones": [
+    "La Administración Penitenciaria podrá imponer sanciones que impliquen privación de libertad.",
+    "La Administración Civil no podrá imponer sanciones que, directa o subsidiariamente, impliquen privación de libertad.",
+    "Las Administraciones Públicas solo podrán imponer sanciones que impliquen privación de libertad de forma subsidiaria.",
+    "La Administración Militar podrá imponer sanciones que directa o indirectamente, impliquen privación de libertad."
+   ]
+  },
+  {
+   "id": "vo-15-033",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 33,
+   "enunciado": "Para el caso del procedimiento de naturaleza sancionadora iniciado a D. Juan López, en el supuesto de que la que la normativa reguladora no estableciese plazos de prescripción, ¿en qué plazo prescribirán las infracciones graves?",
+   "opciones": [
+    "Tres años.",
+    "Cinco años.",
+    "Un año.",
+    "Dos años."
+   ]
+  },
+  {
+   "id": "vo-15-034",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 34,
+   "enunciado": "En aplicación del artículo 30 de la Ley 40/2015, el plazo de prescripción de las infracciones continuadas calificadas como leves, si las leyes que las establezcan no disponen otra cosa, es de:",
+   "opciones": [
+    "Un año desde que la Administración tuvo conocimiento de la conducta infractora.",
+    "Seis meses desde que finalizó la conducta infractora.",
+    "Seis meses desde que la Administración comunicó la apertura de expediente sancionador.",
+    "Un año desde que finalizó la conducta infractora."
+   ]
+  },
+  {
+   "id": "vo-15-035",
+   "origen": "votaciones",
+   "test": "Clase 9 - Bloque III",
+   "n": 35,
+   "enunciado": "Señale la respuesta correcta en relación con la prescripción de infracciones y sanciones:",
+   "opciones": [
+    "Interrumpirá la prescripción la iniciación, con conocimiento del interesado, de un procedimiento administrativo sancionador.",
+    "El plazo de prescripción de las sanciones comenzará a contarse desde el día en que se notifique la resolución sancionadora.",
+    "El plazo de prescripción se reiniciará si el expediente estuviera paralizado tres meses por causa imputable al responsable.",
+    "El plazo de prescripción de las sanciones comenzará a contarse desde el día en que se dicte la resolución sancionadora."
+   ]
+  },
+  {
+   "id": "vo-21-001",
+   "origen": "votaciones",
+   "test": "Clase repaso 9 - Bloque III",
+   "n": 1,
+   "enunciado": "Según el art. 63 de la LPACAP en relación con los procedimientos de naturaleza sancionadora: (CARM C1 – 2026)",
+   "opciones": [
+    "Los procedimientos de naturaleza sancionadora podrán iniciarse de oficio o a solicitud del interesado.",
+    "En los procedimientos sancionadores se establecerá la debida separación entre la fase instructora y la sancionadora, que se podrán encomendar al mismo órgano.",
+    "Se considerará que un órgano es competente para iniciar el procedimiento cuando así lo determinen las normas reguladoras del mismo.",
+    "En ningún caso se podrá imponer una sanción sin que se haya tramitado el oportuno procedimiento, salvo en caso de los procedimientos de tramitación de emergencia."
+   ]
+  },
+  {
+   "id": "vo-21-002",
+   "origen": "votaciones",
+   "test": "Clase repaso 9 - Bloque III",
+   "n": 2,
+   "enunciado": "Según el artículo 64 de la Ley 39/2015:",
+   "opciones": [
+    "Se comunicará al instructor del procedimiento, con traslado de cuantas actuaciones existan al respecto, y se notificará a los interesados, entendiendo en todo caso por tal al inculpado.",
+    "El acuerdo de iniciación se comunicará al denunciante cuando las normas reguladoras del procedimiento así lo prevean.",
+    "El acuerdo de iniciación deberá contener al menos, medidas de carácter provisional que se hayan acordado por el órgano competente para instruir el procedimiento sancionador, sin perjuicio de las que se puedan adoptar durante el mismo.",
+    "Excepcionalmente, la calificación podrá realizarse en una fase posterior mediante la elaboración de un Pliego de cargos, que deberá ser comunicado a los interesados."
+   ]
+  },
+  {
+   "id": "vo-21-003",
+   "origen": "votaciones",
+   "test": "Clase repaso 9 - Bloque III",
+   "n": 3,
+   "enunciado": "De conformidad con la Ley 39/2015, con relación al procedimiento sancionador, señale la respuesta correcta: (Castilla La Mancha A1 – 2025)",
+   "opciones": [
+    "Los procedimientos de naturaleza sancionadora se iniciarán de oficio o a instancia de parte.",
+    "En ningún caso se podrá imponer una sanción sin que se haya tramitado el oportuno procedimiento, excepto por la comisión de una infracción leve.",
+    "En las infracciones continuadas no se podrán iniciar nuevos procedimientos por la misma infracción, en tanto no haya recaído una primera resolución sancionadora, con carácter ejecutivo.",
+    "El acuerdo de iniciación se comunicará en todo caso al instructor del procedimiento, al inculpado y al denunciante."
+   ]
+  },
+  {
+   "id": "vo-21-004",
+   "origen": "votaciones",
+   "test": "Clase repaso 9 - Bloque III",
+   "n": 4,
+   "enunciado": "Según el artículo 62 de la LPAC, inicio del procedimiento por denuncia:",
+   "opciones": [
+    "Se entiende por denuncia, el acto por el que cualquier persona, pone en conocimiento de un órgano colegiado la existencia de un determinado hecho que pudiera justificar la iniciación de oficio de un procedimiento administrativo.",
+    "Cuando la denuncia invocara un perjuicio en el patrimonio de las Administraciones Públicas la no iniciación del procedimiento deberá ser motivada y se comunicará a los denunciantes la decisión de si se ha iniciado o no el procedimiento.",
+    "Se deberá eximir del pago de la multa cuando el denunciante facilite elementos de prueba que aporten un valor añadido significativo respecto de aquellos de los que se disponga.",
+    "Las denuncias deberán expresar la identidad de la persona o personas que las presentan y el relato de los hechos que se ponen en conocimiento de la Administración."
+   ]
+  },
+  {
+   "id": "vo-21-005",
+   "origen": "votaciones",
+   "test": "Clase repaso 9 - Bloque III",
+   "n": 5,
+   "enunciado": "Según la Ley 39/2015, las actuaciones previas al inicio de un procedimiento de naturaleza sancionadora serán realizadas: (GVA C1 – 2026)",
+   "opciones": [
+    "Por el instructor que sea designado por el órgano competente para la iniciación o resolución del procedimiento.",
+    "Por el órgano que sea designado por el instructor del procedimiento sancionador.",
+    "Por los órganos que tengan atribuidas funciones de investigación, averiguación e inspección en la materia y, en defecto de éstos, por el mismo instructor designado por el órgano competente para la iniciación o resolución del procedimiento.",
+    "Por los órganos que tengan atribuidas funciones de investigación, averiguación e inspección en la materia y, en defecto de éstos, por la persona u órgano administrativo que se determine por el órgano competente para la iniciación o resolución del procedimiento."
+   ]
+  },
+  {
+   "id": "vo-21-006",
+   "origen": "votaciones",
+   "test": "Clase repaso 9 - Bloque III",
+   "n": 6,
+   "enunciado": "Según establece Ley 39/2015, de 1 de octubre, en los casos de urgencia inaplazable y para la protección provisional de los intereses implicados, podrá adoptar de forma motivada las medidas provisionales que resulten necesarias y proporcionadas: (Salamanca A2 – 2023)",
+   "opciones": [
+    "El órgano competente para iniciar o instruir el procedimiento, de oficio, iniciado el procedimiento administrativo.",
+    "El órgano competente para resolver el procedimiento, de oficio, antes de la iniciación del procedimiento administrativo.",
+    "El órgano competente para iniciar o instruir el procedimiento, de oficio o a instancia de parte, antes de la iniciación del procedimiento administrativo.",
+    "El órgano competente para resolver el procedimiento, de oficio o a instancia de parte, iniciado el procedimiento administrativo."
+   ]
+  },
+  {
+   "id": "vo-21-007",
+   "origen": "votaciones",
+   "test": "Clase repaso 9 - Bloque III",
+   "n": 7,
+   "enunciado": "Según el artículo 53 de la LPAC, en el caso de procedimientos administrativos de naturaleza sancionadora, los presuntos responsables tendrán los siguientes derechos:",
+   "opciones": [
+    "A la presunción de existencia de responsabilidad administrativa mientras no se demuestre lo contrario.",
+    "A la presunción de no existencia de responsabilidad sancionadora mientras no se demuestre lo contrario.",
+    "A la presunción de existencia de responsabilidad sancionadora mientras no se demuestre lo contrario.",
+    "A la presunción de no existencia de responsabilidad administrativa mientras no se demuestre lo contrario."
+   ]
+  },
+  {
+   "id": "vo-21-008",
+   "origen": "votaciones",
+   "test": "Clase repaso 9 - Bloque III",
+   "n": 8,
+   "enunciado": "De conformidad con lo regulado en el artículo 77.6 de la Ley 39/2015, cuando la prueba consista en la emisión de un informe de un órgano administrativo, organismo público o Entidad de derecho público, señale la respuesta CORRECTA: (Comunidad la Rioja A2 – 2022)",
+   "opciones": [
+    "Se entenderá que éste tiene carácter preceptivo.",
+    "Se entenderá que éste tiene carácter facultativo.",
+    "Se entenderá que éste tiene carácter vinculante.",
+    "Se entenderá que éste tiene carácter pertinente."
+   ]
+  },
+  {
+   "id": "vo-21-009",
+   "origen": "votaciones",
+   "test": "Clase repaso 9 - Bloque III",
+   "n": 9,
+   "enunciado": "Según el artículo 96 de la Ley 39/2015, la tramitación simplificada del procedimiento en el caso de procedimientos de naturaleza sancionadora, se podrá adoptar la tramitación simplificada del procedimiento cuando el órgano competente para:",
+   "opciones": [
+    "Iniciar el procedimiento considere que, existen elementos de juicio suficientes para calificar la infracción como leve, sin que quepa la oposición expresa por parte del interesado prevista en el apartado 2.",
+    "Iniciar el procedimiento considere que, existen elementos de juicio suficientes para calificar la infracción como grave, sin que quepa la oposición expresa por parte del interesado prevista en el apartado 2.",
+    "Instruir el procedimiento considere que, existen elementos de juicio suficientes para calificar la infracción como leve, aunque quepa la oposición expresa por parte del interesado prevista en el apartado 2.",
+    "Instruir el procedimiento considere que, existen elementos de juicio suficientes para calificar la infracción como grave, aunque quepa la oposición expresa por parte del interesado prevista en el apartado 2."
+   ]
+  },
+  {
+   "id": "vo-21-010",
+   "origen": "votaciones",
+   "test": "Clase repaso 9 - Bloque III",
+   "n": 10,
+   "enunciado": "Según el artículo 85 LPAC, terminación en los procedimientos sancionadores:",
+   "opciones": [
+    "Iniciado un procedimiento sancionador, si el denunciante reconoce su responsabilidad, se podrá resolver el procedimiento con la imposición de la sanción que proceda.",
+    "Cuando la sanción tenga únicamente carácter no pecuniario, el órgano competente para resolver el procedimiento aplicará reducciones de, al menos, el 20 % sobre el importe de la sanción propuesta, siendo éstos acumulables entre sí.",
+    "Las citadas reducciones, deberán estar determinadas en la notificación de iniciación del procedimiento y su efectividad estará condicionada al desistimiento o caducidad de cualquier acción o recurso en vía administrativa contra la sanción.",
+    "El porcentaje de reducción previsto en este apartado podrá ser incrementado reglamentariamente."
+   ]
+  },
+  {
+   "id": "vo-21-011",
+   "origen": "votaciones",
+   "test": "Clase repaso 9 - Bloque III",
+   "n": 11,
+   "enunciado": "Según la Ley 39/2015, cuando en la instrucción de un procedimiento sancionador se constate que los hechos no quedan acreditados, ¿Qué deberá hacer el órgano instructor?: (Castilla la Mancha A2 extraordinario – 2025)",
+   "opciones": [
+    "Efectuar la propuesta de resolución declarando el archivo de las actuaciones.",
+    "Resolver la finalización del procedimiento, con archivo de las actuaciones, sin que sea necesaria la propuesta de resolución.",
+    "Dar trámite de audiencia a los interesados, con carácter previo a resolver.",
+    "Efectuar la propuesta de resolución declarando la inexistencia de la infracción"
+   ]
+  },
+  {
+   "id": "vo-21-012",
+   "origen": "votaciones",
+   "test": "Clase repaso 9 - Bloque III",
+   "n": 12,
+   "enunciado": "La resolución que ponga fin al procedimiento sancionador será ejecutiva, (señale la respuesta correcta) (Murcia A1 – 2020)",
+   "opciones": [
+    "Desde la fecha en que se dicte.",
+    "Desde la fecha en que se notifique.",
+    "Cuando no quepa contra ella ningún recurso ordinario en vía administrativa.",
+    "Desde la fecha en que se publique."
+   ]
+  },
+  {
+   "id": "vo-21-013",
+   "origen": "votaciones",
+   "test": "Clase repaso 9 - Bloque III",
+   "n": 13,
+   "enunciado": "¿Qué circunstancia puede impedir que un acto de la Administración Pública sujeto al Derecho Administrativo sea inmediatamente ejecutivo?: (Castilla la Mancha A1 – 2025)",
+   "opciones": [
+    "Que una disposición establezca lo contrario.",
+    "Que se desconozca el domicilio del interesado.",
+    "Ninguna circunstancia puede impedir la ejecutividad del acto administrativo.",
+    "Que se trate de una resolución de un procedimiento de naturaleza sancionadora contra la que quepa recurso contencioso-administrativo."
+   ]
+  },
+  {
+   "id": "vo-21-014",
+   "origen": "votaciones",
+   "test": "Clase repaso 9 - Bloque III",
+   "n": 14,
+   "enunciado": "De conformidad con el artículo 114 de la LPACAP, en el ámbito estatal ponen fin a la vía administrativa los actos y resoluciones siguientes:",
+   "opciones": [
+    "Los actos administrativos de los miembros y órganos del Gobierno.",
+    "Los emanados de los Ministros y los Subsecretarios de Estado en el ejercicio de las competencias que tienen atribuidas los órganos de los que son titulares.",
+    "Los emanados de los órganos directivos con nivel igual o superior a Subdirector general, en relación con las competencias que tengan atribuidas en materia de personal.",
+    "En los Organismos públicos y entidades de derecho público vinculados o dependientes de la AGE, los emanados de los máximos órganos de dirección, salvo que por reglamento se establezca otra cosa."
+   ]
+  },
+  {
+   "id": "vo-21-015",
+   "origen": "votaciones",
+   "test": "Clase repaso 9 - Bloque III",
+   "n": 15,
+   "enunciado": "Señale la respuesta CORRECTA. Según la Ley 39/2015, en relación con el plazo máximo para notificar la resolución expresa en los procedimientos administrativos, ¿Cuándo podrá ser superior a 6 meses?: (GVA C1 - 2026)",
+   "opciones": [
+    "Cuando así esté establecido en una norma con rango de Ley o venga previsto en el Derecho de la Unión Europea.",
+    "Cuando así esté establecido en una norma con rango reglamentario o venga previsto en el Derecho de la Unión Europea.",
+    "Cuando así esté establecido en una instrucción u orden de servicio o venga previsto en el Derecho de la Unión Europea.",
+    "Cuando así esté establecido en una orden ministerial o venga previsto en el Derecho de la Unión Europea."
+   ]
+  },
+  {
+   "id": "vo-21-016",
+   "origen": "votaciones",
+   "test": "Clase repaso 9 - Bloque III",
+   "n": 16,
+   "enunciado": "El artículo 25.2 de la Ley 39/2015, señala que, en los procedimientos iniciados de oficio, en los supuestos en los que el procedimiento se hubiera paralizado por causa imputable al interesado: (Canarias C1 PI – 2022)",
+   "opciones": [
+    "Se producirá la caducidad del procedimiento.",
+    "Se interrumpirá el cómputo del plazo para resolver y notificar la resolución.",
+    "El procedimiento se entenderá desestimado por causas imputables al interesado.",
+    "El procedimiento se entenderá desestimado por causas ajenas a la Administración."
+   ]
+  },
+  {
+   "id": "vo-21-017",
+   "origen": "votaciones",
+   "test": "Clase repaso 9 - Bloque III",
+   "n": 17,
+   "enunciado": "Serán motivados, con sucinta referencia de hechos y fundamentos de derecho:",
+   "opciones": [
+    "Las propuestas de resolución en los procedimientos de carácter sancionador, así como las de responsabilidad patrimonial.",
+    "Las propuestas de resolución en los procedimientos de carácter sancionador, así como los actos que resuelvan procedimientos de carácter sancionador o de responsabilidad patrimonial.",
+    "Las propuestas de resolución en los procedimientos de responsabilidad patrimonial, así como los actos que resuelvan procedimientos de carácter sancionador o de responsabilidad patrimonial.",
+    "Las propuestas de resolución en los procedimientos de carácter sancionador o de responsabilidad patrimonial, así como los actos que resuelvan procedimientos de carácter sancionador."
+   ]
+  },
+  {
+   "id": "vo-21-018",
+   "origen": "votaciones",
+   "test": "Clase repaso 9 - Bloque III",
+   "n": 18,
+   "enunciado": "Según la Disposición adicional primera, especialidades por razón de materia, las siguientes actuaciones y procedimientos se regirán por su normativa específica y supletoriamente por lo dispuesto en esta Ley: (indique la incorrecta)",
+   "opciones": [
+    "Materia tributaria y aduanera.",
+    "Orden mercantil.",
+    "Materia de tráfico y seguridad vial.",
+    "Materia de extranjería."
+   ]
+  },
+  {
+   "id": "vo-21-019",
+   "origen": "votaciones",
+   "test": "Clase repaso 9 - Bloque III",
+   "n": 19,
+   "enunciado": "Conocerán de los recursos contencioso-administrativo que se deduzcan frente a sanciones administrativas impuestas por los Ministros y Secretarios de Estado que consistan en multas no superiores a 60.000€:",
+   "opciones": [
+    "Juzgados Centrales de lo Contencioso-administrativo.",
+    "Sala de lo Contencioso-administrativo de la Audiencia Nacional.",
+    "Sala de lo Contencioso-administrativo del Tribunal Supremo.",
+    "Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia."
+   ]
+  },
+  {
+   "id": "vo-21-020",
+   "origen": "votaciones",
+   "test": "Clase repaso 9 - Bloque III",
+   "n": 20,
+   "enunciado": "Según el art. 25 de la LRJSP, relativo al principio de legalidad, el ejercicio de la potestad sancionadora, corresponde a los órganos administrativos que la tengan expresamente atribuida, por: (CARM C1 – 2026)",
+   "opciones": [
+    "Ley.",
+    "Disposición de rango legal.",
+    "Disposición de rango legal o reglamentario",
+    "Disposición de rango reglamentario."
+   ]
+  },
+  {
+   "id": "vo-21-021",
+   "origen": "votaciones",
+   "test": "Clase repaso 9 - Bloque III",
+   "n": 21,
+   "enunciado": "Conforme al artículo 26.2 de la Ley 40/2015, las disposiciones sancionadoras producirán efecto retroactivo en cuanto favorezcan al infractor: (Comunidad de Madrid A2 – 2026)",
+   "opciones": [
+    "Respecto de las sanciones cuyo procedimiento esté tramitándose al entrar en vigor la nueva disposición.",
+    "Respecto de las sanciones que no hayan sido declaradas firmes en vía judicial al entrar en vigor la nueva disposición.",
+    "Respecto de las sanciones que no sean firmes en vía administrativa al entrar en vigor la nueva disposición.",
+    "Respecto de las sanciones pendientes de cumplimiento al entrar en vigor la nueva disposición."
+   ]
+  },
+  {
+   "id": "vo-21-022",
+   "origen": "votaciones",
+   "test": "Clase repaso 9 - Bloque III",
+   "n": 22,
+   "enunciado": "En relación con los principios de la potestad sancionadora, atendiendo a la Ley 40/2015, una de las notas distintivas del principio de tipicidad es que: (Castilla la Mancha A2 Extraordinario – 2025)",
+   "opciones": [
+    "Únicamente por la comisión de infracciones administrativas podrán imponerse sanciones que, en todo caso, estarán delimitadas por disposición de rango legal o reglamentario.",
+    "El ejercicio de la potestad disciplinaria corresponde a los órganos administrativos que la tengan expresamente atribuida, por disposición de rango legal o reglamentario.",
+    "Las normas definidoras de infracciones y sanciones no serán susceptibles de aplicación analógica.",
+    "Serán de aplicación las disposiciones sancionadoras vigentes en el momento de producirse los hechos que constituyan infracción administrativa."
+   ]
+  },
+  {
+   "id": "vo-21-023",
+   "origen": "votaciones",
+   "test": "Clase repaso 9 - Bloque III",
+   "n": 23,
+   "enunciado": "Cuando el cumplimiento de una obligación establecida por una norma con rango de Ley corresponda a varias personas conjuntamente, responderán de forma:",
+   "opciones": [
+    "Conjunta.",
+    "Mancomunada.",
+    "Solidaria.",
+    "Colegiada."
+   ]
+  },
+  {
+   "id": "vo-21-024",
+   "origen": "votaciones",
+   "test": "Clase repaso 9 - Bloque III",
+   "n": 24,
+   "enunciado": "En relación con el principio de proporcionalidad, el artículo 29.5 de la Ley 40/2015, indica que: (Comunidad de Madrid C1 – 2026)",
+   "opciones": [
+    "Cuando lo justifique la debida adecuación entre la sanción que debe aplicarse con la gravedad del hecho constitutivo de infracción, el instructor impondrá la infracción en grado superior.",
+    "No podrá ser sancionable como infracción continuada, la realización de una pluralidad de acciones que infrinjan el mismo precepto administrativo.",
+    "El establecimiento de sanciones pecuniarias deberá prever que la comisión de las infracciones tipificadas resulte más beneficioso para el infractor que el cumplimiento de las normas infringidas.",
+    "Cuando de la comisión de una infracción derive necesariamente la comisión de otra u otras, se deberá imponer únicamente la sanción correspondiente a la infracción más grave cometida."
+   ]
+  },
+  {
+   "id": "vo-21-025",
+   "origen": "votaciones",
+   "test": "Clase repaso 9 - Bloque III",
+   "n": 25,
+   "enunciado": "El artículo 30 de la Ley 40/2015, de 1 de octubre, respecto a la prescripción de infracciones leves y las sanciones impuestas por las mismas, dispone que: (Junta Andalucía A2 – 2023)",
+   "opciones": [
+    "Las infracciones y sanciones prescribirán en todo caso al año.",
+    "Las infracciones prescribirán en todo caso al año y las sanciones a los seis meses.",
+    "Las infracciones prescribirán en todo caso a los seis meses y las sanciones al año.",
+    "Las infracciones y sanciones prescribirán según lo dispuesto en las leyes que las establezcan."
+   ]
+  },
+  {
+   "id": "vo-21-026",
+   "origen": "votaciones",
+   "test": "Clase repaso 9 - Bloque III",
+   "n": 26,
+   "enunciado": "Respecto a la concurrencia de sanciones, la Ley 40/2015, establece que: (GVA A2 – 2016)",
+   "opciones": [
+    "No podrán sancionarse los hechos que lo hayan sido penal o administrativamente, en los casos en que se aprecie identidad del sujeto, hecho y fundamento.",
+    "La Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, no contiene previsión alguna sobre la concurrencia de sanciones.",
+    "En ningún caso pueden sancionarse hechos que ya han sido previamente sancionados penal o administrativamente.",
+    "En todo caso pueden sancionarse los hechos que lo hayan sido penal o administrativamente."
+   ]
+  },
+  {
+   "id": "vo-13-001",
+   "origen": "votaciones",
+   "test": "Clase 7 - Bloque III",
+   "n": 1,
+   "enunciado": "Los principios de la potestad sancionadora se encuentran regulados en: ",
+   "opciones": [
+    "La Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.",
+    "El Decreto Legislativo 5/2015, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público.",
+    "La Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas.",
+    "El Real Decreto 203/2021, que aprueba el Reglamento de actuación y funcionamiento del sector público electrónico."
    ]
   },
   {
