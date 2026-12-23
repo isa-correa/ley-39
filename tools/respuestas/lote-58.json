@@ -1,0 +1,722 @@
+{
+ "of-23-007": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 30.1 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Cinco años no existe en esta regla: lo máximo son **tres años**, para las muy graves (**art. 30.1**).",
+   "No. Tres años es para las **muy graves**, no para las graves (**art. 30.1**).",
+   "Es esta. Las graves prescriben a los **dos años** si la ley no dice otra cosa (**art. 30.1**).",
+   "No. Un año es el plazo de las **sanciones** por faltas leves, no el de las infracciones graves (**art. 30.1**)."
+  ],
+  "ojo": "Si la ley no fija plazos: infracciones **muy graves 3 años, graves 2 años, leves 6 meses**. Sanciones: **3 años, 2 años y 1 año**."
+ },
+ "of-23-008": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 30.1 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Las infracciones leves prescriben a los **seis meses** (**art. 30.1**).",
+   "No. Un año es el plazo de las **sanciones** leves, no de la infracción (**art. 30.1**).",
+   "No. Dos años es para las infracciones **graves** (**art. 30.1**).",
+   "No. Tres años es para las **muy graves** (**art. 30.1**)."
+  ],
+  "ojo": "Si la ley no fija plazos: infracciones **muy graves 3 años, graves 2 años, leves 6 meses**. Sanciones: **3 años, 2 años y 1 año**."
+ },
+ "of-23-009": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 30.1 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Seis meses es el plazo de la **infracción** leve, no el de la sanción por una muy grave (**art. 30.1**).",
+   "No. Un año es la sanción por una falta **leve** (**art. 30.1**).",
+   "No. Dos años es la sanción por una falta **grave** (**art. 30.1**).",
+   "Es esta. Las sanciones por faltas muy graves prescriben a los **tres años** (**art. 30.1**)."
+  ],
+  "ojo": "Si la ley no fija plazos: infracciones **muy graves 3 años, graves 2 años, leves 6 meses**. Sanciones: **3 años, 2 años y 1 año**."
+ },
+ "of-23-010": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 29.3 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La falta de intencionalidad no es el criterio: se mira si **existe** intencionalidad, y además hay más criterios (**art. 29.3**).",
+   "No. La reincidencia sí cuenta, pero este criterio solo es una parte: faltan culpabilidad, continuidad y perjuicios (**art. 29.3**).",
+   "No. Mira la **existencia** de intencionalidad, no su inexistencia. La ley dice \"existencia\" (**art. 29.3.a**).",
+   "Es esta. El primer criterio es **el grado de culpabilidad o la existencia de intencionalidad** (**art. 29.3.a**)."
+  ],
+  "ojo": "Los cuatro criterios del art. 29.3, por orden: a) culpabilidad o intencionalidad, b) continuidad o persistencia, c) naturaleza de los perjuicios, d) reincidencia (más de una infracción de la misma naturaleza en un año, con resolución firme)."
+ },
+ "vo-15-001": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 63 y 64 de la Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No se marca. Es verdadera: se comunica al instructor y se notifica a los interesados, y el inculpado siempre es interesado (**art. 64.1**).",
+   "No se marca. Es verdadera: los sancionadores se inician **siempre de oficio** (**art. 63.1**).",
+   "No se marca. Es verdadera: sin procedimiento no hay sanción (**art. 63.2**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. La incoación se comunica al denunciante **solo cuando las normas del procedimiento lo prevean**, no siempre (**art. 64.1**)."
+  ],
+  "ojo": "Truco: \"siempre\" y \"en todo caso\" suelen delatar la falsa. Aquí \"siempre\" al denunciante no está en la ley."
+ },
+ "vo-15-002": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 64.2 de la Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No se marca. Sí está: identificar a los presuntos responsables (**art. 64.2.a**).",
+   "No se marca. Sí está: derecho a alegaciones y audiencia, con los plazos (**art. 64.2.f**).",
+   "No se marca. Sí está: hechos, posible calificación y sanciones que podrían corresponder (**art. 64.2.b**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. El acuerdo de iniciación **no** tiene que indicar el órgano para recurrir. Esa indicación va en la notificación de la resolución final, no aquí (**art. 64.2**)."
+  ]
+ },
+ "vo-15-003": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 64 de la Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La calificación **puede** hacerse después, con un pliego de cargos, si al iniciar faltan datos (**art. 64.3**).",
+   "Es esta. El acuerdo debe indicar que el presunto responsable puede **reconocer voluntariamente su responsabilidad**, con los efectos del art. 85 (**art. 64.2.d**).",
+   "No. Instrucción y sanción se encomiendan a **órganos distintos** (**art. 63.1**).",
+   "No. Se inician **siempre de oficio**, nunca a solicitud del interesado (**art. 63.1**)."
+  ]
+ },
+ "vo-15-004": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 55.1 de la Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Son **potestativas**: el órgano competente \"podrá\" abrirlas, no tiene que hacerlo siempre (**art. 55.1**).",
+   "No. No dependen de quién inicie el procedimiento, y siempre son opcionales (**art. 55.1**).",
+   "Es esta. Sirven para conocer las circunstancias del caso y ver si conviene iniciar el procedimiento (**art. 55.1**).",
+   "No. Valen para cualquier procedimiento. En los sancionadores solo tienen reglas propias de orientación (**art. 55.2**)."
+  ]
+ },
+ "vo-15-005": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 62 de la Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Si la denuncia invoca un perjuicio al patrimonio de la Administración, la no iniciación debe **motivarse** (**art. 62.3**).",
+   "No. Al denunciante que participó se le puede **eximir o reducir** la multa, pero con requisitos, y no \"siempre\" (**art. 62.4**).",
+   "No. Las denuncias deben **expresar la identidad** de quien las presenta. No son anónimas (**art. 62.2**).",
+   "No. Denunciar **no da**, por sí sola, la condición de interesado (**art. 62.5**)."
+  ]
+ },
+ "vo-15-006": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 56.2 de la Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Antes de iniciar no resuelve el que resuelve, sino el que **inicia o instruye** (**art. 56.2**).",
+   "No. Sí pueden adoptarse **antes** de iniciar, en casos de urgencia inaplazable (**art. 56.2**).",
+   "Es esta. Antes de la iniciación, las adopta el órgano competente para **iniciar o instruir** (**art. 56.2**).",
+   "No. El órgano que resuelve las adopta una vez **iniciado** el procedimiento (**art. 56.1**), no antes."
+  ],
+  "ojo": "Truco: antes de iniciar, \"iniciar o instruir\". Ya iniciado, \"resolver\"."
+ },
+ "vo-15-007": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 77 de la Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Solo hacen prueba los documentos de funcionarios **a los que se reconoce la condición de autoridad**, no de cualquier funcionario público (**art. 77.5**).",
+   "No. El periodo de prueba es de **10 a 30 días**, no \"no superior a diez\" (**art. 77.2**).",
+   "Es esta. Los hechos probados por **sentencias penales firmes** vinculan a la Administración (**art. 77.4**).",
+   "No. Un informe pedido como prueba se entiende **preceptivo**, no vinculante (**art. 77.6**)."
+  ]
+ },
+ "vo-15-008": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 53.2 de la Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La tramitación simplificada es para infracciones **leves** (**art. 96.5**), no para graves.",
+   "No. El instructor **puede rechazar** pruebas manifiestamente improcedentes o innecesarias, con resolución motivada (**art. 77.3**).",
+   "No. Pueden actuar asistidos de asesor **siempre que quieran** (**art. 53.1.g**), no solo en muy graves.",
+   "Es esta. Tienen derecho a la **presunción de no existencia de responsabilidad** mientras no se demuestre lo contrario (**art. 53.2.b**)."
+  ],
+  "ojo": "Es la presunción de inocencia en versión administrativa."
+ },
+ "vo-15-009": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 85 de la Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Si los hechos no existen, no hay sanción: se archiva (**art. 89.1.a**).",
+   "No. El pago voluntario **termina** el procedimiento, pero eso no es resolver con sanción por reconocimiento (**art. 85.2**).",
+   "No. Si la infracción ha prescrito, se archiva sin sanción (**art. 89.1.e**).",
+   "Es esta. Si el infractor **reconoce su responsabilidad**, se resuelve imponiendo la sanción que proceda (**art. 85.1**)."
+  ]
+ },
+ "vo-15-010": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 89.1 de la Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No se marca. Es verdadera: si los hechos no resultan acreditados, el instructor archiva sin propuesta (**art. 89.1.b**).",
+   "No se marca. Es verdadera: si no se ha podido identificar al responsable, también (**art. 89.1.d**).",
+   "No se marca. Es verdadera: si los hechos no son infracción de modo manifiesto, también (**art. 89.1.c**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Sí puede finalizar **sin propuesta de resolución** en los cinco casos del **art. 89.1**."
+  ],
+  "ojo": "Los cinco casos de archivo sin propuesta: inexistencia de hechos, hechos no acreditados, no son infracción de modo manifiesto, responsable sin identificar o exento, y prescripción."
+ },
+ "vo-15-011": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 89.2 de la Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Lo que formula es una **propuesta** de resolución, no la resolución, y no se notifica al denunciante por ser denunciante (**art. 89.2**).",
+   "Es esta. El instructor formula una **propuesta de resolución** y la notifica a los interesados (**art. 89.2**).",
+   "No. La propuesta se notifica a los **interesados**, y el denunciante no lo es por el solo hecho de denunciar (**art. 62.5**).",
+   "No. La propuesta no se \"eleva\" al órgano sin más: primero se **notifica a los interesados** para alegaciones (**art. 89.2**)."
+  ]
+ },
+ "vo-15-012": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 90.2 de la Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No se retrotrae. Se da **audiencia al inculpado** (**art. 90.2**).",
+   "Es esta. Se notifica al inculpado para que alegue en **quince días** (**art. 90.2**).",
+   "No. No puede agravar sin darle antes la oportunidad de alegar (**art. 90.2**).",
+   "No. No se archiva: se da trámite de alegaciones al inculpado (**art. 90.2**)."
+  ],
+  "ojo": "15 días de alegaciones si la resolución va a ser más grave que la propuesta."
+ },
+ "vo-15-013": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 90.3 de la Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La resolución es ejecutiva cuando **no cabe ningún recurso ordinario en vía administrativa** (**art. 90.3**).",
+   "No. Que quepa recurso contencioso no la suspende por sí solo. La suspensión cautelar solo opera si el interesado lo manifiesta (**art. 90.3**).",
+   "No. No hay que esperar al final del proceso contencioso (**art. 90.3**).",
+   "No. No es ejecutiva siempre: mientras quepa recurso administrativo, no lo es (**art. 90.3 y 98.1.b**)."
+  ]
+ },
+ "vo-15-014": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 90.4 de la Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No se marca. Es verdadera: el procedimiento complementario admite terminación convencional (**art. 90.4**).",
+   "No se marca. Es verdadera: su resolución pone fin a la vía administrativa (**art. 114.1.f**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Ni la terminación convencional ni la aceptación por el infractor de la resolución **suponen el reconocimiento de su responsabilidad** en el procedimiento sancionador (**art. 90.4**).",
+   "No se marca. Es verdadera: su resolución es **inmediatamente ejecutiva** (**art. 90.4**)."
+  ]
+ },
+ "vo-15-015": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 96.5 de la Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sí puede acordarse la tramitación simplificada en los sancionadores (**art. 96.5**).",
+   "No. Solo para infracciones **leves**, no para graves (**art. 96.5**).",
+   "Es esta. Lo acuerda el órgano competente para **iniciar**, si hay elementos para calificar la infracción como **leve** (**art. 96.5**).",
+   "No. No depende de que le parezca conveniente al que resuelve. Hace falta que sea **leve** y lo acuerda el que inicia (**art. 96.5**)."
+  ]
+ },
+ "vo-15-016": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 114.1 de la Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Los acuerdos iniciadores son actos de trámite, no ponen fin a la vía (**art. 114**).",
+   "Es esta. La resolución del **procedimiento complementario** del art. 90.4 pone fin a la vía administrativa (**art. 114.1.f**).",
+   "No. La propuesta de resolución es un acto de trámite (**art. 114**).",
+   "No. El art. 114 no dice eso de toda resolución sancionadora. Pone fin a la vía la que resuelve el **procedimiento complementario** (**art. 114.1.f**); las demás dependen de quién las dicte y del recurso."
+  ]
+ },
+ "vo-15-018": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 35.1 de la Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Solo se motivan los desistimientos **de la Administración** en procedimientos iniciados de oficio, no los del interesado (**art. 35.1.g**).",
+   "Es esta. Se motivan las **propuestas de resolución en los sancionadores** (**art. 35.1.h**).",
+   "No. Esta mezcla mal el art. 35.1.h: las propuestas son solo las **sancionadoras**. De responsabilidad patrimonial se motivan los **actos que la resuelven**, no la propuesta.",
+   "No. Se motivan los actos que **rechacen** pruebas, no los que las admiten (**art. 35.1.f**)."
+  ]
+ },
+ "vo-15-019": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 95.3 de la Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La caducidad **no produce por sí sola** la prescripción, pero los procedimientos caducados **no interrumpen** el plazo de prescripción (**art. 95.3**).",
+   "No. No es automático (**art. 95.3**).",
+   "No. Vale igual para todos los procedimientos, no solo los sancionadores (**art. 95.3**).",
+   "No. No hay ningún plazo de 6 meses tras la declaración (**art. 95.3**)."
+  ]
+ },
+ "vo-15-021": {
+  "bloque": "responsabilidad",
+  "precepto": "Arts. 12.1.a LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El TSJ no conoce de actos del Consejo de Ministros: esos van al Supremo (**art. 12.1.a LJCA**).",
+   "No. La Audiencia Nacional conoce de actos de Ministros y Secretarios de Estado (**art. 11.1.a**), no del Consejo de Ministros.",
+   "Es esta. Los actos del **Consejo de Ministros** van al Tribunal Supremo (**art. 12.1.a LJCA**).",
+   "No. Los Juzgados Centrales solo llegan a multas pequeñas de Ministros o Secretarios de Estado (**art. 9 y 8.2.b LJCA**)."
+  ]
+ },
+ "vo-15-022": {
+  "bloque": "responsabilidad",
+  "precepto": "Arts. 9.1.b y 8.2.b LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El TSJ no conoce de sanciones de Ministros (**art. 10 y 11 LJCA**).",
+   "No. La Audiencia Nacional se queda las que superan los 60.000 euros o los 6 meses de cese (**art. 11 LJCA**). Esta es de 50.000.",
+   "No. El Supremo es para actos del Consejo de Ministros (**art. 12.1.a LJCA**).",
+   "Es esta. Una multa de **50.000 euros**, que no supera 60.000, de un Ministro va a los **Juzgados Centrales** (**art. 9.1.b con 8.2.b LJCA**)."
+  ],
+  "ojo": "Regla: multas hasta 60.000 euros y ceses de hasta 6 meses, Juzgados Centrales. Más que eso, Audiencia Nacional."
+ },
+ "vo-15-023": {
+  "bloque": "responsabilidad",
+  "precepto": "Arts. 11.1.a y 9.1.b LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El Supremo es para el Consejo de Ministros (**art. 12.1.a LJCA**).",
+   "No. El TSJ no se ocupa de actos de Secretarios de Estado (**art. 11 LJCA**).",
+   "Es esta. Un cese de actividad de **un año** supera los 6 meses que llegan a los Juzgados Centrales, así que va a la **Audiencia Nacional** (**art. 11.1.a LJCA**).",
+   "No. Los Juzgados Centrales solo llegan a ceses de **hasta 6 meses** (**art. 8.2.b con 9.1.b LJCA**). Este dura un año."
+  ]
+ },
+ "vo-15-024": {
+  "bloque": "responsabilidad",
+  "precepto": "Arts. 25 a 31 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los principios de la potestad sancionadora están en la **Ley 40/2015**, capítulo III del título preliminar (**arts. 25 a 31**).",
+   "No. El Código Penal regula los delitos, no la potestad sancionadora administrativa.",
+   "No. La Ley 39/2015 regula el **procedimiento** sancionador (**arts. 63, 64, 85, 89 y 90**), no los principios.",
+   "No. Es una norma de régimen disciplinario de funcionarios, no la sede de los principios generales."
+  ],
+  "ojo": "Truco: principios en la Ley 40, procedimiento en la Ley 39."
+ },
+ "vo-15-025": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 25 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sí son **extensivas** a la potestad disciplinaria sobre el personal a su servicio (**art. 25.3**).",
+   "No. Es al revés: **no se aplican** a quienes se vinculan por la legislación de contratos o la patrimonial (**art. 25.4**).",
+   "Es esta. La potestad la ejercen los órganos que la tengan expresamente atribuida por **disposición de rango legal o reglamentario** (**art. 25.2**).",
+   "No. Es la ley la que reconoce la potestad (**art. 25.1**), y los órganos la ejercen por norma de rango legal o reglamentario (**art. 25.2**)."
+  ]
+ },
+ "vo-15-026": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 26 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sí pueden, cuando **favorecen** al infractor (**art. 26.2**).",
+   "No. Si perjudican, nunca tienen efecto retroactivo (**art. 26.1**).",
+   "Es esta. Producen efecto retroactivo en cuanto **favorezcan** al presunto infractor (**art. 26.2**).",
+   "No. La ley no lo prohíbe en general: lo permite cuando favorece (**art. 26.2**)."
+  ],
+  "ojo": "Irretroactividad con excepción: si favorece, sí se aplica hacia atrás."
+ },
+ "vo-15-027": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 27.4 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La irretroactividad habla de aplicar la norma vigente en el momento de los hechos (**art. 26.1**).",
+   "No. La responsabilidad habla de quién puede ser sancionado, a título de dolo o culpa (**art. 28**).",
+   "Es esta. Prohibir la analogía es parte de la **tipicidad** (**art. 27.4**).",
+   "No. La proporcionalidad se refiere a la adecuación de la sanción a la gravedad (**art. 29**)."
+  ]
+ },
+ "vo-15-028": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 28.3 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Si el deber es de varios conjuntamente, no se reparte: responden **solidariamente** (**art. 28.3**).",
+   "Es esta. Responden **de forma solidaria**, aunque si la sanción es pecuniaria y se puede, se individualiza por grado de participación (**art. 28.3**).",
+   "No. No es mancomunada: la ley dice solidaria (**art. 28.3**).",
+   "No. No es subsidiaria (**art. 28.3**)."
+  ]
+ },
+ "vo-15-029": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 27.3 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No pueden alterar la naturaleza ni los límites de las infracciones que fija la ley (**art. 27.3**).",
+   "No. Sí pueden contribuir a identificar mejor las conductas y precisar las sanciones (**art. 27.3**).",
+   "Es esta. Pueden introducir **especificaciones o graduaciones** al cuadro de infracciones y sanciones (**art. 27.3**).",
+   "No. No pueden crear nuevas infracciones ni sanciones, eso es de la ley (**art. 27.3**)."
+  ]
+ },
+ "vo-15-030": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 29.6 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es \"idéntica ocasión\", no \"distinta ocasión\" (**art. 29.6**).",
+   "No. Son el mismo o semejantes preceptos, no distintos (**art. 29.6**).",
+   "Es esta. **El mismo o semejantes preceptos, plan preconcebido o idéntica ocasión** (**art. 29.6**).",
+   "No. Fallan los dos extremos: preceptos distintos e idéntica ocasión mal combinados (**art. 29.6**)."
+  ]
+ },
+ "vo-15-031": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 29.4 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Podrá imponer la sanción en el **grado inferior** (**art. 29.4**).",
+   "No. No se sube de grado por adecuación, se baja (**art. 29.4**).",
+   "No. Ni \"deberá\" ni superior (**art. 29.4**).",
+   "No. Sí se especifica: el grado inferior (**art. 29.4**)."
+  ]
+ },
+ "vo-15-032": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 25.3 CE y art. 29.1 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La CE no autoriza eso a la Administración penitenciaria.",
+   "Es esta. La **Administración civil** no puede imponer sanciones que, directa o subsidiariamente, impliquen **privación de libertad** (**art. 25.3 CE**).",
+   "No. Ni siquiera de forma subsidiaria (**art. 25.3 CE**).",
+   "No. La CE dice lo contrario de lo que afirma esta opción sobre la Administración militar."
+  ]
+ },
+ "vo-15-033": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 30.1 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Tres años es para las **muy graves** (**art. 30.1**).",
+   "No. Cinco años no existe en este artículo (**art. 30.1**).",
+   "No. Un año no es plazo de infracciones (**art. 30.1**).",
+   "Es esta. Las graves prescriben a los **dos años** (**art. 30.1**)."
+  ],
+  "ojo": "Si la ley no fija plazos: infracciones **muy graves 3 años, graves 2 años, leves 6 meses**. Sanciones: **3 años, 2 años y 1 año**."
+ },
+ "vo-15-034": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 30.2 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. En las continuadas, el plazo no cuenta desde que la Administración lo supo, sino desde que **terminó la conducta** (**art. 30.2**).",
+   "Es esta. Las leves prescriben a los **seis meses**, contados desde que **finalizó la conducta infractora** (**art. 30.1 y 30.2**).",
+   "No. La apertura del expediente **interrumpe** la prescripción, no es el momento de inicio (**art. 30.2**).",
+   "No. Un año es el plazo de la sanción leve, no el de la infracción (**art. 30.1**)."
+  ]
+ },
+ "vo-15-035": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 30.2 y 30.3 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Interrumpe la prescripción **iniciar, con conocimiento del interesado, el procedimiento sancionador** (**art. 30.2**).",
+   "No. Las sanciones prescriben desde el día siguiente a que la resolución sea **ejecutable** o pase el plazo para recurrir (**art. 30.3**).",
+   "No. Se reinicia si el expediente está paralizado **más de un mes** por causa no imputable al presunto responsable (**art. 30.2**), no tres meses.",
+   "No. No cuenta desde que se dicta, sino desde el día siguiente a que sea ejecutable (**art. 30.3**)."
+  ]
+ },
+ "vo-21-001": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 63 de la Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Se inician **siempre de oficio**, nunca a solicitud del interesado (**art. 63.1**).",
+   "No. Instrucción y sanción se encomiendan a **órganos distintos**, no al mismo (**art. 63.1**).",
+   "Es esta. Un órgano es competente para iniciar cuando **así lo determinen las normas reguladoras** del procedimiento (**art. 63.1**).",
+   "No. No hay excepción de emergencia: **en ningún caso** se sanciona sin procedimiento (**art. 63.2**)."
+  ]
+ },
+ "vo-21-002": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 64.1 de la Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El acuerdo se comunica al instructor, con traslado de las actuaciones, y se notifica a los interesados, **entendiendo por tal al inculpado** (**art. 64.1**).",
+   "No. Lo que se comunica al denunciante es la **incoación**, y solo si las normas del procedimiento lo prevén (**art. 64.1**). La opción buena es la que copia el primer párrafo.",
+   "No. Las medidas provisionales que contiene son las acordadas por el órgano competente **para iniciar**, no para instruir (**art. 64.2.e**).",
+   "No. El pliego de cargos se **notifica** a los interesados, no se comunica (**art. 64.3**)."
+  ]
+ },
+ "vo-21-003": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 63 de la Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Siempre **de oficio** (**art. 63.1**).",
+   "No. No hay excepción por infracción leve: **en ningún caso** se sanciona sin procedimiento (**art. 63.2**).",
+   "Es esta. Si el infractor persiste de forma continuada, no se abren nuevos procedimientos hasta que haya una **primera resolución sancionadora ejecutiva** (**art. 63.3**).",
+   "No. No se comunica \"en todo caso\" al denunciante: solo si las normas lo prevén (**art. 64.1**)."
+  ]
+ },
+ "vo-21-004": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 62 de la Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La denuncia se pone en conocimiento de un órgano **administrativo**, no de uno colegiado (**art. 62.1**).",
+   "No. La ley dice que se **notifica** a los denunciantes la decisión (**art. 62.3**), no que se comunique, y la motivación es solo de la no iniciación.",
+   "No. Al denunciante que facilita pruebas con valor añadido se le **reduce** la multa. **Eximir** es para el primero en aportar pruebas (**art. 62.4**).",
+   "Es esta. Las denuncias deben **expresar la identidad** de quien las presenta y el relato de los hechos (**art. 62.2**)."
+  ]
+ },
+ "vo-21-005": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 55.2 de la Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No las hace el instructor designado: las hacen los órganos con funciones de **investigación, averiguación e inspección** (**art. 55.2**).",
+   "No. No las designa el instructor, sino el órgano competente para iniciar o resolver (**art. 55.2**).",
+   "No. En defecto de órganos de inspección, lo hace **quien determine** el órgano competente, no el instructor sin más (**art. 55.2**).",
+   "Es esta. Las hacen los órganos de investigación e inspección y, en su defecto, **la persona u órgano que determine** el competente para iniciar o resolver (**art. 55.2**)."
+  ]
+ },
+ "vo-21-006": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 56.2 de la Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es **antes** de iniciar, no una vez iniciado el procedimiento (**art. 56.2**).",
+   "No. Antes de iniciar no resuelve el que resuelve: es el que **inicia o instruye** (**art. 56.2**).",
+   "Es esta. Antes de la iniciación, el órgano competente para **iniciar o instruir**, de oficio o a instancia de parte (**art. 56.2**).",
+   "No. El que resuelve actúa una vez iniciado (**art. 56.1**), no antes."
+  ]
+ },
+ "vo-21-007": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 53.2.b de la Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Es de **no existencia**, no de existencia (**art. 53.2.b**).",
+   "No. Es casi igual, pero la ley dice responsabilidad **administrativa**, no \"sancionadora\" (**art. 53.2.b**).",
+   "No. Es de **no existencia** de responsabilidad (**art. 53.2.b**).",
+   "Es esta. Presunción de **no existencia de responsabilidad administrativa** mientras no se demuestre lo contrario (**art. 53.2.b**)."
+  ]
+ },
+ "vo-21-008": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 77.6 de la Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El informe como prueba se entiende **preceptivo** (**art. 77.6**).",
+   "No. No es facultativo (**art. 77.6**).",
+   "No. No es vinculante: es preceptivo (**art. 77.6**).",
+   "No. \"Pertinente\" no es una categoría de la ley (**art. 77.6**)."
+  ]
+ },
+ "vo-21-009": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 96.5 de la Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Lo estima el órgano competente para **iniciar**, con elementos para calificar la infracción como **leve**, sin oposición expresa del interesado (**art. 96.5**).",
+   "No. Es para infracciones **leves**, no graves (**art. 96.5**).",
+   "No. Lo acuerda el que **inicia**, no el que instruye, y en sancionadores no cabe la oposición expresa (**art. 96.5**).",
+   "No. Falla en las tres cosas: instruir, grave y oposición (**art. 96.5**)."
+  ]
+ },
+ "vo-21-010": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 85.3 de la Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Es el **infractor** quien reconoce, no el denunciante (**art. 85.1**).",
+   "No. Las reducciones son cuando la sanción tiene **solo carácter pecuniario**, no cuando es no pecuniaria (**art. 85.3**).",
+   "No. La eficacia depende del **desistimiento o renuncia** de acciones o recursos, no de caducidad (**art. 85.3**).",
+   "Es esta. Ese porcentaje de reducción **podrá incrementarse reglamentariamente** (**art. 85.3**)."
+  ]
+ },
+ "vo-21-011": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 89.1.b de la Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No hay que hacer propuesta: se archiva **sin propuesta** (**art. 89.1**).",
+   "Es esta. Si los hechos no quedan acreditados, el instructor **finaliza el procedimiento con archivo, sin propuesta de resolución** (**art. 89.1.b**).",
+   "No. No hace falta audiencia, porque no hay propuesta (**art. 89.1**).",
+   "No. No formula propuesta: archiva directamente (**art. 89.1**)."
+  ]
+ },
+ "vo-21-012": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 90.3 de la Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No desde que se dicta (**art. 90.3**).",
+   "No. Tampoco desde la notificación sin más (**art. 90.3**).",
+   "Es esta. Es ejecutiva cuando **no cabe contra ella ningún recurso ordinario en vía administrativa** (**art. 90.3**).",
+   "No. La publicación no es el momento (**art. 90.3**)."
+  ]
+ },
+ "vo-21-013": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 98.1 de la Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Un acto no es ejecutivo inmediatamente si **una disposición establece lo contrario** (**art. 98.1.c**).",
+   "No. Desconocer el domicilio no impide la ejecutividad (**art. 98.1**).",
+   "No. Sí hay circunstancias: suspensión, sancionadora con recurso administrativo posible, disposición en contra, o autorización superior (**art. 98.1**).",
+   "No. Lo que impide es que quepa **recurso en vía administrativa**, no el contencioso (**art. 98.1.b**)."
+  ]
+ },
+ "vo-21-014": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 114.2 de la Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Ponen fin a la vía los **actos de los miembros y órganos del Gobierno** (**art. 114.2.a**).",
+   "No. Son los Ministros y los **Secretarios de Estado**, no los Subsecretarios (**art. 114.2.b**).",
+   "No. El nivel es de **Director general** o superior, no de Subdirector general (**art. 114.2.c**).",
+   "No. Es salvo que **por ley** se establezca otra cosa, no por reglamento (**art. 114.2.d**)."
+  ],
+  "ojo": "Cuidado con los cambios de una palabra: Secretarios de Estado, Director general, por ley."
+ },
+ "vo-21-015": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 21.2 de la Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El plazo puede pasar de 6 meses si lo dice una **norma con rango de ley** o el **Derecho de la UE** (**art. 21.2**).",
+   "No. Un reglamento no puede ampliar más de 6 meses (**art. 21.2**).",
+   "No. Una instrucción u orden de servicio no es norma con rango de ley (**art. 21.2**).",
+   "No. Una orden ministerial es norma reglamentaria, no sirve (**art. 21.2**)."
+  ]
+ },
+ "vo-21-016": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 25.2 de la Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. En los iniciados de oficio y paralizados por causa del interesado, **no caduca**: se interrumpe el plazo (**art. 25.2**).",
+   "Es esta. Se **interrumpe el cómputo del plazo** para resolver y notificar (**art. 25.2**).",
+   "No. No se entiende desestimado: no hay silencio aquí (**art. 25.2**).",
+   "No. Tampoco hay desestimación por causas ajenas (**art. 25.2**)."
+  ]
+ },
+ "vo-21-017": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 35.1.h de la Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Las propuestas son solo las **sancionadoras**; no incluye las de responsabilidad patrimonial (**art. 35.1.h**).",
+   "Es esta. Propuestas **sancionadoras**, y actos que resuelven procedimientos **sancionadores o de responsabilidad patrimonial** (**art. 35.1.h**).",
+   "No. Las propuestas de responsabilidad patrimonial no están en la lista (**art. 35.1.h**).",
+   "No. Los actos que resuelven incluyen también los de responsabilidad patrimonial y las propuestas son solo sancionadoras (**art. 35.1.h**)."
+  ]
+ },
+ "vo-21-018": {
+  "bloque": "responsabilidad",
+  "precepto": "DA 1.ª de la Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No se marca. Sí figura: tributaria y aduanera (**DA 1.ª.2.a**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. El **orden mercantil** no está en la lista de especialidades (**DA 1.ª.2**).",
+   "No se marca. Sí figura: sancionadores en materia de tráfico y seguridad vial (**DA 1.ª.2.c**).",
+   "No se marca. Sí figura: extranjería (**DA 1.ª.2.c y d**)."
+  ]
+ },
+ "vo-21-019": {
+  "bloque": "responsabilidad",
+  "precepto": "Arts. 9.1.b y 8.2.b LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Multas de Ministros y Secretarios de Estado **de hasta 60.000 euros** (y ceses de hasta 6 meses) van a los **Juzgados Centrales** (**art. 9.1.b con 8.2.b LJCA**).",
+   "No. La Audiencia Nacional queda para las que superan esos límites (**art. 11 LJCA**).",
+   "No. El Supremo es para el Consejo de Ministros (**art. 12.1.a LJCA**).",
+   "No. El TSJ no conoce de actos de Ministros ni Secretarios de Estado."
+  ]
+ },
+ "vo-21-020": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 25.2 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No solo la ley: también el reglamento puede atribuir el ejercicio a un órgano (**art. 25.2**). Lo que exige ley es **reconocer** la potestad (**art. 25.1**).",
+   "No. Es incompleta: dice \"o reglamentario\" (**art. 25.2**).",
+   "Es esta. La atribuye **disposición de rango legal o reglamentario** (**art. 25.2**).",
+   "No. Solo reglamentaria deja fuera el rango legal (**art. 25.2**)."
+  ]
+ },
+ "vo-21-021": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 26.2 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La ley no habla de procedimientos en tramitación (**art. 26.2**).",
+   "No. La ley no habla de firmeza judicial (**art. 26.2**).",
+   "No. La ley no habla de firmeza administrativa (**art. 26.2**).",
+   "Es esta. Alcanza incluso a las **sanciones pendientes de cumplimiento** al entrar en vigor la nueva norma (**art. 26.2**)."
+  ]
+ },
+ "vo-21-022": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 27.4 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Las sanciones se delimitan por la **ley**, no por rango legal o reglamentario (**art. 27.2**).",
+   "No. Eso es legalidad (**art. 25.2**), y habla de potestad sancionadora.",
+   "Es esta. Las normas de infracciones y sanciones **no admiten analogía** (**art. 27.4**).",
+   "No. Eso es irretroactividad (**art. 26.1**)."
+  ]
+ },
+ "vo-21-023": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 28.3 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Lo que dice la ley es **solidaria** (**art. 28.3**).",
+   "No. Mancomunada no es la regla (**art. 28.3**).",
+   "Es esta. Responden **de forma solidaria** (**art. 28.3**).",
+   "No. \"Colegiada\" no existe en este artículo (**art. 28.3**)."
+  ]
+ },
+ "vo-21-024": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 29.5 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El grado inferior lo puede imponer el **órgano que resuelve**, no el instructor, y no es grado superior (**art. 29.4**).",
+   "No. Sí se puede sancionar como infracción continuada una pluralidad de acciones que infrinjan el mismo precepto (**art. 29.6**).",
+   "No. Es al revés: la comisión de las infracciones **no** debe resultar más beneficiosa que cumplir la norma (**art. 29.2**).",
+   "Es esta. Cuando una infracción lleva necesariamente a otra, se impone **solo la sanción de la más grave** (**art. 29.5**)."
+  ]
+ },
+ "vo-21-025": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 30.1 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No es un año en todo caso: lo dicen las leyes sectoriales, y si no, 6 meses para las leves (**art. 30.1**).",
+   "No. Esos plazos no son \"en todo caso\" (**art. 30.1**).",
+   "No. Se invierte: la sanción leve prescribe al año y la infracción a los 6 meses, pero solo si la ley no dice otra cosa (**art. 30.1**).",
+   "Es esta. Prescriben **según lo dispuesto en las leyes que las establezcan**; los plazos del art. 30.1 solo valen si la ley no fija nada (**art. 30.1**)."
+  ]
+ },
+ "vo-21-026": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 31 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. No se sancionan los hechos ya sancionados penal o administrativamente cuando hay **identidad de sujeto, hecho y fundamento** (**art. 31.1**).",
+   "No. Sí tiene previsión: el art. 31 regula la concurrencia de sanciones.",
+   "No. No es \"en ningún caso\": exige la triple identidad (**art. 31.1**).",
+   "No. Al revés: no pueden sancionarse con la triple identidad (**art. 31.1**)."
+  ],
+  "ojo": "Triple identidad: sujeto, hecho y fundamento (non bis in idem)."
+ },
+ "vo-13-001": {
+  "bloque": "responsabilidad",
+  "precepto": "Arts. 25 a 31 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los principios de la potestad sancionadora están en la **Ley 40/2015** (**arts. 25 a 31**).",
+   "No. El EBEP regula otras materias de empleo público; los principios generales están en la Ley 40.",
+   "No. La Ley 39/2015 regula el **procedimiento** sancionador (**arts. 63, 64, 85, 89 y 90**), no los principios.",
+   "No. Es el reglamento de sector público electrónico, sin relación con los principios sancionadores."
+  ],
+  "ojo": "Truco: principios en la Ley 40, procedimiento en la Ley 39."
+ }
+}
