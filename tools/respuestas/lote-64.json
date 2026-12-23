@@ -1,0 +1,1000 @@
+{
+ "c10-e1-001": {
+  "bloque": "sector",
+  "precepto": "Art. 47.2 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es correcta: son intradministrativos los de organismos y entidades de una misma Administración (**art. 47.2.b**).",
+   "Esta es la incorrecta, y por eso es la que hay que marcar. Lo firmado entre **dos o más Administraciones distintas** es un convenio **interadministrativo**, no intradministrativo (**art. 47.2.a**)."
+  ],
+  "ojo": "**Inter** = entre **distintas** Administraciones. **Intra** = dentro de **la misma**."
+ },
+ "c10-e1-002": {
+  "bloque": "sector",
+  "precepto": "Art. 47.1 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Esta es la incorrecta, y por eso es la que hay que marcar. Los convenios **no podrán** tener por objeto prestaciones propias de los contratos: si las tienen, se rigen por la **legislación de contratos** (**art. 47.1**).",
+   "No. Es correcta: los Protocolos Generales de Actuación no son convenios (**art. 47.1**)."
+  ]
+ },
+ "c10-e1-003": {
+  "bloque": "sector",
+  "precepto": "Art. 48.2 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. En un organismo autónomo firma su presidente o director, no el Ministro de adscripción (**art. 48.2**).",
+   "Es esta. En una **entidad pública empresarial** celebra convenios su **presidente o director** (**art. 48.2**)."
+  ]
+ },
+ "c10-e1-004": {
+  "bloque": "sector",
+  "precepto": "Art. 48.8 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Esta es la incorrecta, y por eso es la que hay que marcar. Los convenios se **perfeccionan** por el **consentimiento de las partes**; la inscripción en el Registro los hace **eficaces** (**art. 48.8**).",
+   "No. Es correcta: los convenios de la AGE son eficaces una vez inscritos (**art. 48.8**)."
+  ],
+  "ojo": "**Perfeccionar** = consentimiento (la firma). **Eficaz** = inscripción en el Registro (AGE)."
+ },
+ "c10-e1-005": {
+  "bloque": "sector",
+  "precepto": "Art. 48.8 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La publicación en el BOE no es facultativa: es **obligatoria**, en 10 días hábiles (**art. 48.8**).",
+   "Es esta. Inscripción en **5 días hábiles** desde la formalización (**art. 48.8**)."
+  ],
+  "ojo": "AGE: **inscribir** en 5 días hábiles, **publicar** en el BOE en 10 días hábiles."
+ },
+ "c10-e1-006": {
+  "bloque": "sector",
+  "precepto": "Art. 50.1 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es **preceptiva** una **memoria justificativa**: necesidad, oportunidad, impacto económico y carácter no contractual (**art. 50.1**).",
+   "No. La autorización previa de Hacienda no es solo para prorrogar: también para firmar, modificar y resolver por mutuo acuerdo (**art. 50.2.c**)."
+  ]
+ },
+ "c10-e1-007": {
+  "bloque": "sector",
+  "precepto": "Art. 50.2 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es correcta: los informes preceptivos se emiten en siete días hábiles y antes del perfeccionamiento (**art. 50.2.b**).",
+   "Esta es la incorrecta, y por eso es la que hay que marcar. Además del informe jurídico se exige la **autorización previa del Ministerio de Hacienda** (**art. 50.2.c**), no del Ministerio de la Presidencia."
+  ]
+ },
+ "c10-e1-008": {
+  "bloque": "sector",
+  "precepto": "Art. 49.h Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La duración **no podrá ser superior a cuatro años**, salvo previsión normativa (**art. 49.h.1.º**).",
+   "Es esta. La **prórroga** debe **comunicarse al Registro Electrónico estatal** (**art. 49.h.2.º**)."
+  ]
+ },
+ "c10-e1-009": {
+  "bloque": "sector",
+  "precepto": "Art. 49.h Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Esta es la incorrecta, y por eso es la que hay que marcar. La prórroga se acuerda **unánimemente**, no unilateralmente (**art. 49.h.2.º**).",
+   "No. Es correcta: se extinguen por cumplimiento o por causa de resolución (**art. 51.1**)."
+  ]
+ },
+ "c10-e1-010": {
+  "bloque": "sector",
+  "precepto": "Art. 51.2 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es correcta: el transcurso del plazo sin prórroga es causa de resolución (**art. 51.2.a**).",
+   "Esta es la incorrecta, y por eso es la que hay que marcar. La causa es la decisión **judicial** declaratoria de **nulidad**, no una decisión administrativa de anulabilidad (**art. 51.2.d**)."
+  ]
+ },
+ "c10-e1-011": {
+  "bloque": "sector",
+  "precepto": "Art. 53.1 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Se remiten al **Tribunal de Cuentas**, no a la IGAE, los que superan 600.000 euros (**art. 53.1**).",
+   "Es esta. Los convenios **sin compromisos económicos** no hay que remitirlos al Tribunal de Cuentas (**art. 53.1**)."
+  ],
+  "ojo": "Tribunal de Cuentas: más de **600.000 euros**, en **tres meses** desde la firma."
+ },
+ "c10-e1-012": {
+  "bloque": "sector",
+  "precepto": "Disp. adic. 8.ª Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El plazo de comunicación es de **cinco días hábiles**, no diez (**art. 48.8**, **art. 49.h**).",
+   "Es esta. El Registro depende de la **Secretaría de Estado de Administraciones Públicas** (hoy Política Territorial)."
+  ]
+ },
+ "c10-e2-001": {
+  "bloque": "sector",
+  "precepto": "Art. 88 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los organismos autónomos son solo un tipo de organismo público (**art. 98**).",
+   "No. Las agencias estatales son solo un tipo de organismo público (**art. 108 bis**).",
+   "Es esta. Los **organismos públicos** (autónomos, entidades públicas empresariales y agencias): son los creados para realizar actividades administrativas, de fomento, prestación o gestión de servicios (**art. 88**).",
+   "No. La sociedad mercantil estatal no es entidad de derecho público."
+  ]
+ },
+ "c10-e2-002": {
+  "bloque": "sector",
+  "precepto": "Art. 109 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Las agencias estatales ejecutan programas públicos, no supervisan sectores con independencia.",
+   "Es esta. Las **autoridades administrativas independientes**: regulan o supervisan sectores con independencia funcional (**art. 109.1**).",
+   "No. Las sociedades mercantiles son entidades privadas con control estatal.",
+   "No. Los consorcios sirven para fines comunes de varias entidades."
+  ]
+ },
+ "c10-e2-003": {
+  "bloque": "sector",
+  "precepto": "Art. 103 Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Los organismos autónomos no se definen por ingresos de mercado.",
+   "No. Las agencias estatales no se definen por ingresos de mercado.",
+   "No. Las autoridades administrativas independientes supervisan sectores, no se financian con mercado.",
+   "Es esta. La **entidad pública empresarial**: se financia con **ingresos de mercado** y combina potestades con actividades prestacionales (**art. 103.1**)."
+  ]
+ },
+ "c10-e2-004": {
+  "bloque": "sector",
+  "precepto": "Art. 118 Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Las agencias estatales las crea el Gobierno para programas de políticas públicas.",
+   "No. Las autoridades administrativas independientes supervisan sectores.",
+   "No. Los organismos autónomos dependen de una sola Administración.",
+   "Es esta. Los **consorcios**: entidades de derecho público creadas por varias Administraciones o entidades para fines de interés común (**art. 118**)."
+  ]
+ },
+ "c10-e2-005": {
+  "bloque": "sector",
+  "precepto": "Art. 98.1 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Las agencias estatales ejercen potestades con autonomía para ejecutar programas públicos.",
+   "No. Las autoridades administrativas independientes supervisan sectores.",
+   "Es esta. Los **organismos autónomos**: actividades propias de la Administración, de fomento, prestación, gestión de servicios o producción de bienes (**art. 98.1**).",
+   "No. Los consorcios los forman varias entidades."
+  ]
+ },
+ "c10-e2-006": {
+  "bloque": "sector",
+  "precepto": "Art. 128.2 Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Las agencias estatales son entidades de derecho público con potestades.",
+   "No. Las autoridades administrativas independientes supervisan sectores.",
+   "No. Los fondos sin personalidad jurídica no desarrollan actividades, son masas de bienes.",
+   "Es esta. La **fundación estatal**: actividades **sin ánimo de lucro** de interés general (**art. 128.2**)."
+  ]
+ },
+ "c10-e2-007": {
+  "bloque": "sector",
+  "precepto": "Art. 136 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Las agencias estatales sí tienen personalidad jurídica.",
+   "No. Las autoridades administrativas independientes sí tienen personalidad jurídica.",
+   "Es esta. Los **fondos sin personalidad jurídica**: masa de bienes creada por ley y adscrita a la AGE (**art. 137.1**).",
+   "No. La fundación estatal sí tiene personalidad jurídica."
+  ]
+ },
+ "c10-e2-008": {
+  "bloque": "sector",
+  "precepto": "Art. 108 bis Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Las **agencias estatales**: las crea el **Gobierno** para ejecutar programas de políticas públicas, con autonomía funcional y control de resultados (**art. 108 bis**).",
+   "No. Las autoridades administrativas independientes supervisan sectores, no ejecutan políticas del Gobierno.",
+   "No. Los organismos autónomos no tienen el contrato de gestión de las agencias.",
+   "No. La fundación estatal no ejerce potestades administrativas."
+  ]
+ },
+ "c10-e2-009": {
+  "bloque": "sector",
+  "precepto": "Art. 111 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Las agencias estatales son entidades de derecho público.",
+   "No. Las autoridades administrativas independientes son entidades de derecho público.",
+   "Es esta. Las **sociedades mercantiles estatales**: sociedades en que la participación directa de la AGE o del sector público estatal es **superior al 50 %** (**art. 111.1**).",
+   "No. Los consorcios son entidades de derecho público."
+  ]
+ },
+ "c10-e2-010": {
+  "bloque": "sector",
+  "precepto": "Art. 84.1.g Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Las autoridades administrativas independientes supervisan sectores económicos.",
+   "No. Los fondos sin personalidad jurídica son masas de bienes.",
+   "Es esta. La **universidad pública no transferida**: depende directamente del Estado y forma parte del sector público estatal (**art. 84.1.g**).",
+   "No. La fundación estatal no es una institución de educación superior."
+  ]
+ },
+ "c10-e3-001": {
+  "bloque": "sector",
+  "precepto": "Art. 114 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No hace falta una ley para crear una sociedad mercantil estatal.",
+   "Es esta. **Acuerdo del Consejo de Ministros**, que autoriza la creación de la sociedad mercantil estatal (**art. 114.1**).",
+   "No. No hace falta un real decreto: basta el acuerdo del Consejo de Ministros.",
+   "No. El convenio es la forma de crear consorcios, no sociedades."
+  ]
+ },
+ "c10-e3-002": {
+  "bloque": "sector",
+  "precepto": "Art. 87.3 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La ley solo se exige si se transforma en **agencia estatal** (**art. 87.3**).",
+   "No. Un acuerdo del Consejo de Ministros no basta para transformar.",
+   "Es esta. **Real Decreto**: las transformaciones se hacen por real decreto, aunque modifiquen la ley de creación (**art. 87.3**).",
+   "No. El convenio no sirve para transformar entidades."
+  ]
+ },
+ "c10-e3-003": {
+  "bloque": "sector",
+  "precepto": "Art. 123.1 Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La ley autoriza la participación de la AGE, pero el consorcio se crea por convenio.",
+   "No. No basta un acuerdo del Consejo de Ministros.",
+   "No. El real decreto no es la forma de creación de consorcios.",
+   "Es esta. **Convenio** entre las Administraciones u organismos participantes (**art. 123.1**), con autorización por ley si participa la AGE (**art. 123.2**)."
+  ]
+ },
+ "c10-e3-004": {
+  "bloque": "sector",
+  "precepto": "Art. 94.2 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La fusión no exige ley.",
+   "No. Basta una norma reglamentaria, no un acuerdo del Consejo de Ministros.",
+   "Es esta. **Norma reglamentaria**: la fusión se hace por reglamento, aunque modifique la ley de creación (**art. 94.2**).",
+   "No. El convenio no sirve para fusionar organismos."
+  ]
+ },
+ "c10-e3-005": {
+  "bloque": "sector",
+  "precepto": "Art. 91.1 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Ley**: la creación de los organismos públicos se efectúa por ley (**art. 91.1**).",
+   "No. El Consejo de Ministros aprueba el anteproyecto, pero la creación es por ley.",
+   "No. Un real decreto no crea organismos públicos, aprueba sus estatutos.",
+   "No. El convenio no crea organismos autónomos."
+  ]
+ },
+ "c10-e3-006": {
+  "bloque": "sector",
+  "precepto": "Art. 93.2 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los estatutos no se aprueban por ley.",
+   "No. No basta un acuerdo del Consejo de Ministros: es real decreto.",
+   "Es esta. **Real Decreto** del Consejo de Ministros, a propuesta de Hacienda y del Ministerio de adscripción (**art. 93.2**).",
+   "No. Los estatutos no se aprueban por convenio."
+  ]
+ },
+ "c10-e3-007": {
+  "bloque": "sector",
+  "precepto": "Art. 87.3 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Ley**: la transformación **en agencia estatal** exige ley (**art. 87.3**).",
+   "No. Un acuerdo del Consejo de Ministros no basta para crear una agencia.",
+   "No. El real decreto es la regla general, pero para agencias exige ley.",
+   "No. El convenio no sirve para transformar."
+  ],
+  "ojo": "Transformar: **Real Decreto**. Excepción: transformar **en agencia estatal**, que exige **ley**."
+ },
+ "c10-e3-008": {
+  "bloque": "sector",
+  "precepto": "Art. 133.1 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Ley**: la creación de las fundaciones del sector público estatal se realiza por ley (**art. 133.1**).",
+   "No. El acuerdo del Consejo de Ministros se usa para sociedades mercantiles.",
+   "No. Un real decreto aprueba los estatutos, no crea la fundación (**art. 133.3**).",
+   "No. El convenio es la forma de crear consorcios."
+  ]
+ },
+ "c10-e3-009": {
+  "bloque": "sector",
+  "precepto": "Art. 109 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Ley**: las autoridades administrativas independientes se crean por ley (**art. 109**).",
+   "No. El acuerdo del Consejo de Ministros no las crea.",
+   "No. Un real decreto no las crea: aprueba su estatuto.",
+   "No. El convenio no las crea."
+  ]
+ },
+ "c10-e3-010": {
+  "bloque": "sector",
+  "precepto": "Art. 87.3 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La ley no es necesaria cuando se transforma en una entidad pública empresarial.",
+   "No. Un acuerdo del Consejo de Ministros no basta para transformar.",
+   "Es esta. **Real Decreto**: transformar una agencia en entidad pública empresarial se hace por real decreto, porque la excepción solo afecta a transformar en agencia (**art. 87.3**).",
+   "No. El convenio no sirve para transformar."
+  ]
+ },
+ "c10-e4-001": {
+  "bloque": "sector",
+  "precepto": "Art. 82.1 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es verdadero: la gestión del Inventario no depende del Ministerio de la Presidencia (**art. 82.1**).",
+   "Es esta. Falso: el Inventario depende de la **Intervención General de la Administración del Estado** (IGAE), no del Ministerio de la Presidencia (**art. 82.1**)."
+  ]
+ },
+ "c10-e4-002": {
+  "bloque": "sector",
+  "precepto": "Art. 84.1.g Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Verdadero. las **universidades públicas no transferidas** forman parte del sector público institucional estatal (**art. 84.1.g**).",
+   "No. No es falso: las **universidades públicas no transferidas** forman parte del sector público institucional estatal (**art. 84.1.g**)."
+  ]
+ },
+ "c10-e4-003": {
+  "bloque": "sector",
+  "precepto": "Art. 84.1 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es verdadero: las **autoridades administrativas independientes** no son organismos públicos: se enumeran aparte de ellos en el sector público institucional (**art. 84.1.b**).",
+   "Es esta. Falso. las **autoridades administrativas independientes** no son organismos públicos: se enumeran aparte de ellos en el sector público institucional (**art. 84.1.b**)."
+  ]
+ },
+ "c10-e4-004": {
+  "bloque": "sector",
+  "precepto": "Art. 84.1.a Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Verdadero. los organismos públicos de la AGE son **organismos autónomos, entidades públicas empresariales y agencias estatales** (**art. 84.1.a**).",
+   "No. No es falso: los organismos públicos de la AGE son **organismos autónomos, entidades públicas empresariales y agencias estatales** (**art. 84.1.a**)."
+  ]
+ },
+ "c10-e4-005": {
+  "bloque": "sector",
+  "precepto": "Art. 85.2 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Verdadero. el **control de eficacia** lo ejerce el Departamento de adscripción, mediante las inspecciones de servicios (**art. 85.2**).",
+   "No. No es falso: el **control de eficacia** lo ejerce el Departamento de adscripción, mediante las inspecciones de servicios (**art. 85.2**)."
+  ],
+  "ojo": "**Control de eficacia**: el Departamento de adscripción. **Supervisión continua**: Hacienda, por la IGAE."
+ },
+ "c10-e4-006": {
+  "bloque": "sector",
+  "precepto": "Art. 85.3 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es verdadero: la **supervisión continua** corresponde al **Ministerio de Hacienda, a través de la IGAE**, no al Consejo de Ministros (**art. 85.3**).",
+   "Es esta. Falso. la **supervisión continua** corresponde al **Ministerio de Hacienda, a través de la IGAE**, no al Consejo de Ministros (**art. 85.3**)."
+  ]
+ },
+ "c10-e4-007": {
+  "bloque": "sector",
+  "precepto": "Art. 84.1 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es verdadero: las **mancomunidades** son entidades locales: no están en el sector público institucional estatal (**art. 84.1**).",
+   "Es esta. Falso. las **mancomunidades** son entidades locales: no están en el sector público institucional estatal (**art. 84.1**)."
+  ]
+ },
+ "c10-e4-008": {
+  "bloque": "sector",
+  "precepto": "Art. 87.3 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es verdadero: transformar un organismo autónomo **en agencia estatal** exige **ley**, no real decreto (**art. 87.3**).",
+   "Es esta. Falso. transformar un organismo autónomo **en agencia estatal** exige **ley**, no real decreto (**art. 87.3**)."
+  ]
+ },
+ "c10-e4-009": {
+  "bloque": "sector",
+  "precepto": "Art. 91.1 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es verdadero: los organismos públicos se crean **por ley**, no por real decreto (**art. 91.1**).",
+   "Es esta. Falso. los organismos públicos se crean **por ley**, no por real decreto (**art. 91.1**)."
+  ]
+ },
+ "c10-e4-010": {
+  "bloque": "sector",
+  "precepto": "Art. 93.2 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Verdadero. los **estatutos** se aprueban por real decreto del Consejo de Ministros, a propuesta conjunta de Hacienda y el Ministerio de adscripción (**art. 93.2**).",
+   "No. No es falso: los **estatutos** se aprueban por real decreto del Consejo de Ministros, a propuesta conjunta de Hacienda y el Ministerio de adscripción (**art. 93.2**)."
+  ]
+ },
+ "c10-e4-011": {
+  "bloque": "sector",
+  "precepto": "Arts. 98 y 103 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es verdadero: lo que describe es a los **organismos autónomos** (**art. 98.1**). Las entidades públicas empresariales se financian con ingresos de mercado (**art. 103.1**).",
+   "Es esta. Falso. lo que describe es a los **organismos autónomos** (**art. 98.1**). Las entidades públicas empresariales se financian con ingresos de mercado (**art. 103.1**)."
+  ]
+ },
+ "c10-e4-012": {
+  "bloque": "sector",
+  "precepto": "Art. 100.1 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Verdadero. el personal de los organismos autónomos es **funcionario o laboral** (**art. 100.1**).",
+   "No. No es falso: el personal de los organismos autónomos es **funcionario o laboral** (**art. 100.1**)."
+  ]
+ },
+ "c10-e4-013": {
+  "bloque": "sector",
+  "precepto": "Art. 103.1 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es verdadero: la financiación con **ingresos de mercado** es la nota propia de la **entidad pública empresarial** (**art. 103.1**); el organismo autónomo no se define así.",
+   "Es esta. Falso. la financiación con **ingresos de mercado** es la nota propia de la **entidad pública empresarial** (**art. 103.1**); el organismo autónomo no se define así."
+  ]
+ },
+ "c10-e4-014": {
+  "bloque": "sector",
+  "precepto": "Art. 108 bis Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Verdadero. las **agencias estatales** las crea el Gobierno para cumplir programas de políticas públicas de la AGE (**art. 108 bis**).",
+   "No. No es falso: las **agencias estatales** las crea el Gobierno para cumplir programas de políticas públicas de la AGE (**art. 108 bis**)."
+  ]
+ },
+ "c10-e4-015": {
+  "bloque": "sector",
+  "precepto": "Art. 109.2 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es verdadero: las autoridades administrativas independientes actúan con **independencia** de cualquier interés empresarial y del Ministerio, no de forma dependiente (**art. 109**).",
+   "Es esta. Falso. las autoridades administrativas independientes actúan con **independencia** de cualquier interés empresarial y del Ministerio, no de forma dependiente (**art. 109**)."
+  ]
+ },
+ "c10-e4-016": {
+  "bloque": "sector",
+  "precepto": "Art. 109 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Verdadero. las **autoridades administrativas independientes** se crean por ley.",
+   "No. No es falso: las **autoridades administrativas independientes** se crean por ley."
+  ]
+ },
+ "c10-e4-017": {
+  "bloque": "sector",
+  "precepto": "Art. 123 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es verdadero: los **consorcios** se crean por **convenio**, y si participa la AGE, la creación se autoriza por ley (**art. 123**).",
+   "Es esta. Falso. los **consorcios** se crean por **convenio**, y si participa la AGE, la creación se autoriza por ley (**art. 123**)."
+  ]
+ },
+ "c10-e4-018": {
+  "bloque": "sector",
+  "precepto": "Art. 133.1 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Verdadero. las **fundaciones** del sector público estatal se crean por **ley** (**art. 133.1**).",
+   "No. No es falso: las **fundaciones** del sector público estatal se crean por **ley** (**art. 133.1**)."
+  ]
+ },
+ "c10-e4-019": {
+  "bloque": "sector",
+  "precepto": "Art. 137.1 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es verdadero: los **fondos sin personalidad jurídica** se crean por **ley**, no por convenio (**art. 137.1**).",
+   "Es esta. Falso. los **fondos sin personalidad jurídica** se crean por **ley**, no por convenio (**art. 137.1**)."
+  ]
+ },
+ "c10-e4-020": {
+  "bloque": "sector",
+  "precepto": "Art. 123.2 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Verdadero. si participa la AGE en un **consorcio**, su creación debe autorizarse **por ley** (**art. 123.2.a**).",
+   "No. No es falso: si participa la AGE en un **consorcio**, su creación debe autorizarse **por ley** (**art. 123.2.a**)."
+  ]
+ },
+ "c10-e5-001": {
+  "bloque": "interadministrativas",
+  "precepto": "art. 142.c Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es técnica de cooperación: la Plataforma Digital de Colaboración entre las Administraciones es de colaboración (**art. 142.c**).",
+   "Es esta. Es **técnica de colaboración**: la Plataforma Digital de Colaboración entre las Administraciones (**art. 142.c**)."
+  ]
+ },
+ "c10-e5-002": {
+  "bloque": "interadministrativas",
+  "precepto": "art. 144.1.d Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es **técnica de cooperación**: prestar medios materiales, económicos o personales a otra Administración (**art. 144.1.d**).",
+   "No. No es técnica de colaboración: prestar medios materiales, económicos o personales a otra Administración es de cooperación (**art. 144.1.d**)."
+  ]
+ },
+ "c10-e5-003": {
+  "bloque": "interadministrativas",
+  "precepto": "art. 144.1.f Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es **técnica de cooperación**: emitir informes **no preceptivos** para que otra Administración exprese su criterio (**art. 144.1.f**).",
+   "No. No es técnica de colaboración: emitir informes **no preceptivos** para que otra Administración exprese su criterio es de cooperación (**art. 144.1.f**)."
+  ]
+ },
+ "c10-e5-004": {
+  "bloque": "interadministrativas",
+  "precepto": "art. 142.e Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es técnica de cooperación: el deber de asistencia y auxilio para atender solicitudes de otras Administraciones es de colaboración (**art. 142.e**).",
+   "Es esta. Es **técnica de colaboración**: el deber de asistencia y auxilio para atender solicitudes de otras Administraciones (**art. 142.e**)."
+  ]
+ },
+ "c10-e5-005": {
+  "bloque": "interadministrativas",
+  "precepto": "art. 144.1.b Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es **técnica de cooperación**: participar en órganos consultivos de otras Administraciones (**art. 144.1.b**).",
+   "No. No es técnica de colaboración: participar en órganos consultivos de otras Administraciones es de cooperación (**art. 144.1.b**)."
+  ]
+ },
+ "c10-e5-006": {
+  "bloque": "interadministrativas",
+  "precepto": "art. 142.a Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es técnica de cooperación: suministrar información, datos o documentos que otra Administración necesita es de colaboración (**art. 142.a**).",
+   "Es esta. Es **técnica de colaboración**: suministrar información, datos o documentos que otra Administración necesita (**art. 142.a**)."
+  ]
+ },
+ "c10-e5-007": {
+  "bloque": "interadministrativas",
+  "precepto": "art. 142.b Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es técnica de cooperación: incluir en un sistema integrado las carpetas ciudadanas es de colaboración (**art. 142.b**).",
+   "Es esta. Es **técnica de colaboración**: incluir en un sistema integrado las carpetas ciudadanas (**art. 142.b**)."
+  ]
+ },
+ "c10-e5-008": {
+  "bloque": "interadministrativas",
+  "precepto": "art. 144.1.c Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es **técnica de cooperación**: participar en organismos públicos dependientes de otra Administración (**art. 144.1.c**).",
+   "No. No es técnica de colaboración: participar en organismos públicos dependientes de otra Administración es de cooperación (**art. 144.1.c**)."
+  ]
+ },
+ "c10-e5-009": {
+  "bloque": "interadministrativas",
+  "precepto": "art. 144.1.e Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es **técnica de cooperación**: la cooperación para aplicar de forma coordinada la normativa de una materia (**art. 144.1.e**).",
+   "No. No es técnica de colaboración: la cooperación para aplicar de forma coordinada la normativa de una materia es de cooperación (**art. 144.1.e**)."
+  ]
+ },
+ "c10-e5-010": {
+  "bloque": "interadministrativas",
+  "precepto": "art. 142.d Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es técnica de cooperación: crear y mantener sistemas integrados de información administrativa es de colaboración (**art. 142.d**).",
+   "Es esta. Es **técnica de colaboración**: crear y mantener sistemas integrados de información administrativa (**art. 142.d**)."
+  ],
+  "ojo": "**Colaboración** (art. 142) = **deber**: dar información, auxilio, plataformas y sistemas comunes. **Cooperación** (art. 144) = **voluntaria**: medios, órganos, informes no preceptivos."
+ },
+ "c10-e6-001": {
+  "bloque": "interadministrativas",
+  "precepto": "Art. 146 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es multilateral: reúne al Presidente del Gobierno con los de todas las Comunidades Autónomas (**art. 146.1**).",
+   "No. No es bilateral, porque participan todas las Comunidades Autónomas.",
+   "Es esta. Es de ámbito general: no se limita a una materia (**art. 146.1**).",
+   "No. No es de ámbito sectorial: no se limita a una materia."
+  ],
+  "correctas": [
+   0,
+   2
+  ],
+  "ojo": "**Conferencia de Presidentes**: multilateral y de ámbito **general**."
+ },
+ "c10-e6-002": {
+  "bloque": "interadministrativas",
+  "precepto": "Art. 147 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es multilateral: reúne a la AGE y a las Comunidades Autónomas (**art. 147.1**).",
+   "No. No es bilateral: participan la AGE y todas las Comunidades Autónomas.",
+   "No. No es de ámbito general: cada Conferencia Sectorial es de una materia.",
+   "Es esta. Es de ámbito sectorial determinado: se ocupa de una materia concreta (**art. 147.1**)."
+  ],
+  "correctas": [
+   0,
+   3
+  ],
+  "ojo": "**Conferencia Sectorial**: multilateral y de ámbito **sectorial**."
+ },
+ "c10-e6-003": {
+  "bloque": "interadministrativas",
+  "precepto": "Art. 153 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es multilateral: solo participan dos Administraciones.",
+   "Es esta. Es bilateral: reúne a la AGE y a una sola Comunidad Autónoma, con igual número de representantes (**art. 153.1**).",
+   "Es esta. Es de ámbito general: trata los asuntos entre ambas Administraciones (**art. 153**).",
+   "No. No es sectorial: no se limita a una materia."
+  ],
+  "correctas": [
+   1,
+   2
+  ],
+  "ojo": "**Comisión Bilateral de Cooperación**: bilateral (AGE y una Comunidad)."
+ },
+ "c10-e6-004": {
+  "bloque": "interadministrativas",
+  "precepto": "Art. 154 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es multilateral: reúne a Administraciones de territorios coincidentes o limítrofes (**art. 154.1**).",
+   "No. No es bilateral: participan varias Administraciones.",
+   "Es esta. Es de ámbito general: mejora la coordinación de la prestación de servicios en un territorio (**art. 154.1**).",
+   "No. No es de ámbito sectorial: no se limita a una materia."
+  ],
+  "correctas": [
+   0,
+   2
+  ]
+ },
+ "c10-sup13-001": {
+  "bloque": "sector",
+  "precepto": "Art. 47.1 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Un Protocolo General de Actuación solo recoge declaraciones de intención, no efectos jurídicos.",
+   "Es esta. Un **convenio**: acuerdo con efectos jurídicos entre organismos públicos para un fin común (**art. 47.1**).",
+   "No. No es un contrato: no hay prestación a cambio de precio, sino un fin común.",
+   "No. Crear una entidad de derecho público no es lo que se pide."
+  ]
+ },
+ "c10-sup13-002": {
+  "bloque": "sector",
+  "precepto": "Art. 47.2.b Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Interadministrativo es entre Administraciones distintas.",
+   "No. La ley no tiene la categoría de convenio privado: privado es el firmado con un sujeto privado.",
+   "Es esta. **Intradministrativo**: lo firman dos organismos de **una misma Administración** (la AGE) (**art. 47.2.b**).",
+   "No. El convenio subadministrativo no existe en la ley."
+  ]
+ },
+ "c10-sup13-003": {
+  "bloque": "sector",
+  "precepto": "Art. 48.2 Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. También son competentes los presidentes o directores de los organismos.",
+   "No. No solo Ministros y Secretarios de Estado.",
+   "No. No hace falta autorización del Consejo de Ministros para firmar.",
+   "Es esta. Sí: en la AGE los convenios los celebran los **Ministros**, y los **presidentes o directores** de los organismos públicos (**art. 48.2**)."
+  ]
+ },
+ "c10-sup13-004": {
+  "bloque": "sector",
+  "precepto": "Art. 48.8 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La inscripción da eficacia, no perfecciona.",
+   "No. La publicación no perfecciona el convenio.",
+   "Es esta. El **6 de mayo**: los convenios se **perfeccionan** por el consentimiento de las partes (**art. 48.8**).",
+   "No. El día siguiente a la publicación no marca el perfeccionamiento."
+  ]
+ },
+ "c10-sup13-005": {
+  "bloque": "sector",
+  "precepto": "Art. 48.8 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **13 de mayo**: en la AGE son **eficaces una vez inscritos** en el Registro (**art. 48.8**).",
+   "No. La publicación en el BOE no es la que da eficacia.",
+   "No. La firma perfecciona, pero la eficacia llega con la inscripción.",
+   "No. No son eficaces en el momento de formalizarse."
+  ]
+ },
+ "c10-sup13-006": {
+  "bloque": "sector",
+  "precepto": "Art. 48.8 Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La inscripción sí es necesaria: da eficacia.",
+   "No. El plazo es de cinco días hábiles, no tres.",
+   "No. El plazo no es de diez días hábiles, es de cinco.",
+   "Es esta. Sí, está dentro de los **5 días hábiles** desde la formalización (**art. 48.8**)."
+  ]
+ },
+ "c10-sup13-007": {
+  "bloque": "sector",
+  "precepto": "Art. 48.8 Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Sí es obligatoria la publicación en el BOE.",
+   "No. El plazo de publicación es de diez días hábiles, no cinco.",
+   "No. El plazo no es de tres meses.",
+   "Es esta. Sí: se publica en el BOE en **10 días hábiles** desde la formalización (**art. 48.8**)."
+  ]
+ },
+ "c10-sup13-008": {
+  "bloque": "sector",
+  "precepto": "Art. 50.1 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No hay audiencia pública previa a la firma.",
+   "No. La autorización previa que se exige es la del Ministerio de Hacienda, no la de la IGAE.",
+   "Es esta. Una **memoria justificativa**: necesidad, oportunidad, impacto económico y carácter no contractual (**art. 50.1**).",
+   "No. El Punto de Acceso General no es un trámite previo de los convenios."
+  ]
+ },
+ "c10-sup13-009": {
+  "bloque": "sector",
+  "precepto": "Art. 49.h.1.º Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Sí: **no más de cuatro años**, salvo que una norma prevea un plazo superior (**art. 49.h.1.º**).",
+   "No. La duración sí puede ser superior si la norma lo prevé, así que \"en ningún caso\" es incorrecto.",
+   "No. El límite no es de cinco años.",
+   "No. El límite no es de dos años."
+  ]
+ },
+ "c10-sup13-010": {
+  "bloque": "sector",
+  "precepto": "Art. 49.h.2.º Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. No: la prórroga se acuerda **antes de la finalización** del plazo, y ya habría terminado (**art. 49.h.2.º**).",
+   "No. Una vez finalizado el plazo, ya no se puede prorrogar.",
+   "No. Tampoco de tres años: la prórroga máxima es de cuatro, y solo antes de que acabe.",
+   "No. No se prorroga salvo oposición: exige acuerdo unánime y antes de acabar."
+  ]
+ },
+ "c10-sup13-011": {
+  "bloque": "sector",
+  "precepto": "Art. 53.1 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No todos los convenios deben remitirse.",
+   "No. El límite no son 300.000 euros, son 600.000.",
+   "Es esta. No, porque los compromisos (550.000 euros) **no superan 600.000** (**art. 53.1**).",
+   "No. Sí se remiten los que superan 600.000 euros."
+  ]
+ },
+ "c10-sup13-012": {
+  "bloque": "sector",
+  "precepto": "Art. 53.1 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El plazo no son seis meses.",
+   "No. Diez días hábiles es el plazo de otros trámites, no este.",
+   "Es esta. **Tres meses** desde la suscripción (**art. 53.1**).",
+   "No. Cinco días hábiles es el plazo de inscripción, no el del Tribunal de Cuentas."
+  ]
+ },
+ "c10-sup13-013": {
+  "bloque": "sector",
+  "precepto": "Art. 51.2.a Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No hay prórroga automática.",
+   "Es esta. Se **extingue**, si no se había prorrogado: es causa de resolución (**art. 51.2.a**).",
+   "No. No hay prórroga automática de dos años.",
+   "No. No hay obligación de publicar la finalización en diez días."
+  ]
+ },
+ "c10-sup13-014": {
+  "bloque": "sector",
+  "precepto": "Art. 51.2 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Esta es la que NO es causa de resolución, y por eso es la que hay que marcar. El acuerdo debe ser **unánime de todos los firmantes**, no unilateral (**art. 51.2.b**).",
+   "No. Sí es causa de resolución: el transcurso del plazo sin prórroga (**art. 51.2.a**).",
+   "No. Sí es causa de resolución: el incumplimiento de obligaciones (**art. 51.2.c**).",
+   "No. Sí es causa de resolución: la decisión judicial de nulidad (**art. 51.2.d**)."
+  ]
+ },
+ "c10-sup13-015": {
+  "bloque": "sector",
+  "precepto": "Disp. adic. 8.ª Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El plazo de comunicación no es de siete días, es de cinco.",
+   "No. La modificación se comunica al Registro, no se publica en el BOE en cinco días.",
+   "Es esta. Se comunica al Registro por el órgano que suscribió el convenio, en **cinco días** desde que ocurra el hecho inscribible (**disp. adic. 8.ª**).",
+   "No. La modificación se comunica al Registro, no se publica en el BOE en diez días."
+  ]
+ },
+ "c10-sup14-001": {
+  "bloque": "sector",
+  "precepto": "Art. 87.3 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Por **ley**: transformar en **agencia estatal** exige ley (**art. 87.3**).",
+   "No. El real decreto vale en general, pero no si se transforma en agencia.",
+   "No. Una orden ministerial no basta para transformar.",
+   "No. La IGAE no resuelve transformaciones."
+  ]
+ },
+ "c10-sup14-002": {
+  "bloque": "sector",
+  "precepto": "Art. 84.1 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Las universidades públicas transferidas dependen de las Comunidades Autónomas; solo las no transferidas están incluidas.",
+   "Es esta. Las **sociedades mercantiles estatales** (**art. 84.1.c**).",
+   "No. Los órganos constitucionales no son sector público institucional.",
+   "No. Los partidos políticos no forman parte del sector público."
+  ]
+ },
+ "c10-sup14-003": {
+  "bloque": "sector",
+  "precepto": "Art. 88 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No todas están adscritas a Hacienda.",
+   "Es esta. Están **adscritas a la AGE**, directamente o a través de otro organismo público (**art. 88**).",
+   "No. No solo a una Secretaría de Estado.",
+   "No. La adscripción sí afecta al control de eficacia (**art. 85.2**)."
+  ]
+ },
+ "c10-sup14-004": {
+  "bloque": "sector",
+  "precepto": "Art. 103.1 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No se financia solo con transferencias de los Presupuestos.",
+   "Es esta. Se financia **mayoritariamente con ingresos de mercado** (**art. 103.1**).",
+   "No. Tiene personalidad jurídica propia.",
+   "No. Además de actividades administrativas, ejerce actividades prestacionales o de producción de bienes."
+  ]
+ },
+ "c10-sup14-005": {
+  "bloque": "sector",
+  "precepto": "Art. 104 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No se rigen siempre exclusivamente por el Derecho administrativo.",
+   "Es esta. Se rigen por el **Derecho privado**, salvo en la formación de la voluntad de sus órganos, el ejercicio de potestades administrativas y lo que la Ley 40 regula para ellas (**art. 104**).",
+   "No. Cuando ejercen potestades administrativas se aplica el Derecho administrativo.",
+   "No. Son entidades con personalidad jurídica propia, no órganos sin ella."
+  ]
+ },
+ "c10-sup14-006": {
+  "bloque": "sector",
+  "precepto": "Art. 84.1.e Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No ejerce potestades públicas con carácter general.",
+   "No. No es un organismo autónomo.",
+   "Es esta. Se integra en el **sector público institucional estatal** (**art. 84.1.e**).",
+   "No. No es Administración Pública a todos los efectos."
+  ]
+ },
+ "c10-sup14-007": {
+  "bloque": "sector",
+  "precepto": "Art. 123.1 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No se crea solo por ley: se crea por convenio, con autorización por ley si participa la AGE.",
+   "Es esta. Mediante **convenio**, publicado en el BOE junto con los estatutos (**art. 123**).",
+   "No. No se crea por orden ministerial.",
+   "No. No basta el acuerdo de la Conferencia Sectorial: hace falta convenio."
+  ]
+ },
+ "c10-sup14-008": {
+  "bloque": "sector",
+  "precepto": "Art. 85.3 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El Tribunal de Cuentas fiscaliza externamente, no es la supervisión continua.",
+   "Es esta. Por el **Ministerio de Hacienda, a través de la IGAE** (**art. 85.3**).",
+   "No. El Consejo de Estado no supervisa estas entidades.",
+   "No. El Ministerio de adscripción ejerce el control de eficacia, no la supervisión continua."
+  ]
+ },
+ "c10-sup14-009": {
+  "bloque": "sector",
+  "precepto": "Art. 85.3 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No se limita a la legalidad de los contratos.",
+   "Es esta. Comprueba que **subsisten las circunstancias** que justificaron su creación y su **sostenibilidad financiera** (**art. 85.3**).",
+   "No. No se limita al cumplimiento de objetivos presupuestarios.",
+   "No. No se trata de ajustarse a las decisiones de las Conferencias Sectoriales."
+  ]
+ },
+ "c10-sup14-010": {
+  "bloque": "sector",
+  "precepto": "Art. 87.2 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No supone la extinción de su personalidad.",
+   "No. No altera las condiciones financieras de las obligaciones asumidas (**art. 87.2**).",
+   "Es esta. La transformación se hace **conservando su personalidad jurídica** (**art. 87.2**).",
+   "No. No exige ley orgánica."
+  ]
+ },
+ "c10-sup14-011": {
+  "bloque": "interadministrativas",
+  "precepto": "Art. 142.a Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **suministro de información** es una técnica de **colaboración** (**art. 142.a**).",
+   "No. Participar en órganos consultivos de otra Administración es técnica de cooperación (**art. 144.1.b**).",
+   "No. La delegación no es técnica de colaboración ni es obligatoria.",
+   "No. Los informes no preceptivos son técnica de cooperación (**art. 144.1.f**)."
+  ]
+ },
+ "c10-sup14-012": {
+  "bloque": "interadministrativas",
+  "precepto": "Art. 140.1 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Supremacía de la AGE no es un principio: la ley habla de coordinación.",
+   "Es esta. **Lealtad institucional** (**art. 140.1.a**).",
+   "No. La dependencia jerárquica no rige entre Administraciones distintas.",
+   "No. La unidad orgánica no es un principio del art. 140."
+  ]
+ },
+ "c10-sup14-013": {
+  "bloque": "interadministrativas",
+  "precepto": "Art. 141.2 Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No puede negarse siempre.",
+   "No. No hace falta una ley para proporcionar información.",
+   "No. No se dirige al Consejo de Ministros.",
+   "Es esta. Debe facilitarla, salvo que **no esté facultada**, no tenga medios o cause **perjuicio grave** a sus intereses (**art. 141.2**)."
+  ]
+ },
+ "c10-sup14-014": {
+  "bloque": "interadministrativas",
+  "precepto": "Art. 147.1 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es un órgano de **cooperación multilateral** y de **ámbito sectorial** (**art. 147.1**).",
+   "No. No es una entidad con personalidad jurídica propia.",
+   "No. No depende jerárquicamente del Ministerio: la preside el Ministro, pero reúne a las Comunidades.",
+   "No. No es solo consultiva: puede adoptar acuerdos."
+  ]
+ },
+ "c10-sup14-015": {
+  "bloque": "interadministrativas",
+  "precepto": "Art. 151.2 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Las recomendaciones expresan una opinión y no obligan (**art. 151.2.b**).",
+   "Es esta. **Acuerdos**: expresan un compromiso de actuación y son de **obligado cumplimiento** (**art. 151.2.a**).",
+   "No. Los dictámenes no son una forma de decisión de la Conferencia Sectorial.",
+   "No. Las instrucciones no son una forma de decisión de la Conferencia Sectorial."
+  ]
+ }
+}

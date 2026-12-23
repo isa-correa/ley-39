@@ -19,11 +19,15 @@ for m in mod.META:   # dict: name, id, titulo, orden, caso(bool)
     for q in d['qs']:
         i = '%s-%03d' % (m['id'], q['n'])
         r = E2[i]
-        assert len(r['j']) == len(q['opts']) == 4, i
+        cs = q['c'] if isinstance(q['c'], list) else [q['c']]
+        assert len(r['j']) == len(q['opts']) >= 2, i
         for k, j in enumerate(r['j']):
             assert len(j) >= 25 and '—' not in j and '–' not in j, (i, j)
-            assert (j.startswith('Es esta') or j.startswith('Esta es la')) == (k == q['c']), (i, k, j[:50], q['c'])
-        o = {"bloque": r['bloque'], "precepto": r['precepto'], "correcta": q['c'], "justificaciones": r['j']}
+            assert (j.startswith('Es esta') or j.startswith('Esta es la')) == (k in cs), (i, k, j[:50], q['c'])
+        o = {"bloque": r['bloque'], "precepto": r['precepto'], "correcta": cs[0], "justificaciones": r['j']}
+        if len(cs) > 1:
+            assert m['caso'], i
+            o["correctas"] = cs
         if r['ojo']:
             assert '—' not in r['ojo'] and '–' not in r['ojo'], i
             o['ojo'] = r['ojo']
