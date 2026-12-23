@@ -429,8 +429,11 @@
     var sup = leer(K_SUP, {});
     /* Igual que en Examen: un desplegable por tema y, dentro, sus supuestos. */
     var h = '<div class="panel"><fieldset><legend>Temas</legend><p class="nota">Abre un tema y elige un ejercicio de clase o un supuesto. Respondes a todas y corriges al final. Si hay enunciado, lo tienes siempre a la vista.</p>';
-    BANCO.forEach(function (t) {
-      var todos = lista.filter(function (c) { return c.tema === t.id; });
+    /* Un acordeón por ley y, aparte, «Resto normativa» con las clases prácticas 6 a 11 (la Ley 39 llega hasta la clase 5). */
+    var TEMAS = BANCO.map(function (t) { return { id: t.id, nombre: t.nombre, items: lista.filter(function (c) { return c.tema === t.id && !c.clase; }) }; });
+    TEMAS.push({ id: "resto", nombre: "Resto normativa · clases prácticas 6 a 11", items: lista.filter(function (c) { return c.clase; }) });
+    TEMAS.forEach(function (t) {
+      var todos = t.items;
       var suyos = todos.filter(function (c) { return !c.clase; });
       if (!todos.length) return;
       var porClase = {};
