@@ -1,0 +1,1688 @@
+{
+ "c09-jcateo-001": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 1 y art. 3 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La actuación de las Administraciones sujeta a Derecho administrativo es lo que sí conoce este orden.",
+   "No. Las disposiciones generales de rango inferior a la ley sí las conoce este orden.",
+   "Es esta. Los decretos-leyes no los controla este orden: los controla el **Tribunal Constitucional**. Los decretos legislativos sí, en los límites de la delegación (**art. 1.1**).",
+   "No. Los decretos legislativos que exceden la delegación sí se pueden impugnar aquí."
+  ],
+  "ojo": "El **decreto-ley** va al **TC**. El **decreto legislativo** que se pasa de la delegación, al orden contencioso."
+ },
+ "c09-jcateo-002": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 2 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Del Congreso solo conoce los actos en materia de personal, administración y gestión patrimonial (**art. 1.3**).",
+   "Es esta. Los **elementos reglados** de los actos del Gobierno, sea cual sea su naturaleza (**art. 2.a**).",
+   "No. Los contratos privados se rigen por la jurisdicción civil en sus efectos y extinción (**art. 2.b**).",
+   "No. Si en el daño concurren particulares, la competencia no es de este orden (**art. 2.e**)."
+  ]
+ },
+ "c09-jcateo-003": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 3 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los actos de las **Corporaciones de Derecho público** en ejercicio de funciones públicas sí los conoce este orden (**art. 3**).",
+   "No. Los conflictos de jurisdicción están excluidos (**art. 3.a**).",
+   "No. Los conflictos de atribuciones entre órganos de una misma Administración están excluidos (**art. 3.b**).",
+   "No. El recurso contencioso-disciplinario militar está excluido (**art. 3.c**)."
+  ]
+ },
+ "c09-jcateo-004": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 4 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Quedan excluidas las cuestiones **constitucionales y penales** (**art. 4.1**). Las civiles y las sociales sí se resuelven aquí.",
+   "No. Las civiles no están excluidas: se pueden resolver a efectos prejudiciales.",
+   "No. No están excluidas las civiles, y falta la penal.",
+   "No. Ni las civiles están excluidas ni todas las demás: solo constitucionales y penales."
+  ],
+  "ojo": "Prejudiciales: **constitucional y penal fuera**; civil, social y administrativa dentro."
+ },
+ "c09-jcateo-005": {
+  "bloque": "jca-ambito",
+  "precepto": "Art. 5.3 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No se da audiencia por separado, sino a la vez, y el plazo es de diez días.",
+   "Es esta. A las **partes y al Ministerio Fiscal**, por plazo común de **diez días** (**art. 5.3**).",
+   "No. El plazo es de diez días, no de cinco.",
+   "No. No se da audiencia por separado: es plazo común."
+  ]
+ },
+ "c09-jcateo-006": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 19.1 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los sindicatos actúan en defensa de intereses colectivos, no en nombre de cada afiliado sin su autorización.",
+   "No. Esa autoridad tiene legitimación solo en lo que prevé su propia ley, no es la regla general.",
+   "Es esta. **Personas físicas o jurídicas** que ostenten un **derecho o interés legítimo** (**art. 19.1.a**).",
+   "No. La acción popular solo cabe en los casos que expresamente prevea la ley, no en todo proceso."
+  ]
+ },
+ "c09-jcateo-007": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 19.2 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Sí puede impugnar los actos de otras Administraciones, pero también los suyos con lesividad.",
+   "No. La revisión de oficio es una vía distinta, no excluye la lesividad.",
+   "No. Los actos nulos de pleno derecho se revisan de oficio, no con lesividad (**art. 106 Ley 39**).",
+   "Es esta. Sí, pero **previa declaración de lesividad** para el interés público (**art. 19.2**)."
+  ],
+  "ojo": "Lesividad: se usa para **actos anulables favorables** al interesado. Los **nulos** se revisan de oficio."
+ },
+ "c09-jcateo-008": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 20 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Los órganos de la Administración y sus miembros no pueden impugnar la actividad de su propia Administración (**art. 20.a**).",
+   "Es esta. Los **funcionarios** pueden recurrir cuando actúen en defensa de un **derecho o interés legítimo propio** (**art. 20.a** contrario sensu).",
+   "No. Las entidades de Derecho público no pueden recurrir la actividad de la Administración de la que dependen (**art. 20.c**).",
+   "No. Los particulares que obran por delegación o como meros agentes de la Administración no están legitimados (**art. 20.b**)."
+  ]
+ },
+ "c09-jcateo-009": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 21.1.b LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No es solo la Junta: la disposición general la aprobó el Gobierno.",
+   "No. No es solo la AGE: la Junta dictó el acto impugnado.",
+   "Es esta. Tanto la **Junta** como la **AGE**: es demandada la Administración que dictó el acto y la que aprobó la disposición cuya ilegalidad se alega (**art. 21.1.b**).",
+   "No. La ley las considera demandadas a ambas, no a elección del demandante."
+  ]
+ },
+ "c09-jcateo-010": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 23.1 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El procurador es facultativo en órganos unipersonales, no obligatorio.",
+   "Es esta. En **órganos unipersonales** (Juzgados), **podrán** conferir representación a procurador, y la defensa por **abogado** es obligatoria (**art. 23.1**).",
+   "No. Es el abogado el obligatorio, no el procurador.",
+   "No. La asistencia de abogado es obligatoria, no meramente posible."
+  ]
+ },
+ "c09-jcateo-011": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 23.1 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. En **órganos colegiados**, **deberán** conferir representación a procurador y serán asistidas por **abogado** (**art. 23.1**).",
+   "No. Aquí el procurador es obligatorio, no solo posible.",
+   "No. El procurador es el obligatorio, y el abogado también.",
+   "No. Ambos son obligatorios en órganos colegiados."
+  ],
+  "ojo": "**Juzgado** (unipersonal): abogado obligatorio, procurador voluntario. **Sala** (colegiado): los dos obligatorios."
+ },
+ "c09-jcateo-012": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 23.3 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Los funcionarios sí pueden comparecer por sí mismos en cuestiones de personal.",
+   "No. La excepción no es disciplinaria en general: es la **separación de inamovibles**.",
+   "No. La excepción no incluye la adquisición de la condición, solo la separación.",
+   "Es esta. Sí, salvo cuando se trate de cuestiones que impliquen **separación de empleados públicos inamovibles** (**art. 23.3**)."
+  ],
+  "ojo": "Funcionarios **por sí mismos** en cuestiones de personal, **salvo separación de inamovibles**."
+ },
+ "c09-jcateo-013": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 25.1 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Las disposiciones de carácter general son recurribles (**art. 25.1**).",
+   "Esta es la que NO es recurrible, y por eso es la que hay que marcar. Un acto que **no ha puesto fin a la vía administrativa** no se puede recurrir aún en lo contencioso (**art. 25.1**), salvo que sea de trámite cualificado (**art. 25.1**).",
+   "No. La inactividad de la Administración es recurrible (**art. 25.2**).",
+   "No. La vía de hecho es recurrible (**art. 25.2**)."
+  ]
+ },
+ "c09-jcateo-014": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 26.1 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Puede impugnar el acto **fundándose en que la disposición general aplicada es ilegal**: es el **recurso indirecto** (**art. 26.1**).",
+   "No. No es obligatorio ir contra la disposición general.",
+   "No. No importa que se hubiera desestimado un recurso previo contra la disposición.",
+   "No. No es necesario haber recurrido antes la disposición general."
+  ]
+ },
+ "c09-jcateo-015": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 44.3 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Un mes es el plazo que tiene el requerido para contestar, no el requirente.",
+   "Es esta. **Dos meses** desde que la Junta tuvo conocimiento de la licencia (**art. 44.3**), para requerir al Ayuntamiento.",
+   "No. Tres meses no es el plazo del requerimiento previo.",
+   "No. No es en cualquier momento: el plazo es de dos meses."
+  ]
+ },
+ "c09-jcateo-016": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 44.2 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Un mes**, y si no contesta, se **entiende rechazado** (**art. 44.2**).",
+   "No. El plazo es de un mes, no de dos.",
+   "No. El silencio es de rechazo, no de aceptación.",
+   "No. Ni dos meses ni aceptación: es un mes y rechazo."
+  ]
+ },
+ "c09-jcateo-017": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 45.3 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sí puede, si no hay terceros interesados.",
+   "No. No basta pretender: depende de que no existan terceros interesados.",
+   "Es esta. Sí, **salvo que existan terceros interesados** (**art. 45.3**): si no los hay, el actor puede iniciar directamente por demanda.",
+   "No. Es al revés: puede iniciar por demanda cuando **no** hay terceros interesados."
+  ],
+  "ojo": "**Escrito de interposición** como regla. **Demanda directa** si el acto es presunto o hay recurso de **lesividad** o no hay terceros interesados (art. 45.3)."
+ },
+ "c09-jcateo-018": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 45.4 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La lesividad no se inicia por escrito reducido.",
+   "Es esta. El recurso de **lesividad** se inicia por **demanda** (**art. 45.4**).",
+   "No. No depende de los terceros interesados: siempre es por demanda.",
+   "No. La lesividad siempre se inicia por demanda, existan o no terceros."
+  ]
+ },
+ "c09-jcateo-019": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 46.1 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El plazo del acto expreso es de dos meses, no uno.",
+   "No. Ni un mes ni seis: el expreso es de dos meses.",
+   "No. El presunto es de seis meses, no tres.",
+   "Es esta. **Dos meses** si el acto es expreso y **seis meses** si es presunto (**art. 46.1**)."
+  ]
+ },
+ "c09-jcateo-020": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 46.3 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Diez días es el plazo cuando hubo requerimiento previo.",
+   "Es esta. **Veinte días** desde que se inició la actuación en **vía de hecho**, si no hubo requerimiento (**art. 46.3**).",
+   "No. No es el plazo general de dos meses.",
+   "No. Sí puede interponerlo sin requerimiento previo."
+  ]
+ },
+ "c09-jcateo-021": {
+  "bloque": "jca-proceso",
+  "precepto": "Arts. 30 y 46.3 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Diez días** para atender el requerimiento y **diez días** para recurrir (**arts. 30 y 46.3**).",
+   "No. El plazo para recurrir es de diez días, no de dos meses.",
+   "No. La Administración tiene diez días, no veinte.",
+   "No. Ni veinte días para atender ni dos meses para recurrir."
+  ]
+ },
+ "c09-jcateo-022": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 48.3 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Veinte días improrrogables** (**art. 48.3**).",
+   "No. El plazo no es prorrogable.",
+   "No. El plazo es de veinte días, no diez.",
+   "No. No es de diez días prorrogable."
+  ]
+ },
+ "c09-jcateo-023": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 50.1 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Reclamar el expediente es el **emplazamiento**, no la personación.",
+   "Es esta. Cuando **remita el expediente** al órgano judicial (**art. 50.1**).",
+   "No. El traslado de la demanda es posterior.",
+   "No. Contestar a la demanda es posterior."
+  ],
+  "ojo": "**Reclamar** el expediente = emplazamiento. **Remitirlo** = personación."
+ },
+ "c09-jcateo-024": {
+  "bloque": "jca-proceso",
+  "precepto": "Arts. 52 y 54 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La demanda no son quince días, son veinte.",
+   "No. Los dos plazos son iguales: veinte.",
+   "No. Ambos son de veinte días, no de quince.",
+   "Es esta. **Veinte días** para formalizar la demanda y **veinte días** para contestarla (**arts. 52.1 y 54.1**)."
+  ]
+ },
+ "c09-jcateo-025": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 60 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. En la demanda sí se puede solicitar el recibimiento a prueba (**art. 60.1**).",
+   "No. En la contestación sí se puede solicitar (**art. 60.1**).",
+   "No. En las alegaciones complementarias sí se puede solicitar.",
+   "Es esta. El **escrito de interposición** solo cita el acto y pide que se tenga por interpuesto, no se solicita prueba en él (**art. 60.1**)."
+  ]
+ },
+ "c09-jcateo-026": {
+  "bloque": "jca-proceso",
+  "precepto": "Arts. 74 a 77 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El desistimiento es forma de terminación (**art. 74**).",
+   "No. El allanamiento es forma de terminación (**art. 75**).",
+   "No. La satisfacción extraprocesal es forma de terminación (**art. 76**).",
+   "Es esta. El **silencio procesal** no existe como forma de terminación. Sí: **desistimiento, allanamiento, satisfacción extraprocesal, caducidad y conciliación**."
+  ]
+ },
+ "c09-jcateo-027": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 78 y art. 8.2.c LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Las cuestiones de personal sí se tramitan por abreviado (**art. 78.1.a**).",
+   "No. La inadmisión de asilo sí se tramita por abreviado (**art. 78.1.b**).",
+   "No. La disciplina deportiva en dopaje sí se tramita por abreviado (**art. 78.1.c**).",
+   "Es esta. La **responsabilidad patrimonial** va por abreviado solo si la cuantía **no excede de 30.050 euros**, no \"cualquiera que sea\" (**arts. 8.2.c y 78.1**)."
+  ]
+ },
+ "c09-jcateo-028": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 103.1 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Al **Juzgado o Tribunal que conoció en primera o única instancia** (**art. 103.1**).",
+   "No. No es el de recurso, sino el de primera o única instancia.",
+   "No. No es el último que conoció el asunto.",
+   "No. No corresponde al superior jerárquico."
+  ]
+ },
+ "c09-jcateo-029": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 104.2 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Diez días es el plazo para el cumplimiento voluntario de otras obligaciones, no este.",
+   "No. Un mes no es el plazo que fija la ley.",
+   "Es esta. **Dos meses** desde la comunicación de la sentencia al órgano responsable (**art. 104.2**), para instar ejecución forzosa.",
+   "No. Tres meses es el plazo para el pago de cantidad líquida, no para reconocer un grado."
+  ],
+  "ojo": "**Pago de cantidad**: tres meses (art. 106). **Hacer algo** (reconocer un grado): dos meses (art. 104.2)."
+ },
+ "c09-jcateo-030": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 115.1 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Diez días** (**art. 115.1**) en el procedimiento especial de **derechos fundamentales**.",
+   "No. Quince días no es el plazo.",
+   "No. Veinte días no es el plazo.",
+   "No. Dos meses es el plazo general, no el de derechos fundamentales."
+  ]
+ },
+ "c09-comp1-001": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 8.1 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los **Juzgados** conocen de los actos de las **entidades locales** (**art. 8.1**).",
+   "No. Juzgado Central de lo Contencioso-administrativo no es el competente aquí: corresponde a juzgado de lo Contencioso-administrativo (**art. 8.1**).",
+   "No. Sala de lo Contencioso-administrativo de la Audiencia Nacional no es el competente aquí: corresponde a juzgado de lo Contencioso-administrativo (**art. 8.1**).",
+   "No. Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia no es el competente aquí: corresponde a juzgado de lo Contencioso-administrativo (**art. 8.1**)."
+  ]
+ },
+ "c09-comp1-002": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 11.1.a LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La **Audiencia Nacional** conoce de disposiciones y actos de **Ministros y Secretarios de Estado**, y de personal si afecta al nacimiento o extinción de la relación de servicio de funcionarios de carrera (**art. 11.1.a**).",
+   "No. Sala de lo Contencioso-administrativo del Tribunal Supremo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo de la Audiencia Nacional (**art. 11.1.a**).",
+   "No. Juzgado de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo de la Audiencia Nacional (**art. 11.1.a**).",
+   "No. Juzgado Central de lo contencioso administrativa no es el competente aquí: corresponde a sala de lo Contencioso-administrativo de la Audiencia Nacional (**art. 11.1.a**)."
+  ]
+ },
+ "c09-comp1-003": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 10.1.b LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Sala de lo Contencioso-administrativo del Tribunal Supremo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.b**).",
+   "Es esta. El **TSJ** conoce de las disposiciones generales de **CCAA y entidades locales** (**art. 10.1.b**).",
+   "No. Sala de lo Contencioso-administrativo Audiencia Nacional no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.b**).",
+   "No. Juzgado central de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.b**)."
+  ]
+ },
+ "c09-comp1-004": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 11.1.c LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Sala de lo Contencioso-administrativo del Tribunal Supremo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo de la Audiencia Nacional (**art. 11.1.c**).",
+   "Es esta. La **Audiencia Nacional** conoce de los convenios entre Administraciones no atribuidos a los TSJ (**art. 11.1.c**).",
+   "No. Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia no es el competente aquí: corresponde a sala de lo Contencioso-administrativo de la Audiencia Nacional (**art. 11.1.c**).",
+   "No. Juzgado de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo de la Audiencia Nacional (**art. 11.1.c**)."
+  ]
+ },
+ "c09-comp1-005": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 10.1.d LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Juzgado de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.d**).",
+   "Es esta. El **TSJ** conoce de las resoluciones de los **TEAR y TEAL** que ponen fin a la vía económico-administrativa (**art. 10.1.d**).",
+   "No. Sala de lo Contencioso-administrativo de la Audiencia Nacional no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.d**).",
+   "No. Sala de lo Contencioso-administrativo del Tribunal Supremo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.d**)."
+  ]
+ },
+ "c09-comp1-006": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 8.6 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Sala de lo Contencioso-administrativo del Tribunal Supremo no es el competente aquí: corresponde a juzgado de lo Contencioso-administrativo (**art. 8.6**).",
+   "No. Sala de lo Contencioso-administrativo de la Audiencia Nacional no es el competente aquí: corresponde a juzgado de lo Contencioso-administrativo (**art. 8.6**).",
+   "No. Juzgado Central de lo Contencioso-administrativo no es el competente aquí: corresponde a juzgado de lo Contencioso-administrativo (**art. 8.6**).",
+   "Es esta. Los **Juzgados** autorizan o ratifican medidas sanitarias urgentes que restringen derechos fundamentales (**art. 8.6**)."
+  ]
+ },
+ "c09-comp1-007": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 12.1.a LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Sala de lo Contencioso-administrativo Audiencia Nacional no es el competente aquí: corresponde a sala de lo Contencioso-administrativo Tribunal Supremo (**art. 12.1.a**).",
+   "Es esta. El **Supremo** conoce de actos y disposiciones del **Consejo de Ministros** y Comisiones Delegadas (**art. 12.1.a**).",
+   "No. Sala de lo Contencioso-administrativo Tribunal Superior Justicia no es el competente aquí: corresponde a sala de lo Contencioso-administrativo Tribunal Supremo (**art. 12.1.a**).",
+   "No. Juzgado de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo Tribunal Supremo (**art. 12.1.a**)."
+  ]
+ },
+ "c09-comp1-008": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 10.1.g LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **TSJ** conoce de los convenios entre Administraciones cuyas competencias se ejercen en el ámbito de la CA (**art. 10.1.g**).",
+   "No. Juzgado Central de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.g**).",
+   "No. Juzgado de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.g**).",
+   "No. Sala de lo Contencioso-administrativo Audiencia Nacional no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.g**)."
+  ]
+ },
+ "c09-comp1-009": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 12.1.c LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sala de lo Contencioso-administrativo Audiencia Nacional no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Supremo (**art. 12.1.c**).",
+   "No. Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Supremo (**art. 12.1.c**).",
+   "Es esta. El **Supremo** conoce de personal, administración y gestión patrimonial del Congreso, Senado, TC, Defensor del Pueblo y Tribunal de Cuentas (**art. 12.1.c**).",
+   "No. Juzgado Central de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Supremo (**art. 12.1.c**)."
+  ]
+ },
+ "c09-comp1-010": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 12.2.b LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sala de lo Contencioso-administrativo Tribunal Superior de Justicia no es el competente aquí: corresponde a sala de lo Contencioso-administrativo Tribunal Supremo (**art. 12.2.b**).",
+   "No. Sala de lo Contencioso-administrativo Audiencia Nacional no es el competente aquí: corresponde a sala de lo Contencioso-administrativo Tribunal Supremo (**art. 12.2.b**).",
+   "Es esta. El **Supremo** conoce de casación y revisión contra resoluciones del Tribunal de Cuentas (**art. 12.2.b**).",
+   "No. Juzgado de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo Tribunal Supremo (**art. 12.2.b**)."
+  ]
+ },
+ "c09-comp1-011": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 9.1.e LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los **Juzgados Centrales** conocen en primera instancia de la inadmisión de asilo político (**art. 9.1.e**).",
+   "No. Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia no es el competente aquí: corresponde a juzgado Central de lo Contencioso-administrativo (**art. 9.1.e**).",
+   "No. Sala de lo Contencioso-administrativo del Tribunal Supremo no es el competente aquí: corresponde a juzgado Central de lo Contencioso-administrativo (**art. 9.1.e**).",
+   "No. Juzgado de lo Contencioso-administrativo no es el competente aquí: corresponde a juzgado Central de lo Contencioso-administrativo (**art. 9.1.e**)."
+  ]
+ },
+ "c09-comp1-012": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 10.1.l LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **TSJ** conoce de las resoluciones de los Tribunales Administrativos **Territoriales** de Recursos Contractuales (**art. 10.1.l**).",
+   "No. Juzgado de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.l**).",
+   "No. Juzgado Central de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.l**).",
+   "No. Sala de lo Contencioso-administrativo Audiencia Nacional no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.l**)."
+  ]
+ },
+ "c09-comp1-013": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 8.4 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los **Juzgados** conocen de resoluciones en materia de **extranjería** de la Administración periférica del Estado (**art. 8.4**).",
+   "No. Juzgado Central de lo Contencioso-administrativo no es el competente aquí: corresponde a juzgado de lo Contencioso-administrativo (**art. 8.4**).",
+   "No. Sala de lo Contencioso-administrativo de la Audiencia Nacional no es el competente aquí: corresponde a juzgado de lo Contencioso-administrativo (**art. 8.4**).",
+   "No. Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia no es el competente aquí: corresponde a juzgado de lo Contencioso-administrativo (**art. 8.4**)."
+  ]
+ },
+ "c09-comp1-014": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 10.1.c LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **TSJ** conoce de personal, administración y gestión patrimonial de las **Asambleas Legislativas autonómicas** e instituciones análogas (**art. 10.1.c**).",
+   "No. Sala de lo Contencioso-administrativo de la Audiencia Nacional no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.c**).",
+   "No. Sala de lo Contencioso-administrativo del Tribunal Supremo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.c**).",
+   "No. Juzgado Central de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.c**)."
+  ]
+ },
+ "c09-comp1-015": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 8.6 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia no es el competente aquí: corresponde a juzgado de lo Contencioso-administrativo (**art. 8.6**).",
+   "No. Sala de lo Contencioso-administrativo del Tribunal Supremo no es el competente aquí: corresponde a juzgado de lo Contencioso-administrativo (**art. 8.6**).",
+   "Es esta. Los **Juzgados** autorizan la entrada en domicilios cuyo acceso requiera consentimiento del titular (**art. 8.6**).",
+   "No. Sala de lo Contencioso-administrativo de la Audiencia Nacional no es el competente aquí: corresponde a juzgado de lo Contencioso-administrativo (**art. 8.6**)."
+  ]
+ },
+ "c09-comp2-001": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 11.1.f LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia no es el competente aquí: corresponde a sala de lo Contencioso-administrativo de la Audiencia Nacional (**art. 11.1.f**).",
+   "Es esta. La **Audiencia Nacional** conoce de las resoluciones del **Tribunal Administrativo Central de Recursos Contractuales** (**art. 11.1.f**).",
+   "No. Juzgado de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo de la Audiencia Nacional (**art. 11.1.f**).",
+   "No. Juzgado Central de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo de la Audiencia Nacional (**art. 11.1.f**)."
+  ]
+ },
+ "c09-comp2-002": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 10.1.f LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sala de lo Contencioso-administrativo Audiencia Nacional no es el competente aquí: corresponde a sala de lo Contencioso-administrativo Tribunal Superior de Justicia (**art. 10.1.f**).",
+   "No. Sala de lo Contencioso-administrativo del Tribunal Supremo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo Tribunal Superior de Justicia (**art. 10.1.f**).",
+   "Es esta. El **TSJ** conoce de actos de **Juntas Electorales Provinciales y de CCAA** (**art. 10.1.f**).",
+   "No. Juzgado de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo Tribunal Superior de Justicia (**art. 10.1.f**)."
+  ]
+ },
+ "c09-comp2-003": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 10.1.j LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Juzgado de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.j**).",
+   "No. Juzgado Central de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.j**).",
+   "No. Sala de lo Contencioso-administrativo del Tribunal Supremo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.j**).",
+   "Es esta. El **TSJ** conoce de actos de los órganos autonómicos de **defensa de la competencia** (**art. 10.1.j**)."
+  ]
+ },
+ "c09-comp2-004": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 8.6 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Juzgado Central de lo Contencioso-administrativo no es el competente aquí: corresponde a juzgado de lo Contencioso-administrativo (**art. 8.6**).",
+   "Es esta. Los **Juzgados** autorizan la entrada e inspección acordada por la CNMC (**art. 8.6**).",
+   "No. Sala de lo Contencioso-administrativo de la Audiencia Nacional no es el competente aquí: corresponde a juzgado de lo Contencioso-administrativo (**art. 8.6**).",
+   "No. Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia no es el competente aquí: corresponde a juzgado de lo Contencioso-administrativo (**art. 8.6**)."
+  ]
+ },
+ "c09-comp2-005": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 9.1.d LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Juzgado de lo Contencioso-administrativo no es el competente aquí: corresponde a juzgado Central de lo Contencioso-administrativo (**art. 9.1.d**).",
+   "Es esta. Los **Juzgados Centrales** conocen de responsabilidad patrimonial de Ministros y Secretarios de Estado hasta **30.050 euros** (**art. 9.1.d**).",
+   "No. Sala de lo Contencioso-administrativo del Tribunal Supremo no es el competente aquí: corresponde a juzgado Central de lo Contencioso-administrativo (**art. 9.1.d**).",
+   "No. Sala de lo Contencioso-administrativo de la Audiencia Nacional no es el competente aquí: corresponde a juzgado Central de lo Contencioso-administrativo (**art. 9.1.d**)."
+  ]
+ },
+ "c09-comp2-006": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 10.1.a LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **TSJ** conoce de actos de Entidades locales y CCAA no atribuidos a los Juzgados (**art. 10.1.a**).",
+   "No. Sala de Contencioso-administrativo de la audiencia Nacional no es el competente aquí: corresponde a sala de Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.a**).",
+   "No. Sala de Contencioso-administrativo del Tribunal Supremo no es el competente aquí: corresponde a sala de Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.a**).",
+   "No. Juzgado Central de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.a**)."
+  ]
+ },
+ "c09-comp2-007": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 8.3 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Juzgado Central de lo Contencioso-administrativo no es el competente aquí: corresponde a juzgado de lo Contencioso-administrativo (**art. 8.3**).",
+   "Es esta. Los **Juzgados** conocen de disposiciones y actos de la **Administración periférica** del Estado y de las CCAA (**art. 8.3**).",
+   "No. Sala de lo Contencioso-administrativo del Tribunal Supremo no es el competente aquí: corresponde a juzgado de lo Contencioso-administrativo (**art. 8.3**).",
+   "No. Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia no es el competente aquí: corresponde a juzgado de lo Contencioso-administrativo (**art. 8.3**)."
+  ]
+ },
+ "c09-comp2-008": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 11.1.b LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sala de lo Contencioso-administrativo Tribunal Superior de Justicia no es el competente aquí: corresponde a sala de lo Contencioso-administrativo Audiencia Nacional (**art. 11.1.b**).",
+   "No. Juzgado de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo Audiencia Nacional (**art. 11.1.b**).",
+   "Es esta. La **Audiencia Nacional** conoce de actos de Ministros y Secretarios de Estado que **rectifican en vía de recurso** los de otros órganos con competencia nacional (**art. 11.1.b**).",
+   "No. Juzgado Central de lo contencioso administrativa no es el competente aquí: corresponde a sala de lo Contencioso-administrativo Audiencia Nacional (**art. 11.1.b**)."
+  ]
+ },
+ "c09-comp2-009": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 8.5 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los **Juzgados** conocen de actos de las **Juntas Electorales de Zona** (**art. 8.5**).",
+   "No. Sala de lo Contencioso-administrativo del Tribunal Supremo no es el competente aquí: corresponde a juzgado de lo Contencioso-administrativo (**art. 8.5**).",
+   "No. Sala de lo Contencioso-administrativo de la Audiencia Nacional no es el competente aquí: corresponde a juzgado de lo Contencioso-administrativo (**art. 8.5**).",
+   "No. Juzgado Central de lo Contencioso-administrativo no es el competente aquí: corresponde a juzgado de lo Contencioso-administrativo (**art. 8.5**)."
+  ]
+ },
+ "c09-comp2-010": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 11.1.e LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sala de lo Contencioso-administrativo del Tribunal Supremo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo de la Audiencia Nacional (**art. 11.1.e**).",
+   "No. Juzgado Central de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo de la Audiencia Nacional (**art. 11.1.e**).",
+   "Es esta. La **Audiencia Nacional** conoce de actos de la Comisión de Vigilancia de Actividades de Financiación del Terrorismo (**art. 11.1.e**).",
+   "No. Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia no es el competente aquí: corresponde a sala de lo Contencioso-administrativo de la Audiencia Nacional (**art. 11.1.e**)."
+  ]
+ },
+ "c09-comp2-011": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 10.1.e LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sala de lo Contencioso-administrativo del Tribunal Supremo no es el competente aquí: corresponde a sala de lo contencioso del Tribunal Superior de Justicia (**art. 10.1.e**).",
+   "No. Juzgado Central de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo contencioso del Tribunal Superior de Justicia (**art. 10.1.e**).",
+   "Es esta. El **TSJ** conoce de las resoluciones del **TEAC** en tributos cedidos (**art. 10.1.e**).",
+   "No. Juzgado Central de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo contencioso del Tribunal Superior de Justicia (**art. 10.1.e**)."
+  ]
+ },
+ "c09-comp2-012": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 10.1.h LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Juzgado de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.h**).",
+   "Es esta. El **TSJ** conoce de la prohibición o propuesta de modificación de **reuniones** (**art. 10.1.h**).",
+   "No. Sala de lo Contencioso-administrativo de la Audiencia Nacional no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.h**).",
+   "No. Sala de lo Contencioso-administrativo del Tribunal Supremo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.h**)."
+  ]
+ },
+ "c09-comp2-013": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 12.1.b LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **Supremo** conoce de actos del **Consejo General del Poder Judicial** (**art. 12.1.b**).",
+   "No. Juzgado Central de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Supremo (**art. 12.1.b**).",
+   "No. Juzgado de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Supremo (**art. 12.1.b**).",
+   "No. Sala de lo Contencioso-administrativo Tribunal Superior Justicia no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Supremo (**art. 12.1.b**)."
+  ]
+ },
+ "c09-comp2-014": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 9.1.c LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Juzgados de lo Contencioso-administrativo no es el competente aquí: corresponde a juzgado Central de lo Contencioso-administrativo (**art. 9.1.c**).",
+   "No. Sala de lo Contencioso-administrativo de la Audiencia Nacional no es el competente aquí: corresponde a juzgado Central de lo Contencioso-administrativo (**art. 9.1.c**).",
+   "Es esta. Los **Juzgados Centrales** conocen de organismos públicos y entidades estatales con competencia en todo el territorio nacional (**art. 9.1.c**).",
+   "No. Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia no es el competente aquí: corresponde a juzgado Central de lo Contencioso-administrativo (**art. 9.1.c**)."
+  ]
+ },
+ "c09-comp2-015": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 12.2.a LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sala de lo Contencioso-administrativo Tribunal Superior de Justicia no es el competente aquí: corresponde a sala de lo Contencioso-administrativo Tribunal Supremo (**art. 12.2.a**).",
+   "No. Sala de lo Contencioso-administrativo Audiencia Nacional no es el competente aquí: corresponde a sala de lo Contencioso-administrativo Tribunal Supremo (**art. 12.2.a**).",
+   "Es esta. El **Supremo** conoce del recurso de **casación** y de queja (**art. 12.2.a**).",
+   "No. Juzgado de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo Tribunal Supremo (**art. 12.2.a**)."
+  ]
+ },
+ "c09-comp3-001": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 8.6 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia no es el competente aquí: corresponde a juzgado de lo Contencioso-administrativo (**art. 8.6**).",
+   "No. Sala de lo Contencioso-administrativo de la Audiencia Nacional no es el competente aquí: corresponde a juzgado de lo Contencioso-administrativo (**art. 8.6**).",
+   "Es esta. Los **Juzgados** autorizan la entrada en domicilios acordada por la **Administración Tributaria** (**art. 8.6**).",
+   "No. Juzgado Central de lo Contencioso-administrativo no es el competente aquí: corresponde a juzgado de lo Contencioso-administrativo (**art. 8.6**)."
+  ]
+ },
+ "c09-comp3-002": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 12.3.a LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Sala de lo Contencioso-administrativo Audiencia Nacional no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Supremo (**art. 12.3.a**).",
+   "Es esta. El **Supremo** conoce de actos de la **Junta Electoral Central** (**art. 12.3.a**).",
+   "No. Sala de lo Contencioso-administrativo Tribunal Superior de Justicia no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Supremo (**art. 12.3.a**).",
+   "No. Juzgado de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Supremo (**art. 12.3.a**)."
+  ]
+ },
+ "c09-comp3-003": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 10.1.n LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Juzgado de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.n**).",
+   "No. Juzgado Central de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.n**).",
+   "No. Sala de lo Contencioso-administrativo del Tribunal Supremo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.n**).",
+   "Es esta. El **TSJ** conoce de cualquier actuación administrativa no atribuida a otros órganos (cláusula residual) (**art. 10.1.n**)."
+  ]
+ },
+ "c09-comp3-004": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 9.1.f LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los **Juzgados Centrales** conocen de resoluciones en vía de fiscalización del **Tribunal Administrativo del Deporte** (**art. 9.1.f**).",
+   "No. Juzgado de lo Contencioso-administrativo no es el competente aquí: corresponde a juzgado Central de lo Contencioso-administrativo (**art. 9.1.f**).",
+   "No. Sala de lo Contencioso-administrativo de la Audiencia Nacional no es el competente aquí: corresponde a juzgado Central de lo Contencioso-administrativo (**art. 9.1.f**).",
+   "No. Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia no es el competente aquí: corresponde a juzgado Central de lo Contencioso-administrativo (**art. 9.1.f**)."
+  ]
+ },
+ "c09-comp3-005": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 11.1.a LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Juzgado de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo de la Audiencia Nacional (**art. 11.1.a**).",
+   "No. Juzgado Central de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo de la Audiencia Nacional (**art. 11.1.a**).",
+   "No. Sala de lo Contencioso-administrativo del Tribunal Supremo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo de la Audiencia Nacional (**art. 11.1.a**).",
+   "Es esta. La **Audiencia Nacional** conoce de responsabilidad patrimonial de Ministros y Secretarios de Estado si **excede de 30.050 euros** (**art. 11.1.a**)."
+  ]
+ },
+ "c09-comp3-006": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 11.1.a LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Sala de Contencioso-administrativo del Tribunal Superior de Justicia no es el competente aquí: corresponde a sala de Contencioso-administrativo de la Audiencia Nacional (**art. 11.1.a**).",
+   "Es esta. La **Audiencia Nacional** conoce de actos de Ministros en personal sobre nacimiento o extinción de la relación de servicio (**art. 11.1.a**).",
+   "No. Sala de Contencioso-administrativo del Tribunal Supremo no es el competente aquí: corresponde a sala de Contencioso-administrativo de la Audiencia Nacional (**art. 11.1.a**).",
+   "No. Juzgado Central de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de Contencioso-administrativo de la Audiencia Nacional (**art. 11.1.a**)."
+  ]
+ },
+ "c09-comp3-007": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 10.1.b LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Juzgado Central de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.b**).",
+   "No. Juzgado de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.b**).",
+   "No. Sala de lo Contencioso-administrativo del Tribunal Supremo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Superior de Justicia (**art. 10.1.b**).",
+   "Es esta. El **TSJ** conoce de instrumentos de **planeamiento urbanístico** locales (son disposiciones generales) (**art. 10.1.b**)."
+  ]
+ },
+ "c09-comp3-008": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 11.1.g LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sala de lo Contencioso-administrativo Tribunal Superior de Justicia no es el competente aquí: corresponde a sala de lo Contencioso-administrativo Audiencia Nacional (**art. 11.1.g**).",
+   "No. Juzgado de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo Audiencia Nacional (**art. 11.1.g**).",
+   "Es esta. La **Audiencia Nacional** conoce de actos del **Banco de España, CNMV y FROB** (**art. 11.1.g**).",
+   "No. Juzgado Central de lo contencioso administrativa no es el competente aquí: corresponde a sala de lo Contencioso-administrativo Audiencia Nacional (**art. 11.1.g**)."
+  ]
+ },
+ "c09-comp3-009": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 12.1.a LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Juzgado de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Supremo (**art. 12.1.a**).",
+   "Es esta. El **Supremo** conoce de las **Comisiones Delegadas del Gobierno** (**art. 12.1.a**).",
+   "No. Sala de lo Contencioso-administrativo de la Audiencia Nacional no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Supremo (**art. 12.1.a**).",
+   "No. Juzgado Central de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo del Tribunal Supremo (**art. 12.1.a**)."
+  ]
+ },
+ "c09-comp3-010": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 11.1.f LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sala de lo Contencioso-administrativo del Tribunal Supremo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo de la Audiencia Nacional (**art. 11.1.f**).",
+   "No. Juzgado Central de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo de la Audiencia Nacional (**art. 11.1.f**).",
+   "Es esta. La **Audiencia Nacional** conoce del TACRC, salvo contratos de CCAA o entidades locales (**art. 11.1.f**).",
+   "No. Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia no es el competente aquí: corresponde a sala de lo Contencioso-administrativo de la Audiencia Nacional (**art. 11.1.f**)."
+  ]
+ },
+ "c09-comp3-011": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 10.1.d LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sala de lo Contencioso-administrativo del Tribunal Supremo no es el competente aquí: corresponde a sala de lo contencioso del Tribunal Superior de Justicia (**art. 10.1.d**).",
+   "No. Juzgado Central de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo contencioso del Tribunal Superior de Justicia (**art. 10.1.d**).",
+   "Es esta. El **TSJ** conoce de los **TEAR y TEAL** que ponen fin a la vía económico-administrativa (**art. 10.1.d**).",
+   "No. Juzgado Central de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo contencioso del Tribunal Superior de Justicia (**art. 10.1.d**)."
+  ]
+ },
+ "c09-comp3-012": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 9.1.a LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los **Juzgados Centrales** conocen de **personal** de Ministros y Secretarios de Estado, salvo nacimiento o extinción de la relación de servicio de carrera (**art. 9.1.a**).",
+   "No. Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia no es el competente aquí: corresponde a juzgado Central de lo Contencioso-administrativo (**art. 9.1.a**).",
+   "No. Sala de lo Contencioso-administrativo de la Audiencia Nacional no es el competente aquí: corresponde a juzgado Central de lo Contencioso-administrativo (**art. 9.1.a**).",
+   "No. Sala de lo Contencioso-administrativo del Tribunal Supremo no es el competente aquí: corresponde a juzgado Central de lo Contencioso-administrativo (**art. 9.1.a**)."
+  ]
+ },
+ "c09-comp3-013": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 10.1.b LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Sala de lo Contencioso-administrativo del Tribunal Supremo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo Tribunal Superior Justicia (**art. 10.1.b**).",
+   "No. Juzgado Central de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo Tribunal Superior Justicia (**art. 10.1.b**).",
+   "No. Juzgado de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo Tribunal Superior Justicia (**art. 10.1.b**).",
+   "Es esta. El **TSJ** conoce de las disposiciones generales de las **CCAA** (**art. 10.1.b**)."
+  ]
+ },
+ "c09-comp3-014": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 9.1.b y 8.2.b LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Juzgados de lo Contencioso-administrativo no es el competente aquí: corresponde a juzgado Central de lo Contencioso-administrativo (**art. 9.1.b y 8.2.b**).",
+   "No. Sala de lo Contencioso-administrativo de la Audiencia Nacional no es el competente aquí: corresponde a juzgado Central de lo Contencioso-administrativo (**art. 9.1.b y 8.2.b**).",
+   "Es esta. Los **Juzgados Centrales** conocen de sanciones de órganos centrales: multa de hasta **60.000 euros** o cese de hasta **seis meses** (**art. 9.1.b y 8.2.b**).",
+   "No. Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia no es el competente aquí: corresponde a juzgado Central de lo Contencioso-administrativo (**art. 9.1.b y 8.2.b**)."
+  ]
+ },
+ "c09-comp3-015": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 12.1.b LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sala de lo Contencioso-administrativo Tribunal Superior de Justicia no es el competente aquí: corresponde a sala de lo Contencioso-administrativo Tribunal Supremo (**art. 12.1.b**).",
+   "No. Sala de lo Contencioso-administrativo Audiencia Nacional no es el competente aquí: corresponde a sala de lo Contencioso-administrativo Tribunal Supremo (**art. 12.1.b**).",
+   "Es esta. El **Supremo** conoce de actos del **Fiscal General del Estado** (**art. 12.1.b**).",
+   "No. Juzgado de lo Contencioso-administrativo no es el competente aquí: corresponde a sala de lo Contencioso-administrativo Tribunal Supremo (**art. 12.1.b**)."
+  ]
+ },
+ "c09-sup11-001": {
+  "bloque": "interesados",
+  "precepto": "Art. 14.1 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La obligación de empleados públicos es para trámites propios de su condición de empleado, no para reclamar como particular (**art. 14.2.e**).",
+   "Es esta. Como **persona física** y actuando **como particular**, puede elegir presentar en papel (**art. 14.1**).",
+   "No. Las reclamaciones de responsabilidad no obligan por sí mismas a la vía electrónica.",
+   "No. Las personas físicas no tienen que acreditar imposibilidad alguna: eligen."
+  ]
+ },
+ "c09-sup11-002": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 92 y art. 34 Ley 40/2015 y art. 62 Ley 50/1997",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El Consejo de Ministros resuelve cuando la reclamación excede de la cuantía prevista, no es el caso.",
+   "No. El Secretario de Estado no tiene esa competencia: la ley la atribuye al Ministro.",
+   "Es esta. El **Ministro** de Defensa (**art. 92**). El Consejo de Ministros solo resuelve si lo exige una norma, no en este caso.",
+   "No. El Secretario General Técnico no resuelve: instruye."
+  ]
+ },
+ "c09-sup11-003": {
+  "bloque": "plazos",
+  "precepto": "Art. 91.3 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Seis meses desde el 5 de marzo de 2025: último día el **5 de septiembre de 2025**, y el silencio se produce desde el **6 de septiembre** (**art. 91.3**).",
+   "No. El silencio no se produce el mismo día en que vence el plazo, sino al día siguiente.",
+   "No. Seis meses desde marzo de 2025 no llevan a marzo de 2026.",
+   "No. El plazo no es de doce meses."
+  ]
+ },
+ "c09-sup11-004": {
+  "bloque": "recursos",
+  "precepto": "Art. 46.1 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El silencio ya se había producido el 6 de septiembre de 2025.",
+   "No. Los dos meses son para el acto expreso, no para el presunto.",
+   "No. No hay que esperar a la resolución expresa: el silencio permite acudir al juez.",
+   "Es esta. Sí: el plazo es de **seis meses** desde el día siguiente al del acto presunto (**art. 46.1**), y se interpuso el 7 de enero de 2026."
+  ]
+ },
+ "c09-sup11-005": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 11.1.a y 9.1.d LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El Juzgado Central solo conoce hasta 30.050 euros (**art. 9.1.d**).",
+   "Es esta. La **Sala de lo Contencioso de la Audiencia Nacional**: acto de un Ministro con una reclamación de **38.000 euros**, por encima de 30.050 (**art. 11.1.a**).",
+   "No. El Supremo conoce de actos del Consejo de Ministros, no de un Ministro.",
+   "No. El TSJ no conoce de actos de Ministros."
+  ]
+ },
+ "c09-sup11-006": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 23.1 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. En cuestiones de personal puede comparecer por sí mismo, pero esto es responsabilidad patrimonial, no de personal (**art. 23.3**).",
+   "No. Ante un órgano colegiado el procurador no es opcional.",
+   "Es esta. Ante la Sala de la Audiencia Nacional (órgano colegiado), **procurador y abogado** son obligatorios (**art. 23.1**).",
+   "No. El acto presunto no exime de abogado ni procurador."
+  ]
+ },
+ "c09-sup11-007": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 45.3 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No puede optar: con terceros interesados es obligatorio el escrito.",
+   "Es esta. Con **tercero interesado** en el expediente, se inicia por **escrito de interposición** (**art. 45.3**).",
+   "No. La demanda no acompaña al escrito de interposición.",
+   "No. Solo iría directamente por demanda si no hubiera terceros interesados."
+  ]
+ },
+ "c09-sup11-008": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 48.1 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. En el procedimiento ordinario no se señala vista tras la admisión.",
+   "No. No hay comparecencia previa de conciliación.",
+   "No. Se emplaza al recurrente a demandar solo después de recibir el expediente.",
+   "Es esta. Se **requerirá a la Administración el expediente administrativo** para que lo remita en veinte días (**art. 48.1**)."
+  ]
+ },
+ "c09-sup11-009": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 50.1 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El escrito de interposición no emplaza a nadie.",
+   "No. La admisión a trámite no es el emplazamiento.",
+   "Es esta. El emplazamiento se entiende efectuado **al reclamar el expediente** (**art. 50.1**).",
+   "No. Remitir el expediente es la **personación**, no el emplazamiento."
+  ],
+  "ojo": "**Reclamar** el expediente = emplazamiento. **Remitirlo** = personación."
+ },
+ "c09-sup11-010": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 48.3 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Diez días es el plazo para emplazar a terceros, no para enviar el expediente.",
+   "No. Quince días no es plazo de este trámite.",
+   "Es esta. **Veinte días** improrrogables (**art. 48.3**).",
+   "No. Treinta días excede el plazo legal."
+  ]
+ },
+ "c09-sup11-011": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 48.7 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Reitera** la reclamación y, si no llega en **diez días**, con apercibimiento, impone **multa coercitiva** (**art. 48.7**).",
+   "No. El plazo de la reiteración es de diez días, no veinte.",
+   "No. El plazo de la reiteración no son treinta días, son diez (**art. 48.7**).",
+   "No. Primero hay que reiterar la reclamación."
+  ]
+ },
+ "c09-sup11-012": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 48.7 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La cuantía no es 150 a 1.200 ni la paga el órgano.",
+   "No. La multa no es solo hasta 300 ni la paga la Administración como tal.",
+   "Es esta. Multa de **300 a 1.200 euros**, a cargo de la **autoridad o empleado** responsable (**art. 48.7**).",
+   "No. No son 3.000 euros ni paga el abogado del Estado."
+  ]
+ },
+ "c09-sup11-013": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 50.2 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Remitir no es contestar a la demanda.",
+   "Es esta. La Administración **queda personada** al remitir el expediente (**art. 50.2**).",
+   "No. El plazo de contestación empieza con el traslado de la demanda, no con la remisión.",
+   "No. La remisión no supone reconocer los hechos."
+  ]
+ },
+ "c09-sup11-014": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 49.1 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El plazo es de cinco días, no nueve, y se emplaza para personarse como demandados.",
+   "No. Se emplaza para personarse como demandados, no demandantes.",
+   "No. Ni nueve días ni demandantes: son cinco días y demandados.",
+   "Es esta. Notificar **en cinco días**, emplazando para que se personen **como demandados** (**art. 49.1**)."
+  ]
+ },
+ "c09-sup11-015": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 49.1 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Cinco días es el plazo de la Administración para notificar, no el de personación.",
+   "Es esta. **Nueve días** para personarse (**art. 49.1**).",
+   "No. Diez días no es el plazo de personación: son nueve (**art. 49.1**).",
+   "No. Veinte días es el plazo de la demanda o la contestación."
+  ]
+ },
+ "c09-sup11-016": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 52.1 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Diez días no es el plazo para demandar: son veinte (**art. 52.1**).",
+   "Es esta. **Veinte días** para formular la demanda (**art. 52.1**).",
+   "No. Quince días no es el plazo.",
+   "No. Cinco días no es el plazo."
+  ]
+ },
+ "c09-sup11-017": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 54.1 LJCA",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Cinco días no es el plazo.",
+   "No. Diez días no es el plazo.",
+   "No. Quince días no es el plazo.",
+   "Es esta. **Veinte días** para contestar (**art. 54.1**), igual que para demandar."
+  ]
+ },
+ "c09-sup11-018": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 58 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Tres días no es el plazo de las alegaciones previas.",
+   "Es esta. En los **cinco primeros días** del plazo para contestar (**art. 58.1**), la Administración puede alegar falta de competencia.",
+   "No. Ocho días no es el plazo de las alegaciones previas.",
+   "No. Diez días no es el plazo de las alegaciones previas."
+  ]
+ },
+ "c09-sup11-019": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 61.1 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es correcta: se rige por las normas del proceso civil y el plazo es de treinta días (**art. 60.4**).",
+   "No. Es correcta: se pueden aportar pruebas practicadas fuera de plazo sin culpa de la parte (**art. 60.5**).",
+   "Esta es la incorrecta, y por eso es la que hay que marcar. El órgano **sí puede acordar de oficio** pruebas no propuestas por las partes (**art. 61.1**).",
+   "No. Es correcta: el recibimiento a prueba se puede pedir por otrosí (**art. 60.1**)."
+  ]
+ },
+ "c09-sup11-020": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 62.1 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sí está prevista: que se celebre vista.",
+   "No. Sí está prevista: que se presenten conclusiones.",
+   "Esta es la que NO está prevista, y por eso es la que hay que marcar. Las diligencias complementarias no se piden entonces: el **art. 62.1** solo prevé vista, conclusiones o conclusión del pleito.",
+   "No. Sí está prevista: que el pleito sea declarado concluso."
+  ]
+ },
+ "c09-sup11-021": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 67.1 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Diez días** desde que el pleito sea declarado concluso (**art. 67.1**).",
+   "No. Veinte días es el plazo de otros trámites, no el de la sentencia (**art. 67.1**).",
+   "No. No se cuenta desde la finalización de la prueba.",
+   "No. Ni un mes ni desde la finalización de la prueba."
+  ]
+ },
+ "c09-sup11-022": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 106.2 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No cuenta desde que se dictó la sentencia, sino desde su comunicación al órgano.",
+   "Es esta. **Tres meses** desde la comunicación de la sentencia, cuando se condena al **pago de cantidad** (**art. 106.2**).",
+   "No. Dos meses se aplican a obligaciones de hacer (**art. 104.2**), no al pago de cantidad.",
+   "No. Un mes no es el plazo para el pago de cantidad."
+  ]
+ },
+ "c09-sup11-023": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 78.1 y art. 8.2.c LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. 12.000 euros no es el límite.",
+   "No. 18.000 euros no es el límite.",
+   "Es esta. **30.050 euros**: hasta esa cuantía la responsabilidad patrimonial va por abreviado (**art. 78.1**).",
+   "No. 60.000 euros es el límite de las sanciones, no de la responsabilidad patrimonial."
+  ]
+ },
+ "c09-sup11-024": {
+  "bloque": "jca-organos",
+  "precepto": "Art. 9.1.d LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El Juzgado provincial conoce de la Administración periférica, no de Ministros.",
+   "Es esta. El **Juzgado Central**: acto de un Ministro en responsabilidad patrimonial hasta 30.050 euros (**art. 9.1.d**).",
+   "No. La Sala de la Audiencia Nacional conoce de lo que excede de 30.050 euros.",
+   "No. El TSJ no conoce de actos de Ministros."
+  ]
+ },
+ "c09-sup11-025": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 78.2 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No se inicia por escrito sucinto.",
+   "No. No se inicia por escrito reducido a citar el acto: eso es el procedimiento ordinario.",
+   "Es esta. Se inicia por **demanda**, con los documentos en que se funde el derecho (**art. 78.2**).",
+   "No. La vista y la prueba vienen después de la demanda."
+  ]
+ },
+ "c09-sup12-001": {
+  "bloque": "actividad",
+  "precepto": "Art. 9.3 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. También hay que publicar la revocación.",
+   "Es esta. Tanto la **delegación** como su **revocación** se publican en el boletín oficial correspondiente (**art. 9.3**).",
+   "No. No es una cuestión de notificar a los interesados.",
+   "No. No depende de la conveniencia: es obligatorio."
+  ]
+ },
+ "c09-sup12-002": {
+  "bloque": "recursos",
+  "precepto": "Art. 114.2 y 123 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Contra lo que agota la vía administrativa no cabe alzada.",
+   "No. Además de reposición cabe el contencioso directo.",
+   "No. No cabe alzada contra un acto que pone fin a la vía.",
+   "Es esta. Al poner fin a la vía, cabe **reposición potestativa** o ir **directamente al contencioso** (**arts. 112 y 123**)."
+  ]
+ },
+ "c09-sup12-003": {
+  "bloque": "recursos",
+  "precepto": "Art. 115.2 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No es en todo caso: depende de que se deduzca su carácter.",
+   "No. Nunca es causa de inadmisión por este solo error.",
+   "Es esta. No impide la tramitación, **siempre que se deduzca su verdadero carácter** (**art. 115.2**).",
+   "No. No hay requerimiento de subsanación de diez días por este motivo."
+  ]
+ },
+ "c09-sup12-004": {
+  "bloque": "revision",
+  "precepto": "Art. 109.2 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No hay plazo de prescripción en estos casos.",
+   "No. No existe un plazo de un año para esto.",
+   "No. No existe un plazo de tres años para esto.",
+   "Es esta. Los **errores materiales, de hecho o aritméticos** se rectifican **en cualquier momento** (**art. 109.2**)."
+  ]
+ },
+ "c09-sup12-005": {
+  "bloque": "plazos",
+  "precepto": "Art. 21.3 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Si no hay plazo propio, el máximo es de **tres meses** (**art. 21.3**).",
+   "No. Un mes no es el plazo general.",
+   "No. Seis meses solo si lo fija una ley o la UE.",
+   "No. Quince días no es el plazo."
+  ]
+ },
+ "c09-sup12-006": {
+  "bloque": "nulidad",
+  "precepto": "Art. 48.1 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Anulabilidad**: la incompetencia es nulidad solo si es **manifiesta, por razón de la materia o del territorio** (**art. 47.1.b**). Aquí es incompetencia jerárquica, anulable (**art. 48.1**).",
+   "No. La nulidad exige incompetencia manifiesta por materia o territorio.",
+   "No. La incompetencia no es una mera irregularidad.",
+   "No. Un acto dictado sin competencia sí tiene un vicio."
+  ]
+ },
+ "c09-sup12-007": {
+  "bloque": "revision",
+  "precepto": "Art. 111.b Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El Consejo de Ministros revisa los de los Ministros, no los de sus directores generales.",
+   "Es esta. La **Ministra** de Cultura, respecto de los actos de órganos directivos de su Departamento (**art. 111**).",
+   "No. El propio Director General no se revisa a sí mismo.",
+   "No. El Juzgado no resuelve la revisión de oficio."
+  ]
+ },
+ "c09-sup12-008": {
+  "bloque": "revision",
+  "precepto": "Art. 109.1 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La prescripción no habilita revocar actos favorables.",
+   "No. Los cuatro años son de la acción de nulidad o lesividad, no de la revocación.",
+   "No. No hay plazo de revocación de actos favorables: no es posible.",
+   "Es esta. No: solo se revocan los **actos de gravamen o desfavorables**; la beca es favorable (**art. 109.1**)."
+  ]
+ },
+ "c09-sup12-009": {
+  "bloque": "plazos",
+  "precepto": "Art. 107.2 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Un mes no es el plazo de la declaración de lesividad.",
+   "No. Tres meses no es el plazo de la declaración de lesividad.",
+   "Es esta. **Seis meses** desde la iniciación (**art. 107.2**): hasta el **16 de febrero de 2026**, y se declaró el 16 de enero.",
+   "No. Un año no es el plazo de la declaración de lesividad."
+  ]
+ },
+ "c09-sup12-010": {
+  "bloque": "recursos",
+  "precepto": "Art. 107.3 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La alzada no cabe contra la lesividad.",
+   "No. La reposición no cabe contra la lesividad.",
+   "No. El contencioso no cabe contra la declaración; sí se discutirá en el recurso de lesividad.",
+   "Es esta. La declaración de lesividad **no es recurrible** (**art. 107.3**)."
+  ]
+ },
+ "c09-sup12-011": {
+  "bloque": "revision",
+  "precepto": "Art. 107.1 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El dictamen no es preceptivo en la lesividad.",
+   "No. No es preceptivo ni vinculante.",
+   "No. No existe esa excepción: nunca es preceptivo.",
+   "Es esta. **No se exige** dictamen del Consejo de Estado para declarar la lesividad (**art. 107.1**). Sí para la **nulidad** (**art. 106.1**)."
+  ],
+  "ojo": "**Nulidad** (art. 106): dictamen **preceptivo**. **Lesividad** (art. 107): **sin** dictamen."
+ },
+ "c09-sup12-012": {
+  "bloque": "nulidad",
+  "precepto": "Art. 52.3 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Sí: la convalida el **superior jerárquico del órgano que dictó el acto**, la **Ministra** (**art. 52.3**).",
+   "No. No se convalida por quien incurrió en el vicio.",
+   "No. El Consejo de Ministros no es el superior directo.",
+   "No. No era nulidad, sino anulabilidad."
+  ]
+ },
+ "c09-sup12-013": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 46.5 LJCA",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El 16 de octubre de 2025 es anterior a la declaración.",
+   "No. El 16 de febrero de 2026 es el plazo de seis meses para declarar, no para recurrir.",
+   "Es esta. **Dos meses** desde el día siguiente a la declaración de lesividad (16 de enero de 2026): hasta el **16 de marzo de 2026** (**art. 46.5**).",
+   "No. El 14 de mayo de 2024 no se corresponde con ningún plazo."
+  ]
+ },
+ "c09-sup12-014": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 45.4 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El escrito reducido no se usa en la lesividad.",
+   "Es esta. Por **demanda**, que fija las personas demandadas y su domicilio (**art. 45.4**).",
+   "No. No se inicia con el envío del expediente.",
+   "No. No cabe elegir: es siempre por demanda."
+  ]
+ },
+ "c09-sup12-015": {
+  "bloque": "jca-proceso",
+  "precepto": "Art. 49.6 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Cinco días es el plazo para notificar, no para personarse.",
+   "Es esta. **Nueve días** (**art. 49.6**), personalmente.",
+   "No. Diez días no es el plazo de personación del demandado: son nueve (**art. 49.6**).",
+   "No. Veinte días es el plazo de la demanda, no el de personación (**art. 49.6**)."
+  ]
+ },
+ "c09-sup12-016": {
+  "bloque": "jca-partes",
+  "precepto": "Art. 23.1 LJCA",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. En la Audiencia Nacional (órgano colegiado), **procurador y abogado** obligatorios (**art. 23.1**).",
+   "No. El procurador no es solo una posibilidad en órganos colegiados.",
+   "No. No es solo el abogado obligatorio, también el procurador.",
+   "No. No puede comparecer por sí misma: no es cuestión de personal."
+  ]
+ },
+ "c09-sup12-017": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 32 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La Constitución recoge la garantía (**art. 106.2**), pero los principios están en la Ley 40.",
+   "No. La Ley 39 regula el procedimiento de responsabilidad, no los principios.",
+   "Es esta. En la **Ley 40/2015** (**art. 32 y siguientes**).",
+   "No. La Ley 33/2003 es el patrimonio, no la responsabilidad."
+  ]
+ },
+ "c09-sup12-018": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 32.1 Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No da derecho siempre.",
+   "No. No presupone el derecho automáticamente.",
+   "No. Hace falta, además, que el daño sea antijurídico: no basta el daño evaluable.",
+   "Es esta. La anulación de un acto **no presupone, por sí misma, derecho a indemnización** (**art. 32.1**)."
+  ]
+ },
+ "c09-sup12-019": {
+  "bloque": "actividad",
+  "precepto": "Art. 23.2.b Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La afinidad llega solo hasta el segundo grado, no el cuarto.",
+   "No. No es de segundo grado: es de tercer grado.",
+   "No. La ley sí prevé la afinidad, hasta el segundo grado.",
+   "Es esta. No: la **afinidad** solo es causa hasta el **segundo grado**. El marido de una tía es afín de **tercer grado** (**art. 23.2.b**)."
+  ],
+  "ojo": "Abstención: **consanguinidad hasta el 4º grado**, **afinidad hasta el 2º**."
+ },
+ "c09-sup12-020": {
+  "bloque": "actividad",
+  "precepto": "Art. 24.2 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **inmediato superior** del instructor (**art. 24.2**).",
+   "No. El recusado no resuelve su propia recusación.",
+   "No. La Inspección de Servicios no resuelve la recusación.",
+   "No. El Subsecretario no resuelve: es el superior inmediato."
+  ]
+ },
+ "c09-mini5-001": {
+  "bloque": "iniciacion",
+  "precepto": "Art. 63.1 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **De oficio**, siempre, aunque haya denuncia (**art. 63.1**).",
+   "No. No se inicia a instancia de parte.",
+   "No. No se inicia a solicitud del interesado.",
+   "No. La denuncia no inicia el procedimiento: solo da conocimiento."
+  ]
+ },
+ "c09-mini5-002": {
+  "bloque": "interesados",
+  "precepto": "Art. 62.5 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Aun invocando perjuicio patrimonial no adquiere la condición por denunciar.",
+   "No. Identificarse no da la condición de interesado.",
+   "No. No es que no pueda nunca: lo será si cumple los requisitos del **art. 4**.",
+   "Es esta. No: presentar una denuncia **no da por sí sola la condición de interesado** (**art. 62.5**)."
+  ]
+ },
+ "c09-mini5-003": {
+  "bloque": "interesados",
+  "precepto": "Art. 14.2.a Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. No: las **personas jurídicas** están obligadas a relacionarse por medios electrónicos (**art. 14.2.a**).",
+   "No. No es complementaria, es obligatoria la vía electrónica.",
+   "No. El papel no sustituye a la electrónica en su caso.",
+   "No. Sea cual sea su acceso, está obligada."
+  ]
+ },
+ "c09-mini5-004": {
+  "bloque": "finalizacion",
+  "precepto": "Art. 90.3 y art. 114.1.f Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es correcta: pone fin a la vía administrativa (**art. 114.1.f**).",
+   "Esta es la incorrecta, y por eso es la que hay que marcar. Una vez notificada **no es firme** en vía administrativa: cabe aún **reposición** (**art. 90.3**).",
+   "No. Es correcta: pone fin al procedimiento sancionador.",
+   "No. Es correcta: debe ser motivada (**art. 35.1.h**)."
+  ]
+ },
+ "c09-mini5-005": {
+  "bloque": "recursos",
+  "precepto": "Art. 114.2.d y 123 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No cabe alzada: agota la vía.",
+   "Es esta. Sí, **reposición potestativa**: el acto del máximo órgano de un organismo agota la vía (**arts. 114.2.d y 123**).",
+   "No. La revisión es un recurso extraordinario.",
+   "No. Que ponga fin a la vía no la hace firme: cabe reposición."
+  ]
+ },
+ "c09-mini5-006": {
+  "bloque": "finalizacion",
+  "precepto": "Art. 90.3 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No basta notificarla.",
+   "No. No hay que esperar a la vía judicial.",
+   "No. El recurso extraordinario de revisión no cuenta: solo los ordinarios.",
+   "Es esta. Cuando **no cabe recurso ordinario en vía administrativa** (**art. 90.3**)."
+  ],
+  "ojo": "Para ser **ejecutiva** basta que no quepa recurso **ordinario** en vía administrativa (la reposición cuenta, la revisión no)."
+ },
+ "c09-mini5-007": {
+  "bloque": "plazos",
+  "precepto": "Art. 21.3.a Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La denuncia no inicia el cómputo.",
+   "Es esta. Desde el **acuerdo de iniciación**, el **20 de enero de 2026** (**art. 21.3.a**).",
+   "No. No cuenta desde la notificación del acuerdo.",
+   "No. No cuenta desde el día siguiente a la notificación."
+  ]
+ },
+ "c09-mini5-008": {
+  "bloque": "plazos",
+  "precepto": "Art. 40.4 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La fecha de la resolución no es la que cuenta.",
+   "Es esta. Sí, y se entiende cumplida el **20 de abril de 2026**: basta con la **puesta a disposición** para tener por cumplida la obligación de notificar en plazo (**art. 40.4**).",
+   "No. La notificación no se entiende practicada hasta el 24 de abril, pero a efectos del plazo basta la puesta a disposición.",
+   "No. Basta el intento o la puesta a disposición para cumplir el plazo."
+  ],
+  "ojo": "**Plazo para notificar**: basta la puesta a disposición (art. 40.4). **Plazo para recurrir**: cuenta desde que se accede (art. 43.2)."
+ },
+ "c09-mini5-009": {
+  "bloque": "plazos",
+  "precepto": "Art. 30 y 124.1 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El 20 de mayo cuenta desde la puesta a disposición, no desde el acceso.",
+   "No. El 24 de mayo es domingo y el plazo pasa al siguiente hábil.",
+   "Es esta. Un mes desde el 24 de abril: vence el **24 de mayo (domingo)**, que se prorroga al **lunes 25 de mayo de 2026** (**art. 30.5**).",
+   "No. La resolución no es firme: cabe reposición."
+  ]
+ },
+ "c09-mini5-010": {
+  "bloque": "nulidad",
+  "precepto": "Art. 48.1 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La nulidad exige incompetencia manifiesta por materia o territorio.",
+   "Es esta. **Anulable**: incompetencia jerárquica no manifiesta por materia o territorio (**arts. 47.1.b y 48.1**).",
+   "No. Un acto incompetente no es solo irregular.",
+   "No. No es plenamente válida: adolece de incompetencia."
+  ]
+ },
+ "c09-mini5-011": {
+  "bloque": "revision",
+  "precepto": "Art. 109.1 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Sí: es un acto **desfavorable**, y se puede revocar **mientras no haya prescrito** (**art. 109.1**).",
+   "No. No es en cualquier momento: hay límite de prescripción.",
+   "No. No es nulo, así que no hace falta Consejo de Estado.",
+   "No. La lesividad es para actos favorables."
+  ]
+ },
+ "c09-mini5-012": {
+  "bloque": "nulidad",
+  "precepto": "Art. 52.3 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los actos nulos no se convalidan, pero este es anulable y por eso sí se puede.",
+   "No. Los anulables sí son convalidables.",
+   "Es esta. Sí, la **convalida el Presidente** (superior jerárquico) (**art. 52.3**).",
+   "No. No se trata de que se ajuste a derecho: se convalida precisamente porque hay un vicio salvable."
+  ]
+ },
+ "c09-mini6-001": {
+  "bloque": "interesados",
+  "precepto": "Art. 4.1.b Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Que sea de oficio no quita la condición de interesado.",
+   "No. No hace falta personarse para serlo: ya lo es por el derecho afectado.",
+   "No. La condición de interesado no depende de personarse antes de la audiencia.",
+   "Es esta. Sí, como **titular de un derecho que puede resultar afectado** por la decisión (**art. 4.1.b**)."
+  ]
+ },
+ "c09-mini6-002": {
+  "bloque": "plazos",
+  "precepto": "Art. 21.3.a Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Desde el **23 de febrero de 2024**, fecha del acuerdo de iniciación (**art. 21.3.a**).",
+   "No. No empieza al día siguiente: la fecha del acuerdo ya cuenta como inicio.",
+   "No. La notificación del acuerdo no marca el inicio.",
+   "No. Tampoco el día siguiente a la notificación."
+  ]
+ },
+ "c09-mini6-003": {
+  "bloque": "plazos",
+  "precepto": "Art. 21.2 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Hay flexibilidad por ley, y no se refiere a doce meses concretos.",
+   "No. No hay un límite absoluto de doce meses en la Ley 39.",
+   "Es esta. Sí, **por norma con rango de ley** puede fijarse un plazo superior a seis meses (**art. 21.2**).",
+   "No. El tope de seis meses no es absoluto."
+  ]
+ },
+ "c09-mini6-004": {
+  "bloque": "plazos",
+  "precepto": "Art. 40.4 y 43.2 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El plazo no finalizaba el 23, y además el acceso fue antes.",
+   "No. El plazo no finalizaba el jueves 26.",
+   "No. La notificación en papel fue posterior, pero la electrónica ya cumplió.",
+   "Es esta. No: la notificación electrónica se entendió **practicada el sábado 21 de febrero** al acceder, dentro del plazo (**art. 43.2**)."
+  ]
+ },
+ "c09-mini6-005": {
+  "bloque": "recursos",
+  "precepto": "Arts. 114.2 y 123 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No cabe alzada contra el acto de una Ministra.",
+   "Es esta. **Reposición potestativa**: la dictó una **Ministra**, y sus actos agotan la vía (**art. 114.2.c**).",
+   "No. El contencioso no es un recurso administrativo.",
+   "No. Sí puede recurrir: es interesado."
+  ]
+ },
+ "c09-mini6-006": {
+  "bloque": "plazos",
+  "precepto": "Arts. 30.5, 124.1 y 124.2 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El sábado no es día hábil, así que el plazo se prorroga al lunes 23.",
+   "Es esta. Un mes desde el 22 de febrero: vence el **21 de marzo (sábado)**, pasa al **lunes 23**; la Administración tiene **un mes** para resolver (**art. 124**).",
+   "No. El 27 de marzo y los tres meses no corresponden a la reposición.",
+   "No. Sí está legitimado: es interesado."
+  ]
+ },
+ "c09-mini6-007": {
+  "bloque": "recursos",
+  "precepto": "Art. 46.1 LJCA",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es firme a todos los efectos: aún cabe el contencioso.",
+   "Es esta. Aún podría interponer **contencioso-administrativo**: el plazo es de **dos meses** desde la notificación (**art. 46.1 LJCA**).",
+   "No. El extraordinario de revisión solo cabe en causas tasadas, no aquí.",
+   "No. La reposición se interpone en **un mes**, no tres."
+  ]
+ },
+ "c09-mini6-008": {
+  "bloque": "actos",
+  "precepto": "Art. 41.1 y 43.2 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Los diez días hábiles no existen en la ley: son naturales.",
+   "No. Los diez días naturales no operan como practicada.",
+   "No. Los diez días con rechazo solo se aplican a los obligados.",
+   "Es esta. No estaba sujeto a plazo: **no está obligado** a relacionarse electrónicamente, así que los diez días no aplican (**art. 43.2**)."
+  ]
+ },
+ "c09-mini6-009": {
+  "bloque": "actos",
+  "precepto": "Art. 42.2 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Sí: segundo intento **dentro de tres días**, y en **hora distinta**, con un margen de al menos tres horas (**art. 42.2**).",
+   "No. El plazo del segundo intento no es el día hábil siguiente.",
+   "No. No se prohíbe después de las 18:00.",
+   "No. El segundo intento puede hacerse dentro de los tres días."
+  ]
+ },
+ "c09-mini6-010": {
+  "bloque": "plazos",
+  "precepto": "Art. 40.4 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **20 de febrero**, fecha del **primer intento acreditado**, vale para entender cumplida la obligación de notificar en plazo (**art. 40.4**).",
+   "No. La fecha de entrega no es la determinante.",
+   "No. La puesta a disposición es para la notificación electrónica.",
+   "No. El acceso al contenido es para la notificación electrónica."
+  ]
+ },
+ "c09-mini7-001": {
+  "bloque": "plazos",
+  "precepto": "Art. 21.2 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Un mes no es lo que fija el real decreto.",
+   "No. Dos meses no es lo que fija el real decreto.",
+   "No. Tres meses es el plazo por defecto, pero este real decreto fija el máximo permitido.",
+   "Es esta. **Seis meses**: es lo máximo que una norma sin rango de ley puede fijar (**art. 21.2**)."
+  ]
+ },
+ "c09-mini7-002": {
+  "bloque": "interesados",
+  "precepto": "Art. 14.2.d Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Las personas físicas eligen, pero no cuando representan a un obligado.",
+   "No. No depende de la colegiación en este caso.",
+   "Es esta. Sí, **actúa en representación** de una persona jurídica obligada a relacionarse electrónicamente (**art. 14.2.d**).",
+   "No. No hace falta que se haya establecido reglamentariamente: la ley lo dice."
+  ]
+ },
+ "c09-mini7-003": {
+  "bloque": "plazos",
+  "precepto": "Art. 21.3.b Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El 15 de enero fue la entrada en otro registro que no corresponde a este órgano.",
+   "No. El 16 de enero no corresponde a ninguna fecha relevante.",
+   "Es esta. Desde el **20 de marzo de 2026**, fecha de entrada en el registro del órgano competente (**art. 21.3.b**).",
+   "No. El 31 de marzo es el inicio de la tramitación, pero el plazo cuenta desde la entrada en el registro."
+  ]
+ },
+ "c09-mini7-004": {
+  "bloque": "plazos",
+  "precepto": "Art. 57 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Contra el acuerdo de acumulación no cabe recurso (**art. 57**).",
+   "No. La acumulación puede ser de oficio o a instancia.",
+   "Es esta. No procede: la **acumulación exige el mismo órgano** para tramitar y resolver (**art. 57**).",
+   "No. Tampoco le correspondería a quien resuelve si no se da el requisito."
+  ]
+ },
+ "c09-mini7-005": {
+  "bloque": "instruccion",
+  "precepto": "Art. 82.2 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. No inferior a **diez días** ni superior a **quince** (**art. 82.2**).",
+   "No. El máximo es quince, no veinte.",
+   "No. No hay mínimo de veinte días.",
+   "No. No son quince días hábiles fijos: es un plazo entre diez y quince."
+  ]
+ },
+ "c09-mini7-006": {
+  "bloque": "instruccion",
+  "precepto": "Art. 83 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Comparecer no da por sí misma la condición de interesado (**art. 83.3**).",
+   "No. No comparecer no impide recurrir (**art. 83.3**).",
+   "No. El plazo es **no inferior a veinte días**, no máximo (**art. 83.2**).",
+   "Es esta. La información pública la acuerda **el órgano que resuelve**, la Directora General (**art. 83.1**)."
+  ]
+ },
+ "c09-mini7-007": {
+  "bloque": "instruccion",
+  "precepto": "Art. 87 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Los siete días son para alegar tras finalizarlas, no antes.",
+   "Es esta. Se practican en plazo **no superior a quince días** (**art. 87**).",
+   "No. Competente para acordarlas es el que resuelve, no el que tramita.",
+   "No. Esta frase es cierta en el BOE (el plazo queda suspendido), pero el examen marca como correcta la de los quince días."
+  ],
+  "ojo": "OJO: el **art. 87** dice también que el plazo para resolver queda **suspendido** hasta terminar. El aula marca la de los **quince días**."
+ },
+ "c09-mini7-008": {
+  "bloque": "plazos",
+  "precepto": "Art. 24.3.b Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Una resolución fuera de plazo no vale en cualquier contenido.",
+   "No. No es nula de pleno derecho por llegar tarde.",
+   "No. No surte efectos con cualquier contenido.",
+   "Es esta. Silencio positivo ya producido: la resolución tardía **solo es válida si confirma** el sentido del silencio (**art. 24.3.b**)."
+  ]
+ },
+ "c09-mini7-009": {
+  "bloque": "recursos",
+  "precepto": "Art. 121 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El contencioso no es administrativo y exige agotar la vía.",
+   "Es esta. **Alzada**, porque la Directora General tiene superior jerárquico (**art. 121.1**).",
+   "No. La revisión es extraordinaria.",
+   "No. La reposición cabe cuando agota la vía, no cuando hay superior."
+  ]
+ },
+ "c09-mini7-010": {
+  "bloque": "plazos",
+  "precepto": "Art. 122.2 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Un mes es el plazo de la reposición.",
+   "Es esta. **Tres meses** desde la entrada en el registro del órgano competente (**art. 122.2**).",
+   "No. Los tres meses cuentan desde el registro, no desde la admisión.",
+   "No. Ni un mes ni desde la admisión a trámite."
+  ]
+ }
+}
