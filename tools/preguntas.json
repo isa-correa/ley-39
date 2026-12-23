@@ -422,6 +422,65 @@
    "texto": "En el Ministerio de Política Territorial y Administración Pública se ha puesto en marcha un programa destinado a mejorar la coordinación entre las distintas Administraciones Públicas en materia de servicios públicos digitales.\nPara desarrollar determinadas actuaciones, se plantea la reorganización de varias entidades del sector público institucional estatal.\nEn primer lugar, se propone que un organismo autónomo estatal pase a ser Agencia Estatal para mejorar la coordinación de sus actividades con las políticas desarrolladas por dicho departamento.\nAsimismo, se estudia la posibilidad de que una entidad pública empresarial que desarrolla actividades susceptibles de contraprestación económica modifique parte de su actividad para adaptarse a las nuevas necesidades del sector público.\nParalelamente, se plantea la creación de una fundación del sector público estatal destinada a promover proyectos de investigación y colaboración entre universidades, Administraciones Públicas y empresas. \nPor otra parte, el Ministerio participa en un consorcio junto con varias Comunidades Autónomas y entidades locales para desarrollar conjuntamente un sistema de intercambio de información administrativa.\nEn relación con las actuaciones de coordinación territorial, se convoca una Conferencia Sectorial de Transformación Digital, en la que participan representantes de la Administración General del Estado y de las Comunidades Autónomas.\nFinalmente, varias Administraciones manifiestan su intención de establecer mecanismos permanentes de colaboración para intercambiar información y facilitar el ejercicio de sus respectivas competencias.\nA la vista de la situación descrita, y de acuerdo con la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, conteste a las siguientes preguntas.",
    "clase": 10,
    "orden": 8
+  },
+  "c11-i1": {
+   "id": "c11-i1",
+   "titulo": "Ejercicio 7 · Igualdad, violencia de género, dependencia y discapacidad: señalar la afirmación correcta o incorrecta (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "texto": "",
+   "clase": 11,
+   "orden": 1,
+   "corto": true,
+   "test": "Ejercicio 7 · Igualdad, violencia de género, dependencia y discapacidad: señalar la afirmación correcta o incorrecta (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)"
+  },
+  "c11-i2": {
+   "id": "c11-i2",
+   "titulo": "Ejercicio 8 · Definiciones de igualdad, dependencia, discapacidad, discriminación y diversidad sexual (LO 3/2007 arts. 6 y 7, Ley 39/2006 arts. 2 y 26, RDL 1/2013 art. 2, Ley 15/2022 art. 6, Ley 4/2023 art. 3)",
+   "texto": "",
+   "clase": 11,
+   "orden": 2,
+   "corto": true,
+   "test": "Ejercicio 8 · Definiciones de igualdad, dependencia, discapacidad, discriminación y diversidad sexual (LO 3/2007 arts. 6 y 7, Ley 39/2006 arts. 2 y 26, RDL 1/2013 art. 2, Ley 15/2022 art. 6, Ley 4/2023 art. 3)"
+  },
+  "c11-sup15": {
+   "id": "c11-sup15",
+   "titulo": "Supuesto 15 · Igualdad y violencia de género en una Subdirección General de Derechos Sociales e Igualdad (LO 3/2007, LO 1/2004, Ley 15/2022, RDL 1/2013, Ley 39/2006)",
+   "texto": "En la Subdirección General de Derechos Sociales e Igualdad se están desarrollando diversas actuaciones destinadas a garantizar la igualdad de trato y de oportunidades.\nDurante la tramitación, D.ª Maite García Gómez, funcionaria del departamento, comunica que considera que ha sufrido un trato desfavorable tras reincorporarse después de su embarazo, ya que le han reincorporado a un puesto peor que el que tenía. Asimismo, manifiesta que uno de sus superiores realiza comentarios de carácter sexual que le resultan ofensivos.\nPor otra parte, D.ª Josefina Pérez, víctima de violencia de género, solicita información sobre las medidas laborales y de protección que puede ejercer como funcionaria pública y sobre las formas mediante las cuales puede acreditar su situación.\nEn otro expediente, D. Pedro López, persona con discapacidad y orientación sexual homosexual, considera que ha sufrido un trato discriminatorio en un procedimiento de selección para participar en un programa de formación. \nFinalmente, la Subdirección recibe solicitudes relacionadas con accesibilidad universal, dependencia y reconocimiento de derechos de personas afectadas por enfermedades de alta complejidad. \nBasándonos en las normas relativas a políticas de igualdad responda a las siguientes cuestiones:",
+   "clase": 11,
+   "orden": 3
+  },
+  "c11-i3": {
+   "id": "c11-i3",
+   "titulo": "Ejercicio 9 · Igualdad, violencia de género, dependencia, discapacidad y LGTBI: verdadero o falso (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "texto": "",
+   "clase": 11,
+   "orden": 4,
+   "corto": true,
+   "test": "Ejercicio 9 · Igualdad, violencia de género, dependencia, discapacidad y LGTBI: verdadero o falso (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)"
+  },
+  "c11-i4": {
+   "id": "c11-i4",
+   "titulo": "Ejercicio 10 · Órganos e instrumentos de igualdad, violencia de género, dependencia, discapacidad y LGTBI (LO 3/2007, LO 1/2004, Ley 39/2006 art. 8, RDL 1/2013 arts. 54 y 55, Ley 15/2022, Ley 4/2023)",
+   "texto": "",
+   "clase": 11,
+   "orden": 5,
+   "corto": true,
+   "test": "Ejercicio 10 · Órganos e instrumentos de igualdad, violencia de género, dependencia, discapacidad y LGTBI (LO 3/2007, LO 1/2004, Ley 39/2006 art. 8, RDL 1/2013 arts. 54 y 55, Ley 15/2022, Ley 4/2023)"
+  },
+  "c11-i5": {
+   "id": "c11-i5",
+   "titulo": "Ejercicio 11 · Igualdad en números: plazos, porcentajes y periodicidades (LO 3/2007 arts. 17, 60 y 64, Ley 39/2006 art. 26, RDL 1/2013 arts. 4, 42 y 43, Ley 4/2023 arts. 43, 44 y 78)",
+   "texto": "",
+   "clase": 11,
+   "orden": 6,
+   "corto": true,
+   "test": "Ejercicio 11 · Igualdad en números: plazos, porcentajes y periodicidades (LO 3/2007 arts. 17, 60 y 64, Ley 39/2006 art. 26, RDL 1/2013 arts. 4, 42 y 43, Ley 4/2023 arts. 43, 44 y 78)"
+  },
+  "c11-sup16": {
+   "id": "c11-sup16",
+   "titulo": "Supuesto 16 · Igualdad de oportunidades en la Subdelegación del Gobierno de Zamora: igualdad, violencia de género, discapacidad, trans y ELA (LO 3/2007, LO 1/2004, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "texto": "En la Subdelegación del Gobierno de Zamora se pone en marcha un programa estatal destinado a mejorar la igualdad de oportunidades en el acceso a los servicios públicos.\nEn el marco del programa se advierte que en un proceso de provisión de puestos de trabajo existe una diferencia significativa en la composición por sexos de la comisión de valoración de méritos.\nSe recibe una solicitud de una persona con discapacidad para que se adapte el sistema de atención al público porque no puede acceder adecuadamente a determinada información en formato convencional.\nLa Subdelegación recibe asimismo una reclamación de una persona que manifiesta haber sido discriminada por orientación o identidad sexual y solicita información sobre los mecanismos de protección previstos en la normativa.\nFinalmente, una persona trans solicita información sobre el procedimiento de rectificación registral de la mención relativa al sexo y otra persona con ELA solicita la revisión de su grado de discapacidad y el reconocimiento de la situación de dependencia",
+   "clase": 11,
+   "orden": 7
   }
  },
  "preguntas": [
@@ -37200,6 +37259,1532 @@
     "Instrucciones."
    ],
    "caso": "c10-sup14"
+  },
+  {
+   "id": "c11-i1-001",
+   "origen": "practicas",
+   "test": "Ejercicio 7 · Igualdad, violencia de género, dependencia y discapacidad: señalar la afirmación correcta o incorrecta (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 1,
+   "enunciado": "Señale la respuesta incorrecta:",
+   "opciones": [
+    "El artículo 9.2 de la Constitución Española consagra la obligación de los poderes públicos de promover las condiciones para que la igualdad del individuo y de los grupos en que se integra sean reales y efectivas.",
+    "El artículo 14 de la Constitución Española consagra la obligación de los poderes públicos de promover las condiciones para que la igualdad del individuo y de los grupos en que se integra sean reales y efectivas."
+   ]
+  },
+  {
+   "id": "c11-i1-002",
+   "origen": "practicas",
+   "test": "Ejercicio 7 · Igualdad, violencia de género, dependencia y discapacidad: señalar la afirmación correcta o incorrecta (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 2,
+   "enunciado": "Señale la respuesta incorrecta:",
+   "opciones": [
+    "El Ministerio de Hacienda creará un distintivo para reconocer a aquellas empresas que destaquen por la aplicación de políticas de igualdad de trato y de oportunidades con sus trabajadores y trabajadoras.",
+    "Las Administraciones públicas, en el ámbito de sus respectivas competencias y en aplicación del principio de igualdad entre mujeres y hombres, deberán evaluar periódicamente la efectividad del principio de igualdad en sus respectivos ámbitos de actuación."
+   ]
+  },
+  {
+   "id": "c11-i1-003",
+   "origen": "practicas",
+   "test": "Ejercicio 7 · Igualdad, violencia de género, dependencia y discapacidad: señalar la afirmación correcta o incorrecta (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 3,
+   "enunciado": "Señale la respuesta correcta:",
+   "opciones": [
+    "Los planes de igualdad, contendrán un conjunto ordenado de medidas evaluables dirigidas a remover los obstáculos que impiden o dificultan la igualdad efectiva de mujeres y hombres.",
+    "Todas las empresas están obligadas a negociar un plan de igualdad con la representación legal de los trabajadores."
+   ]
+  },
+  {
+   "id": "c11-i1-004",
+   "origen": "practicas",
+   "test": "Ejercicio 7 · Igualdad, violencia de género, dependencia y discapacidad: señalar la afirmación correcta o incorrecta (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 4,
+   "enunciado": "Señale la respuesta incorrecta:",
+   "opciones": [
+    "Las medidas de acción positiva a favor de las mujeres no podrán ser adoptadas en el ámbito privado.",
+    "Los actos y las cláusulas de los negocios jurídicos que constituyan o causen discriminación por razón de sexo se considerarán nulos y sin efecto, y darán lugar a responsabilidad."
+   ]
+  },
+  {
+   "id": "c11-i1-005",
+   "origen": "practicas",
+   "test": "Ejercicio 7 · Igualdad, violencia de género, dependencia y discapacidad: señalar la afirmación correcta o incorrecta (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 5,
+   "enunciado": "Señale la respuesta correcta:",
+   "opciones": [
+    "El Gobierno elaborará un informe periódico sobre el conjunto de sus actuaciones, en relación con la efectividad del principio de igualdad entre mujeres y hombres dando cuenta al Ministerio de Igualdad.",
+    "Las Entidades Locales integrarán el derecho de igualdad en el ejercicio de sus competencias y colaborarán, a tal efecto, con el resto de las Administraciones públicas."
+   ]
+  },
+  {
+   "id": "c11-i1-006",
+   "origen": "practicas",
+   "test": "Ejercicio 7 · Igualdad, violencia de género, dependencia y discapacidad: señalar la afirmación correcta o incorrecta (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 6,
+   "enunciado": "Señale la respuesta correcta:",
+   "opciones": [
+    "El Gobierno aprobará un Plan para la Igualdad entre mujeres y hombres en la AGE y en los organismos públicos vinculados o dependientes de ella al inicio de cada legislatura y será evaluado semestralmente por el Consejo de Ministros.",
+    "Las empresas podrán asumir la realización voluntaria de acciones de responsabilidad social, consistentes en medidas económicas, comerciales, laborales, asistenciales o de otra naturaleza, destinadas a promover condiciones de igualdad entre las mujeres y los hombres en el seno de la empresa o en su entorno social."
+   ]
+  },
+  {
+   "id": "c11-i1-007",
+   "origen": "practicas",
+   "test": "Ejercicio 7 · Igualdad, violencia de género, dependencia y discapacidad: señalar la afirmación correcta o incorrecta (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 7,
+   "enunciado": "Señale la respuesta incorrecta:",
+   "opciones": [
+    "La violencia de género también comprende la violencia que con el objetivo de causar perjuicio o daño a las mujeres se ejerza sobre sus familiares o allegados menores de edad.",
+    "La Ley 1/2004 tiene por objeto actuar contra la violencia ejercida sobre las mujeres por quienes sean o hayan sido sus cónyuges, o quienes estén o hayan estado ligados a ellas por relaciones similares de afectividad, que hayan sido convivientes."
+   ]
+  },
+  {
+   "id": "c11-i1-008",
+   "origen": "practicas",
+   "test": "Ejercicio 7 · Igualdad, violencia de género, dependencia y discapacidad: señalar la afirmación correcta o incorrecta (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 8,
+   "enunciado": "Señale la respuesta correcta:",
+   "opciones": [
+    "Se considerará acoso la publicidad que utilice la imagen de la mujer con carácter vejatorio o discriminatorio.",
+    "La Delegación del Gobierno contra la Violencia de Género elaborará el Informe anual de evaluación del Plan Estatal de Sensibilización y Prevención de la Violencia de Género y lo remitirá a las Cortes Generales."
+   ]
+  },
+  {
+   "id": "c11-i1-009",
+   "origen": "practicas",
+   "test": "Ejercicio 7 · Igualdad, violencia de género, dependencia y discapacidad: señalar la afirmación correcta o incorrecta (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 9,
+   "enunciado": "Señale la respuesta incorrecta:",
+   "opciones": [
+    "Estará legitimado para ejercitar ante los Tribunales la acción de cesación de publicidad ilícita por utilizar en forma vejatoria la imagen de la mujer La Comisión interministerial para la igualdad de género.",
+    "Con el fin de garantizar la efectiva igualdad entre hombres y mujeres, las Administraciones educativas velarán para que en todos los materiales educativos se eliminen los estereotipos sexistas o discriminatorios y fomenten el igual valor de hombres y mujeres."
+   ]
+  },
+  {
+   "id": "c11-i1-010",
+   "origen": "practicas",
+   "test": "Ejercicio 7 · Igualdad, violencia de género, dependencia y discapacidad: señalar la afirmación correcta o incorrecta (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 10,
+   "enunciado": "Señale la respuesta incorrecta:",
+   "opciones": [
+    "En el marco de los planes anuales de empleo a se desarrollará un programa de acción específico para las víctimas de violencia de género inscritas como demandantes de empleo.",
+    "Las ausencias o faltas de puntualidad al trabajo motivadas por la situación física o psicológica derivada de la violencia de género se considerarán justificadas, y no serán remuneradas."
+   ]
+  },
+  {
+   "id": "c11-i1-011",
+   "origen": "practicas",
+   "test": "Ejercicio 7 · Igualdad, violencia de género, dependencia y discapacidad: señalar la afirmación correcta o incorrecta (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 11,
+   "enunciado": "Señale la respuesta correcta:",
+   "opciones": [
+    "El Sistema para la Autonomía y Atención a la Dependencia responderá a una acción coordinada y cooperativa en el que solo participa la AGE y las Comunidades Autónomas.",
+    "La Administración General del Estado garantiza un contenido mínimo común de derechos en el Sistema para la Autonomía y Atención a la Dependencia para todo el territorio."
+   ]
+  },
+  {
+   "id": "c11-i1-012",
+   "origen": "practicas",
+   "test": "Ejercicio 7 · Igualdad, violencia de género, dependencia y discapacidad: señalar la afirmación correcta o incorrecta (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 12,
+   "enunciado": "Señale la respuesta correcta:",
+   "opciones": [
+    "La financiación pública del nivel mínimo de protección del Sistema para la Autonomía y Atención a la Dependencia correrá a cuenta de la AGE que fijará anualmente los recursos económicos en la Ley de Presupuestos Generales del Estado.",
+    "El nivel mínimo de protección garantizado para cada uno de los beneficiarios del Sistema para la Autonomía y Atención a la Dependencia será determinada por el Gobierno, oído al Ministerio de Igualdad."
+   ]
+  },
+  {
+   "id": "c11-i1-013",
+   "origen": "practicas",
+   "test": "Ejercicio 7 · Igualdad, violencia de género, dependencia y discapacidad: señalar la afirmación correcta o incorrecta (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 13,
+   "enunciado": "Señale la respuesta incorrecta:",
+   "opciones": [
+    "Las prestaciones económicas establecidas en la Ley 39/2006 serán incompatibles entre sí, y con los servicios del catálogo. Como excepción, será compatibles con los servicios de Centro de día.",
+    "Los servicios de la Ley 39/2006 serán incompatibles entre sí, a excepción del servicio de teleasistencia que será compatible con los servicios de prevención de las situaciones de dependencia y promoción de la autonomía personal, ayuda a domicilio y centro de día y de noche."
+   ]
+  },
+  {
+   "id": "c11-i1-014",
+   "origen": "practicas",
+   "test": "Ejercicio 7 · Igualdad, violencia de género, dependencia y discapacidad: señalar la afirmación correcta o incorrecta (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 14,
+   "enunciado": "Señale la respuesta correcta:",
+   "opciones": [
+    "Las personas que tengan reconocido un Grado III+ de dependencia extrema tendrán reconocido el acceso a una prestación económica vinculada al servicio, que únicamente podrá ser destinada a ayuda a domicilio, o a una prestación económica de asistencia personal.",
+    "Se crea un nuevo Grado IV de dependencia máxima, que incluye a las personas que, teniendo reconocido el Grado III de dependencia están diagnosticadas con Esclerosis Lateral Amiotrófica."
+   ]
+  },
+  {
+   "id": "c11-i1-015",
+   "origen": "practicas",
+   "test": "Ejercicio 7 · Igualdad, violencia de género, dependencia y discapacidad: señalar la afirmación correcta o incorrecta (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 15,
+   "enunciado": "Señale la respuesta correcta:",
+   "opciones": [
+    "La acreditación del grado de discapacidad reconocido por el órgano competente tendrá validez exclusivamente en el ámbito autonómico.",
+    "Corresponde a los servicios públicos de empleo la orientación y colocación en igualdad de condiciones de las personas con discapacidad que se encuentren en situación de búsqueda de empleo."
+   ]
+  },
+  {
+   "id": "c11-i1-016",
+   "origen": "practicas",
+   "test": "Ejercicio 7 · Igualdad, violencia de género, dependencia y discapacidad: señalar la afirmación correcta o incorrecta (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 16,
+   "enunciado": "Señale la respuesta incorrecta:",
+   "opciones": [
+    "El Ministerio de empleo deberá velar particularmente por el respeto del derecho a la igualdad de trato y no discriminación en el acceso al empleo y en las condiciones de trabajo.",
+    "El empleador no podrá preguntar sobre las condiciones de salud del aspirante al puesto, según se establece en la Ley 15/2022."
+   ]
+  },
+  {
+   "id": "c11-i1-017",
+   "origen": "practicas",
+   "test": "Ejercicio 7 · Igualdad, violencia de género, dependencia y discapacidad: señalar la afirmación correcta o incorrecta (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 17,
+   "enunciado": "Señale la respuesta correcta según la Ley 15/2022:",
+   "opciones": [
+    "Cuando la parte actora alegue discriminación y aporte indicios fundados sobre su existencia corresponderá a la parte demandada la aportación de una justificación de las medidas adoptadas y de su proporcionalidad incluso en procesos penales.",
+    "La persona física o jurídica que cause discriminación reparará el daño causado proporcionando una indemnización y restituyendo a la víctima a la situación anterior al incidente discriminatorio, cuando sea posible."
+   ]
+  },
+  {
+   "id": "c11-i1-018",
+   "origen": "practicas",
+   "test": "Ejercicio 7 · Igualdad, violencia de género, dependencia y discapacidad: señalar la afirmación correcta o incorrecta (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 18,
+   "enunciado": "Señale la respuesta incorrecta:",
+   "opciones": [
+    "Los poderes públicos, promoverán campañas de sensibilización, divulgación y fomento del respeto a la diversidad dirigidas a toda la sociedad, en materia de orientación sexual, identidad sexual, expresión de género, características sexuales y a la diversidad familiar.",
+    "Los poderes públicos fomentarán que se les diferencie con respecto al resto a las víctimas de discriminación por ser del colectivo LGTBI."
+   ]
+  },
+  {
+   "id": "c11-i1-019",
+   "origen": "practicas",
+   "test": "Ejercicio 7 · Igualdad, violencia de género, dependencia y discapacidad: señalar la afirmación correcta o incorrecta (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 19,
+   "enunciado": "Señale la respuesta incorrecta:",
+   "opciones": [
+    "Podrá solicitar por sí misma ante el Registro Civil la rectificación de la mención registral relativa al sexo toda persona de nacionalidad española, mayor de dieciséis años que presente los informes médicos que justifiquen el cambio.",
+    "Tras la rectificación de la mención registral relativa al sexo, a petición de la persona interesada las autoridades procederán a la expedición de un nuevo DNI ajustado a la inscripción registral rectificada, con el mismo número."
+   ]
+  },
+  {
+   "id": "c11-i1-020",
+   "origen": "practicas",
+   "test": "Ejercicio 7 · Igualdad, violencia de género, dependencia y discapacidad: señalar la afirmación correcta o incorrecta (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 20,
+   "enunciado": "Señale la respuesta incorrecta:",
+   "opciones": [
+    "En el ámbito de aplicación de la Ley 3/2024 se encuentran personas que padezcan enfermedades o procesos neurológicos reversibles y de alta complejidad.",
+    "Según se establece en la Ley 3/2024 el Gobierno creará y regulará el Registro Estatal de Enfermedades Neurodegenerativas."
+   ]
+  },
+  {
+   "id": "c11-i2-001",
+   "origen": "practicas",
+   "test": "Ejercicio 8 · Definiciones de igualdad, dependencia, discapacidad, discriminación y diversidad sexual (LO 3/2007 arts. 6 y 7, Ley 39/2006 arts. 2 y 26, RDL 1/2013 art. 2, Ley 15/2022 art. 6, Ley 4/2023 art. 3)",
+   "n": 1,
+   "enunciado": "El estado de carácter permanente en que se encuentran las personas que precisan de la atención de otras personas o ayudas importantes para realizar actividades básicas de la vida diaria o, en el caso de las personas con discapacidad intelectual o enfermedad mental, de otros apoyos para su autonomía personal.",
+   "opciones": [
+    "Discapacidad.",
+    "Autonomía.",
+    "Dependencia.",
+    "Asistencia Personal."
+   ]
+  },
+  {
+   "id": "c11-i2-002",
+   "origen": "practicas",
+   "test": "Ejercicio 8 · Definiciones de igualdad, dependencia, discapacidad, discriminación y diversidad sexual (LO 3/2007 arts. 6 y 7, Ley 39/2006 arts. 2 y 26, RDL 1/2013 art. 2, Ley 15/2022 art. 6, Ley 4/2023 art. 3)",
+   "n": 2,
+   "enunciado": "Cualquier comportamiento, verbal o físico, de naturaleza sexual, que tenga el propósito o produzca el efecto de atentar contra la dignidad de una persona. En particular, se produce, cuando se crea un entorno intimidatorio, degradante u ofensivo.",
+   "opciones": [
+    "Acoso por razón de sexo.",
+    "Acoso sexual.",
+    "Discriminación directa.",
+    "Discriminación indirecta."
+   ]
+  },
+  {
+   "id": "c11-i2-003",
+   "origen": "practicas",
+   "test": "Ejercicio 8 · Definiciones de igualdad, dependencia, discapacidad, discriminación y diversidad sexual (LO 3/2007 arts. 6 y 7, Ley 39/2006 arts. 2 y 26, RDL 1/2013 art. 2, Ley 15/2022 art. 6, Ley 4/2023 art. 3)",
+   "n": 3,
+   "enunciado": "Cuidados prestados a personas en situación de dependencia ya sean en su hogar o en un centro por una institución pública o entidad, con y sin ánimo de lucro, o un profesional autónomo.",
+   "opciones": [
+    "Asistencia Personal.",
+    "Cuidados Profesionales.",
+    "Cuidados No profesionales.",
+    "Necesidades de apoyo para la autonomía personal."
+   ]
+  },
+  {
+   "id": "c11-i2-004",
+   "origen": "practicas",
+   "test": "Ejercicio 8 · Definiciones de igualdad, dependencia, discapacidad, discriminación y diversidad sexual (LO 3/2007 arts. 6 y 7, Ley 39/2006 arts. 2 y 26, RDL 1/2013 art. 2, Ley 15/2022 art. 6, Ley 4/2023 art. 3)",
+   "n": 4,
+   "enunciado": "Grado de dependencia en el que la persona necesita ayuda para realizar varias actividades básicas de la vida diaria dos o tres veces al día, pero no quiere el apoyo permanente de un cuidador, o tiene necesidades de apoyo extenso para su autonomía personal.",
+   "opciones": [
+    "Grado I. Dependencia leve.",
+    "Grado I. Dependencia moderada.",
+    "Grado II. Dependencia severa.",
+    "Grado III. Gran dependencia."
+   ]
+  },
+  {
+   "id": "c11-i2-005",
+   "origen": "practicas",
+   "test": "Ejercicio 8 · Definiciones de igualdad, dependencia, discapacidad, discriminación y diversidad sexual (LO 3/2007 arts. 6 y 7, Ley 39/2006 arts. 2 y 26, RDL 1/2013 art. 2, Ley 15/2022 art. 6, Ley 4/2023 art. 3)",
+   "n": 5,
+   "enunciado": "Existe cuando una persona o grupo en que se integra es objeto de un trato discriminatorio debido a su relación con otra por motivo o por razón de discapacidad.",
+   "opciones": [
+    "Discriminación directa.",
+    "Discriminación indirecta.",
+    "Discriminación por asociación.",
+    "Acoso."
+   ]
+  },
+  {
+   "id": "c11-i2-006",
+   "origen": "practicas",
+   "test": "Ejercicio 8 · Definiciones de igualdad, dependencia, discapacidad, discriminación y diversidad sexual (LO 3/2007 arts. 6 y 7, Ley 39/2006 arts. 2 y 26, RDL 1/2013 art. 2, Ley 15/2022 art. 6, Ley 4/2023 art. 3)",
+   "n": 6,
+   "enunciado": "Es la condición que deben cumplir los entornos, procesos, bienes, productos y servicios, para ser comprensibles y utilizables por todas las personas en condiciones de seguridad y comodidad, de la forma más autónoma y natural posible.",
+   "opciones": [
+    "Vida independiente.",
+    "Normalización.",
+    "Inclusión social.",
+    "Accesibilidad universal."
+   ]
+  },
+  {
+   "id": "c11-i2-007",
+   "origen": "practicas",
+   "test": "Ejercicio 8 · Definiciones de igualdad, dependencia, discapacidad, discriminación y diversidad sexual (LO 3/2007 arts. 6 y 7, Ley 39/2006 arts. 2 y 26, RDL 1/2013 art. 2, Ley 15/2022 art. 6, Ley 4/2023 art. 3)",
+   "n": 7,
+   "enunciado": "Es el principio en virtud del cual las organizaciones representativas de personas con discapacidad y de sus familias participan en las políticas oficiales de discapacidad.",
+   "opciones": [
+    "Diseño universal.",
+    "Ajustes razonables.",
+    "Diálogo civil.",
+    "Transversalidad de las políticas en materia de discapacidad."
+   ]
+  },
+  {
+   "id": "c11-i2-008",
+   "origen": "practicas",
+   "test": "Ejercicio 8 · Definiciones de igualdad, dependencia, discapacidad, discriminación y diversidad sexual (LO 3/2007 arts. 6 y 7, Ley 39/2006 arts. 2 y 26, RDL 1/2013 art. 2, Ley 15/2022 art. 6, Ley 4/2023 art. 3)",
+   "n": 8,
+   "enunciado": "Discriminación que se funda en una apreciación incorrecta acerca de las características de la persona o personas discriminadas.",
+   "opciones": [
+    "Discriminación por error.",
+    "Discriminación múltiple.",
+    "Acoso discriminatorio.",
+    "Discriminación interseccional."
+   ]
+  },
+  {
+   "id": "c11-i2-009",
+   "origen": "practicas",
+   "test": "Ejercicio 8 · Definiciones de igualdad, dependencia, discapacidad, discriminación y diversidad sexual (LO 3/2007 arts. 6 y 7, Ley 39/2006 arts. 2 y 26, RDL 1/2013 art. 2, Ley 15/2022 art. 6, Ley 4/2023 art. 3)",
+   "n": 9,
+   "enunciado": "Cualquier conducta realizada por razón de alguna de las causas de discriminación, con el objetivo de atentar contra la dignidad de una persona o grupo en que se integra y de crear un entorno intimidatorio, hostil, degradante, humillante u ofensivo.",
+   "opciones": [
+    "Discriminación indirecta.",
+    "Discriminación por asociación.",
+    "Acoso.",
+    "Discriminación múltiple."
+   ]
+  },
+  {
+   "id": "c11-i2-010",
+   "origen": "practicas",
+   "test": "Ejercicio 8 · Definiciones de igualdad, dependencia, discapacidad, discriminación y diversidad sexual (LO 3/2007 arts. 6 y 7, Ley 39/2006 arts. 2 y 26, RDL 1/2013 art. 2, Ley 15/2022 art. 6, Ley 4/2023 art. 3)",
+   "n": 10,
+   "enunciado": "Se produce cuando una disposición, criterio o práctica aparentemente neutros ocasiona o puede ocasionar a una o varias personas una desventaja particular con respecto a otras por razón de alguna de las causas recogidas en la Ley 15/2022.",
+   "opciones": [
+    "Discriminación directa.",
+    "Discriminación indirecta.",
+    "Discriminación por asociación.",
+    "Acoso."
+   ]
+  },
+  {
+   "id": "c11-i2-011",
+   "origen": "practicas",
+   "test": "Ejercicio 8 · Definiciones de igualdad, dependencia, discapacidad, discriminación y diversidad sexual (LO 3/2007 arts. 6 y 7, Ley 39/2006 arts. 2 y 26, RDL 1/2013 art. 2, Ley 15/2022 art. 6, Ley 4/2023 art. 3)",
+   "n": 11,
+   "enunciado": "Las diferencias de trato orientadas a prevenir, eliminar y, en su caso, compensar cualquier forma de discriminación o desventaja. Tales medidas serán aplicables mientras subsistan las situaciones de discriminación o las desventajas que las justifican y habrán de ser razonables y proporcionadas.",
+   "opciones": [
+    "Inducción de discriminar.",
+    "Represalias.",
+    "Medidas de acción positiva.",
+    "Segregación escolar."
+   ]
+  },
+  {
+   "id": "c11-i2-012",
+   "origen": "practicas",
+   "test": "Ejercicio 8 · Definiciones de igualdad, dependencia, discapacidad, discriminación y diversidad sexual (LO 3/2007 arts. 6 y 7, Ley 39/2006 arts. 2 y 26, RDL 1/2013 art. 2, Ley 15/2022 art. 6, Ley 4/2023 art. 3)",
+   "n": 12,
+   "enunciado": "La condición de aquellas personas nacidas con unas características biológicas, anatómicas o fisiológicas, una anatomía sexual, unos órganos reproductivos o un patrón cromosómico que no se corresponden con las nociones socialmente establecidas de los cuerpos masculinos o femeninos.",
+   "opciones": [
+    "Intersexualidad.",
+    "Orientación sexual.",
+    "Identidad sexual.",
+    "Expresión de género."
+   ]
+  },
+  {
+   "id": "c11-i2-013",
+   "origen": "practicas",
+   "test": "Ejercicio 8 · Definiciones de igualdad, dependencia, discapacidad, discriminación y diversidad sexual (LO 3/2007 arts. 6 y 7, Ley 39/2006 arts. 2 y 26, RDL 1/2013 art. 2, Ley 15/2022 art. 6, Ley 4/2023 art. 3)",
+   "n": 13,
+   "enunciado": "Vivencia interna e individual del sexo tal y como cada persona la siente y autodefine, pudiendo o no corresponder con el sexo asignado al nacer.",
+   "opciones": [
+    "Intersexualidad.",
+    "Orientación sexual.",
+    "Identidad sexual.",
+    "Expresión de género."
+   ]
+  },
+  {
+   "id": "c11-i2-014",
+   "origen": "practicas",
+   "test": "Ejercicio 8 · Definiciones de igualdad, dependencia, discapacidad, discriminación y diversidad sexual (LO 3/2007 arts. 6 y 7, Ley 39/2006 arts. 2 y 26, RDL 1/2013 art. 2, Ley 15/2022 art. 6, Ley 4/2023 art. 3)",
+   "n": 14,
+   "enunciado": "Manifestación que cada persona hace de su identidad sexual.",
+   "opciones": [
+    "Intersexualidad.",
+    "Orientación sexual.",
+    "Identidad sexual.",
+    "Expresión de género."
+   ]
+  },
+  {
+   "id": "c11-i2-015",
+   "origen": "practicas",
+   "test": "Ejercicio 8 · Definiciones de igualdad, dependencia, discapacidad, discriminación y diversidad sexual (LO 3/2007 arts. 6 y 7, Ley 39/2006 arts. 2 y 26, RDL 1/2013 art. 2, Ley 15/2022 art. 6, Ley 4/2023 art. 3)",
+   "n": 15,
+   "enunciado": "Toda actitud, conducta de rechazo, prejuicio, discriminación, hacia las personas LGTBI por el hecho de serlo, o ser percibidas como tales.",
+   "opciones": [
+    "Lgtbifobia.",
+    "Homofobia",
+    "Acoso discriminatorio.",
+    "Transfobia."
+   ]
+  },
+  {
+   "id": "c11-sup15-001",
+   "origen": "practicas",
+   "test": "Supuesto 15 · Igualdad y violencia de género en una Subdirección General de Derechos Sociales e Igualdad (LO 3/2007, LO 1/2004, Ley 15/2022, RDL 1/2013, Ley 39/2006)",
+   "n": 1,
+   "enunciado": "Conforme a la Ley Orgánica 3/2007, el principio de igualdad de trato entre mujeres y hombres implica:",
+   "opciones": [
+    "La obligación de tratar siempre de forma idéntica a hombres y mujeres.",
+    "La ausencia de toda discriminación directa o indirecta por razón de sexo.",
+    "La prohibición de establecer medidas de acción positiva.",
+    "La obligación de aplicar exclusivamente criterios de igualdad formal."
+   ],
+   "caso": "c11-sup15"
+  },
+  {
+   "id": "c11-sup15-002",
+   "origen": "practicas",
+   "test": "Supuesto 15 · Igualdad y violencia de género en una Subdirección General de Derechos Sociales e Igualdad (LO 3/2007, LO 1/2004, Ley 15/2022, RDL 1/2013, Ley 39/2006)",
+   "n": 2,
+   "enunciado": "El trato desfavorable que ha recibido Maite al reincorporarse, según la Ley Orgánica 3/2007 podría ser considerado:",
+   "opciones": [
+    "Acoso por razón de sexo.",
+    "Discriminación indirecta.",
+    "Discriminación directa.",
+    "Acoso."
+   ],
+   "caso": "c11-sup15"
+  },
+  {
+   "id": "c11-sup15-003",
+   "origen": "practicas",
+   "test": "Supuesto 15 · Igualdad y violencia de género en una Subdirección General de Derechos Sociales e Igualdad (LO 3/2007, LO 1/2004, Ley 15/2022, RDL 1/2013, Ley 39/2006)",
+   "n": 3,
+   "enunciado": "Maite considera que los comentarios realizados por su superior tienen naturaleza sexual y le están creando un entorno intimidatorio y ofensivo. Esta conducta podría calificarse como:",
+   "opciones": [
+    "Acoso por razón de sexo.",
+    "Acoso sexual.",
+    "Discriminación indirecta.",
+    "Acción positiva."
+   ],
+   "caso": "c11-sup15"
+  },
+  {
+   "id": "c11-sup15-004",
+   "origen": "practicas",
+   "test": "Supuesto 15 · Igualdad y violencia de género en una Subdirección General de Derechos Sociales e Igualdad (LO 3/2007, LO 1/2004, Ley 15/2022, RDL 1/2013, Ley 39/2006)",
+   "n": 4,
+   "enunciado": "Dentro de la Subdirección se va a constituir un órgano colegiado compuesto por 10 personas. Conforme al principio de presencia equilibrada previsto en la Ley Orgánica 3/2007, ¿qué composición sería compatible con dicho principio?",
+   "opciones": [
+    "8 mujeres y 2 hombres.",
+    "6 mujeres y 4 hombres.",
+    "7 mujeres y 3 hombres.",
+    "9 mujeres y 1 hombre."
+   ],
+   "caso": "c11-sup15"
+  },
+  {
+   "id": "c11-sup15-005",
+   "origen": "practicas",
+   "test": "Supuesto 15 · Igualdad y violencia de género en una Subdirección General de Derechos Sociales e Igualdad (LO 3/2007, LO 1/2004, Ley 15/2022, RDL 1/2013, Ley 39/2006)",
+   "n": 5,
+   "enunciado": "El proyecto de disposición de carácter general se somete a aprobación del Consejo de Ministros. ¿Debe ir acompañado de informe de impacto de género?",
+   "opciones": [
+    "Nunca debe analizarse el impacto de género en las disposiciones generales.",
+    "El informe de impacto de género solo es obligatorio para las leyes orgánicas.",
+    "Debe incorporarse en los términos previstos legalmente.",
+    "Solo debe elaborarse cuando la disposición afecte exclusivamente a mujeres."
+   ],
+   "caso": "c11-sup15"
+  },
+  {
+   "id": "c11-sup15-006",
+   "origen": "practicas",
+   "test": "Supuesto 15 · Igualdad y violencia de género en una Subdirección General de Derechos Sociales e Igualdad (LO 3/2007, LO 1/2004, Ley 15/2022, RDL 1/2013, Ley 39/2006)",
+   "n": 6,
+   "enunciado": "En cada Ministerio, las funciones relacionadas con el principio de igualdad entre mujeres y hombres, como por ejemplo recabar la información estadística elaborada por los órganos del Ministerio y asesorar a los mismos se encomiendan a:",
+   "opciones": [
+    "Los Observatorios de Igualdad.",
+    "Las Comisiones Interministeriales de Igualdad.",
+    "Las Unidades de Igualdad.",
+    "El Consejo de Participación de Mujeres y Hombres."
+   ],
+   "caso": "c11-sup15"
+  },
+  {
+   "id": "c11-sup15-007",
+   "origen": "practicas",
+   "test": "Supuesto 15 · Igualdad y violencia de género en una Subdirección General de Derechos Sociales e Igualdad (LO 3/2007, LO 1/2004, Ley 15/2022, RDL 1/2013, Ley 39/2006)",
+   "n": 7,
+   "enunciado": "Josefina, funcionaria víctima de violencia de género, solicita una medida relacionada con la ordenación de su tiempo de trabajo. De acuerdo con la Ley Orgánica 1/2004:",
+   "opciones": [
+    "No dispone de ningún derecho específico por su condición de funcionaria.",
+    "Puede tener derecho a la reducción o reordenación de su tiempo de trabajo.",
+    "Únicamente puede solicitar una excedencia.",
+    "Solo puede solicitar movilidad geográfica."
+   ],
+   "caso": "c11-sup15"
+  },
+  {
+   "id": "c11-sup15-008",
+   "origen": "practicas",
+   "test": "Supuesto 15 · Igualdad y violencia de género en una Subdirección General de Derechos Sociales e Igualdad (LO 3/2007, LO 1/2004, Ley 15/2022, RDL 1/2013, Ley 39/2006)",
+   "n": 8,
+   "enunciado": "Además, Josefina se ausenta a veces de su puesto debido a las consecuencias físicas o psicológicas derivadas de dicha situación de violencia de género. Según la Ley Orgánica 1/2004 estas ausencias:",
+   "opciones": [
+    "Constituyen siempre faltas injustificadas.",
+    "Solo pueden justificarse mediante sentencia condenatoria.",
+    "Se consideran justificadas en los términos establecidos en la legislación específica.",
+    "Dan lugar automáticamente a la suspensión de funciones."
+   ],
+   "caso": "c11-sup15"
+  },
+  {
+   "id": "c11-sup15-009",
+   "origen": "practicas",
+   "test": "Supuesto 15 · Igualdad y violencia de género en una Subdirección General de Derechos Sociales e Igualdad (LO 3/2007, LO 1/2004, Ley 15/2022, RDL 1/2013, Ley 39/2006)",
+   "n": 9,
+   "enunciado": "¿Cuál de las siguientes puede servir para acreditar la situación de violencia de género a efectos del reconocimiento de los derechos previstos en la Ley Orgánica 1/2004?",
+   "opciones": [
+    "Exclusivamente una sentencia condenatoria firme.",
+    "Una orden de protección o una resolución judicial que acuerde una medida cautelar a favor de la víctima.",
+    "Informe médico donde se especifique que ha sufrido violencia física.",
+    "La denuncia ante las Fuerzas y Cuerpos de Seguridad."
+   ],
+   "caso": "c11-sup15"
+  },
+  {
+   "id": "c11-sup15-010",
+   "origen": "practicas",
+   "test": "Supuesto 15 · Igualdad y violencia de género en una Subdirección General de Derechos Sociales e Igualdad (LO 3/2007, LO 1/2004, Ley 15/2022, RDL 1/2013, Ley 39/2006)",
+   "n": 10,
+   "enunciado": "Pedro afirma haber sido discriminado simultáneamente por su discapacidad y orientación sexual. Conforme a la Ley 15/2022, esta situación constituye:",
+   "opciones": [
+    "Discriminación por asociación.",
+    "Discriminación indirecta.",
+    "Discriminación múltiple.",
+    "Discriminación por error."
+   ],
+   "caso": "c11-sup15"
+  },
+  {
+   "id": "c11-sup15-011",
+   "origen": "practicas",
+   "test": "Supuesto 15 · Igualdad y violencia de género en una Subdirección General de Derechos Sociales e Igualdad (LO 3/2007, LO 1/2004, Ley 15/2022, RDL 1/2013, Ley 39/2006)",
+   "n": 11,
+   "enunciado": "La discriminación interseccional se diferencia de la discriminación múltiple en que:",
+   "opciones": [
+    "La primera exige siempre una única causa de discriminación.",
+    "En la discriminación interseccional interactúan diversas causas generando una forma específica de discriminación.",
+    "La discriminación múltiple solo existe cuando intervienen tres causas.",
+    "Ambas son idénticas."
+   ],
+   "caso": "c11-sup15"
+  },
+  {
+   "id": "c11-sup15-012",
+   "origen": "practicas",
+   "test": "Supuesto 15 · Igualdad y violencia de género en una Subdirección General de Derechos Sociales e Igualdad (LO 3/2007, LO 1/2004, Ley 15/2022, RDL 1/2013, Ley 39/2006)",
+   "n": 12,
+   "enunciado": "Una persona solicita que un edificio administrativo que está en proyecto sea diseñado desde el origen de manera que pueda ser utilizado por todas las personas de forma autónoma y segura, sin necesidad de adaptación ni diseño especializado. El concepto que mejor define esta exigencia es:",
+   "opciones": [
+    "Normalización.",
+    "Diseño Universal.",
+    "Accesibilidad universal.",
+    "Acción positiva."
+   ],
+   "caso": "c11-sup15"
+  },
+  {
+   "id": "c11-sup15-013",
+   "origen": "practicas",
+   "test": "Supuesto 15 · Igualdad y violencia de género en una Subdirección General de Derechos Sociales e Igualdad (LO 3/2007, LO 1/2004, Ley 15/2022, RDL 1/2013, Ley 39/2006)",
+   "n": 13,
+   "enunciado": "Una persona solicita el reconocimiento de su situación de dependencia porque necesita ayuda para realizar varias actividades básicas de la vida diaria al menos una vez al día. Conforme a la Ley 39/2006, esta situación corresponde a:",
+   "opciones": [
+    "Grado I, dependencia moderada.",
+    "Grado II, dependencia severa.",
+    "Grado III, gran dependencia.",
+    "Grado III+, dependencia extrema."
+   ],
+   "caso": "c11-sup15"
+  },
+  {
+   "id": "c11-sup15-014",
+   "origen": "practicas",
+   "test": "Supuesto 15 · Igualdad y violencia de género en una Subdirección General de Derechos Sociales e Igualdad (LO 3/2007, LO 1/2004, Ley 15/2022, RDL 1/2013, Ley 39/2006)",
+   "n": 14,
+   "enunciado": "¿Cuál de los siguientes servicios forma parte del catálogo de servicios de la Ley 39/2006?",
+   "opciones": [
+    "Servicio de asistencia jurídica gratuita.",
+    "Servicio de teleasistencia.",
+    "Servicio de empleo protegido.",
+    "Servicio de mediación familiar."
+   ],
+   "caso": "c11-sup15"
+  },
+  {
+   "id": "c11-sup15-015",
+   "origen": "practicas",
+   "test": "Supuesto 15 · Igualdad y violencia de género en una Subdirección General de Derechos Sociales e Igualdad (LO 3/2007, LO 1/2004, Ley 15/2022, RDL 1/2013, Ley 39/2006)",
+   "n": 15,
+   "enunciado": "Una persona diagnosticada de ELA incluida en el ámbito de aplicación de la Ley 3/2024 solicita el reconocimiento de su situación de dependencia. Conforme a la regulación vigente:",
+   "opciones": [
+    "El procedimiento tiene un plazo máximo de resolución de seis meses.",
+    "La resolución debe producirse, con carácter general, en un plazo máximo de tres meses desde la solicitud.",
+    "El procedimiento solo puede iniciarse de oficio.",
+    "La Ley 3/2024 no establece ninguna especialidad respecto de la dependencia."
+   ],
+   "caso": "c11-sup15"
+  },
+  {
+   "id": "c11-i3-001",
+   "origen": "practicas",
+   "test": "Ejercicio 9 · Igualdad, violencia de género, dependencia, discapacidad y LGTBI: verdadero o falso (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 1,
+   "enunciado": "La igualdad de género está presente en la Agenda 2030: concretamente en el ODS 11, que busca «lograr la igualdad de género y empoderar a todas las mujeres y las niñas».",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c11-i3-002",
+   "origen": "practicas",
+   "test": "Ejercicio 9 · Igualdad, violencia de género, dependencia, discapacidad y LGTBI: verdadero o falso (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 2,
+   "enunciado": "Las obligaciones establecidas en esta Ley 3/2007 serán de aplicación a toda persona, física o jurídica, que se encuentre o actúe en territorio español, cualquiera que fuese su nacionalidad, domicilio o residencia.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c11-i3-003",
+   "origen": "practicas",
+   "test": "Ejercicio 9 · Igualdad, violencia de género, dependencia, discapacidad y LGTBI: verdadero o falso (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 3,
+   "enunciado": "El principio de igualdad de trato entre mujeres y hombres supone la ausencia de toda discriminación, directa o indirecta, por razón de sexo, y especialmente, las derivadas de la desigualdad laboral, conciliación y el estado civil.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c11-i3-004",
+   "origen": "practicas",
+   "test": "Ejercicio 9 · Igualdad, violencia de género, dependencia, discapacidad y LGTBI: verdadero o falso (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 4,
+   "enunciado": "El Gobierno, aprobará periódicamente un Plan Estratégico de Igualdad de Oportunidades, que incluirá medidas para alcanzar el objetivo de igualdad entre mujeres y hombres y eliminar la discriminación por razón de sexo. Actualmente III Plan.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c11-i3-005",
+   "origen": "practicas",
+   "test": "Ejercicio 9 · Igualdad, violencia de género, dependencia, discapacidad y LGTBI: verdadero o falso (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 5,
+   "enunciado": "Se otorgará preferencia, durante un año, en la adjudicación de plazas para participar en los cursos de formación, a quienes se hayan incorporado al servicio activo procedentes de una excedencia por cuidado de un familiar.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c11-i3-006",
+   "origen": "practicas",
+   "test": "Ejercicio 9 · Igualdad, violencia de género, dependencia, discapacidad y LGTBI: verdadero o falso (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 6,
+   "enunciado": "Solo los españoles podrán recabar de los tribunales la tutela del derecho a la igualdad entre mujeres y hombres, de acuerdo con lo establecido en el artículo 53.2 de la Constitución, incluso tras la terminación de la relación en la que supuestamente se ha producido la discriminación.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c11-i3-007",
+   "origen": "practicas",
+   "test": "Ejercicio 9 · Igualdad, violencia de género, dependencia, discapacidad y LGTBI: verdadero o falso (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 7,
+   "enunciado": "El Plan Nacional de Sensibilización y Prevención de la Violencia de Género se aprobará periódicamente.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c11-i3-008",
+   "origen": "practicas",
+   "test": "Ejercicio 9 · Igualdad, violencia de género, dependencia, discapacidad y LGTBI: verdadero o falso (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 8,
+   "enunciado": "Las trabajadoras víctimas de violencia de género tendrán derecho a excedencia por ese motivo, pasando a automáticamente a situación legal de desempleo.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c11-i3-009",
+   "origen": "practicas",
+   "test": "Ejercicio 9 · Igualdad, violencia de género, dependencia, discapacidad y LGTBI: verdadero o falso (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 9,
+   "enunciado": "La violencia de género se enfoca por la Ley 1/2004 de un modo integral y multidisciplinar.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c11-i3-010",
+   "origen": "practicas",
+   "test": "Ejercicio 9 · Igualdad, violencia de género, dependencia, discapacidad y LGTBI: verdadero o falso (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 10,
+   "enunciado": "Las administraciones públicas promoverán, a través de homenajes y de acciones de difusión pública, el compromiso colectivo frente a la violencia contra las mujeres y el respeto por las víctimas.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c11-i3-011",
+   "origen": "practicas",
+   "test": "Ejercicio 9 · Igualdad, violencia de género, dependencia, discapacidad y LGTBI: verdadero o falso (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 11,
+   "enunciado": "Se crea el Consejo Territorial de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia como instrumento de cooperación para la articulación de los servicios sociales y la promoción de la autonomía y atención a las personas en situación de dependencia.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c11-i3-012",
+   "origen": "practicas",
+   "test": "Ejercicio 9 · Igualdad, violencia de género, dependencia, discapacidad y LGTBI: verdadero o falso (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 12,
+   "enunciado": "Según la Ley 39/2006 la prestación económica vinculada al servicio tendrá carácter excepcional y será preciso que se den condiciones adecuadas de convivencia y de habitabilidad de la vivienda.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c11-i3-013",
+   "origen": "practicas",
+   "test": "Ejercicio 9 · Igualdad, violencia de género, dependencia, discapacidad y LGTBI: verdadero o falso (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 13,
+   "enunciado": "La cuantía de prestaciones económicas establecidas en la Ley 39/2006 se acordará por el Consejo Territorial del Sistema para la Autonomía y Atención a la Dependencia, para su aprobación posterior por el Gobierno mediante Real Decreto.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c11-i3-014",
+   "origen": "practicas",
+   "test": "Ejercicio 9 · Igualdad, violencia de género, dependencia, discapacidad y LGTBI: verdadero o falso (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 14,
+   "enunciado": "Los beneficiarios de las prestaciones de dependencia participarán en la financiación de las mismas, según el tipo y coste del servicio y su capacidad económica personal, no se tendrá en cuenta para la determinación de la cuantía de las prestaciones económicas.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c11-i3-015",
+   "origen": "practicas",
+   "test": "Ejercicio 9 · Igualdad, violencia de género, dependencia, discapacidad y LGTBI: verdadero o falso (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 15,
+   "enunciado": "En las ofertas de empleo público se reservará un cupo para ser cubierto por personas con discapacidad, en los términos establecidos en la normativa reguladora de la materia.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c11-i3-016",
+   "origen": "practicas",
+   "test": "Ejercicio 9 · Igualdad, violencia de género, dependencia, discapacidad y LGTBI: verdadero o falso (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 16,
+   "enunciado": "Las personas con discapacidad no podrán participar en los espectáculos públicos y en las actividades recreativas, especialmente en los taurinos.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c11-i3-017",
+   "origen": "practicas",
+   "test": "Ejercicio 9 · Igualdad, violencia de género, dependencia, discapacidad y LGTBI: verdadero o falso (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 17,
+   "enunciado": "Según la Ley 15/2022 las personas víctimas de discriminación tienen derecho a recibir asesoramiento jurídico gratuito en el momento inmediatamente posterior a la interposición de la denuncia.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c11-i3-018",
+   "origen": "practicas",
+   "test": "Ejercicio 9 · Igualdad, violencia de género, dependencia, discapacidad y LGTBI: verdadero o falso (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 18,
+   "enunciado": "Según la Ley 15/22 las personas empleadoras serán igualmente responsables del daño causado cuando la discriminación, incluido el acoso, se produzca en su ámbito de organización o dirección y no hayan cumplido las obligaciones previstas en la ley.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c11-i3-019",
+   "origen": "practicas",
+   "test": "Ejercicio 9 · Igualdad, violencia de género, dependencia, discapacidad y LGTBI: verdadero o falso (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 19,
+   "enunciado": "La Estrategia estatal para la igualdad de trato y no discriminación de las personas LGTBI lo elabora el Ministerio de Igualdad, siendo aprobada mediante Acuerdo del Consejo de Ministros.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c11-i3-020",
+   "origen": "practicas",
+   "test": "Ejercicio 9 · Igualdad, violencia de género, dependencia, discapacidad y LGTBI: verdadero o falso (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 20,
+   "enunciado": "Todas las empresas deberán contar con un conjunto planificado de medidas y recursos para alcanzar la igualdad real y efectiva de las personas LGTBI, y un protocolo de actuación para la atención del acoso o la violencia contra las personas LGTBI.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c11-i3-021",
+   "origen": "practicas",
+   "test": "Ejercicio 9 · Igualdad, violencia de género, dependencia, discapacidad y LGTBI: verdadero o falso (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 21,
+   "enunciado": "La resolución de la rectificación registral de la mención relativa al sexo será recurrible mediante recurso de alzada ante el Ministro de Igualdad.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c11-i3-022",
+   "origen": "practicas",
+   "test": "Ejercicio 9 · Igualdad, violencia de género, dependencia, discapacidad y LGTBI: verdadero o falso (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 22,
+   "enunciado": "Las víctimas de violencia del colectivo LGTBI podrán solicitar a sus empleadores, que deberán atender la solicitud en la medida de sus posibilidades organizativas, la reordenación de su tiempo de trabajo, la movilidad geográfica y el cambio de centro de trabajo.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c11-i3-023",
+   "origen": "practicas",
+   "test": "Ejercicio 9 · Igualdad, violencia de género, dependencia, discapacidad y LGTBI: verdadero o falso (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 23,
+   "enunciado": "Según el Real decreto 1026/2024, de 8 de octubre, el protocolo de actuación frente al acoso y la violencia contra las personas LGTBI se aplicará a las personas que trabajan en la empresa independientemente del vínculo jurídico que las una a esta, siempre que desarrollen su actividad dentro del ámbito organizativo de la empresa.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c11-i3-024",
+   "origen": "practicas",
+   "test": "Ejercicio 9 · Igualdad, violencia de género, dependencia, discapacidad y LGTBI: verdadero o falso (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 24,
+   "enunciado": "Se considerará, a todos los efectos, que presentan una discapacidad en grado igual o superior al 33 %, las personas incluidas en el ámbito de aplicación de la Ley 3/2024, de 30 de octubre, que tengan reconocida la situación de dependencia en cualquiera de sus grados.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c11-i3-025",
+   "origen": "practicas",
+   "test": "Ejercicio 9 · Igualdad, violencia de género, dependencia, discapacidad y LGTBI: verdadero o falso (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 25,
+   "enunciado": "Están incluidas en el ámbito de aplicación de la Ley 3/2024 las personas diagnosticadas con ELA y los que padezcan otras enfermedades y cuenten con una discapacidad de más de un 85%.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c11-i4-001",
+   "origen": "practicas",
+   "test": "Ejercicio 10 · Órganos e instrumentos de igualdad, violencia de género, dependencia, discapacidad y LGTBI (LO 3/2007, LO 1/2004, Ley 39/2006 art. 8, RDL 1/2013 arts. 54 y 55, Ley 15/2022, Ley 4/2023)",
+   "n": 1,
+   "enunciado": "El órgano colegiado responsable de la coordinación de las políticas y medidas adoptadas por los departamentos ministeriales con la finalidad de garantizar el derecho a la igualdad entre mujeres y hombres y promover su efectividad.",
+   "opciones": [
+    "Consejo de Participación de la Mujer.",
+    "Comisión Interministerial de Igualdad entre mujeres y hombres.",
+    "Unidades de igualdad.",
+    "Observatorio Estatal de Violencia sobre la Mujer."
+   ]
+  },
+  {
+   "id": "c11-i4-002",
+   "origen": "practicas",
+   "test": "Ejercicio 10 · Órganos e instrumentos de igualdad, violencia de género, dependencia, discapacidad y LGTBI (LO 3/2007, LO 1/2004, Ley 39/2006 art. 8, RDL 1/2013 arts. 54 y 55, Ley 15/2022, Ley 4/2023)",
+   "n": 2,
+   "enunciado": "Órgano de asesoramiento cauce para la participación de las mujeres en la consecución efectiva del principio de igualdad.",
+   "opciones": [
+    "Consejo de Participación de la Mujer.",
+    "Comisión Interministerial de Igualdad entre mujeres y hombres.",
+    "Unidades de igualdad.",
+    "Observatorio Estatal de Violencia sobre la Mujer."
+   ]
+  },
+  {
+   "id": "c11-i4-003",
+   "origen": "practicas",
+   "test": "Ejercicio 10 · Órganos e instrumentos de igualdad, violencia de género, dependencia, discapacidad y LGTBI (LO 3/2007, LO 1/2004, Ley 39/2006 art. 8, RDL 1/2013 arts. 54 y 55, Ley 15/2022, Ley 4/2023)",
+   "n": 3,
+   "enunciado": "El órgano encargado de formular las políticas públicas en relación con la violencia de género a desarrollar por el Gobierno. Además, elabora la Macroencuesta de Violencia contra las Mujeres y coordina e impulsa cuantas acciones se realicen en materia de violencia de género.",
+   "opciones": [
+    "Consejo de Participación de la Mujer.",
+    "Observatorio Estatal de Violencia sobre la Mujer.",
+    "Delegación del Gobierno contra la Violencia de Género.",
+    "Comisión Interministerial de Igualdad entre mujeres y hombres."
+   ]
+  },
+  {
+   "id": "c11-i4-004",
+   "origen": "practicas",
+   "test": "Ejercicio 10 · Órganos e instrumentos de igualdad, violencia de género, dependencia, discapacidad y LGTBI (LO 3/2007, LO 1/2004, Ley 39/2006 art. 8, RDL 1/2013 arts. 54 y 55, Ley 15/2022, Ley 4/2023)",
+   "n": 4,
+   "enunciado": "Instrumento de cooperación para la articulación de los servicios sociales, y la promoción de la autonomía y atención a la dependencia.",
+   "opciones": [
+    "Observatorio Estatal de la Discapacidad.",
+    "Consejo territorial de servicios sociales y del sistema para la autonomía y atención a la Dependencia.",
+    "El Consejo Nacional de la Discapacidad.",
+    "El Consejo Estatal de Organizaciones no Gubernamentales de Acción Social."
+   ]
+  },
+  {
+   "id": "c11-i4-005",
+   "origen": "practicas",
+   "test": "Ejercicio 10 · Órganos e instrumentos de igualdad, violencia de género, dependencia, discapacidad y LGTBI (LO 3/2007, LO 1/2004, Ley 39/2006 art. 8, RDL 1/2013 arts. 54 y 55, Ley 15/2022, Ley 4/2023)",
+   "n": 5,
+   "enunciado": "El órgano colegiado interministerial, de carácter consultivo, en él se institucionaliza la colaboración para la definición y coordinación de las políticas públicas que garanticen los derechos de las personas con discapacidad.",
+   "opciones": [
+    "Observatorio Estatal de la Discapacidad.",
+    "El Consejo Estatal de Personas Mayores.",
+    "El Consejo Nacional de la Discapacidad.",
+    "El Consejo Estatal de Organizaciones no Gubernamentales de Acción Social."
+   ]
+  },
+  {
+   "id": "c11-i4-006",
+   "origen": "practicas",
+   "test": "Ejercicio 10 · Órganos e instrumentos de igualdad, violencia de género, dependencia, discapacidad y LGTBI (LO 3/2007, LO 1/2004, Ley 39/2006 art. 8, RDL 1/2013 arts. 54 y 55, Ley 15/2022, Ley 4/2023)",
+   "n": 6,
+   "enunciado": "Es un instrumento técnico de la AGE, de promoción y orientación de las políticas públicas de conformidad con la Convención Internacional sobre los derechos de las personas con discapacidad. Se encarga de la recopilación, sistematización, actualización, generación y difusión de información relacionada con el ámbito de la discapacidad.",
+   "opciones": [
+    "Observatorio Estatal de la Discapacidad.",
+    "El Consejo Estatal de Personas Mayores.",
+    "El Consejo Nacional de la Discapacidad.",
+    "Consejo territorial de servicios sociales y del sistema para la autonomía y atención."
+   ]
+  },
+  {
+   "id": "c11-i4-007",
+   "origen": "practicas",
+   "test": "Ejercicio 10 · Órganos e instrumentos de igualdad, violencia de género, dependencia, discapacidad y LGTBI (LO 3/2007, LO 1/2004, Ley 39/2006 art. 8, RDL 1/2013 arts. 54 y 55, Ley 15/2022, Ley 4/2023)",
+   "n": 7,
+   "enunciado": "Instrumento principal de colaboración territorial de la AGE para el impulso, desarrollo y coordinación de las políticas y los objetivos establecidos en la Ley 15/2022, integral para la igualdad de trato y la no discriminación.",
+   "opciones": [
+    "La estrategia estatal para la inclusión social de las personas trans.",
+    "Comité consultivo del sistema para la autonomía y atención a la dependencia.",
+    "La estrategia estatal para la igualdad de trato y la no discriminación.",
+    "Autoridad independiente para la igualdad de trato y la no discriminación."
+   ]
+  },
+  {
+   "id": "c11-i4-008",
+   "origen": "practicas",
+   "test": "Ejercicio 10 · Órganos e instrumentos de igualdad, violencia de género, dependencia, discapacidad y LGTBI (LO 3/2007, LO 1/2004, Ley 39/2006 art. 8, RDL 1/2013 arts. 54 y 55, Ley 15/2022, Ley 4/2023)",
+   "n": 8,
+   "enunciado": "Autoridad encargada de proteger y promover la igualdad de trato y no discriminación de las personas por razón de las causas previstos en la Ley 15/2022.",
+   "opciones": [
+    "La estrategia estatal para la inclusión social de las personas trans.",
+    "Comité consultivo del sistema para la autonomía y atención a la dependencia.",
+    "La estrategia estatal para la igualdad de trato y la no discriminación.",
+    "Autoridad independiente para la igualdad de trato y la no discriminación."
+   ]
+  },
+  {
+   "id": "c11-i4-009",
+   "origen": "practicas",
+   "test": "Ejercicio 10 · Órganos e instrumentos de igualdad, violencia de género, dependencia, discapacidad y LGTBI (LO 3/2007, LO 1/2004, Ley 39/2006 art. 8, RDL 1/2013 arts. 54 y 55, Ley 15/2022, Ley 4/2023)",
+   "n": 9,
+   "enunciado": "Órgano de participación ciudadana en materia de derechos y libertades de las personas LGTBI.",
+   "opciones": [
+    "La estrategia estatal para la inclusión social de las personas trans.",
+    "Consejo de participación de las personas LGTBI.",
+    "La estrategia estatal para la igualdad de trato y la no discriminación.",
+    "Autoridad independiente para la igualdad de trato y la no discriminación."
+   ]
+  },
+  {
+   "id": "c11-i4-010",
+   "origen": "practicas",
+   "test": "Ejercicio 10 · Órganos e instrumentos de igualdad, violencia de género, dependencia, discapacidad y LGTBI (LO 3/2007, LO 1/2004, Ley 39/2006 art. 8, RDL 1/2013 arts. 54 y 55, Ley 15/2022, Ley 4/2023)",
+   "n": 10,
+   "enunciado": "Es el instrumento principal de colaboración territorial para el impulso y desarrollo de las políticas básicas y los objetivos generales establecidos en la Ley 4/2023 para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI.",
+   "opciones": [
+    "La estrategia estatal para la igualdad de trato y no discriminación de las personas LGTBI.",
+    "La estrategia estatal para la inclusión social de las personas trans.",
+    "La estrategia estatal para la igualdad de trato y la no discriminación.",
+    "Consejo de participación de las personas LGTBI."
+   ]
+  },
+  {
+   "id": "c11-i5-001",
+   "origen": "practicas",
+   "test": "Ejercicio 11 · Igualdad en números: plazos, porcentajes y periodicidades (LO 3/2007 arts. 17, 60 y 64, Ley 39/2006 art. 26, RDL 1/2013 arts. 4, 42 y 43, Ley 4/2023 arts. 43, 44 y 78)",
+   "n": 1,
+   "enunciado": "Periodicidad para aprobar Plan Estratégico de Igualdad de Oportunidades:",
+   "opciones": [
+    "Anual.",
+    "Cuatrienal.",
+    "Al inicio de cada legislatura.",
+    "Periódicamente."
+   ]
+  },
+  {
+   "id": "c11-i5-002",
+   "origen": "practicas",
+   "test": "Ejercicio 11 · Igualdad en números: plazos, porcentajes y periodicidades (LO 3/2007 arts. 17, 60 y 64, Ley 39/2006 art. 26, RDL 1/2013 arts. 4, 42 y 43, Ley 4/2023 arts. 43, 44 y 78)",
+   "n": 2,
+   "enunciado": "Plazo preferencia en la adjudicación de plazas para participar en los cursos de formación a quienes se hayan incorporado al servicio activo procedentes del permiso de maternidad o paternidad o reingresado desde la situación de excedencia por razones de guarda legal y atención a personas mayores dependientes o personas con discapacidad.",
+   "opciones": [
+    "6 meses.",
+    "1 año.",
+    "2 años.",
+    "18 meses."
+   ]
+  },
+  {
+   "id": "c11-i5-003",
+   "origen": "practicas",
+   "test": "Ejercicio 11 · Igualdad en números: plazos, porcentajes y periodicidades (LO 3/2007 arts. 17, 60 y 64, Ley 39/2006 art. 26, RDL 1/2013 arts. 4, 42 y 43, Ley 4/2023 arts. 43, 44 y 78)",
+   "n": 3,
+   "enunciado": "Porcentaje que se reserva en las convocatorias de los cursos de formación, para las empleadas públicas que reúnan los requisitos establecidos, con el fin de facilitar la promoción profesional de las empleadas públicas en el acceso a puestos directivos:",
+   "opciones": [
+    "60%.",
+    "30%.",
+    "50%.",
+    "40%."
+   ]
+  },
+  {
+   "id": "c11-i5-004",
+   "origen": "practicas",
+   "test": "Ejercicio 11 · Igualdad en números: plazos, porcentajes y periodicidades (LO 3/2007 arts. 17, 60 y 64, Ley 39/2006 art. 26, RDL 1/2013 arts. 4, 42 y 43, Ley 4/2023 arts. 43, 44 y 78)",
+   "n": 4,
+   "enunciado": "Periodicidad para aprobar el Plan para la Igualdad entre mujeres y hombres en la Administración General del Estado y en los organismos públicos vinculados o dependientes de ella:",
+   "opciones": [
+    "Anual.",
+    "Cuatrienal.",
+    "Al inicio de cada legislatura.",
+    "Periódicamente."
+   ]
+  },
+  {
+   "id": "c11-i5-005",
+   "origen": "practicas",
+   "test": "Ejercicio 11 · Igualdad en números: plazos, porcentajes y periodicidades (LO 3/2007 arts. 17, 60 y 64, Ley 39/2006 art. 26, RDL 1/2013 arts. 4, 42 y 43, Ley 4/2023 arts. 43, 44 y 78)",
+   "n": 5,
+   "enunciado": "¿Cada cuanto se evalúa por el Consejo de Ministros el Plan para la Igualdad entre mujeres y hombres en la Administración General del Estado y en los organismos públicos vinculados o dependientes de ella?",
+   "opciones": [
+    "Anualmente.",
+    "Cada dos años.",
+    "Semestralmente.",
+    "Cada cambio de plan."
+   ]
+  },
+  {
+   "id": "c11-i5-006",
+   "origen": "practicas",
+   "test": "Ejercicio 11 · Igualdad en números: plazos, porcentajes y periodicidades (LO 3/2007 arts. 17, 60 y 64, Ley 39/2006 art. 26, RDL 1/2013 arts. 4, 42 y 43, Ley 4/2023 arts. 43, 44 y 78)",
+   "n": 6,
+   "enunciado": "Las empresas que formalicen contratos de interinidad para sustituir a trabajadoras víctimas de violencia de género tendrán derecho a una bonificación de las cuotas empresariales a la Seguridad Social por contingencias comunes del:",
+   "opciones": [
+    "70%.",
+    "80%.",
+    "100%.",
+    "50%."
+   ]
+  },
+  {
+   "id": "c11-i5-007",
+   "origen": "practicas",
+   "test": "Ejercicio 11 · Igualdad en números: plazos, porcentajes y periodicidades (LO 3/2007 arts. 17, 60 y 64, Ley 39/2006 art. 26, RDL 1/2013 arts. 4, 42 y 43, Ley 4/2023 arts. 43, 44 y 78)",
+   "n": 7,
+   "enunciado": "La Delegación del Gobierno contra la Violencia de Género realizará y publicará los resultados de la Macroencuesta de violencia contra la mujer con una periodicidad mínima:",
+   "opciones": [
+    "Anual.",
+    "Trienal.",
+    "Cuatrienal.",
+    "Cada dos años."
+   ]
+  },
+  {
+   "id": "c11-i5-008",
+   "origen": "practicas",
+   "test": "Ejercicio 11 · Igualdad en números: plazos, porcentajes y periodicidades (LO 3/2007 arts. 17, 60 y 64, Ley 39/2006 art. 26, RDL 1/2013 arts. 4, 42 y 43, Ley 4/2023 arts. 43, 44 y 78)",
+   "n": 8,
+   "enunciado": "Una persona con Dependencia moderada, ¿cuántas veces al día necesita ayuda para realizar varias actividades básicas de la vida diaria?",
+   "opciones": [
+    "Varias.",
+    "Dos o tres veces.",
+    "Al menos una vez al día.",
+    "Más de tres veces al día."
+   ]
+  },
+  {
+   "id": "c11-i5-009",
+   "origen": "practicas",
+   "test": "Ejercicio 11 · Igualdad en números: plazos, porcentajes y periodicidades (LO 3/2007 arts. 17, 60 y 64, Ley 39/2006 art. 26, RDL 1/2013 arts. 4, 42 y 43, Ley 4/2023 arts. 43, 44 y 78)",
+   "n": 9,
+   "enunciado": "Una persona con Dependencia severa, ¿cuántas veces al día necesita ayuda para realizar varias actividades básicas de la vida diaria?",
+   "opciones": [
+    "Varias.",
+    "Dos o tres veces.",
+    "Al menos una vez al día.",
+    "Más de tres veces al día."
+   ]
+  },
+  {
+   "id": "c11-i5-010",
+   "origen": "practicas",
+   "test": "Ejercicio 11 · Igualdad en números: plazos, porcentajes y periodicidades (LO 3/2007 arts. 17, 60 y 64, Ley 39/2006 art. 26, RDL 1/2013 arts. 4, 42 y 43, Ley 4/2023 arts. 43, 44 y 78)",
+   "n": 10,
+   "enunciado": "Una persona con gran dependencia, ¿cuántas veces al día necesita ayuda para realizar varias actividades básicas de la vida diaria?",
+   "opciones": [
+    "Varias.",
+    "Dos o tres veces.",
+    "Al menos una vez al día.",
+    "Más de tres veces al día."
+   ]
+  },
+  {
+   "id": "c11-i5-011",
+   "origen": "practicas",
+   "test": "Ejercicio 11 · Igualdad en números: plazos, porcentajes y periodicidades (LO 3/2007 arts. 17, 60 y 64, Ley 39/2006 art. 26, RDL 1/2013 arts. 4, 42 y 43, Ley 4/2023 arts. 43, 44 y 78)",
+   "n": 11,
+   "enunciado": "Según el RD 1/2013 se considerará que presentan una discapacidad las personas que la tengan reconocida en un grado igual o superior al:",
+   "opciones": [
+    "75%.",
+    "40%.",
+    "33%.",
+    "40%."
+   ]
+  },
+  {
+   "id": "c11-i5-012",
+   "origen": "practicas",
+   "test": "Ejercicio 11 · Igualdad en números: plazos, porcentajes y periodicidades (LO 3/2007 arts. 17, 60 y 64, Ley 39/2006 art. 26, RDL 1/2013 arts. 4, 42 y 43, Ley 4/2023 arts. 43, 44 y 78)",
+   "n": 12,
+   "enunciado": "En los centros especiales de empleo, ¿qué porcentaje de la plantilla estará constituida por personas con discapacidad?",
+   "opciones": [
+    "Al menos el 70%.",
+    "Al menos el 80%.",
+    "Al menos el 50%.",
+    "El 100%."
+   ]
+  },
+  {
+   "id": "c11-i5-013",
+   "origen": "practicas",
+   "test": "Ejercicio 11 · Igualdad en números: plazos, porcentajes y periodicidades (LO 3/2007 arts. 17, 60 y 64, Ley 39/2006 art. 26, RDL 1/2013 arts. 4, 42 y 43, Ley 4/2023 arts. 43, 44 y 78)",
+   "n": 13,
+   "enunciado": "¿Cuál es la cuota de reserva de puestos de trabajo para personas con discapacidad para empresas de mas de 50 trabajadores?",
+   "opciones": [
+    "7%.",
+    "5%.",
+    "No existe obligación.",
+    "2%."
+   ]
+  },
+  {
+   "id": "c11-i5-014",
+   "origen": "practicas",
+   "test": "Ejercicio 11 · Igualdad en números: plazos, porcentajes y periodicidades (LO 3/2007 arts. 17, 60 y 64, Ley 39/2006 art. 26, RDL 1/2013 arts. 4, 42 y 43, Ley 4/2023 arts. 43, 44 y 78)",
+   "n": 14,
+   "enunciado": "¿Qué periodicidad tiene La Estrategia Estatal para la Igualdad de Trato y la No Discriminación establecida en la Ley 15/22?",
+   "opciones": [
+    "Anual",
+    "Trienal.",
+    "Cuatrienal.",
+    "Cada dos años."
+   ]
+  },
+  {
+   "id": "c11-i5-015",
+   "origen": "practicas",
+   "test": "Ejercicio 11 · Igualdad en números: plazos, porcentajes y periodicidades (LO 3/2007 arts. 17, 60 y 64, Ley 39/2006 art. 26, RDL 1/2013 arts. 4, 42 y 43, Ley 4/2023 arts. 43, 44 y 78)",
+   "n": 15,
+   "enunciado": "El Consejo de Participación de las Personas LGTBI presentará una memoria a las Cortes Generales detallando su actividad, reuniones y actuaciones con carácter:",
+   "opciones": [
+    "Anual.",
+    "Trienal.",
+    "Semestral.",
+    "Trimestral."
+   ]
+  },
+  {
+   "id": "c11-i5-016",
+   "origen": "practicas",
+   "test": "Ejercicio 11 · Igualdad en números: plazos, porcentajes y periodicidades (LO 3/2007 arts. 17, 60 y 64, Ley 39/2006 art. 26, RDL 1/2013 arts. 4, 42 y 43, Ley 4/2023 arts. 43, 44 y 78)",
+   "n": 16,
+   "enunciado": "¿Qué periodicidad tiene Estrategia estatal para la igualdad de trato y no discriminación de las personas LGTBI?",
+   "opciones": [
+    "Anual.",
+    "Trienal.",
+    "Cuatrienal.",
+    "Cada dos años."
+   ]
+  },
+  {
+   "id": "c11-i5-017",
+   "origen": "practicas",
+   "test": "Ejercicio 11 · Igualdad en números: plazos, porcentajes y periodicidades (LO 3/2007 arts. 17, 60 y 64, Ley 39/2006 art. 26, RDL 1/2013 arts. 4, 42 y 43, Ley 4/2023 arts. 43, 44 y 78)",
+   "n": 17,
+   "enunciado": "¿A partir de qué edad podrá solicitar por sí misma una persona ante el Registro Civil la rectificación de la mención registral relativa al sexo?",
+   "opciones": [
+    "13 años.",
+    "18 años.",
+    "12 años.",
+    "16 años."
+   ]
+  },
+  {
+   "id": "c11-i5-018",
+   "origen": "practicas",
+   "test": "Ejercicio 11 · Igualdad en números: plazos, porcentajes y periodicidades (LO 3/2007 arts. 17, 60 y 64, Ley 39/2006 art. 26, RDL 1/2013 arts. 4, 42 y 43, Ley 4/2023 arts. 43, 44 y 78)",
+   "n": 18,
+   "enunciado": "En el procedimiento de rectificación de la mención registral relativa al sexo, ¿cuál es el plazo máximo para que la persona encargada del Registro Civil cite a la persona legitimada para que comparezca de nuevo y ratifique su solicitud?",
+   "opciones": [
+    "No viene establecido.",
+    "1 mes desde la primera comparecencia.",
+    "3 meses desde la primera comparecencia.",
+    "6 meses desde la recepción de la solicitud."
+   ]
+  },
+  {
+   "id": "c11-i5-019",
+   "origen": "practicas",
+   "test": "Ejercicio 11 · Igualdad en números: plazos, porcentajes y periodicidades (LO 3/2007 arts. 17, 60 y 64, Ley 39/2006 art. 26, RDL 1/2013 arts. 4, 42 y 43, Ley 4/2023 arts. 43, 44 y 78)",
+   "n": 19,
+   "enunciado": "En el procedimiento de rectificación de la mención registral relativa al sexo, ¿cuál es el plazo máximo para resolver?",
+   "opciones": [
+    "6 meses.",
+    "3 meses desde la fecha de la segunda comparecencia.",
+    "3 meses desde la primera comparecencia.",
+    "Un mes a contar desde la fecha de la segunda comparecencia."
+   ]
+  },
+  {
+   "id": "c11-i5-020",
+   "origen": "practicas",
+   "test": "Ejercicio 11 · Igualdad en números: plazos, porcentajes y periodicidades (LO 3/2007 arts. 17, 60 y 64, Ley 39/2006 art. 26, RDL 1/2013 arts. 4, 42 y 43, Ley 4/2023 arts. 43, 44 y 78)",
+   "n": 20,
+   "enunciado": "El plazo máximo para la resolución de procedimientos sancionadores establecidos en la Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI será de:",
+   "opciones": [
+    "12 meses.",
+    "6 meses.",
+    "2 meses.",
+    "3 meses."
+   ]
+  },
+  {
+   "id": "c11-i5-021",
+   "origen": "practicas",
+   "test": "Ejercicio 11 · Igualdad en números: plazos, porcentajes y periodicidades (LO 3/2007 arts. 17, 60 y 64, Ley 39/2006 art. 26, RDL 1/2013 arts. 4, 42 y 43, Ley 4/2023 arts. 43, 44 y 78)",
+   "n": 21,
+   "enunciado": "El plazo máximo de resolución del procedimiento de urgencia para la revisión del grado de discapacidad en el caso de personas con ELA y otras enfermedades o procesos de alta complejidad y curso irreversible será:",
+   "opciones": [
+    "6 meses.",
+    "2 meses.",
+    "3 meses.",
+    "1 mes."
+   ]
+  },
+  {
+   "id": "c11-i5-022",
+   "origen": "practicas",
+   "test": "Ejercicio 11 · Igualdad en números: plazos, porcentajes y periodicidades (LO 3/2007 arts. 17, 60 y 64, Ley 39/2006 art. 26, RDL 1/2013 arts. 4, 42 y 43, Ley 4/2023 arts. 43, 44 y 78)",
+   "n": 22,
+   "enunciado": "El plazo máximo de resolución del procedimiento para la calificación y revisión del grado de dependencia y del derecho a las prestaciones del Sistema y para la revisión del programa individual de atención en el caso de personas con ELA y otras enfermedades o procesos de alta complejidad y curso irreversible será:",
+   "opciones": [
+    "6 meses.",
+    "3 meses.",
+    "2 meses.",
+    "1 mes."
+   ]
+  },
+  {
+   "id": "c11-sup16-001",
+   "origen": "practicas",
+   "test": "Supuesto 16 · Igualdad de oportunidades en la Subdelegación del Gobierno de Zamora: igualdad, violencia de género, discapacidad, trans y ELA (LO 3/2007, LO 1/2004, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 1,
+   "enunciado": "Sobre las obligaciones de las Administraciones Públicas en materia de igualdad. ¿Cuál de las siguientes NO constituye uno de los criterios de actuación previstos en la Ley Orgánica 3/2007?",
+   "opciones": [
+    "Facilitar la conciliación de la vida personal, familiar y laboral.",
+    "Fomentar la formación en igualdad.",
+    "Promover la presencia equilibrada en órganos de selección y valoración.",
+    "Establecer una representación del 50 % de cada sexo en todos los órganos administrativos."
+   ],
+   "caso": "c11-sup16"
+  },
+  {
+   "id": "c11-sup16-002",
+   "origen": "practicas",
+   "test": "Supuesto 16 · Igualdad de oportunidades en la Subdelegación del Gobierno de Zamora: igualdad, violencia de género, discapacidad, trans y ELA (LO 3/2007, LO 1/2004, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 2,
+   "enunciado": "En relación con la presencia equilibrada en las comisiones de valoración de méritos:",
+   "opciones": [
+    "La Ley Orgánica 3/2007 establece expresamente su aplicación a la representación de la AGE en dichas comisiones.",
+    "Solo se aplica a los tribunales de oposiciones, no a las comisiones de valoración.",
+    "Solo se aplica a los órganos colegiados.",
+    "No resulta aplicable a los organismos públicos vinculados o dependientes de la AGE."
+   ],
+   "caso": "c11-sup16"
+  },
+  {
+   "id": "c11-sup16-003",
+   "origen": "practicas",
+   "test": "Supuesto 16 · Igualdad de oportunidades en la Subdelegación del Gobierno de Zamora: igualdad, violencia de género, discapacidad, trans y ELA (LO 3/2007, LO 1/2004, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 3,
+   "enunciado": "La Administración pretende introducir una medida dirigida específicamente a corregir una situación de desigualdad de hecho que afecta a las mujeres. Conforme a la Ley Orgánica 3/2007:",
+   "opciones": [
+    "Está prohibida porque supone discriminación directa.",
+    "Puede constituir una medida de acción positiva.",
+    "Solo puede adoptarse mediante ley orgánica.",
+    "Solo puede aplicarse al sector público en virtud de acuerdo de Consejo de Ministros."
+   ],
+   "caso": "c11-sup16"
+  },
+  {
+   "id": "c11-sup16-004",
+   "origen": "practicas",
+   "test": "Supuesto 16 · Igualdad de oportunidades en la Subdelegación del Gobierno de Zamora: igualdad, violencia de género, discapacidad, trans y ELA (LO 3/2007, LO 1/2004, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 4,
+   "enunciado": "Una víctima de violencia de género, pregunta por sus derechos. La Ley Orgánica 1/2004 establece que las mujeres víctimas tienen garantizados los derechos reconocidos en la Ley:",
+   "opciones": [
+    "Solo si han obtenido sentencia condenatoria.",
+    "Sin que pueda existir discriminación en el acceso a los mismos.",
+    "Únicamente si carecen de ingresos.",
+    "Si tienen residencia española y han residido los últimos 5 años en el país."
+   ],
+   "caso": "c11-sup16"
+  },
+  {
+   "id": "c11-sup16-005",
+   "origen": "practicas",
+   "test": "Supuesto 16 · Igualdad de oportunidades en la Subdelegación del Gobierno de Zamora: igualdad, violencia de género, discapacidad, trans y ELA (LO 3/2007, LO 1/2004, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 5,
+   "enunciado": "Entre los derechos laborales de las funcionarias víctimas de violencia de género se encuentra:",
+   "opciones": [
+    "La excedencia por razón de violencia de género.",
+    "La pérdida automática de la condición de funcionaria.",
+    "La jubilación anticipada.",
+    "La suspensión de contrato de trabajo."
+   ],
+   "caso": "c11-sup16"
+  },
+  {
+   "id": "c11-sup16-006",
+   "origen": "practicas",
+   "test": "Supuesto 16 · Igualdad de oportunidades en la Subdelegación del Gobierno de Zamora: igualdad, violencia de género, discapacidad, trans y ELA (LO 3/2007, LO 1/2004, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 6,
+   "enunciado": "Una mujer víctima de violencia de género solicita asistencia jurídica. La Ley Orgánica 1/2004 contempla:",
+   "opciones": [
+    "La asistencia jurídica gratuita en los términos establecidos legalmente.",
+    "Solo asesoramiento privado.",
+    "Asistencia únicamente para víctimas de violencia física.",
+    "Asistencia únicamente si existe discapacidad reconocida."
+   ],
+   "caso": "c11-sup16"
+  },
+  {
+   "id": "c11-sup16-007",
+   "origen": "practicas",
+   "test": "Supuesto 16 · Igualdad de oportunidades en la Subdelegación del Gobierno de Zamora: igualdad, violencia de género, discapacidad, trans y ELA (LO 3/2007, LO 1/2004, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 7,
+   "enunciado": "Samuel necesita una adaptación necesaria y adecuada para poder utilizar un servicio público en igualdad de condiciones. La Administración se niega injustificadamente a realizarla. La Ley 15/2022 contempla expresamente:",
+   "opciones": [
+    "La denegación de ajustes razonables como discriminación directa.",
+    "La denegación de ajustes razonables como discriminación indirecta.",
+    "La denegación de ajustes no se considera discriminatorio.",
+    "La denegación de ajustes como acoso."
+   ],
+   "caso": "c11-sup16"
+  },
+  {
+   "id": "c11-sup16-008",
+   "origen": "practicas",
+   "test": "Supuesto 16 · Igualdad de oportunidades en la Subdelegación del Gobierno de Zamora: igualdad, violencia de género, discapacidad, trans y ELA (LO 3/2007, LO 1/2004, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 8,
+   "enunciado": "Una persona es discriminada porque el responsable de una actuación administrativa atribuye erróneamente a dicha persona una determinada característica que realmente no posee. Conforme a la Ley 15/2022, podría tratarse de:",
+   "opciones": [
+    "Discriminación por error.",
+    "Discriminación múltiple.",
+    "Discriminación indirecta.",
+    "Acción positiva."
+   ],
+   "caso": "c11-sup16"
+  },
+  {
+   "id": "c11-sup16-009",
+   "origen": "practicas",
+   "test": "Supuesto 16 · Igualdad de oportunidades en la Subdelegación del Gobierno de Zamora: igualdad, violencia de género, discapacidad, trans y ELA (LO 3/2007, LO 1/2004, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 9,
+   "enunciado": "En relación con el concepto de accesibilidad universal del Real Decreto Legislativo 1/2013, señale la opción correcta:",
+   "opciones": [
+    "Se refiere únicamente a la eliminación de barreras arquitectónicas.",
+    "Exige que entornos, procesos, bienes, productos y servicios puedan ser comprendidos y utilizados por todas las personas en condiciones de seguridad y comodidad y de la forma más autónoma y natural posible.",
+    "Se aplica exclusivamente a edificios públicos.",
+    "Solo afecta a personas con discapacidad reconocida."
+   ],
+   "caso": "c11-sup16"
+  },
+  {
+   "id": "c11-sup16-010",
+   "origen": "practicas",
+   "test": "Supuesto 16 · Igualdad de oportunidades en la Subdelegación del Gobierno de Zamora: igualdad, violencia de género, discapacidad, trans y ELA (LO 3/2007, LO 1/2004, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 10,
+   "enunciado": "La Autoridad Independiente para la Igualdad de Trato y la No Discriminación tiene como función:",
+   "opciones": [
+    "Establecer medidas dirigidas a la información, sensibilización y formación en igualdad de género.",
+    "Proteger y promover la igualdad de trato y la no discriminación.",
+    "Garantizar una atención integral y especializada a las personas víctimas de violencia basada en la LGTBIfobia.",
+    "Impulso, desarrollo y coordinación de las políticas para el colectivo LGTBI."
+   ],
+   "caso": "c11-sup16"
+  },
+  {
+   "id": "c11-sup16-011",
+   "origen": "practicas",
+   "test": "Supuesto 16 · Igualdad de oportunidades en la Subdelegación del Gobierno de Zamora: igualdad, violencia de género, discapacidad, trans y ELA (LO 3/2007, LO 1/2004, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 11,
+   "enunciado": "En el procedimiento de rectificación registral de la mención relativa al sexo previsto en la Ley 4/2023, la competencia para su resolución le corresponde:",
+   "opciones": [
+    "Al Ministerio de Igualdad.",
+    "A la Autoridad Independiente para la Igualdad de Trato.",
+    "A la persona encargada de la Oficina del Registro Civil en la que se hubiera presentado la solicitud.",
+    "A la Secretaría de Estado de Justicia."
+   ],
+   "caso": "c11-sup16"
+  },
+  {
+   "id": "c11-sup16-012",
+   "origen": "practicas",
+   "test": "Supuesto 16 · Igualdad de oportunidades en la Subdelegación del Gobierno de Zamora: igualdad, violencia de género, discapacidad, trans y ELA (LO 3/2007, LO 1/2004, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 12,
+   "enunciado": "En la rectificación registral de la mención relativa al sexo, la Ley 4/2023 establece que la resolución que acuerde la rectificación:",
+   "opciones": [
+    "Solo permite cambiar el nombre.",
+    "Permite ejercer los derechos inherentes a la nueva condición.",
+    "Carece de efectos constitutivos.",
+    "Solo tiene efectos frente a la Administración."
+   ],
+   "caso": "c11-sup16"
+  },
+  {
+   "id": "c11-sup16-013",
+   "origen": "practicas",
+   "test": "Supuesto 16 · Igualdad de oportunidades en la Subdelegación del Gobierno de Zamora: igualdad, violencia de género, discapacidad, trans y ELA (LO 3/2007, LO 1/2004, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 13,
+   "enunciado": "Tras la rectificación registral del sexo, la persona pasa a poder ejercer los derechos inherentes a su nueva condición:",
+   "opciones": [
+    "Desde el momento en que presenta la solicitud.",
+    "Desde la resolución administrativa, aunque no se inscriba.",
+    "Desde la inscripción de la rectificación en el Registro Civil.",
+    "Después de seis meses de haber presentado la solicitud."
+   ],
+   "caso": "c11-sup16"
+  },
+  {
+   "id": "c11-sup16-014",
+   "origen": "practicas",
+   "test": "Supuesto 16 · Igualdad de oportunidades en la Subdelegación del Gobierno de Zamora: igualdad, violencia de género, discapacidad, trans y ELA (LO 3/2007, LO 1/2004, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 14,
+   "enunciado": "Respecto de las personas incluidas en el ámbito de aplicación de la Ley 3/2024, señale la afirmación correcta:",
+   "opciones": [
+    "La revisión del grado de discapacidad nunca puede solicitarse a instancia de la persona interesada.",
+    "La revisión del grado de discapacidad solicitada por una persona incluida en su ámbito debe resolverse en un plazo máximo de tres meses.",
+    "El procedimiento de dependencia tiene necesariamente un plazo máximo de un año.",
+    "La Ley 3/2024 únicamente se aplica a personas que ya tuvieran reconocido el Grado III."
+   ],
+   "caso": "c11-sup16"
+  },
+  {
+   "id": "c11-sup16-015",
+   "origen": "practicas",
+   "test": "Supuesto 16 · Igualdad de oportunidades en la Subdelegación del Gobierno de Zamora: igualdad, violencia de género, discapacidad, trans y ELA (LO 3/2007, LO 1/2004, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "n": 15,
+   "enunciado": "Una persona con ELA se encuentra en fase avanzada y tiene reconocido el Grado III de dependencia, con dependencia completa para actividades básicas de la vida diaria y necesidades derivadas de problemas respiratorios y disfagia. Conforme a la regulación vigente, esta situación puede dar lugar al:",
+   "opciones": [
+    "Grado I de dependencia moderada.",
+    "Grado II de dependencia severa.",
+    "Grado III de gran dependencia.",
+    "Grado III+ de dependencia extrema."
+   ],
+   "caso": "c11-sup16"
   }
  ],
  "clases": {
@@ -37232,6 +38817,9 @@
   },
   "10": {
    "nombre": "Convenios, sector público institucional y cooperación"
+  },
+  "11": {
+   "nombre": "Igualdad, violencia de género, dependencia, discapacidad y diversidad"
   }
  }
 }

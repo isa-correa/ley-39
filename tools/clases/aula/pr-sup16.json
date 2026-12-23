@@ -1,11 +1,11 @@
 {
  "name": "sup16",
  "title": "Supuesto Práctico nº 16",
- "caso": "En la Subdelegación del Gobierno de Zamora se pone en marcha un programa estatal destinado a mejorar la igualdad de oportunidades en el acceso a los servicios públicos.\n\n\nEn el marco del programa se advierte que en un proceso de provisión de puestos de trabajo existe una diferencia significativa en la composición por sexos de la comisión de valoración de méritos. \n\n\nSe recibe una solicitud de una persona con discapacidad para que se adapte el sistema de atención al público porque no puede acceder adecuadamente a determinada información en formato convencional.\n\n\nLa Subdelegación recibe asimismo una reclamación de una persona que manifiesta haber sido discriminada por orientación o identidad sexual y solicita información sobre los mecanismos de protección previstos en la normativa.",
+ "caso": "En la Subdelegación del Gobierno de Zamora se pone en marcha un programa estatal destinado a mejorar la igualdad de oportunidades en el acceso a los servicios públicos.\n\n\nEn el marco del programa se advierte que en un proceso de provisión de puestos de trabajo existe una diferencia significativa en la composición por sexos de la comisión de valoración de méritos.\n\n\nSe recibe una solicitud de una persona con discapacidad para que se adapte el sistema de atención al público porque no puede acceder adecuadamente a determinada información en formato convencional.\n\n\nLa Subdelegación recibe asimismo una reclamación de una persona que manifiesta haber sido discriminada por orientación o identidad sexual y solicita información sobre los mecanismos de protección previstos en la normativa.\n\nFinalmente, una persona trans solicita información sobre el procedimiento de rectificación registral de la mención relativa al sexo y otra persona con ELA solicita la revisión de su grado de discapacidad y el reconocimiento de la situación de dependencia",
  "qs": [
   {
    "n": 1,
-   "enun": "Finalmente, una persona trans solicita información sobre el procedimiento de rectificación registral de la mención relativa al sexo y otra persona con ELA solicita la revisión de su grado de discapacidad y el reconocimiento de la situación de dependencia\n\n\nBasándonos en las normas relativas a políticas de igualdad responda a las siguientes cuestiones:\n\n\nSobre las obligaciones de las Administraciones Públicas en materia de igualdad. ¿Cuál de las siguientes NO constituye uno de los criterios de actuación previstos en la Ley Orgánica 3/2007?",
+   "enun": "Sobre las obligaciones de las Administraciones Públicas en materia de igualdad. ¿Cuál de las siguientes NO constituye uno de los criterios de actuación previstos en la Ley Orgánica 3/2007?",
    "opts": [
     "Facilitar la conciliación de la vida personal, familiar y laboral.",
     "Fomentar la formación en igualdad.",
@@ -17,7 +17,7 @@
   },
   {
    "n": 2,
-   "enun": "Finalmente, una persona trans solicita información sobre el procedimiento de rectificación registral de la mención relativa al sexo y otra persona con ELA solicita la revisión de su grado de discapacidad y el reconocimiento de la situación de dependencia. \n\n\nBasándonos en las normas relativas a políticas de igualdad responda a las siguientes cuestiones:\n\n\nEn relación con la presencia equilibrada en las comisiones de valoración de méritos:",
+   "enun": "En relación con la presencia equilibrada en las comisiones de valoración de méritos:",
    "opts": [
     "La Ley Orgánica 3/2007 establece expresamente su aplicación a la representación de la AGE en dichas comisiones.",
     "Solo se aplica a los tribunales de oposiciones, no a las comisiones de valoración.",
@@ -29,7 +29,7 @@
   },
   {
    "n": 3,
-   "enun": "Finalmente, una persona trans solicita información sobre el procedimiento de rectificación registral de la mención relativa al sexo y otra persona con ELA solicita la revisión de su grado de discapacidad y el reconocimiento de la situación de dependencia. \n\n\nBasándonos en las normas relativas a políticas de igualdad responda a las siguientes cuestiones:\n\n\nLa Administración pretende introducir una medida dirigida específicamente a corregir una situación de desigualdad de hecho que afecta a las mujeres. Conforme a la Ley Orgánica 3/2007:",
+   "enun": "La Administración pretende introducir una medida dirigida específicamente a corregir una situación de desigualdad de hecho que afecta a las mujeres. Conforme a la Ley Orgánica 3/2007:",
    "opts": [
     "Está prohibida porque supone discriminación directa.",
     "Puede constituir una medida de acción positiva.",
@@ -41,7 +41,7 @@
   },
   {
    "n": 4,
-   "enun": "Finalmente, una persona trans solicita información sobre el procedimiento de rectificación registral de la mención relativa al sexo y otra persona con ELA solicita la revisión de su grado de discapacidad y el reconocimiento de la situación de dependencia. \n\n\nBasándonos en las normas relativas a políticas de igualdad responda a las siguientes cuestiones:\n\n\nUna víctima de violencia de género, pregunta por sus derechos. La Ley Orgánica 1/2004 establece que las mujeres víctimas tienen garantizados los derechos reconocidos en la Ley:",
+   "enun": "Una víctima de violencia de género, pregunta por sus derechos. La Ley Orgánica 1/2004 establece que las mujeres víctimas tienen garantizados los derechos reconocidos en la Ley:",
    "opts": [
     "Solo si han obtenido sentencia condenatoria.",
     "Sin que pueda existir discriminación en el acceso a los mismos.",
@@ -53,7 +53,7 @@
   },
   {
    "n": 5,
-   "enun": "Finalmente, una persona trans solicita información sobre el procedimiento de rectificación registral de la mención relativa al sexo y otra persona con ELA solicita la revisión de su grado de discapacidad y el reconocimiento de la situación de dependencia. \n\n\nBasándonos en las normas relativas a políticas de igualdad responda a las siguientes cuestiones:\n\n\nEntre los derechos laborales de las funcionarias víctimas de violencia de género se encuentra:",
+   "enun": "Entre los derechos laborales de las funcionarias víctimas de violencia de género se encuentra:",
    "opts": [
     "La excedencia por razón de violencia de género.",
     "La pérdida automática de la condición de funcionaria.",
@@ -65,7 +65,7 @@
   },
   {
    "n": 6,
-   "enun": "Finalmente, una persona trans solicita información sobre el procedimiento de rectificación registral de la mención relativa al sexo y otra persona con ELA solicita la revisión de su grado de discapacidad y el reconocimiento de la situación de dependencia. \n\n\nBasándonos en las normas relativas a políticas de igualdad responda a las siguientes cuestiones:\n\n\nUna mujer víctima de violencia de género solicita asistencia jurídica. La Ley Orgánica 1/2004 contempla:",
+   "enun": "Una mujer víctima de violencia de género solicita asistencia jurídica. La Ley Orgánica 1/2004 contempla:",
    "opts": [
     "La asistencia jurídica gratuita en los términos establecidos legalmente.",
     "Solo asesoramiento privado.",
@@ -77,7 +77,7 @@
   },
   {
    "n": 7,
-   "enun": "Finalmente, una persona trans solicita información sobre el procedimiento de rectificación registral de la mención relativa al sexo y otra persona con ELA solicita la revisión de su grado de discapacidad y el reconocimiento de la situación de dependencia. \n\n\nBasándonos en las normas relativas a políticas de igualdad responda a las siguientes cuestiones:\n\n\nSamuel necesita una adaptación necesaria y adecuada para poder utilizar un servicio público en igualdad de condiciones. La Administración se niega injustificadamente a realizarla. La Ley 15/2022 contempla expresamente:",
+   "enun": "Samuel necesita una adaptación necesaria y adecuada para poder utilizar un servicio público en igualdad de condiciones. La Administración se niega injustificadamente a realizarla. La Ley 15/2022 contempla expresamente:",
    "opts": [
     "La denegación de ajustes razonables como discriminación directa.",
     "La denegación de ajustes razonables como discriminación indirecta.",
@@ -89,7 +89,7 @@
   },
   {
    "n": 8,
-   "enun": "Finalmente, una persona trans solicita información sobre el procedimiento de rectificación registral de la mención relativa al sexo y otra persona con ELA solicita la revisión de su grado de discapacidad y el reconocimiento de la situación de dependencia. \n\n\nBasándonos en las normas relativas a políticas de igualdad responda a las siguientes cuestiones:\n\n\nUna persona es discriminada porque el responsable de una actuación administrativa atribuye erróneamente a dicha persona una determinada característica que realmente no posee. Conforme a la Ley 15/2022, podría tratarse de:",
+   "enun": "Una persona es discriminada porque el responsable de una actuación administrativa atribuye erróneamente a dicha persona una determinada característica que realmente no posee. Conforme a la Ley 15/2022, podría tratarse de:",
    "opts": [
     "Discriminación por error.",
     "Discriminación múltiple.",
@@ -101,7 +101,7 @@
   },
   {
    "n": 9,
-   "enun": "Finalmente, una persona trans solicita información sobre el procedimiento de rectificación registral de la mención relativa al sexo y otra persona con ELA solicita la revisión de su grado de discapacidad y el reconocimiento de la situación de dependencia. \n\n\nBasándonos en las normas relativas a políticas de igualdad responda a las siguientes cuestiones:\n\n\nEn relación con el concepto de accesibilidad universal del Real Decreto Legislativo 1/2013, señale la opción correcta:",
+   "enun": "En relación con el concepto de accesibilidad universal del Real Decreto Legislativo 1/2013, señale la opción correcta:",
    "opts": [
     "Se refiere únicamente a la eliminación de barreras arquitectónicas.",
     "Exige que entornos, procesos, bienes, productos y servicios puedan ser comprendidos y utilizados por todas las personas en condiciones de seguridad y comodidad y de la forma más autónoma y natural posible.",
@@ -113,7 +113,7 @@
   },
   {
    "n": 10,
-   "enun": "Finalmente, una persona trans solicita información sobre el procedimiento de rectificación registral de la mención relativa al sexo y otra persona con ELA solicita la revisión de su grado de discapacidad y el reconocimiento de la situación de dependencia. \n\n\nBasándonos en las normas relativas a políticas de igualdad responda a las siguientes cuestiones:\n\n\nLa Autoridad Independiente para la Igualdad de Trato y la No Discriminación tiene como función:",
+   "enun": "La Autoridad Independiente para la Igualdad de Trato y la No Discriminación tiene como función:",
    "opts": [
     "Establecer medidas dirigidas a la información, sensibilización y formación en igualdad de género.",
     "Proteger y promover la igualdad de trato y la no discriminación.",
@@ -125,7 +125,7 @@
   },
   {
    "n": 11,
-   "enun": "Finalmente, una persona trans solicita información sobre el procedimiento de rectificación registral de la mención relativa al sexo y otra persona con ELA solicita la revisión de su grado de discapacidad y el reconocimiento de la situación de dependencia. \n\n\nBasándonos en las normas relativas a políticas de igualdad responda a las siguientes cuestiones:\n\n\nEn el procedimiento de rectificación registral de la mención relativa al sexo previsto en la Ley 4/2023, la competencia para su resolución le corresponde:",
+   "enun": "En el procedimiento de rectificación registral de la mención relativa al sexo previsto en la Ley 4/2023, la competencia para su resolución le corresponde:",
    "opts": [
     "Al Ministerio de Igualdad.",
     "A la Autoridad Independiente para la Igualdad de Trato.",
@@ -137,7 +137,7 @@
   },
   {
    "n": 12,
-   "enun": "Finalmente, una persona trans solicita información sobre el procedimiento de rectificación registral de la mención relativa al sexo y otra persona con ELA solicita la revisión de su grado de discapacidad y el reconocimiento de la situación de dependencia. \n\n\nBasándonos en las normas relativas a políticas de igualdad responda a las siguientes cuestiones:\n\n\nEn la rectificación registral de la mención relativa al sexo, la Ley 4/2023 establece que la resolución que acuerde la rectificación:",
+   "enun": "En la rectificación registral de la mención relativa al sexo, la Ley 4/2023 establece que la resolución que acuerde la rectificación:",
    "opts": [
     "Solo permite cambiar el nombre.",
     "Permite ejercer los derechos inherentes a la nueva condición.",
@@ -149,7 +149,7 @@
   },
   {
    "n": 13,
-   "enun": "Finalmente, una persona trans solicita información sobre el procedimiento de rectificación registral de la mención relativa al sexo y otra persona con ELA solicita la revisión de su grado de discapacidad y el reconocimiento de la situación de dependencia. \n\n\nBasándonos en las normas relativas a políticas de igualdad responda a las siguientes cuestiones:\n\n\nTras la rectificación registral del sexo, la persona pasa a poder ejercer los derechos inherentes a su nueva condición:",
+   "enun": "Tras la rectificación registral del sexo, la persona pasa a poder ejercer los derechos inherentes a su nueva condición:",
    "opts": [
     "Desde el momento en que presenta la solicitud.",
     "Desde la resolución administrativa, aunque no se inscriba.",
@@ -161,7 +161,7 @@
   },
   {
    "n": 14,
-   "enun": "Finalmente, una persona trans solicita información sobre el procedimiento de rectificación registral de la mención relativa al sexo y otra persona con ELA solicita la revisión de su grado de discapacidad y el reconocimiento de la situación de dependencia. \n\n\nBasándonos en las normas relativas a políticas de igualdad responda a las siguientes cuestiones:\n\n\nRespecto de las personas incluidas en el ámbito de aplicación de la Ley 3/2024, señale la afirmación correcta:",
+   "enun": "Respecto de las personas incluidas en el ámbito de aplicación de la Ley 3/2024, señale la afirmación correcta:",
    "opts": [
     "La revisión del grado de discapacidad nunca puede solicitarse a instancia de la persona interesada.",
     "La revisión del grado de discapacidad solicitada por una persona incluida en su ámbito debe resolverse en un plazo máximo de tres meses.",
@@ -173,7 +173,7 @@
   },
   {
    "n": 15,
-   "enun": "Finalmente, una persona trans solicita información sobre el procedimiento de rectificación registral de la mención relativa al sexo y otra persona con ELA solicita la revisión de su grado de discapacidad y el reconocimiento de la situación de dependencia. \n\n\nBasándonos en las normas relativas a políticas de igualdad responda a las siguientes cuestiones:\n\n\nUna persona con ELA se encuentra en fase avanzada y tiene reconocido el Grado III de dependencia, con dependencia completa para actividades básicas de la vida diaria y necesidades derivadas de problemas respiratorios y disfagia. Conforme a la regulación vigente, esta situación puede dar lugar al:",
+   "enun": "Una persona con ELA se encuentra en fase avanzada y tiene reconocido el Grado III de dependencia, con dependencia completa para actividades básicas de la vida diaria y necesidades derivadas de problemas respiratorios y disfagia. Conforme a la regulación vigente, esta situación puede dar lugar al:",
    "opts": [
     "Grado I de dependencia moderada.",
     "Grado II de dependencia severa.",
