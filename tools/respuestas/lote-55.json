@@ -1,0 +1,1079 @@
+{
+ "vo-13-002": {
+  "bloque": "organos",
+  "precepto": "Art. 3.1 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Falta la **jerarquía** y se ha colado la eficiencia en su lugar (**art. 3.1**).",
+   "No. Los principios son descentralización y **coordinación**, no centralización ni colaboración (**art. 3.1**).",
+   "Es esta. Son los cinco del **art. 3.1**: eficacia, jerarquía, descentralización, desconcentración y coordinación.",
+   "No. El primero es la **eficacia**, no la eficiencia. La eficiencia está en la lista de letras (**art. 3.1.j**), no entre estos cinco."
+  ],
+  "ojo": "Las trampas cambian estas palabras: la eficiencia (letra j) y la colaboración (letra k) existen en el art. 3, pero en la lista de letras, no entre los cinco principios de la primera frase."
+ },
+ "vo-13-003": {
+  "bloque": "organos",
+  "precepto": "Art. 4.1 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Buena fe, confianza legítima y lealtad institucional son principios generales de actuación (**art. 3.1.e**), no el de las medidas que limitan derechos.",
+   "No. La eficiencia en el uso de recursos es otro principio general (**art. 3.1.j**). Para limitar derechos o exigir requisitos, el **art. 4.1** pide otro.",
+   "No. La eficacia es un principio general del **art. 3.1**. Aquí el **art. 4.1** habla de elegir la medida menos restrictiva.",
+   "Es esta. Quien limita derechos o exige requisitos debe aplicar la **proporcionalidad** y elegir la medida menos restrictiva (**art. 4.1**)."
+  ]
+ },
+ "vo-13-004": {
+  "bloque": "organos",
+  "precepto": "Art. 5.3 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No es la respuesta. Es cierta (**art. 5.3.a**), pero también lo son las otras dos, y gana la que las reúne.",
+   "No es la respuesta. Es cierta (**art. 5.3.b**), pero también lo son las otras dos, y gana la que las reúne.",
+   "No es la respuesta. Es cierta (**art. 5.3.c**), pero también lo son las otras dos, y gana la que las reúne.",
+   "Es esta. Los tres requisitos mínimos del **art. 5.3** son: integración y dependencia, funciones y competencias, y créditos."
+  ],
+  "ojo": "Tres requisitos: dónde cuelga el órgano (integración y jerarquía), qué hace (funciones y competencias) y con qué dinero (créditos)."
+ },
+ "vo-13-005": {
+  "bloque": "organos",
+  "precepto": "Art. 5.1 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los órganos colegiados son otra cosa: los formados por varias personas que deciden en colectivo (**arts. 15 y siguientes**).",
+   "No. “Unidades administrativas consultivas” no es una categoría de la ley. Lo que define el **art. 5.1** es el órgano administrativo.",
+   "Es esta. Son órganos administrativos las unidades con funciones que tienen efectos frente a terceros o cuya actuación es preceptiva (**art. 5.1**).",
+   "No. Los órganos consultivos son los que asesoran a la Administración activa (**art. 7**). No se definen por tener efectos frente a terceros."
+  ]
+ },
+ "vo-13-006": {
+  "bloque": "organos",
+  "precepto": "Art. 7 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los servicios jurídicos que hacen de órgano consultivo no pueden tener dependencia jerárquica, ni orgánica ni funcional (**art. 7**).",
+   "No. Deben actuar de forma **colegiada**. No es una opción libre (**art. 7**).",
+   "No. Tampoco la dependencia orgánica está permitida: ninguna de las dos (**art. 7**).",
+   "No. La dependencia funcional también está prohibida: no pueden recibir instrucciones de quien hizo el acto consultado (**art. 7**)."
+  ]
+ },
+ "vo-13-008": {
+  "bloque": "organos",
+  "precepto": "Art. 8.1 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La delegación no transfiere la titularidad, solo el ejercicio (**art. 8.1**). Además, se puede delegar aunque no haya dependencia jerárquica (**art. 9.1**).",
+   "No. Justo al revés: delegación, encomienda, delegación de firma y suplencia **no** alteran la titularidad (**art. 8.1**).",
+   "No. La desconcentración se hace en órganos **jerárquicamente dependientes**, no en los que no lo son (**art. 8.2**).",
+   "Es esta. La competencia es irrenunciable y la ejerce el órgano que la tiene atribuida como propia, salvo delegación o avocación (**art. 8.1**)."
+  ]
+ },
+ "vo-13-009": {
+  "bloque": "organos",
+  "precepto": "Art. 8.3 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Se resuelve hacia abajo: el **art. 8.3** habla de órganos **inferiores**, no de superiores.",
+   "No. Son los inferiores, no los intermedios, y por razón de materia **y territorio** (**art. 8.3**).",
+   "Es esta. Instruir y resolver corresponde a los órganos inferiores competentes por razón de la materia y del territorio (**art. 8.3**).",
+   "No. No son los superiores sino los inferiores (**art. 8.3**)."
+  ]
+ },
+ "vo-13-010": {
+  "bloque": "organos",
+  "precepto": "Art. 9 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No se marca. Es verdadera: se puede delegar en órganos de la misma Administración aunque no sean dependientes (**art. 9.1**).",
+   "No se marca. Es verdadera: lo resuelto por delegación se considera dictado por el **delegante** (**art. 9.4**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Lo delegado no se puede volver a delegar **salvo autorización expresa de una ley**, no del delegante (**art. 9.5**).",
+   "No se marca. Es verdadera: las disposiciones de carácter general nunca se delegan (**art. 9.2.b**)."
+  ]
+ },
+ "vo-13-011": {
+  "bloque": "organos",
+  "precepto": "Art. 9.1 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No es el órgano del que depende el delegado, sino el del que depende el **delegante** (**art. 9.1**).",
+   "No. No hacen falta dos aprobaciones: basta la del órgano ministerial del que dependa el delegante (**art. 9.1**).",
+   "No. La ley no menciona la Subsecretaría. Pide el órgano ministerial del que dependa el delegante (**art. 9.1**).",
+   "Es esta. En la AGE, la delegación la aprueba antes el órgano ministerial de quien dependa el **órgano delegante** (**art. 9.1**)."
+  ],
+  "ojo": "Aprueba el “jefe” del que delega, no el del que recibe."
+ },
+ "vo-13-012": {
+  "bloque": "organos",
+  "precepto": "Art. 9.6 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La delegación se puede revocar en cualquier momento por el órgano que la dio (**art. 9.6**).",
+   "No. Sí se puede delegar lo que se ejerce por delegación si una ley lo autoriza (**art. 9.5**). No es un “en ningún caso”.",
+   "No. Lo que no se puede delegar es resolver recursos en los órganos que dictaron el acto recurrido (**art. 9.2.c**), no cualquier recurso.",
+   "No. Se puede delegar en órganos de la misma Administración aunque no sean jerárquicamente dependientes (**art. 9.1**)."
+  ]
+ },
+ "vo-13-013": {
+  "bloque": "organos",
+  "precepto": "Art. 10.1 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Si se delegó en un órgano no dependiente, solo el órgano delegante puede avocar (**art. 10.1**).",
+   "No. El órgano superior no puede avocar en ese caso: solo el delegante (**art. 10.1**).",
+   "No. El órgano superior tampoco: la avocación queda reservada al delegante (**art. 10.1**).",
+   "No. No puede hacerlo cualquiera: solo el órgano delegante (**art. 10.1**)."
+  ]
+ },
+ "vo-13-014": {
+  "bloque": "organos",
+  "precepto": "Art. 10.2 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No se comunica al inicio del procedimiento, sino al avocar: con anterioridad o a la vez que la resolución final (**art. 10.2**).",
+   "No. Es más amplio: vale antes de la resolución final **o a la vez** que ella (**art. 10.2**).",
+   "Es esta. La avocación se notifica a los interesados antes o a la vez que la resolución final (**art. 10.2**).",
+   "No. Se **notifica** a los interesados, no se publica (**art. 10.2**)."
+  ]
+ },
+ "vo-13-015": {
+  "bloque": "organos",
+  "precepto": "Art. 10 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Sí se puede impugnar, en el recurso contra la resolución final del procedimiento (**art. 10.2**).",
+   "Es esta. Los órganos superiores pueden avocar asuntos que corresponden a sus órganos dependientes (**art. 10.1**).",
+   "No. En ese caso sí se puede avocar, pero solo lo hace el delegante (**art. 10.1**).",
+   "No. Se notifica a los interesados, no se publica (**art. 10.2**)."
+  ]
+ },
+ "vo-13-016": {
+  "bloque": "organos",
+  "precepto": "Art. 11.1 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La delegación cede el ejercicio de una competencia. Aquí se encarga una actividad técnica por falta de medios, y eso es otra figura (**art. 11.1**).",
+   "No. La desconcentración traslada la competencia a un órgano dependiente (**art. 8.2**). No es encargar una actividad técnica.",
+   "No. La avocación es cuando el superior se queda un asunto de su inferior (**art. 10.1**).",
+   "Es esta. La encomienda de gestión encarga a otro órgano actividades materiales o técnicas por eficacia o por falta de medios idóneos (**art. 11.1**)."
+  ]
+ },
+ "vo-13-018": {
+  "bloque": "organos",
+  "precepto": "Art. 11.2 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El encomendado, que es quien hace el trabajo, es siempre encargado del tratamiento de los datos (**art. 11.2**).",
+   "No. La encomienda no puede tener por objeto prestaciones propias de los contratos (**art. 11.1**).",
+   "No. Dentro de una misma Administración basta un acuerdo expreso. El convenio se exige entre Administraciones distintas (**art. 11.3**).",
+   "No. La encomienda no cede la titularidad de la competencia ni sus elementos sustantivos (**art. 11.2**)."
+  ]
+ },
+ "vo-13-020": {
+  "bloque": "organos",
+  "precepto": "Art. 12 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Esa es la regla de la suplencia, no de la delegación de firma (**art. 13.1**).",
+   "No. Sí pueden delegar la firma en materias que tengan por atribución **o por delegación** (**art. 12.1**).",
+   "No. Hay que hacer constar la delegación **y la autoridad de procedencia** (**art. 12.3**).",
+   "Es esta. La delegación de firma no altera la competencia del delegante y no hace falta publicarla (**art. 12.2**)."
+  ]
+ },
+ "vo-13-021": {
+  "bloque": "organos",
+  "precepto": "Art. 12.2 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No altera la competencia, y tampoco hace falta publicarla (**art. 12.2**).",
+   "No. Dice que “alterará”, y la ley dice que no altera la competencia (**art. 12.2**).",
+   "No. La competencia que no se altera es la del órgano **delegante**, no la del delegado (**art. 12.2**).",
+   "Es esta. No altera la competencia del delegante y para su validez no hace falta publicación (**art. 12.2**)."
+  ],
+  "ojo": "Delegación de firma y suplencia coinciden: no alteran la competencia y no se publican. Lo que sí se publica es la delegación de competencias (art. 9.3)."
+ },
+ "vo-13-022": {
+  "bloque": "organos",
+  "precepto": "Art. 13 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La suplencia no necesita publicación para ser válida (**art. 13.2**).",
+   "No. Sí pueden ser suplidos cuando se ha declarado su abstención o recusación (**art. 13.1**).",
+   "No. Hay que hacer constar la suplencia y quién es el titular suplido (**art. 13.4**).",
+   "Es esta. Si no se designa suplente, la competencia la ejerce quien designe el órgano inmediato superior (**art. 13.1**)."
+  ]
+ },
+ "vo-13-023": {
+  "bloque": "organos",
+  "precepto": "Art. 13.3 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Hay que hacer constar la suplencia y el titular suplido (**art. 13.4**).",
+   "Es esta. En la AGE, el suplente puede designarlo el órgano competente para nombrar al titular (**art. 13.3.b**).",
+   "No. La suplencia no necesita publicación para ser válida (**art. 13.2**).",
+   "No. La suplencia no altera la competencia y no hace falta publicarla (**art. 13.2**)."
+  ]
+ },
+ "vo-13-024": {
+  "bloque": "organos",
+  "precepto": "Art. 14.2 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es una obligación: los interesados **pueden** dirigirse al órgano que conoce del asunto para que decline su competencia (**art. 14.2**).",
+   "Es esta. Pueden pedir al órgano que conoce del asunto que decline su competencia y remita las actuaciones al competente (**art. 14.2**).",
+   "No. No hace falta presentar una nueva solicitud: el órgano remite las actuaciones al competente (**art. 14.1**).",
+   "No. El órgano incompetente no archiva: remite las actuaciones al que crea competente y lo notifica a los interesados (**art. 14.1**)."
+  ]
+ },
+ "vo-13-025": {
+  "bloque": "organos",
+  "precepto": "Art. 14.3 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los conflictos de atribuciones se dan entre órganos de la misma Administración sin relación jerárquica y con el procedimiento sin acabar (**art. 14.3**).",
+   "No. Solo cabe mientras el procedimiento no haya terminado (**art. 14.3**).",
+   "No. Fallan las dos cosas: tienen que ser órganos **no** jerárquicos y el procedimiento **sin** terminar (**art. 14.3**).",
+   "No. Entre órganos jerárquicos no hay conflicto: manda el superior (**art. 14.3**)."
+  ],
+  "ojo": "Conflicto de atribuciones: mismo nivel (sin jerarquía) y procedimiento todavía vivo."
+ },
+ "vo-13-026": {
+  "bloque": "organos",
+  "precepto": "Art. 11.3 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No se puede delegar la resolución de recursos en los órganos que dictaron el acto recurrido (**art. 9.2.c**).",
+   "Es esta. Entre Administraciones distintas, la encomienda se formaliza con un convenio (**art. 11.3.b**).",
+   "No. Sí se puede delegar la firma en materias que se tienen por delegación (**art. 12.1**).",
+   "No. Los conflictos de atribuciones son entre órganos de una **misma** Administración (**art. 14.3**)."
+  ]
+ },
+ "vo-13-027": {
+  "bloque": "organos",
+  "precepto": "Art. 16.1 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No se marca. Es verdadera: con todos presentes y la urgencia votada por mayoría se puede tratar un asunto fuera del orden del día (**art. 17.4**).",
+   "No se marca. Es verdadera: el acuerdo de creación con efectos frente a terceros se publica en el boletín oficial (**art. 15.3**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. El Secretario puede ser miembro del órgano **o** una persona al servicio de la Administración (**art. 16.1**).",
+   "No se marca. Es verdadera: el acta se aprueba en la misma reunión o en la siguiente (**art. 18.2**)."
+  ]
+ },
+ "vo-13-028": {
+  "bloque": "organos",
+  "precepto": "Art. 16.2 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Asegurar el cumplimiento de las leyes es función del **Presidente** (**art. 19.2.e**).",
+   "No. Visar las actas es del **Presidente** (**art. 19.2.f**). El Secretario las elabora (**art. 18.2**).",
+   "Es esta. El Secretario vela por la legalidad formal y material de las actuaciones del órgano (**art. 16.2**).",
+   "No. Convocar las sesiones es del **Presidente** (**art. 19.2.b**)."
+  ],
+  "ojo": "El Presidente representa, convoca, preside, dirime empates, asegura el cumplimiento de las leyes y visa las actas. El Secretario vela por la legalidad, certifica y garantiza que se respeta el procedimiento."
+ },
+ "vo-13-029": {
+  "bloque": "organos",
+  "precepto": "Art. 17.2 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Un tercio no basta: hace falta la mitad (**art. 17.2**).",
+   "No. Un tercio no basta: hace falta la mitad (**art. 17.2**).",
+   "No. No es la mitad más uno: basta con la **mitad** de los miembros (**art. 17.2**).",
+   "Es esta. Hacen falta el Presidente, el Secretario (o quienes les suplan) y la mitad, al menos, de los miembros (**art. 17.2**)."
+  ]
+ },
+ "vo-13-030": {
+  "bloque": "organos",
+  "precepto": "Art. 17.4 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El Secretario es un miembro del órgano o una persona al servicio de la Administración. No se elige por antigüedad (**art. 16.1**).",
+   "Es esta. Un asunto fuera del orden del día solo se trata si están todos y se declara la urgencia por mayoría (**art. 17.4**).",
+   "No. Los acuerdos se adoptan por **mayoría** de votos, no por unanimidad (**art. 17.5**).",
+   "No. Por defecto ya pueden celebrarse sesiones presenciales o a distancia, salvo que el reglamento diga expresamente lo contrario (**art. 17.1**)."
+  ]
+ },
+ "vo-13-031": {
+  "bloque": "organos",
+  "precepto": "Art. 19.3 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El plazo es de **dos días**, no de diez (**art. 19.3.a**).",
+   "No. El plazo es de **dos días**, no de cinco (**art. 19.3.a**).",
+   "No. El plazo es de **dos días**, no de siete (**art. 19.3.a**).",
+   "Es esta. Los miembros reciben la convocatoria con el orden del día con una antelación mínima de **dos días** (**art. 19.3.a**)."
+  ]
+ },
+ "vo-13-032": {
+  "bloque": "organos",
+  "precepto": "Art. 22.2 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El Acuerdo del Consejo de Ministros no es la forma prevista para estos órganos (**art. 22.2**).",
+   "Es esta. Si el órgano es interministerial y su Presidente no supera el rango de Director General, basta una Orden ministerial conjunta (**art. 22.2**).",
+   "No. El Real Decreto es para los interministeriales cuyo Presidente tiene rango **superior** a Director General (**art. 22.2**).",
+   "No. “Orden del Ministerio de la Presidencia” no existe en el art. 22.2. Es una Orden ministerial **conjunta**."
+  ],
+  "ojo": "Interministerial con Presidente por encima de Director General: Real Decreto. Si no llega a ese rango: Orden ministerial conjunta. Si es de un solo ministerio: Orden ministerial."
+ },
+ "vo-13-033": {
+  "bloque": "organos",
+  "precepto": "Arts. 23.4 y 23.5 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. No abstenerse cuando toca da lugar a la responsabilidad que proceda (**art. 23.5**).",
+   "No. La invalidez no es automática: no implica **necesariamente** la invalidez de los actos (**art. 23.4**).",
+   "No. La ley no dice que sea siempre causa de anulabilidad: la invalidez no es automática (**art. 23.4**).",
+   "No. La invalidez no es automática: no implica necesariamente la invalidez de los actos (**art. 23.4**)."
+  ]
+ },
+ "vo-13-034": {
+  "bloque": "organos",
+  "precepto": "Art. 24 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El recusado manifiesta a su superior si se da la causa **al día siguiente**, no en tres días (**art. 24.3**).",
+   "No. Si el recusado la niega, el superior resuelve en tres días previos informes y comprobaciones. No ordena seguir sin más (**art. 24.4**).",
+   "Es esta. Contra las resoluciones sobre recusación no cabe recurso, aunque se puede alegar al recurrir el acto final (**art. 24.5**).",
+   "No. Se puede promover **en cualquier momento** de la tramitación, no solo antes de la audiencia (**art. 24.1**)."
+  ]
+ },
+ "vo-13-035": {
+  "bloque": "organos",
+  "precepto": "Art. 23.2 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No se marca. Sí es motivo: compartir despacho profesional con los interesados (**art. 23.2.b**).",
+   "No se marca. Sí es motivo: afinidad dentro del segundo grado (**art. 23.2.b**).",
+   "No se marca. Sí es motivo: consanguinidad dentro del cuarto grado (**art. 23.2.b**).",
+   "Esta es la que NO es motivo, y por eso es la que hay que marcar. Solo cuentan los servicios profesionales de los **dos últimos años** (**art. 23.2.e**), no los de hace cinco."
+  ],
+  "ojo": "Parentesco: consanguinidad hasta el cuarto grado, afinidad hasta el segundo. Servicios profesionales al interesado: solo los dos últimos años."
+ },
+ "vo-13-036": {
+  "bloque": "organos",
+  "precepto": "Art. 23.2.b de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los primos son parientes de **cuarto grado** de consanguinidad, y la abstención llega hasta ahí (**art. 23.2.b**).",
+   "No. El segundo grado es el límite de la **afinidad**. En consanguinidad la abstención llega hasta el cuarto (**art. 23.2.b**).",
+   "No. Los primos son de cuarto grado, no de tercero (el tercero son tíos y sobrinos).",
+   "No. Es ella quien debe abstenerse y comunicarlo a su superior. La recusación la promueven los interesados (**arts. 23.1 y 24.1**)."
+  ],
+  "ojo": "Cuenta subiendo hasta el antepasado común y bajando: hermano, 2.º grado; tío o sobrino, 3.º; primo, 4.º."
+ },
+ "vo-19-001": {
+  "bloque": "organos",
+  "precepto": "Art. 1 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es solo la organización del sector público institucional: también regula las bases del régimen jurídico, la responsabilidad y la potestad sancionadora (**art. 1**).",
+   "Es esta. El **art. 1** reúne las bases del régimen jurídico, los principios de responsabilidad y de potestad sancionadora, y la organización de la AGE y su sector público institucional.",
+   "No. El procedimiento administrativo común lo regula la **Ley 39/2015**, no esta.",
+   "No. El régimen disciplinario de los funcionarios está en el TREBEP, no en la Ley 40/2015."
+  ]
+ },
+ "vo-19-002": {
+  "bloque": "organos",
+  "precepto": "Arts. 2 y 3 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Las entidades que integran la Administración Local son Administración Pública (**art. 2.3**).",
+   "No. El principio es el de **servicio efectivo a los ciudadanos** (**art. 3.1.a**), no “satisfacción a la ciudadanía”.",
+   "No. Las bases del procedimiento administrativo común son objeto de la Ley 39/2015. La Ley 40/2015 tiene el objeto del **art. 1**.",
+   "No. Se relacionan entre sí por **medios electrónicos**, no en papel (**art. 3.2**)."
+  ]
+ },
+ "vo-19-003": {
+  "bloque": "organos",
+  "precepto": "Art. 3.1 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Falta la **desconcentración**: en su lugar aparece la eficiencia (**art. 3.1**).",
+   "No. Son descentralización y desconcentración, no centralización ni concentración (**art. 3.1**).",
+   "Es esta. Son los cinco del **art. 3.1**: eficacia, jerarquía, descentralización, desconcentración y coordinación.",
+   "No. El primero es la **eficacia**, no la eficiencia (**art. 3.1**)."
+  ]
+ },
+ "vo-19-004": {
+  "bloque": "organos",
+  "precepto": "Art. 5.3 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No se marca. Es verdadera: es el requisito de integración y dependencia jerárquica (**art. 5.3.a**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. El requisito es la **delimitación** de funciones y competencias, no su delegación (**art. 5.3.b**).",
+   "No se marca. Es verdadera: delimitar funciones y competencias es requisito (**art. 5.3.b**).",
+   "No se marca. Es verdadera: dotar los créditos necesarios es requisito (**art. 5.3.c**)."
+  ]
+ },
+ "vo-19-005": {
+  "bloque": "organos",
+  "precepto": "Art. 6.1 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Se publican cuando una disposición lo establezca o se estime conveniente (**art. 6.1**).",
+   "No. No se habla del BOE, sino del **boletín oficial que corresponda** (**art. 6.1**).",
+   "Es esta. Se publican en el boletín oficial que corresponda si la disposición lo establece o se estima conveniente por los destinatarios o los efectos (**art. 6.1**).",
+   "No. La publicación no es obligatoria en todo caso ni condición de validez (**art. 6.1**)."
+  ]
+ },
+ "vo-19-006": {
+  "bloque": "organos",
+  "precepto": "Art. 7 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La autonomía es **orgánica** y funcional, no “ordinaria” (**art. 7**).",
+   "Es esta. Órganos con autonomía orgánica y funcional, o servicios de asistencia jurídica de la Administración activa (**art. 7**).",
+   "No. Los servicios son de asistencia **jurídica**, no administrativa (**art. 7**).",
+   "No. Los órganos consultivos específicos **sí** tienen autonomía orgánica y funcional (**art. 7**)."
+  ]
+ },
+ "vo-19-007": {
+  "bloque": "organos",
+  "precepto": "Art. 8.1 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No altera la titularidad de la competencia (**art. 8.1**).",
+   "No. Ni la titularidad se altera. Lo que cambia son los elementos del ejercicio (**art. 8.1**).",
+   "No. Sí cambian los elementos determinantes de su ejercicio (**art. 8.1**).",
+   "Es esta. Delegar no cambia quién es el titular, pero sí cambian los elementos del ejercicio (**art. 8.1**)."
+  ]
+ },
+ "vo-19-008": {
+  "bloque": "organos",
+  "precepto": "Art. 9 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Se pueden delegar las competencias ejercidas por delegación si una ley lo autoriza (**art. 9.5**).",
+   "Es esta. Se puede delegar en otros órganos de la misma Administración aunque no sean dependientes (**art. 9.1**).",
+   "No. Lo resuelto por delegación se considera dictado por el órgano **delegante**, no por el delegado (**art. 9.4**).",
+   "No. La ley dice lo contrario: **no** es impedimento que haya dictamen o informe preceptivo (**art. 9.5**)."
+  ],
+  "ojo": "Un informe preceptivo no impide delegar, pero una vez emitido en ese procedimiento ya no se puede delegar la resolución."
+ },
+ "vo-19-009": {
+  "bloque": "organos",
+  "precepto": "Art. 10 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Avocan los superiores sobre sus órganos **dependientes**. Con órganos no dependientes solo avoca el delegante (**art. 10.1**).",
+   "Es esta. La avocación se puede impugnar en el recurso contra la resolución final (**art. 10.2**).",
+   "No. Se **notifica** a los interesados, no se publica (**art. 10.2**).",
+   "No. Contra el acuerdo de avocación **no cabe recurso** (**art. 10.2**)."
+  ]
+ },
+ "vo-19-010": {
+  "bloque": "organos",
+  "precepto": "Art. 11 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La encomienda no puede tener por objeto prestaciones propias de los contratos (**art. 11.1**).",
+   "No. Es el órgano **encomendado**, el que hace el trabajo, quien trata los datos, no el encomendante (**art. 11.2**).",
+   "Es esta. El encomendante sigue dictando los actos jurídicos que dan soporte a la actividad encomendada (**art. 11.2**).",
+   "No. La encomienda **no** cede la competencia ni sus elementos sustantivos (**art. 11.2**)."
+  ]
+ },
+ "vo-19-011": {
+  "bloque": "organos",
+  "precepto": "Art. 12.2 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. No altera la competencia del delegante y no hace falta publicarla (**art. 12.2**).",
+   "No. No hace falta publicación para su validez (**art. 12.2**).",
+   "No. No altera la competencia del delegante (**art. 12.2**).",
+   "No. No altera la competencia ni necesita publicación (**art. 12.2**)."
+  ]
+ },
+ "vo-19-012": {
+  "bloque": "organos",
+  "precepto": "Art. 14.3 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Entre órganos con relación jerárquica no hay conflicto de atribuciones (**art. 14.3**).",
+   "Es esta. Entre órganos de una misma Administración sin relación jerárquica y con el procedimiento sin acabar (**art. 14.3**).",
+   "No. El procedimiento no debe haber terminado (**art. 14.3**).",
+   "No. Fallan las dos cosas: deben ser no jerárquicos y con el procedimiento sin terminar (**art. 14.3**)."
+  ]
+ },
+ "vo-19-013": {
+  "bloque": "organos",
+  "precepto": "Arts. 16.2 y 19.2 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No se marca. Es función del Secretario: velar por la legalidad formal y material (**art. 16.2**).",
+   "No se marca. Es función del Secretario: certificar las actuaciones (**art. 16.2**).",
+   "No se marca. Es función del Secretario: garantizar que se respetan los procedimientos y reglas (**art. 16.2**).",
+   "Esta es la que NO le corresponde, y por eso es la que hay que marcar. Visar las actas y certificaciones es del **Presidente** (**art. 19.2.f**)."
+  ]
+ },
+ "vo-19-014": {
+  "bloque": "organos",
+  "precepto": "Art. 17 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Hace falta la **mitad**, al menos, de los miembros además del Presidente y el Secretario (**art. 17.2**). No la mayoría.",
+   "No. Hay una excepción: si están todos presentes y se declara la urgencia por mayoría (**art. 17.4**).",
+   "Es esta. Quien vota en contra o se abstiene queda exento de la responsabilidad que derive del acuerdo (**art. 17.6**).",
+   "No. Está al revés: se entienden adoptados donde tenga la sede el órgano y, si no, donde esté la presidencia (**art. 17.5**)."
+  ]
+ },
+ "vo-19-015": {
+  "bloque": "organos",
+  "precepto": "Art. 18.1 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Si acompañan al acta, no hace falta hacer constar en ella los puntos principales de las deliberaciones (**art. 18.1**).",
+   "No. No “deberán”: **podrán** acompañarla. La grabación es voluntaria (**art. 18.1**).",
+   "Es esta. La grabación y sus documentos pueden acompañar al acta sin necesidad de recoger las deliberaciones (**art. 18.1**).",
+   "No. Fallan las dos cosas: es voluntario (“podrán”) y no hace falta recoger las deliberaciones (**art. 18.1**)."
+  ]
+ },
+ "vo-19-016": {
+  "bloque": "organos",
+  "precepto": "Art. 19.2 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Sustituye el Vicepresidente y, en su defecto, el miembro de mayor jerarquía, antigüedad y edad, por este orden (**art. 19.2**).",
+   "No. El orden es jerarquía, antigüedad y edad. No empieza por la antigüedad (**art. 19.2**).",
+   "No. La edad es el último criterio, no el primero (**art. 19.2**).",
+   "No. La antigüedad va antes que la edad (**art. 19.2**)."
+  ]
+ },
+ "vo-19-017": {
+  "bloque": "organos",
+  "precepto": "Art. 20.2 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No se marca. Es verdadera: los fines u objetivos son un extremo obligatorio (**art. 20.2.a**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. El extremo es su integración administrativa o **dependencia** jerárquica, no “independencia” (**art. 20.2.b**).",
+   "No se marca. Es verdadera: las funciones son un extremo obligatorio (**art. 20.2.d**).",
+   "No se marca. Es verdadera: la dotación de créditos, en su caso, es un extremo obligatorio (**art. 20.2.e**)."
+  ]
+ },
+ "vo-19-018": {
+  "bloque": "organos",
+  "precepto": "Art. 22.1 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No se marca. Es verdadera: las competencias decisorias exigen norma específica con publicación en el BOE (**art. 22.1.a**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Los informes que cuentan son los **preceptivos**, no los facultativos (**art. 22.1.b**).",
+   "No se marca. Es verdadera: informes preceptivos que sirven de base a decisiones de otros órganos (**art. 22.1.b**).",
+   "No se marca. Es verdadera: seguimiento o control de otros órganos de la AGE (**art. 22.1.c**)."
+  ]
+ },
+ "vo-19-019": {
+  "bloque": "organos",
+  "precepto": "Art. 23.2 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No se marca. Sí es motivo: consanguinidad hasta el cuarto grado (**art. 23.2.b**).",
+   "No se marca. Sí es motivo: afinidad hasta el segundo grado (**art. 23.2.b**).",
+   "No se marca. Sí es motivo: compartir despacho profesional con los interesados (**art. 23.2.b**).",
+   "Esta es la que NO es motivo, y por eso es la que hay que marcar. Solo cuentan los servicios profesionales de los **dos últimos años** (**art. 23.2.e**)."
+  ]
+ },
+ "vo-19-020": {
+  "bloque": "organos",
+  "precepto": "Art. 23.2.d de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La nacionalidad no es motivo de abstención (**art. 23.2**).",
+   "No. No vivir en el municipio no es motivo de abstención (**art. 23.2**).",
+   "Es esta. Haber intervenido como perito o testigo en el procedimiento es motivo de abstención (**art. 23.2.d**).",
+   "No. No estar empadronado no es motivo de abstención (**art. 23.2**)."
+  ]
+ },
+ "vo-19-021": {
+  "bloque": "organos",
+  "precepto": "Art. 24.4 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Si el recusado niega la causa, el superior resuelve en **tres días**, previos los informes y comprobaciones que considere (**art. 24.4**).",
+   "No. El plazo es de tres días, no de cinco (**art. 24.4**).",
+   "No. El plazo es de tres días, no de diez (**art. 24.4**).",
+   "No. El plazo es de tres días, no de quince (**art. 24.4**)."
+  ]
+ },
+ "vo-19-022": {
+  "bloque": "organos",
+  "precepto": "Arts. 23 y 24 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La ley habla de **tener** cuestión litigiosa pendiente, no de haberla tenido (**art. 23.2.a**).",
+   "No. El plazo es de tres días, no de cinco (**art. 24.4**).",
+   "No. El art. 24 no recoge esa regla. La opción que encaja con la ley es la de la invalidez (**art. 23.4**).",
+   "Es esta. Actuar con motivo de abstención no implica **necesariamente** la invalidez, pero puede implicarla (**art. 23.4**)."
+  ]
+ },
+ "vo-17-001": {
+  "bloque": "sector",
+  "precepto": "Art. 48.8 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El consentimiento de las partes **perfecciona** el convenio. Para que sea eficaz hace falta la inscripción (**art. 48.8**).",
+   "No. Se perfeccionan por el consentimiento. La publicación en el BOE no los perfecciona (**art. 48.8**).",
+   "Es esta. Los convenios de la AGE y sus organismos son eficaces una vez inscritos en el Registro estatal de Órganos e Instrumentos de Cooperación (**art. 48.8**).",
+   "No. La ley solo exige publicarlos en el **BOE**, y lo que da eficacia es la inscripción (**art. 48.8**)."
+  ]
+ },
+ "vo-17-002": {
+  "bloque": "sector",
+  "precepto": "Art. 49.h de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El máximo es de **cuatro años**, no de tres (**art. 49.h**).",
+   "No. La prórroga es de hasta **cuatro** años adicionales, no dos (**art. 49.h.2.º**).",
+   "No. Sí cabe prórroga, aunque haya compromisos económicos (**art. 49.h.2.º**).",
+   "Es esta. Duración determinada de hasta cuatro años, salvo que una norma prevea un plazo superior (**art. 49.h.1.º**)."
+  ],
+  "ojo": "Cuatro años y, antes de que acaben, otros cuatro como máximo si lo acuerdan todos los firmantes: ocho en total."
+ },
+ "vo-17-003": {
+  "bloque": "sector",
+  "precepto": "Art. 51 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No se marca. Sí es causa de resolución: el incumplimiento de un firmante (**art. 51.2.c**).",
+   "Esta es la que NO es causa, y por eso es la que hay que marcar. No basta la decisión de un solo firmante: la ley pide el acuerdo **unánime de todos** (**art. 51.2.b**).",
+   "No se marca. Sí es causa de resolución: el paso del plazo sin prórroga (**art. 51.2.a**).",
+   "No se marca. Sí es causa de extinción: cumplir las actuaciones que son su objeto (**art. 51.1**)."
+  ],
+  "ojo": "Acuerdo unánime de todos los firmantes, nunca de uno solo. Y la decisión judicial es por **nulidad**, no por anulabilidad."
+ },
+ "vo-17-004": {
+  "bloque": "sector",
+  "precepto": "Art. 84 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No se marca. Sí integra el sector público institucional estatal (**art. 84.1.c**).",
+   "Esta es la que NO se integra, y por eso es la que hay que marcar. La AGE es la Administración. El sector público institucional son las entidades que dependen de ella (**art. 84**).",
+   "No se marca. Sí lo integran las universidades públicas no transferidas (**art. 84.1.g**).",
+   "No se marca. Sí lo integran las fundaciones del sector público (**art. 84.1.e**)."
+  ]
+ },
+ "vo-17-005": {
+  "bloque": "sector",
+  "precepto": "Art. 84.1.a de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Las sociedades mercantiles son otra letra del art. 84, no organismos públicos (**art. 84.1.c**).",
+   "No. Las autoridades administrativas independientes van aparte (**art. 84.1.b**).",
+   "No. Faltan las **agencias estatales** (**art. 84.1.a**).",
+   "Es esta. Los organismos públicos son los organismos autónomos, las agencias estatales y las entidades públicas empresariales (**art. 84.1.a**)."
+  ],
+  "ojo": "Organismos públicos son tres: autónomos, entidades públicas empresariales y agencias estatales. Las sociedades y las autoridades independientes van aparte."
+ },
+ "vo-17-006": {
+  "bloque": "sector",
+  "precepto": "Art. 84 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No se marca. Sí forman parte: las fundaciones del sector público (**art. 84.1.e**).",
+   "No se marca. Sí forman parte: los consorcios (**art. 84.1.d**).",
+   "No se marca. Sí forman parte: las universidades públicas no transferidas (**art. 84.1.g**).",
+   "Esta es la que NO forma parte, y por eso es la que hay que marcar. “Sociedades administrativas independientes” no existe: son las **autoridades** administrativas independientes (**art. 84.1.b**)."
+  ]
+ },
+ "vo-17-008": {
+  "bloque": "sector",
+  "precepto": "Art. 87.3 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No se hace por Orden ministerial, sino por Real Decreto (**art. 87.3**).",
+   "Es esta. La transformación se hace por Real Decreto, aunque modifique la ley de creación (**art. 87.3**).",
+   "No. “Siempre por ley” no: solo la transformación en agencia estatal exige ley (**art. 87.3**).",
+   "No. No se hace por Orden ministerial, sino por Real Decreto (**art. 87.3**)."
+  ]
+ },
+ "vo-17-009": {
+  "bloque": "sector",
+  "precepto": "Art. 87.3 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El Real Decreto vale para las demás transformaciones. La que acaba en agencia estatal exige ley (**art. 87.3**).",
+   "No. No se hace por Orden ministerial (**art. 87.3**).",
+   "Es esta. La transformación en agencia estatal es la excepción: se hace por ley (**art. 87.3**).",
+   "No. No es un “Decreto”: la regla general es el Real Decreto, y para agencias estatales hace falta ley (**art. 87.3**)."
+  ],
+  "ojo": "Transformaciones por Real Decreto, salvo si el destino es una agencia estatal: entonces, por ley. Las trampas lo suelen invertir."
+ },
+ "vo-17-010": {
+  "bloque": "sector",
+  "precepto": "Art. 98.2 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No corresponde a órganos propios del organismo, sino a la AGE (**art. 98.2**).",
+   "No. Tampoco al máximo órgano de dirección del organismo. Es de la AGE (**art. 98.2**).",
+   "Es esta. Los organismos autónomos dependen de la AGE, a la que corresponde su dirección estratégica, la evaluación y el control de eficacia (**art. 98.2**).",
+   "No. El Consejo Rector es órgano de gobierno del organismo. La dirección estratégica es de la AGE (**art. 98.2**)."
+  ]
+ },
+ "vo-17-011": {
+  "bloque": "sector",
+  "precepto": "Art. 101.2 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No se marca. Sí es recurso suyo: los bienes y valores de su patrimonio (**art. 101.2.a**).",
+   "Esta es la que NO es recurso suyo, y por eso es la que hay que marcar. Los ingresos por contraprestación de actividades comerciales son propios de las entidades públicas empresariales, no de los organismos autónomos (**art. 101.2**).",
+   "No se marca. Sí es recurso suyo: las consignaciones en los Presupuestos Generales del Estado (**art. 101.2.c**).",
+   "No se marca. Sí es recurso suyo: las transferencias corrientes o de capital de otras Administraciones (**art. 101.2.d**)."
+  ]
+ },
+ "vo-17-015": {
+  "bloque": "sector",
+  "precepto": "Art. 93 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los estatutos de los organismos públicos se aprueban por Real Decreto del Consejo de Ministros, a propuesta conjunta de Hacienda y del ministerio de adscripción (**art. 93**).",
+   "No. No se aprueban por Orden ministerial, sino por Real Decreto (**art. 93**).",
+   "No. No son una Orden del Ministerio de la Presidencia: se aprueban por Real Decreto (**art. 93**).",
+   "No. Esa remisión es a la Ley 28/2006 de agencias, que la Ley 40/2015 derogó. Los estatutos se aprueban por Real Decreto (**art. 93**)."
+  ]
+ },
+ "vo-17-016": {
+  "bloque": "sector",
+  "precepto": "Art. 114.1 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La creación de una sociedad mercantil estatal la autoriza un Acuerdo del Consejo de Ministros, con propuesta de estatutos y plan de actuación (**art. 114.1**).",
+   "No. Ningún ministerio la autoriza por sí solo: es el Consejo de Ministros (**art. 114.1**).",
+   "No. No la autoriza el ministro competente: es el Consejo de Ministros (**art. 114.1**).",
+   "No. No la autoriza el ministro de Hacienda: es el Consejo de Ministros (**art. 114.1**)."
+  ],
+  "ojo": "Cómo se crea cada entidad: sociedad mercantil, por Acuerdo del Consejo de Ministros. Fundación y fondo, por ley. Consorcio, por convenio."
+ },
+ "vo-17-017": {
+  "bloque": "sector",
+  "precepto": "Art. 113 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Por regla general se rigen por el Derecho privado y no tienen autoridad pública (**art. 113**).",
+   "No. No se rigen íntegramente por Derecho público: les aplica el ordenamiento privado, salvo en las materias que la ley reserva (**art. 113**).",
+   "No. Sí forman parte del sector público institucional (**art. 84.1.c**).",
+   "Es esta. Solo excepcionalmente, y por ley, se les pueden atribuir potestades administrativas (**art. 113**)."
+  ]
+ },
+ "vo-17-018": {
+  "bloque": "sector",
+  "precepto": "Art. 109 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Tienen personalidad jurídica propia y funciones de regulación o supervisión **externa** (**art. 109**).",
+   "No. Sí tienen funciones de regulación o supervisión **externa** sobre un sector (**art. 109**).",
+   "Es esta. Su actuación exige independencia funcional o una especial autonomía respecto de la AGE (**art. 109**).",
+   "No. Actúan con independencia de cualquier interés empresarial o comercial (**art. 109**)."
+  ]
+ },
+ "vo-17-019": {
+  "bloque": "sector",
+  "precepto": "Art. 123.1 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La ley autoriza su creación, pero el consorcio se crea mediante **convenio** (**art. 123**).",
+   "No. No se crea por Real Decreto: el instrumento es el convenio (**art. 123.1**).",
+   "Es esta. Los consorcios se crean mediante convenio entre las Administraciones u organismos participantes (**art. 123.1**).",
+   "No. No se crea por Orden ministerial: el instrumento es el convenio (**art. 123.1**)."
+  ],
+  "ojo": "El convenio de un consorcio con participación de la AGE necesita, además, autorización por ley y autorización previa del Consejo de Ministros (art. 123.2)."
+ },
+ "vo-17-020": {
+  "bloque": "sector",
+  "precepto": "Art. 133.1 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Las fundaciones del sector público estatal se crean por ley, que fija los fines y, en su caso, los recursos (**art. 133.1**).",
+   "No. No se crean por Real Decreto, sino por ley (**art. 133.1**).",
+   "No. No se crean por orden del ministerio del protectorado, sino por ley (**art. 133.1**).",
+   "No. El Acuerdo del Consejo de Ministros es para las sociedades mercantiles estatales (**art. 114.1**)."
+  ]
+ },
+ "vo-17-021": {
+  "bloque": "sector",
+  "precepto": "Art. 82.1 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No depende de la Secretaría de Estado de Función Pública, sino de la **IGAE** (**art. 82.1**).",
+   "No. No depende de la Secretaría de Estado de Administraciones Territoriales, sino de la **IGAE** (**art. 82.1**).",
+   "No. No depende del Ministerio de Hacienda directamente, sino de la **IGAE** (**art. 82.1**).",
+   "Es esta. La integración y gestión del Inventario y su publicación dependen de la Intervención General de la Administración del Estado (**art. 82.1**)."
+  ]
+ },
+ "vo-17-022": {
+  "bloque": "interadministrativas",
+  "precepto": "Art. 142.e de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El deber de asistencia y auxilio es una técnica de **colaboración** (**art. 142.e**).",
+   "No. La solidaridad interterritorial no es un principio de las relaciones interadministrativas del **art. 140**.",
+   "No. La coordinación es garantizar la coherencia de las actuaciones de varias Administraciones (**art. 140.1.e**), no atender solicitudes.",
+   "No. La cooperación es voluntaria y con compromisos específicos (**art. 140.1.d**). El auxilio a solicitud es colaboración."
+  ],
+  "ojo": "Colaboración es un deber: ayudas cuando te lo piden (información, auxilio). Cooperación es voluntaria y con compromisos (órganos de cooperación, prestar medios, convenios)."
+ },
+ "vo-17-023": {
+  "bloque": "interadministrativas",
+  "precepto": "Art. 144.1.d de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Prestar medios materiales, económicos o personales es una técnica de **cooperación** (**art. 144.1.d**). La colaboración es el deber de ayudar cuando se pide (**art. 142**).",
+   "Es esta. La prestación de medios materiales, económicos o personales a otras Administraciones es una técnica de cooperación (**art. 144.1.d**).",
+   "No. “Asistencia mutua” no es una de las relaciones que ordena el **art. 140**.",
+   "No. La coordinación es garantizar la coherencia de las actuaciones de varias Administraciones (**art. 140.1.e**)."
+  ]
+ },
+ "vo-17-024": {
+  "bloque": "interadministrativas",
+  "precepto": "Art. 144.1.b de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La ley no habla de “técnica de organización” en las relaciones interadministrativas.",
+   "No. Las técnicas de colaboración son las del **art. 142**, y no incluyen participar en órganos consultivos.",
+   "Es esta. Participar en órganos consultivos de otras Administraciones es técnica de cooperación (**art. 144.1.b**).",
+   "No. La lealtad institucional es un principio (**art. 140.1.a**), no una técnica."
+  ]
+ },
+ "vo-17-025": {
+  "bloque": "interadministrativas",
+  "precepto": "Art. 146.1 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La Conferencia Sectorial se organiza por materias (**art. 147**), no reúne al Gobierno con todos los Presidentes autonómicos.",
+   "No. La Conferencia Interterritorial no es el órgano que regula el **art. 146**.",
+   "No. “Conferencia Territorial” no es el órgano del **art. 146**.",
+   "Es esta. La Conferencia de Presidentes es el órgano de cooperación multilateral entre el Gobierno de la Nación y los Gobiernos de las Comunidades Autónomas (**art. 146.1**)."
+  ]
+ },
+ "vo-17-026": {
+  "bloque": "interadministrativas",
+  "precepto": "Art. 149.1 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El Ministro convoca por iniciativa propia al menos una vez al año, o cuando lo pida al menos la tercera parte de los miembros (**art. 149.1**).",
+   "No. La ley exige al menos **una vez al año**, no dos (**art. 149.1**).",
+   "No. La ley no fija un plazo semestral: al menos una vez al año (**art. 149.1**).",
+   "No. La ley no fija convocatoria trimestral: al menos una vez al año (**art. 149.1**)."
+  ]
+ },
+ "vo-17-027": {
+  "bloque": "interadministrativas",
+  "precepto": "Art. 148.1 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es de composición **multilateral**, no bilateral (**art. 147.1**).",
+   "No. Es un órgano de **cooperación**, no de colaboración (**art. 147.1**).",
+   "Es esta. Las Conferencias Sectoriales pueden ejercer funciones consultivas, decisorias o de coordinación orientadas a alcanzar acuerdos (**art. 148.1**).",
+   "No. La preside el miembro del Gobierno competente por la materia (**art. 147.1**). Al Presidente del Gobierno le corresponde la Conferencia de Presidentes (**art. 146.1**)."
+  ]
+ },
+ "vo-23-001": {
+  "bloque": "sector",
+  "precepto": "Art. 47.1 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son instrumentos distintos: el convenio no puede tener por objeto prestaciones propias de un contrato (**art. 47.1**).",
+   "Es esta. Los convenios no pueden tener por objeto prestaciones propias de los contratos (**art. 47.1**).",
+   "No. Es justo lo contrario: no pueden tener ese objeto (**art. 47.1**).",
+   "No. No hay excepción por el importe: ningún convenio puede tener por objeto prestaciones de contratos (**art. 47.1**)."
+  ]
+ },
+ "vo-23-002": {
+  "bloque": "sector",
+  "precepto": "Art. 49.h de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Siempre tienen duración **determinada** (**art. 49.h.1.º**).",
+   "Es esta. Duración determinada, de hasta cuatro años, salvo que una norma prevea un plazo superior (**art. 49.h.1.º**).",
+   "No. El máximo es de cuatro años, no de dos, y la prórroga es de hasta cuatro más (**art. 49.h**).",
+   "No. El máximo es de cuatro años, y una norma puede prever uno superior. No existe el tope de cinco (**art. 49.h.1.º**)."
+  ]
+ },
+ "vo-23-003": {
+  "bloque": "sector",
+  "precepto": "Arts. 48.2 y 48.8 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Los convenios no se “adjudican”: se perfeccionan por el consentimiento de las partes (**art. 48.8**).",
+   "No. La inscripción en el Registro electrónico estatal es en **5 días hábiles**, no en 10 (**art. 48.8**).",
+   "No. La publicación en el BOE es en **10 días hábiles**, no en 5 (**art. 48.8**).",
+   "Es esta. En la AGE y sus entidades pueden celebrar convenios los titulares de los Departamentos ministeriales y los Presidentes o Directores de esas entidades (**art. 48**)."
+  ],
+  "ojo": "Primero se inscribe (5 días hábiles) y después se publica en el BOE (10 días hábiles). Las trampas cambian los números."
+ },
+ "vo-23-004": {
+  "bloque": "sector",
+  "precepto": "Art. 51.2 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El paso del plazo sin acordar prórroga es causa de resolución (**art. 51.2.a**).",
+   "No. El acuerdo debe ser **unánime** de todos los firmantes, no mayoritario (**art. 51.2.b**).",
+   "No. Es causa el incumplimiento de **alguno** de los firmantes, no de todos (**art. 51.2.c**).",
+   "No. La decisión judicial lo es por declarar la **nulidad**, no la anulabilidad (**art. 51.2.d**)."
+  ]
+ },
+ "vo-23-005": {
+  "bloque": "sector",
+  "precepto": "Art. 82 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El Inventario es un registro público administrativo que garantiza la información y la ordenación de todas las entidades del sector público institucional (**art. 82.1**).",
+   "No. Depende de la **Intervención General de la Administración del Estado**, no del Tribunal de Cuentas (**art. 82.1**).",
+   "No. Se inscribe la creación, transformación, fusión o **extinción**, no la escisión (**art. 82.3**).",
+   "No. No es un registro de bienes, sino de las entidades del sector público (**art. 82.1**)."
+  ],
+  "ojo": "Se inscriben cuatro cosas: creación, transformación, fusión y extinción. La “escisión” es trampa."
+ },
+ "vo-23-006": {
+  "bloque": "sector",
+  "precepto": "Art. 84 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El término de la ley es “entidades públicas empresariales”. “Entidades públicas estatales” no es una categoría del **art. 84**.",
+   "No. “Agencias administrativas independientes” no existe: son las **autoridades** administrativas independientes (**art. 84.1.b**).",
+   "Es esta. Los fondos sin personalidad jurídica integran el sector público institucional estatal (**art. 84.1.f**).",
+   "No. Solo las universidades públicas **no transferidas** forman parte (**art. 84.1.g**)."
+  ]
+ },
+ "vo-23-007": {
+  "bloque": "sector",
+  "precepto": "Art. 85.1 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los planes de actuación se revisan cada tres años. Lo anual son los planes que los desarrollan (**art. 85.1**).",
+   "No. La ley dice cada **tres años**, no cada dos (**art. 85.1**).",
+   "Es esta. Los planes de actuación se revisan cada tres años y se completan con planes anuales (**art. 85.1**).",
+   "No. La ley dice cada **tres años**, no cada cinco (**art. 85.1**)."
+  ]
+ },
+ "vo-23-008": {
+  "bloque": "sector",
+  "precepto": "Art. 87 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La lista es de organismo autónomo, entidad pública empresarial, agencia, sociedad mercantil o **fundación**. No incluye los fondos (**art. 87.1**).",
+   "No. La transformación **conserva** la personalidad jurídica (**art. 87.2**).",
+   "Es esta. La transformación no altera las condiciones financieras de las obligaciones ni resuelve las relaciones jurídicas (**art. 87.2**).",
+   "No. Está invertido: se hace por Real Decreto y solo la transformación en agencia estatal es por ley (**art. 87.3**)."
+  ]
+ },
+ "vo-23-009": {
+  "bloque": "sector",
+  "precepto": "Arts. 89 a 91 y 94 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Los organismos públicos se crean por **ley** (**art. 91.1**).",
+   "Es esta. La fusión se hace por norma reglamentaria, aunque modifique la ley de creación (**art. 94**).",
+   "No. La única potestad que se les excluye es la **expropiatoria**, no la sancionadora (**art. 89.2**).",
+   "No. Los máximos órganos son el Presidente y el **Consejo Rector**, no el Consejo de Dirección (**art. 90.1**)."
+  ]
+ },
+ "vo-23-010": {
+  "bloque": "sector",
+  "precepto": "Arts. 98 y 100 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No se marca. Es verdadera: desarrollan actividades propias de la Administración Pública (**art. 98.1**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Los organismos autónomos dependen de la **AGE**, no de otro organismo público (**art. 98.2**).",
+   "No se marca. Es verdadera: el personal es funcionario o laboral (**art. 100.1**).",
+   "No se marca. Es verdadera: el titular del máximo órgano de dirección es el órgano de contratación (**art. 100.2**)."
+  ]
+ },
+ "vo-23-011": {
+  "bloque": "sector",
+  "precepto": "Arts. 103, 104 y 107 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No se marca. Es verdadera: se financian con ingresos de mercado, salvo las que son medio propio personificado (**art. 103.1**).",
+   "No se marca. Es verdadera: dependen de la AGE o de un organismo autónomo (**art. 103**).",
+   "Esta es la falsa, y por eso es la que hay que marcar. Las entidades públicas empresariales se rigen por el **Derecho privado**, salvo en la formación de la voluntad de sus órganos, las potestades administrativas y lo que la ley regula expresamente (**art. 104**).",
+   "No se marca. Es verdadera: pueden financiarse con ingresos de sus operaciones comerciales (**art. 107**)."
+  ]
+ },
+ "vo-23-012": {
+  "bloque": "sector",
+  "precepto": "Arts. 108 bis, 108 quinquies y 108 sexies de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Las agencias estatales están facultadas para ejercer potestades administrativas (**art. 108 bis.1**).",
+   "No. En la denominación debe figurar “Agencia Estatal”, no “A.E.” (**art. 108 bis.2**).",
+   "No. El endeudamiento está prohibido salvo que lo permita una **ley**, no una norma reglamentaria (**art. 108 quinquies**).",
+   "No. El control **externo** lo hace el Tribunal de Cuentas. La IGAE hace el control interno (**art. 108 sexies**)."
+  ],
+  "ojo": "Control externo: Tribunal de Cuentas. Control interno: IGAE."
+ },
+ "vo-23-013": {
+  "bloque": "sector",
+  "precepto": "Arts. 109, 111 y 114 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Las autoridades administrativas independientes actúan con independencia de cualquier interés empresarial o comercial (**art. 109**).",
+   "No. Sus funciones son de regulación o supervisión **externa**, no interna (**art. 109**).",
+   "No. Es sociedad mercantil estatal si la participación directa es **superior** al 50 %, no igual (**art. 111.1.a**).",
+   "No. Se autoriza por Acuerdo del Consejo de Ministros, no por ley (**art. 114.1**)."
+  ]
+ },
+ "vo-23-014": {
+  "bloque": "sector",
+  "precepto": "Arts. 123 a 126 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los estatutos del consorcio determinan la Administración a la que queda adscrito (**art. 124**).",
+   "No. Se crean mediante **convenio**, no mediante ley (**art. 123.1**).",
+   "No. La creación se autoriza por ley y el convenio necesita autorización previa del Consejo de Ministros. No hay Real Decreto (**art. 123.2**).",
+   "No. Para que continúe el consorcio deben quedar al menos **dos** Administraciones, no la mitad (**art. 126.1**)."
+  ]
+ },
+ "vo-23-015": {
+  "bloque": "sector",
+  "precepto": "Arts. 128, 133 y 137 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Son actividades propias de las fundaciones las realizadas sin ánimo de lucro para fines de interés general, sea gratis o con contraprestación (**art. 128**).",
+   "No. Se crean **por ley**, no por convenio (**art. 133.1**).",
+   "No. Los fondos sin personalidad jurídica se crean **por ley** (**art. 137.1**).",
+   "No. Está al revés: se crean por ley y se extinguen por norma de rango reglamentario (**art. 137.2**)."
+  ],
+  "ojo": "Los fondos sin personalidad se crean por ley y se extinguen por reglamento. Las trampas lo invierten."
+ },
+ "vo-23-016": {
+  "bloque": "interadministrativas",
+  "precepto": "Art. 140.1.d de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Eso es la **colaboración**: el deber de actuar con otras Administraciones para fines comunes (**art. 140.1.c**).",
+   "No. Eso es la adecuación al orden de competencias (**art. 140.1.b**).",
+   "Es esta. Cooperación es cuando dos o más Administraciones, voluntariamente y en ejercicio de sus competencias, asumen compromisos específicos para una acción común (**art. 140.1.d**).",
+   "No. Eso es la eficiencia en la gestión de recursos públicos (**art. 140.1.f**)."
+  ]
+ },
+ "vo-23-017": {
+  "bloque": "interadministrativas",
+  "precepto": "Art. 141.2 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La ley habla de información de carácter **confidencial o reservado**, no “sensible” (**art. 141.2**).",
+   "No. El perjuicio ha de ser **grave**, no leve (**art. 141.2**).",
+   "Es esta. Se puede negar si el organismo no está facultado para prestarla según su normativa específica (**art. 141.2**).",
+   "No. No todas son ciertas: dos fallan en el detalle (**art. 141.2**)."
+  ]
+ },
+ "vo-23-018": {
+  "bloque": "interadministrativas",
+  "precepto": "Arts. 142.e y 144.1 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Esta es la que NO es técnica de cooperación, y por eso es la que hay que marcar. El deber de asistencia y auxilio es técnica de **colaboración** (**art. 142.e**).",
+   "No se marca. Sí es técnica de cooperación: participar en órganos de cooperación (**art. 144.1.a**).",
+   "No se marca. Sí es técnica de cooperación: participar en organismos de otra Administración (**art. 144.1.c**).",
+   "No se marca. Sí es técnica de cooperación: prestar medios materiales, económicos o personales (**art. 144.1.d**)."
+  ]
+ },
+ "vo-23-019": {
+  "bloque": "interadministrativas",
+  "precepto": "Art. 147.1 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La Conferencia Sectorial es un órgano de cooperación, multilateral y de ámbito sectorial determinado (**art. 147.1**).",
+   "No. No es bilateral, es **multilateral** (**art. 147.1**).",
+   "No. Su ámbito no es general, sino **sectorial** determinado (**art. 147.1**).",
+   "No. Fallan las dos cosas: es multilateral y de ámbito sectorial (**art. 147.1**)."
+  ]
+ }
+}

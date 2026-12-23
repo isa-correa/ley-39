@@ -30,7 +30,8 @@ BLOQUES = [("fuentes", "Fuentes del Derecho"), ("interesados", "Interesados y re
            ("recursos", "Recursos administrativos (arts. 112 a 126)"), ("iniciativa", "Iniciativa legislativa (arts. 127 a 133)"),
            ("organos", "Órganos y competencia (Ley 40/2015, arts. 1 a 24)"),
            ("responsabilidad", "Potestad sancionadora y responsabilidad patrimonial (Ley 40/2015, arts. 25 a 37)"),
-           ("sector", "Sector público institucional y convenios (Ley 40/2015)")]
+           ("sector", "Sector público institucional y convenios (Ley 40/2015)"),
+           ("interadministrativas", "Relaciones interadministrativas (Ley 40/2015, arts. 140 a 158)")]
 # Segundo tema: Ley 9/2017 de Contratos del Sector Público y materias afines.
 BLOQUES_C = [("lcsp-general", "Contratos: objeto, ámbito y tipos (LCSP, arts. 1 a 27)"),
              ("lcsp-disposiciones", "Contratos: disposiciones generales, invalidez y recurso especial (LCSP, arts. 28 a 60)"),
@@ -50,9 +51,24 @@ primera = {}
 for p in D["preguntas"]:
     if p["id"] in R:
         primera.setdefault(clave(p), p["id"])
+def heredar(origen, p):
+    """Copia la respuesta de `origen` a `p`. Si las opciones vienen en otro orden, recoloca justificaciones y correcta."""
+    r = dict(R[origen["id"]])
+    if [norm(o) for o in origen["opciones"]] != [norm(o) for o in p["opciones"]]:
+        sitio = {}
+        for i, o in enumerate(origen["opciones"]):
+            sitio.setdefault(norm(o), []).append(i)
+        orden = [sitio[norm(o)].pop(0) for o in p["opciones"]]  # orden[nuevo] = antiguo
+        nuevo = {a: n for n, a in enumerate(orden)}
+        r["justificaciones"] = [r["justificaciones"][a] for a in orden]
+        r["correcta"] = nuevo[r["correcta"]]
+        if "correctas" in r:
+            r["correctas"] = sorted(nuevo[a] for a in r["correctas"])
+            r["correcta"] = r["correctas"][0]
+    return r
 for p in D["preguntas"]:
     if p["id"] not in R and clave(p) in primera:
-        R[p["id"]] = R[primera[clave(p)]]
+        R[p["id"]] = heredar(next(q for q in D["preguntas"] if q["id"] == primera[clave(p)]), p)
 err, salida = [], []
 for p in D["preguntas"]:
     r = R.get(p["id"])
@@ -173,19 +189,23 @@ def es_c(p):
     return p["caso"] in CASOS_C if p.get("caso") else p["bloque"] in bc
 # Ley 39, Ley 40 y Fuentes del Derecho son tres temas (tres acordeones). Los supuestos prácticos van con la Ley 39.
 B40 = {"organos", "responsabilidad", "sector"}
+BIA = {"interadministrativas"}
 BFU = {"fuentes"}
 def es_fu(p):
     return not p.get("caso") and p["bloque"] in BFU
 def es_40(p):
     return not p.get("caso") and p["bloque"] in B40
+def es_ia(p):
+    return not p.get("caso") and p["bloque"] in BIA
 def es_39(p):
-    return not es_c(p) and not es_fu(p) and not es_40(p)
+    return not es_c(p) and not es_fu(p) and not es_40(p) and not es_ia(p)
 def escribir(t, ruta):
     with open(ruta, "w", encoding="utf8") as f:
         f.write("window.BANCO = window.BANCO || [];\nwindow.BANCO.push(" + json.dumps(t, ensure_ascii=False, separators=(",", ":")) + ");\n")
     print(len(t["preguntas"]), "preguntas ·", len(t["casos"]), "casos ·", ruta)
-escribir(tema("ley39", "Ley 39/2015, del Procedimiento Administrativo Común (LPAC)", [b for b in BLOQUES if b[0] not in B40 | BFU], es_39), "data/ley39.js")
+escribir(tema("ley39", "Ley 39/2015, del Procedimiento Administrativo Común (LPAC)", [b for b in BLOQUES if b[0] not in B40 | BFU | BIA], es_39), "data/ley39.js")
 escribir(tema("ley40", "Ley 40/2015, de Régimen Jurídico del Sector Público (LRJSP)", [b for b in BLOQUES if b[0] in B40], es_40), "data/ley40.js")
+escribir(tema("interadmin", "Relaciones interadministrativas (Ley 40/2015)", [b for b in BLOQUES if b[0] in BIA], es_ia), "data/interadmin.js")
 escribir(tema("fuentes", "Fuentes del Derecho", [b for b in BLOQUES if b[0] in BFU], es_fu), "data/fuentes.js")
 escribir(tema("contratos", "Contratos, subvenciones y políticas sociales", BLOQUES_C, es_c), "data/contratos.js")
 print(len(salida), "preguntas en la app de", len(D["preguntas"]), "·", len(casos), "casos")
