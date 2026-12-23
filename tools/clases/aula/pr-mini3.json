@@ -1,0 +1,127 @@
+{
+ "name": "mini3",
+ "title": "Mini Supuesto 3 (abstención - recusación)",
+ "caso": "La señora María García López sufrió una caída en la sede de la Comandancia de la Guardia Civil de Sevilla debido al estado resbaladizo del suelo, que no se encontraba debidamente señalizado. Como consecuencia de ello, presentó una reclamación de responsabilidad patrimonial frente a la Administración solicitando la correspondiente indemnización.\n\n\nPara sorpresa de María, el instructor designado fue Juan Pérez Martín, con quien había mantenido una relación sentimental años atrás y respecto del cual consideraba que existía una enemistad manifiesta. Por este motivo solicitó formalmente su recusación al entender que dicha circunstancia podía comprometer su imparcialidad.\n\n\nRecibida la recusación, la Administración dio traslado al instructor para que manifestara si concurría la causa alegada. Juan negó la existencia de enemistad manifiesta y afirmó que su relación personal no afectaría a su imparcialidad, por lo que la Administración acordó mantenerlo como instructor del procedimiento.\n\n\nEn relación con el supuesto planteado, responda a las siguientes cuestiones:",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "¿Qué norma jurídica regula el régimen de abstención y recusación para garantizar la imparcialidad en los procedimientos administrativos?",
+   "opts": [
+    "La Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.",
+    "La Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.",
+    "La Ley 50/1997, de 27 de noviembre, del Gobierno.",
+    "La Ley 3/2015, de 30 de marzo, reguladora del ejercicio del alto cargo de la Administración General del Estado."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "Una vez designado instructor del procedimiento de responsabilidad patrimonial, ¿cómo debería haber actuado el señor Pérez en caso de entender que concurría en él alguna de las causas de abstención legalmente establecidas?",
+   "opts": [
+    "Absteniéndose de intervenir en el procedimiento, comunicándolo a su superior inmediato, quien resolverá lo procedente.",
+    "Absteniéndose de intervenir en el procedimiento, comunicándolo a su superior, quien deberá apartarlo del procedimiento.",
+    "Absteniéndose de intervenir en el procedimiento, comunicándolo a quien lo designó instructor, que resolverá lo procedente.",
+    "Formulando recusación contra sí mismo."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "¿Cuál de las siguientes no es una causa de abstención en los procedimientos administrativos?",
+   "opts": [
+    "Tener interés personal en el asunto de que se trate.",
+    "Tener amistad íntima o enemistad manifiesta con cualquiera de los interesados.",
+    "Haber tenido un vínculo matrimonial o situación de hecho asimilable con cualquiera de los interesados.",
+    "Haber intervenido como perito o como testigo en el procedimiento de que se trate."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "¿Qué consecuencias jurídicas produce la no abstención cuando concurre alguna de las causas que la justifican?",
+   "opts": [
+    "La invalidez de todos los actos recaídos en el procedimiento administrativo de que se trate.",
+    "La invalidez de todos los actos en que haya intervenido la persona en quien concurra el motivo de abstención.",
+    "La invalidez de todos los actos desfavorables para el interesado recaídos en el procedimiento administrativo de que se trate.",
+    "La exigencia de la responsabilidad que proceda."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "¿En qué momento pudo la señora García plantear la recusación del señor Pérez?",
+   "opts": [
+    "En el plazo de diez días desde que tuvo conocimiento formal de la identidad del instructor.",
+    "En el plazo de quince días desde que tuvo conocimiento formal de la identidad del instructor.",
+    "En cualquier momento de la tramitación del procedimiento anterior al trámite de audiencia.",
+    "En cualquier momento de la tramitación del procedimiento."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "¿Cómo debió plantear la señora García la recusación del señor Pérez?",
+   "opts": [
+    "Por cualquier medio del que quede constancia, expresando la causa o causas en que se funda.",
+    "Por escrito, expresando la causa o causas en que se funda.",
+    "Verbalmente o por escrito, expresando la causa o causas en que se funda.",
+    "Verbalmente, expresando la causa o causas en que se funda."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 7,
+   "enun": "Planteada la recusación, ¿cuándo debió el señor Pérez manifestar a su inmediato superior si se daba en él la causa alegada?",
+   "opts": [
+    "En el mismo día.",
+    "En el día siguiente.",
+    "En el plazo de dos días.",
+    "En el plazo de tres días."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 8,
+   "enun": "Planteada la recusación, ¿cómo debería actuar el superior inmediato del señor Pérez si este hubiese manifestado la concurrencia de la causa de recusación alegada?",
+   "opts": [
+    "Acordando su sustitución acto seguido, aun cuando no apreciara la concurrencia de la causa de recusación.",
+    "Acordando su sustitución en el día siguiente, aun cuando no apreciara la concurrencia de la causa de recusación.",
+    "Acordando su sustitución en el día siguiente, si aprecia la concurrencia de la causa de recusación.",
+    "Acordando su sustitución acto seguido, si aprecia la concurrencia de la causa de recusación."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 9,
+   "enun": "¿Cómo debió actuar el superior jerárquico del señor Pérez teniendo en cuenta que este negó la causa de recusación alegada?",
+   "opts": [
+    "Resolviendo acto seguido, previos los informes y comprobaciones que considere oportunos.",
+    "Resolviendo en el día siguiente, previos los informes y comprobaciones que considere oportunos.",
+    "Resolviendo en el plazo de tres días, previos los informes y comprobaciones que considere oportunos.",
+    "Resolviendo acto seguido, manteniéndole en el conocimiento del asunto."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 10,
+   "enun": "¿Qué recurso pudo interponer la señora García contra la decisión de mantener como instructor al señor Pérez?",
+   "opts": [
+    "Ninguno, aunque podrá alegar la recusación al interponer el recurso que proceda contra el acto que ponga fin al procedimiento.",
+    "Recurso de reposición.",
+    "Recurso de alzada.",
+    "Recurso de queja."
+   ],
+   "c": 0,
+   "razon": ""
+  }
+ ]
+}

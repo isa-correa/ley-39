@@ -1,0 +1,307 @@
+{
+ "name": "rp40",
+ "title": "Examen nº 8 Responsabilidad patrimonial (Ley 40/2015)",
+ "caso": "",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "De acuerdo con el artículo 32.1 de la Ley 40/2015, una lesión podrá generar responsabilidad patrimonial cuando sea consecuencia:",
+   "opts": [
+    "Únicamente del funcionamiento normal de los servicios públicos.",
+    "Únicamente del funcionamiento anormal de los servicios públicos.",
+    "Del funcionamiento normal o anormal de los servicios públicos.",
+    "Del funcionamiento anormal o, excepcionalmente, del normal cuando una ley lo prevea expresamente."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "Conforme al artículo 32.1 de la Ley 40/2015, ¿en qué supuestos queda excluido el derecho del particular a ser indemnizado?",
+   "opts": [
+    "Únicamente en los casos de fuerza mayor.",
+    "Únicamente cuando se trate de daños que tenga el deber jurídico de soportar conforme a la ley.",
+    "En los casos de fuerza mayor o cuando se trate de daños que tenga el deber jurídico de soportar conforme a la ley.",
+    "Solo cuando concurran simultáneamente la fuerza mayor y el deber jurídico de soportar el daño."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "De acuerdo con el artículo 32.2 de la Ley 40/2015, señale la afirmación incorrecta respecto de los requisitos que debe reunir el daño alegado para ser indemnizable:",
+   "opts": [
+    "Ha de ser efectivo.",
+    "Ha de ser evaluable económicamente.",
+    "Ha de estar individualizado con relación a una persona o grupo de personas.",
+    "Ha de recaer sobre bienes o derechos de contenido patrimonial."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "Conforme al artículo 32.3 de la Ley 40/2015, uno de los supuestos en los que puede surgir la responsabilidad patrimonial del Estado legislador se refiere a las lesiones sufridas por los particulares en sus bienes y derechos como consecuencia de la aplicación de:",
+   "opts": [
+    "Actos legislativos de naturaleza no expropiatoria que los particulares tengan el deber jurídico de soportar.",
+    "Actos legislativos de naturaleza no expropiatoria que los particulares no tengan el deber jurídico de soportar.",
+    "Actos legislativos de naturaleza expropiatoria que los particulares tengan el deber jurídico de soportar.",
+    "Actos legislativos de naturaleza expropiatoria que los particulares no tengan el deber jurídico de soportar."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "Conforme al artículo 32.4 de la Ley 40/2015, si la lesión deriva de la aplicación de una norma con rango de ley declarada inconstitucional, procederá su indemnización cuando el particular haya interpuesto recurso contra la actuación administrativa que ocasionó el daño y haya obtenido, en cualquier instancia:",
+   "opts": [
+    "Sentencia firme estimatoria, siempre que hubiera alegado la inconstitucionalidad posteriormente declarada.",
+    "Sentencia firme desestimatoria, siempre que hubiera alegado la inconstitucionalidad posteriormente declarada.",
+    "Sentencia firme estimatoria, aun cuando no hubiera alegado la inconstitucionalidad posteriormente declarada.",
+    "Sentencia firme desestimatoria, aun cuando no hubiera alegado la inconstitucionalidad posteriormente declarada."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "Un particular ha sufrido un daño como consecuencia de la aplicación de una norma posteriormente declarada contraria al Derecho de la Unión Europea. Sin perjuicio de los restantes requisitos legalmente exigidos, ¿cuál de los siguientes no resulta necesario para que proceda la indemnización por responsabilidad patrimonial del Estado legislador?",
+   "opts": [
+    "La norma aplicada y declarada contraria al Derecho de la Unión debe tener rango de ley.",
+    "La norma infringida debe tener por objeto conferir derechos a los particulares.",
+    "El incumplimiento debe estar suficientemente caracterizado.",
+    "Debe existir relación causal directa entre la infracción del Derecho de la Unión Europea y el daño sufrido por los particulares."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 7,
+   "enun": "Conforme al artículo 34.1 de la Ley 40/2015 y salvo previsión distinta en la sentencia, cuando la responsabilidad patrimonial derive de la aplicación de una norma declarada inconstitucional o contraria al Derecho de la Unión Europea, ¿qué daños serán indemnizables?",
+   "opts": [
+    "Los producidos durante los cuatro años anteriores a la publicación de la sentencia.",
+    "Los producidos durante los cinco años anteriores a la publicación de la sentencia.",
+    "Los producidos durante los cuatro años posteriores a la publicación de la sentencia.",
+    "Los producidos durante los cinco años posteriores a la publicación de la sentencia."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 8,
+   "enun": "Conforme al artículo 32 de la Ley 40/2015, ¿por cuál de las siguientes normas se regirá la responsabilidad patrimonial del Estado por el funcionamiento de la Administración de Justicia?",
+   "opts": [
+    "Por la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial.",
+    "Por la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa.",
+    "Por la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional.",
+    "Por la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 9,
+   "enun": "De acuerdo con el artículo 32 de la Ley 40/2015, en el caso de un particular que deba ser indemnizado cuando el Tribunal Constitucional haya declarado, a instancia de parte interesada, la existencia de un funcionamiento anormal en la tramitación de un recurso de amparo, ¿quién tramitará el procedimiento para fijar el importe de las indemnizaciones?",
+   "opts": [
+    "El Ministerio de Justicia, con audiencia al Consejo de Estado.",
+    "El Ministerio de Justicia, con audiencia al Tribunal de Cuentas.",
+    "El Ministerio de Hacienda, con audiencia al Consejo de Estado.",
+    "El Ministerio de Hacienda, con audiencia al Tribunal de Cuentas."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 10,
+   "enun": "Conforme al artículo 32.8 de la Ley 40/2015, cuando el Tribunal Constitucional haya declarado, a instancia de parte interesada, la existencia de un funcionamiento anormal en la tramitación de una cuestión de inconstitucionalidad, ¿a qué órgano corresponderá fijar el importe de la indemnización que proceda abonar?",
+   "opts": [
+    "Al Consejo de Estado.",
+    "Al Consejo de Ministros.",
+    "Al Ministro de Justicia.",
+    "Al Pleno del Tribunal Constitucional."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 11,
+   "enun": "Cuando la responsabilidad patrimonial derive de la gestión dimanante de fórmulas conjuntas de actuación entre varias Administraciones públicas, estas responderán frente al particular:",
+   "opts": [
+    "Solidariamente, salvo que el instrumento jurídico regulador distribuya la responsabilidad entre ellas.",
+    "Solidariamente, salvo que pueda determinarse la responsabilidad correspondiente a cada Administración.",
+    "En todo caso, de forma mancomunada.",
+    "En todo caso, de forma solidaria."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 12,
+   "enun": "Cuando la responsabilidad concurrente derive de fórmulas conjuntas de actuación y los Estatutos o reglas de la organización colegiada no determinen la Administración competente para incoar, instruir y resolver el procedimiento, ¿a cuál corresponderá la competencia?",
+   "opts": [
+    "A la Administración cuya intervención haya tenido mayor intensidad.",
+    "A la Administración con mayor participación en la financiación del servicio.",
+    "A la Administración a la que corresponda la competencia principal sobre la materia.",
+    "A la Administración que tutele el interés público principalmente afectado."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 13,
+   "enun": "Cuando la responsabilidad concurrente derive de fórmulas conjuntas de actuación, la Administración competente para incoar, instruir y resolver el procedimiento deberá consultar a las restantes Administraciones implicadas. ¿De qué plazo dispondrán estas para exponer cuanto consideren procedente?",
+   "opts": [
+    "Cinco días.",
+    "Diez días.",
+    "Quince días.",
+    "Veinte días."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 14,
+   "enun": "Fuera de las fórmulas conjuntas de actuación, cuando varias Administraciones públicas concurran en la producción de un daño, ¿cuándo responderán solidariamente?",
+   "opts": [
+    "Cuando el instrumento jurídico regulador no distribuya la responsabilidad entre ellas.",
+    "Cuando no pueda determinarse la responsabilidad correspondiente a cada Administración.",
+    "En todo caso.",
+    "En ningún caso."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 15,
+   "enun": "Cuando varias Administraciones concurran en la producción de un daño sin que este derive de una fórmula conjunta de actuación, ¿cuál de los siguientes no constituye un criterio para determinar la responsabilidad de cada una?",
+   "opts": [
+    "La competencia.",
+    "El interés público tutelado.",
+    "La participación en la financiación del servicio.",
+    "La intensidad de la intervención."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 16,
+   "enun": "Conforme al artículo 34.1 de la Ley 40/2015, ¿serán indemnizables los daños derivados de hechos o circunstancias que no se hubiesen podido prever o evitar según el estado de los conocimientos de la ciencia o de la técnica existentes en el momento de su producción?",
+   "opts": [
+    "Sí, dado el carácter objetivo del sistema de responsabilidad patrimonial.",
+    "Sí, salvo que concurra, además, un supuesto de fuerza mayor.",
+    "Sí, salvo que el particular tenga el deber jurídico de soportarlos.",
+    "No, sin perjuicio de las prestaciones asistenciales o económicas que las leyes puedan establecer para estos casos."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 17,
+   "enun": "Conforme al artículo 34.2 de la Ley 40/2015, la indemnización por responsabilidad patrimonial se calculará con arreglo a los criterios de valoración establecidos, entre otras normas, en:",
+   "opts": [
+    "La legislación fiscal y la patrimonial de las Administraciones Públicas.",
+    "La legislación fiscal y la de expropiación forzosa.",
+    "La legislación presupuestaria y la patrimonial de las Administraciones Públicas.",
+    "La legislación presupuestaria y la de expropiación forzosa."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 18,
+   "enun": "De acuerdo con el artículo 34.2 de la Ley 40/2015, ¿en qué casos podrá tomarse como referencia, para calcular la indemnización por responsabilidad patrimonial, la valoración incluida en los baremos de los seguros obligatorios y de la Seguridad Social?",
+   "opts": [
+    "En cualquier procedimiento de responsabilidad patrimonial.",
+    "En los casos de daños físicos, psíquicos o morales.",
+    "En los casos de muerte o lesiones corporales.",
+    "Únicamente en los casos de muerte."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 19,
+   "enun": "De acuerdo con el artículo 34.3 de la Ley 40/2015, ¿qué día se toma como referencia para calcular la cuantía de la indemnización por responsabilidad patrimonial?",
+   "opts": [
+    "El día en que la lesión efectivamente se produjo.",
+    "El día en que se presentó la reclamación.",
+    "El día en que se inició el procedimiento.",
+    "El día en que se formuló la propuesta de resolución."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 20,
+   "enun": "De acuerdo con el artículo 34.3 de la Ley 40/2015, la cuantía de la indemnización por responsabilidad patrimonial se actualizará a la fecha en que se ponga fin al procedimiento. ¿Con arreglo a qué índice se efectuará dicha actualización?",
+   "opts": [
+    "Al Índice de Precios de Consumo.",
+    "Al Índice de Precios de Consumo Armonizado.",
+    "Al Índice de Garantía de la Competitividad.",
+    "Al deflactor del Producto Interior Bruto."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 21,
+   "enun": "De acuerdo con el artículo 34.4 de la Ley 40/2015, la indemnización podrá sustituirse por una compensación en especie o abonarse mediante pagos periódicos cuando se cumplan determinados requisitos. ¿Cuál de los siguientes no es uno de ellos?",
+   "opts": [
+    "Que exista acuerdo con el interesado.",
+    "Que el procedimiento finalice mediante acuerdo de terminación convencional.",
+    "Que convenga al interés público.",
+    "Que resulte más adecuado para lograr la reparación debida."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 22,
+   "enun": "Lucía acudió a una comisaría de Policía Nacional para renovar el DNI. Durante la atención, un funcionario desplazó el lector de huellas y golpeó accidentalmente el teléfono que Lucía había colocado sobre el mostrador, haciendo que cayera al suelo y se rompiera la pantalla. ¿A quién deberá reclamar la indemnización por el daño sufrido?",
+   "opts": [
+    "Al funcionario que ocasionó el daño.",
+    "A la Administración General del Estado.",
+    "Indistintamente al funcionario que ocasionó el daño o a la Administración General del Estado.",
+    "Conjuntamente al funcionario que ocasionó el daño y a la Administración General del Estado."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 23,
+   "enun": "Marcos presentó ante una Administración Pública una reclamación de responsabilidad patrimonial por un daño en cuya producción intervino uno de sus empleados. Una vez abonada la correspondiente indemnización, ¿podrá la Administración exigir al empleado la responsabilidad en que hubiera incurrido?",
+   "opts": [
+    "No, porque la responsabilidad por la actuación de los empleados públicos corresponde a la Administración a la que pertenezcan.",
+    "No, porque dicha responsabilidad debería haberse exigido antes de indemnizar al lesionado.",
+    "Sí, a solicitud del interesado, cuando el empleado público hubiera incurrido en dolo o en culpa o negligencia graves.",
+    "Sí, de oficio, cuando el empleado público hubiera incurrido en dolo o en culpa o negligencia graves."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 24,
+   "enun": "Una Administración reconoció el derecho de un particular a ser indemnizado por un daño a cuya producción contribuyó la actuación dolosa de uno de sus empleados. Una vez abonada la indemnización, el órgano competente acordó iniciar el procedimiento para exigir al empleado la responsabilidad en que había incurrido. Respecto de los trámites de este procedimiento, señale la afirmación incorrecta:",
+   "opts": [
+    "Se concederá un plazo de quince días para formular alegaciones.",
+    "El trámite de audiencia tendrá una duración de diez días.",
+    "La propuesta de resolución se formulará en el plazo de quince días desde la finalización del trámite de audiencia.",
+    "El órgano competente resolverá en el plazo de cinco días."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 25,
+   "enun": "Tras sufrir un accidente en una carretera pública, Lucía presentó una reclamación de responsabilidad patrimonial ante la Administración. A raíz de los mismos hechos, se sigue un proceso penal contra el empleado público presuntamente responsable. ¿Se suspenderá la tramitación del procedimiento de responsabilidad patrimonial mientras se sustancia el proceso penal?",
+   "opts": [
+    "No, salvo que la determinación de los hechos en el proceso penal sea necesaria para fijar la responsabilidad patrimonial.",
+    "No, salvo que la indemnización reclamada sea igual o superior a 50.000 euros.",
+    "Sí, en todo caso, hasta que recaiga sentencia penal firme.",
+    "No, en ningún caso, al ser independientes ambas responsabilidades."
+   ],
+   "c": 0,
+   "razon": ""
+  }
+ ]
+}

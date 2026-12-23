@@ -1,0 +1,247 @@
+{
+ "name": "sup5",
+ "title": "Supuesto Práctico 5 - Órganos colegiados",
+ "caso": "En septiembre de 2024 se aprobó la norma de creación de la Comisión Interministerial de seguimiento del Plan de Acción por la Democracia, el cual se constituye como órgano colegiado interministerial adscrito al Ministerio de la Presidencia, Justicia y Relaciones con las Cortes.\n\n\nLa citada Comisión tiene atribuidas competencias de control de las actuaciones de otros órganos de la Administración General del Estado.\n\n\nDe acuerdo con el artículo 4 de su norma de creación, la Comisión estará presidida por la persona titular del Ministerio de la Presidencia, Justicia y Relaciones con las Cortes, formando asimismo parte de ella:\na) La persona titular del Ministerio de Cultura, que ejercerá la vicepresidencia.\nb) La persona titular del Ministerio de Hacienda.\nc) La persona titular del Ministerio del Interior.\nd) La persona titular del Ministerio de Trabajo y Economía Social.\ne) La persona titular del Ministerio de Economía, Comercio y Empresa.\nf)  La persona titular del Ministerio para la Transformación Digital y de la Función Pública.\ng) La persona titular de la Secretaría de Estado de Comunicación.\n\nEjercerá la Secretaría de la Comisión la persona que designe la Presidencia de la Comisión, que participará con voz, pero sin voto, al no ostentar la condición de miembro de la misma.\n\n\nLa Comisión ajustará su funcionamiento a las normas generales de actuación de los órganos colegiados dispuestas en el título preliminar, capítulo II, sección 3.ª de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.\n\n\nAtendiendo al supuesto planteado, responda a las siguientes cuestiones que se le formulan:",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "¿Qué forma debe revestir la norma de creación de la Comisión Interministerial de seguimiento del Plan de Acción por la Democracia (en adelante, la Comisión)?",
+   "opts": [
+    "Acuerdo del Consejo de Ministros.",
+    "Real Decreto del Consejo de Ministros.",
+    "Orden Ministerial conjunta.",
+    "Orden del Ministro de la Presidencia, Justicia y Relaciones con las Cortes."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "De acuerdo con el artículo 20 de la Ley 40/2015, los órganos colegiados deberán estar integrados por:",
+   "opts": [
+    "Dos o más personas.",
+    "Tres o más personas.",
+    "Cinco o más personas.",
+    "Siete o más personas."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "De acuerdo con la Ley 40/2015, ¿quién podría ser designado Secretario de la Comisión?",
+   "opts": [
+    "Una persona al servicio de la Administración General del Estado.",
+    "Una persona al servicio de cualquiera de las Administraciones Públicas.",
+    "Una persona al servicio de la Administración General del Estado, siempre que ostente rango de Director General o superior.",
+    "Necesariamente, un miembro del propio órgano colegiado."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "¿Es conforme a Derecho que el Secretario de la Comisión, no ostentando la condición de miembro del órgano colegiado, participe en las reuniones con voz pero sin voto?",
+   "opts": [
+    "No, deberá participar con voz y voto.",
+    "No, deberá participar sin voz ni voto.",
+    "No, deberá participar con voto pero sin voz.",
+    "Sí, es conforme a derecho."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "¿Podría la Comisión celebrar sus sesiones a distancia?",
+   "opts": [
+    "Sí, salvo que su reglamento interno recoja expresa y excepcionalmente lo contrario.",
+    "No, salvo que su reglamento interno recoja expresa y excepcionalmente lo contrario.",
+    "Sí, en todo caso.",
+    "No, en ningún caso."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "La válida constitución de la Comisión requerirá la asistencia del Presidente y Secretario o en su caso, de quienes les suplan, y:",
+   "opts": [
+    "La de la tercera parte, al menos, de sus miembros.",
+    "La de la mitad, al menos, de sus miembros.",
+    "La de la mayoría de sus miembros.",
+    "La de la totalidad de sus miembros."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 7,
+   "enun": "¿Con qué antelación deberán recibir los miembros de la Comisión la convocatoria conteniendo el orden del día de las reuniones?",
+   "opts": [
+    "Un día.",
+    "Dos días.",
+    "Cinco días.",
+    "Setenta y dos horas."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 8,
+   "enun": "En caso de ausencia de convocatoria previa, ¿podría la Comisión constituirse válidamente como órgano colegiado para la celebración de sesiones, deliberaciones y adopción de acuerdos?",
+   "opts": [
+    "Sí, si estuvieran reunidos el Secretario y todos los miembros del órgano colegiado, y así lo decidieran todos sus miembros.",
+    "Sí, si estuvieran reunidos el Secretario y todos sus miembros, y sea declarada la urgencia por el voto favorable de la mayoría.",
+    "Sí, si estuvieran reunidos el Secretario y la mayoría de sus miembros, y así lo decidan todos los presentes.",
+    "No, en ningún caso."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 9,
+   "enun": "¿Podría ser objeto de deliberación o acuerdo algún asunto que no figurase incluido en el orden del día?",
+   "opts": [
+    "No, salvo que asistan todos los miembros del órgano y sea declarada la urgencia del asunto por unanimidad.",
+    "No, salvo que asistan todos los miembros del órgano y sea declarada la urgencia del asunto por el voto favorable de la mayoría.",
+    "Sí, si estuvieran reunidos el Secretario y la mayoría de sus miembros, y así lo decidieran todos los presentes.",
+    "No, en ningún caso."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 10,
+   "enun": "¿Podría la Ministra de Hacienda abstenerse en alguna de las votaciones de la Comisión?",
+   "opts": [
+    "Sí, quedando exenta de la responsabilidad que, en su caso, pudiera derivarse de los acuerdos.",
+    "Sí, pero no quedará exenta de la responsabilidad que, en su caso, pudiera derivarse de los acuerdos.",
+    "Sí, pero solo quedará exenta de la responsabilidad que pudiera derivarse de los acuerdos si formulase voto particular.",
+    "No, dada su condición de miembro nato del órgano colegiado, en virtud del cargo que desempeña."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 11,
+   "enun": "Si el Ministro de Cultura discrepase del acuerdo mayoritario del órgano colegiado, ¿podría formular voto particular?",
+   "opts": [
+    "No, dada su condición de miembro nato del órgano colegiado.",
+    "No, dada su condición de vicepresidente del órgano colegiado.",
+    "Sí, por escrito en el plazo de dos días, que se incorporará al texto aprobado.",
+    "Sí, por escrito en el plazo de tres días, que se incorporará al texto aprobado."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 12,
+   "enun": "La Comisión adoptará sus acuerdos:",
+   "opts": [
+    "Por mayoría de votos.",
+    "Por mayoría de dos tercios de los votos emitidos.",
+    "Por mayoría de dos tercios de sus miembros.",
+    "Por unanimidad."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 13,
+   "enun": "Si se produjese un empate en la votación de un acuerdo:",
+   "opts": [
+    "Se celebrará una segunda votación acto seguido.",
+    "Se suspenderá la sesión y se convocará una nueva en el plazo de 48 horas.",
+    "Se entenderá que dicho acuerdo no ha sido adoptado.",
+    "Se dirimirá el empate por el voto del Presidente."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 14,
+   "enun": "Señale cuál de las siguientes NO es una de las funciones del Ministro de la Presidencia, Justicia y Relaciones con las Cortes, en su condición de Presidente de la Comisión:",
+   "opts": [
+    "Expedir certificaciones de las consultas, dictámenes y acuerdos aprobados.",
+    "Ostentar la representación del órgano.",
+    "Asegurar el cumplimiento de las leyes.",
+    "Dirimir con su voto los empates, a efectos de adoptar acuerdos."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 15,
+   "enun": "¿En cuál de los siguientes supuestos el Ministro de Economía, Comercio y Empresa quedaría exento de la responsabilidad que, en su caso, pudiera derivarse de un acuerdo adoptado por la comisión?",
+   "opts": [
+    "Cuando vote en contra del acuerdo adoptado.",
+    "En caso de que decidiera abstenerse en la votación del acuerdo.",
+    "Cuando en el acta figure, a su solicitud, la transcripción íntegra de su intervención o propuesta.",
+    "En ningún caso podría quedar exento de responsabilidad, dada su condición de miembro nato del órgano colegiado."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 16,
+   "enun": "Señale cuál de las siguientes es una de las funciones del Secretario de la Comisión:",
+   "opts": [
+    "Presidir las sesiones, moderar el desarrollo de los debates y suspenderlos por causas justificadas.",
+    "Asegurar el cumplimiento de las leyes.",
+    "Velar por la legalidad formal y material de las actuaciones del órgano colegiado.",
+    "Acordar la convocatoria de las sesiones ordinarias y extraordinarias y la fijación del orden del día."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 17,
+   "enun": "¿En qué momento deben aprobarse las actas de las sesiones de la Comisión?",
+   "opts": [
+    "En la misma o en la siguiente sesión.",
+    "En todo caso, en la misma sesión.",
+    "En todo caso, en la siguiente sesión.",
+    "Dentro de los tres días siguientes a la celebración de cada sesión."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 18,
+   "enun": "Si aún no se hubiese aprobado el acta, ¿a quién correspondería emitir certificaciones sobre los acuerdos adoptados?",
+   "opts": [
+    "Al Secretario, haciendo constar expresamente tal circunstancia.",
+    "Al Vicepresidente, haciendo constar expresamente tal circunstancia.",
+    "Al Presidente, haciendo constar expresamente tal circunstancia.",
+    "Con anterioridad a la aprobación del acta no podrán emitirse certificaciones de los acuerdos adoptados."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 19,
+   "enun": "¿Podría el Ministro del Interior atribuirse las funciones de representación reconocidas a la Comisión?",
+   "opts": [
+    "No, solo el Presidente puede atribuirse la representación del órgano colegiado.",
+    "No, solo el Presidente o el Vicepresidente pueden atribuirse la representación del órgano colegiado.",
+    "No, solo el Presidente o el Secretario pueden atribuirse la representación del órgano colegiado.",
+    "Si, cuando expresamente le haya sido otorgada por una norma o por acuerdo válidamente adoptado por el propio órgano."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 20,
+   "enun": "En caso de ausencia del Secretario, ¿podría suplirlo el Ministro para la Transformación Digital y de la Función Pública?",
+   "opts": [
+    "Sí, conservando todos sus derechos como miembro de la Comisión.",
+    "Sí, pero durante la suplencia no podrá ejercer su derecho al voto.",
+    "No, en caso de ausencia, el Secretario deberá ser suplido por el miembro con menor rango del órgano colegiado.",
+    "No, el Secretario solo podrá ser suplido en caso de enfermedad."
+   ],
+   "c": 0,
+   "razon": ""
+  }
+ ]
+}

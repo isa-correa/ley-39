@@ -1,0 +1,247 @@
+{
+ "name": "sup12",
+ "title": "Supuesto Práctico nº 12",
+ "caso": "El 12 de marzo de 2024, el Director General del Libro dictó resolución administrativa por la que concedió una beca de investigación en materia de promoción de la lectura a doña Luisa Carrasco, desestimando las solicitudes presentadas por el resto de investigadores y expresando los recursos procedentes contra la misma. El importe de la beca, según dicha resolución, se fijó en 50.000 euros.\n\n\nEn la resolución administrativa, publicada en el BOE de 14 de marzo de 2024, se hizo constar que el Director General del Libro actuaba por delegación de la Ministra de Cultura, a pesar de que antes de la publicación de la convocatoria de las subvenciones dicha delegación había sido revocada por Orden de la Ministra, la cual fue objeto de publicación en el BOE.\n\n\nEl 14 de noviembre, la señora Carrasco presentó escrito en el registro electrónico de la Administración General del Estado solicitando la rectificación de un error en la cuantía de la beca, puesto que el importe que solicitó y justificó ascendía a 5.000 euros.\n\n\nCon motivo de la tramitación de la solicitud presentada por la señora Carrasco, la Administración advirtió el vicio de incompetencia de la resolución dictada por el Director General, órgano jerárquicamente dependiente de la Ministra.\n\n\nPor este motivo, el 16 de agosto de 2025 se inicia de oficio la revisión del acto dictado por el Director General y, previa audiencia a los interesados, el órgano competente, con fecha 16 de enero de 2026, lo declara lesivo para el interés público, procediéndose, acto seguido, a su impugnación ante el orden jurisdiccional contencioso-administrativo.\n\n\nDoña Luisa Carrasco se personó en el proceso judicial, alegando, por un lado, que la resolución administrativa debió ser convalidada y, por otro, que la Administración no recabó Dictamen del Consejo de Estado, previo a la declaración de lesividad.\n\n\nPor otra parte, en la Secretaría General Técnica del Ministerio se recibe una solicitud de inicio de un procedimiento de responsabilidad patrimonial, debido al daño ocasionado por la anulación de un acto en vía administrativa.\n\n\nEn relación con el supuesto planteado se formulan las siguientes preguntas:",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "De acuerdo con lo dispuesto en la Ley 40/2015, de Régimen Jurídico del Sector Público, ¿resultaba preciso publicar en el Boletín Oficial del Estado la revocación de la delegación de competencias?",
+   "opts": [
+    "No, solo es precisa la publicación de la delegación de competencias.",
+    "Sí, tanto la delegación de competencias como su revocación deben publicarse en el Boletín Oficial del Estado.",
+    "No, aunque debió notificarse a los interesados.",
+    "Solo si se estimara conveniente por razón de los efectos que puediera producir."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "La resolución de concesión de las becas indicaba que ponía fin a la vía administrativa. En consecuencia, ¿qué recursos podían interponer los interesados frente a la misma?",
+   "opts": [
+    "Recurso de alzada o, directamente, recurso contencioso-administrativo.",
+    "Recurso potestativo de reposición, únicamente.",
+    "Recurso de alzada, únicamente.",
+    "Recurso potestativo de reposición o, directamente, recurso contencioso-administrativo."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "Uno de los investigadores recurrió la resolución de concesión de las becas sin indicar qué tipo de recurso estaba interponiendo. De acuerdo con la Ley 39/2015, dicha omisión:",
+   "opts": [
+    "En ningún caso será obstáculo para su tramitación.",
+    "Es causa de inadmisión del recurso.",
+    "No será obstáculo para su tramitación, siempre que se deduzca su verdadero carácter.",
+    "Dará lugar a que se le requiera para su subsanación en el plazo improrrogable de diez días hábiles."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "De acuerdo con la Ley 39/2015, ¿solicitó la señora Carrasco dentro de plazo la rectificación del error en la cuantía de la beca?",
+   "opts": [
+    "No, por haber transcurrido el plazo de prescripción de las acciones.",
+    "Sí, pues el plazo para solicitarla finalizaba el 14 de marzo de 2025.",
+    "Sí, pues el plazo para solicitarla finalizaba el 14 de marzo de 2028.",
+    "Sí, pues los errores materiales pueden rectificarse en cualquier momento."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "Conforme a la Ley 39/2015, ¿cuál es el plazo máximo de que disponía la Administración para resolver y notificar la solicitud de rectificación de errores presentada por la señora Carrasco?",
+   "opts": [
+    "Tres meses.",
+    "Un mes.",
+    "Seis meses.",
+    "Quince días."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "Antes de publicarse la convocatoria de las becas, la Ministra de Cultura había revocado la delegación de competencias conferida al Director General del Libro. Teniendo en cuenta esta circunstancia, ¿en qué vicio habría incurrido la resolución dictada por este?",
+   "opts": [
+    "Anulabilidad.",
+    "Nulidad de pleno derecho.",
+    "Irregularidad no invalidante.",
+    "En ninguno, pues la revocación de la delegación no afectaba a la validez de la resolución."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 7,
+   "enun": "El 16 de agosto de 2025 se inició de oficio el procedimiento de revisión de la resolución dictada por el Director General del Libro. Según la Ley 39/2015, ¿qué órgano era competente para resolverlo?",
+   "opts": [
+    "El Consejo de Ministros.",
+    "La Ministra de Cultura.",
+    "El propio Director General del Libro.",
+    "El Juzgado Central de lo Contencioso-administrativo."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 8,
+   "enun": "En lugar de declarar lesiva para el interés público la concesión de la beca a la señora Carrasco, ¿podría haber optado la Administración por revocarla?",
+   "opts": [
+    "Sí, siempre que no hubiera transcurrido el plazo de prescripción de las acciones.",
+    "Sí, siempre que no hubieran transcurrido cuatro años desde que se dictó el acto administrativo.",
+    "Sí, siempre que no hubieran transcurrido cuatro años desde que se publicó el acto administrativo.",
+    "No, al tratarse de un acto favorable para la señora Carrasco."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 9,
+   "enun": "De acuerdo con la Ley 39/2015, ¿ha sido resuelto en plazo el procedimiento de declaración de lesividad?",
+   "opts": [
+    "No, dado que el plazo para resolverlo finalizaba el 16 de septiembre de 2025.",
+    "No, dado que el plazo para resolverlo finalizaba el 16 de noviembre de 2025.",
+    "Sí, dado que el plazo para resolverlo finalizaba el 16 de febrero de 2026.",
+    "Sí, dado que el plazo para resolverlo finalizaba el 16 de agosto de 2026."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 10,
+   "enun": "Según la Ley 39/2015, ¿qué recurso pudo interponer, en su caso, la señora Carrasco frente a la declaración de lesividad?",
+   "opts": [
+    "Recurso de alzada ante el Consejo de Ministros.",
+    "Recurso potestativo de reposición ante la Ministra de Cultura.",
+    "Recurso contencioso-administrativo ante la Sala de lo Contencioso-Administrativo de la Audiencia Nacional.",
+    "Contra la declaración de lesividad no podía interponer recurso alguno."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 11,
+   "enun": "De conformidad con la Ley 39/2015, ¿debió la Administración recabar dictamen del Consejo de Estado con carácter previo a la declaración de lesividad del acto, tal como alegó la señora Carrasco?",
+   "opts": [
+    "Sí, el dictamen del Consejo de Estado era preceptivo y vinculante.",
+    "Sí, el dictamen del Consejo de Estado era preceptivo.",
+    "Sí, salvo que con anterioridad se hubieran declarado lesivas para el interés público otras resoluciones sustancialmente iguales.",
+    "No, para declarar la lesividad de un acto no se exige dictamen previo del Consejo de Estado."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 12,
+   "enun": "Conforme a la Ley 39/2015, ¿podría haberse convalidado la resolución dictada por el Director General del Libro, como también alegó la señora Carrasco?",
+   "opts": [
+    "Sí, podría haberse convalidado por la Ministra de Cultura.",
+    "Sí, podría haberse convalidado por el propio Director General del Libro.",
+    "Sí, podría haberse convalidado por el Consejo de Ministros.",
+    "No, puesto que la resolución administrativa adolecía de un vicio de nulidad de pleno derecho."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 13,
+   "enun": "De acuerdo con la Ley reguladora de la Jurisdicción Contenciosa Administrativa, ¿cuándo finalizaba el plazo del que disponía la Administración para interponer el recurso de lesividad contra la resolución dictada por el Director General del Libro?",
+   "opts": [
+    "16 de octubre de 2025.",
+    "16 de febrero de 2026.",
+    "16 de marzo de 2026.",
+    "14 de mayo de 2024."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 14,
+   "enun": "De acuerdo con la Ley 29/1998, reguladora de la Jurisdicción Contencioso-administrativa, ¿cómo se inicia el recurso de lesividad?",
+   "opts": [
+    "Mediante escrito reducido a citar el acto que se impugna y a solicitar que se tenga por interpuesto el recurso.",
+    "Por demanda, que fijará con precisión la persona o personas demandadas y su sede o domicilio si constara.",
+    "Mediante el envío del expediente administrativo al Juzgado o Tribunal competente.",
+    "Mediante escrito reducido o por demanda, indistintamente."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 15,
+   "enun": "De acuerdo con la Ley reguladora de la Jurisdicción Contencioso-administrativa, el emplazamiento de doña Luisa, como demandada en el recurso de lesividad, se efectuará personalmente por un plazo de:",
+   "opts": [
+    "Cinco días.",
+    "Nueve días.",
+    "Diez días.",
+    "Veinte días."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 16,
+   "enun": "Si el órgano competente para conocer del recurso fuera la Sala de lo Contencioso-administrativo de la Audiencia Nacional, la señora Carrasco debería personarse en el proceso:",
+   "opts": [
+    "Representada por un procurador y asistida por abogado.",
+    "Asistida por abogado, pudiendo conferir su representación a un procurador.",
+    "Representada por un procurador, pudiendo ser asistida por abogado.",
+    "Por sí misma, en defensa de sus derechos e intereses legítimos."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 17,
+   "enun": "Por otra parte, en relación con el procedimiento de responsabilidad patrimonial que se tramita en la Secretaría General Técnica del Ministerio, ¿en qué norma se regulan los principios del sistema de responsabilidad de las Administraciones Públicas?",
+   "opts": [
+    "En la Constitución Española de 1978.",
+    "En la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.",
+    "En la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.",
+    "En la Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 18,
+   "enun": "En relación con el procedimiento de responsabilidad patrimonial planteado en el supuesto, la anulación de un acto administrativo, ya se produzca en vía administrativa o por el orden jurisdiccional contencioso-administrativo:",
+   "opts": [
+    "Otorga siempre derecho a indemnización.",
+    "Presupone automáticamente el derecho a ser indemnizado.",
+    "Da derecho a indemnización siempre que se haya causado un daño evaluable económicamente.",
+    "No presupone, por sí misma, derecho a indemnización."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 19,
+   "enun": "Si el instructor del procedimiento de responsabilidad patrimonial es el marido de una tía del interesado, ¿constituye dicho parentesco causa de abstención conforme a la Ley 40/2015?",
+   "opts": [
+    "Sí, porque el parentesco por afinidad constituye causa de abstención hasta el cuarto grado.",
+    "Sí, porque se trata de un parentesco por afinidad de segundo grado.",
+    "No, la Ley no prevé como causa de abstención las relaciones de afinidad, solo las de consanguinidad.",
+    "No, porque se trata de un parentesco por afinidad de tercer grado, que no constituye causa de abstención."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 20,
+   "enun": "Si el interesado promoviera la recusación del instructor y este negara la causa alegada, ¿quién debería resolverla conforme al artículo 24 de la Ley 40/2015?",
+   "opts": [
+    "El inmediato superior del instructor.",
+    "El mismo instructor del procedimiento.",
+    "La Inspección de Servicios del Ministerio.",
+    "El Subsecretario del Ministerio."
+   ],
+   "c": 0,
+   "razon": ""
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "name": "sup9",
+ "title": "Supuesto práctico nº 9 - Sancionador (1)",
+ "caso": "La Dirección General de Pesca del Ministerio de Agricultura, Pesca y Alimentación ha incoado un procedimiento sancionador contra Pececitos S.L. y la asociación de pescadores \"Litoral\", por organizar concursos de pesca de recreo sin autorización administrativa.\n\n\nDicho procedimiento se inició con posterioridad a una denuncia presentada por la asociación de pescadores \"Litoral\", en la que invocó un perjuicio en el patrimonio de las Administraciones Públicas.\n\n\nLa asociación de pescadores \"Litoral\" incluyó junto a su denuncia elementos de prueba que aportaron un valor añadido significativo respecto de aquellos de los que ya disponía la Administración. Además, “Litoral” reconoció haber participado, junto a Pececitos S.L., en la organización de los concursos de pesca, si bien ha quedado acreditado que ha cesado en su participación en la infracción, que no ha destruido elementos de prueba relacionados con lo hechos denunciados y que, además, ha reparado el perjuicio causado.\n\n\nCon fecha 2 de julio de 2025 se dictó acuerdo de iniciación, notificado el 4 de julio a los presuntos infractores a través de la Dirección Electrónica Habilitada única, por la presunta comisión de una infracción tipificada en la Ley 3/2001, de 26 de marzo, de Pesca Marítima del Estado. En el acuerdo de incoación, la infracción fue calificada como grave.\n\n\nConforme a la normativa aplicable, el órgano competente para resolver el procedimiento es el titular de la Secretaría de Estado de Pesca. La norma aplicable determina que la comisión de esta infracción puede conllevar la imposición de sanciones de carácter no pecuniario.\n\n\nCon fecha 1 de septiembre de 2025, el instructor formuló propuesta de resolución, en la que calificó la infracción como grave y propuso la imposición de una sanción pecuniaria por importe de 30.000 euros y una inhabilitación para ejercer actividades pesqueras durante seis meses. La propuesta fue notificada a los interesados.\n\n\nFinalmente, el Secretario de Estado de Pesca dictó resolución de fecha 24 de septiembre de 2025, calificando la infracción como muy grave e imponiendo a cada infractor una sanción de 60.001 euros e inhabilitación para el ejercicio de actividades pesqueras durante tres años.\n\n\nLa resolución se puso a disposición de los interesados en la Dirección Electrónica Habilitada única el 26 de septiembre de 2025. Pececitos S.L. accedió a su contenido el 5 de octubre de 2025.\n\n\nPor otro lado, la Secretaría General Técnica del Ministerio ha iniciado la tramitación de un proyecto de Orden Ministerial, en el cual se tipifican nuevas infracciones administrativas en materia de pesca exterior. La citada Orden será aprobada por el Secretario de Estado de Pesca, por delegación del Ministro de Agricultura, Pesca y Alimentación.\n\n\nEn relación con el supuesto planteado se formulan las siguientes preguntas:",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "De acuerdo con la Ley 39/2015, ¿cómo se entiende iniciado el procedimiento sancionador seguido contra Pececitos S.L. y la asociación de pescadores \"Litoral\", por organizar concursos de pesca de recreo sin autorización administrativa?",
+   "opts": [
+    "A solicitud de interesado.",
+    "De oficio.",
+    "Por denuncia.",
+    "A instancia de parte."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "De acuerdo con la Ley 39/2015, el acuerdo de iniciación en los procedimientos de naturaleza sancionadora:",
+   "opts": [
+    "Únicamente se notificará al inculpado.",
+    "Contendrá los hechos que se consideren probados y su exacta calificación jurídica.",
+    "Identificará al instructor del procedimiento, con expresa indicación de su régimen de recusación.",
+    "En ningún caso se comunicará al denunciante."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "Si el instructor hubiese prestado servicios profesionales para Pececitos S.L, ¿podría concurrir un motivo de abstención?",
+   "opts": [
+    "No, salvo que la prestación de servicios continuase durante la tramitación del procedimiento administrativo.",
+    "Sí, si los servicios profesionales se hubieran prestado en los dos últimos años.",
+    "Sí, si los servicios profesionales se hubieran prestado en los últimos cinco años.",
+    "No, aunque constituiría causa de recusación."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "Según el artículo 24 de la Ley 40/2015, ¿cuándo pueden promover los interesados la recusación del instructor?",
+   "opts": [
+    "En el plazo de 5 días concedido al efecto en el acuerdo de iniciación.",
+    "En cualquier momento de la tramitación del procedimiento.",
+    "En el plazo de 10 días desde que los interesados tienen conocimiento de la identidad del instructor.",
+    "En cualquier momento de la tramitación del procedimiento, siempre que no se haya formulado propuesta de resolución."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "Conforme a la LPACAP, ¿podría el instructor del procedimiento haber resuelto la finalización del mismo, con archivo de las actuaciones, sin que hubiese sido necesario formular propuesta de resolución?",
+   "opts": [
+    "No, en ningún caso.",
+    "Solo si concluyera, en cualquier momento, que ha prescrito la infracción.",
+    "Sí, siempre que el infractor reconozca su responsabilidad.",
+    "Sí, entre otros casos, cuando los hechos probados no constituyan, de modo manifiesto, infracción administrativa."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "En el procedimiento seguido contra Pececitos S.L. y la asociación de pescadores \"Litoral\", ¿debió el instructor motivar la propuesta de resolución?",
+   "opts": [
+    "Únicamente si durante la instrucción se hubiese rechazado alguna de las pruebas propuestas por los interesados.",
+    "No, puesto que la sanción propuesta no revestía mayor gravedad que la recogida en el acuerdo de iniciación.",
+    "No, salvo que lo estimase conveniente para facilitar la defensa del inculpado.",
+    "Sí, con sucinta referencia de hechos y fundamentos de derecho."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 7,
+   "enun": "De acuerdo con la Ley 39/2015, ¿podía el Secretario de Estado de Pesca calificar la infracción como muy grave en la resolución?",
+   "opts": [
+    "No, pues la resolución queda vinculada por la calificación jurídica contenida en la propuesta.",
+    "No, debía retrotraer las actuaciones para que el instructor formulara una nueva propuesta de resolución.",
+    "Sí, pero debía notificárselo a los inculpados y concederles quince días para formular alegaciones.",
+    "Sí, pero debía notificárselo a los inculpados y concederles diez días para formular alegaciones."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 8,
+   "enun": "Si iniciado el procedimiento, Pececitos S.L. hubiese reconocido su responsabilidad, ¿se le podría haber aplicado una reducción sobre el importe de la sanción propuesta?",
+   "opts": [
+    "No, porque junto a la multa se había propuesto una sanción de carácter no pecuniario.",
+    "Sí, debería aplicarse una reducción de, al menos, el 20 %.",
+    "Sí, estando condicionada su efectividad al desistimiento o renuncia de cualquier acción o recurso contra la sanción.",
+    "No, salvo que Pececitos S.L. hubiese efectuado el pago voluntario en cualquier momento anterior a la resolución."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 9,
+   "enun": "De acuerdo con el artículo 62.4 de la Ley 39/2015 y considerando los datos del supuesto, ¿cómo debió actuar el órgano competente para resolver respecto de la asociación de pescadores «Litoral»?",
+   "opts": [
+    "Debió eximirle del pago de la multa, pero no de la inhabilitación para el ejercicio de actividades pesqueras.",
+    "Pudo eximirle del pago de la multa, así como de la inhabilitación para el ejercicio de actividades pesqueras.",
+    "Debió reducir tanto el importe de la multa como la duración de la inhabilitación para el ejercicio de actividades pesqueras.",
+    "Pudo reducir tanto el importe de la multa como la duración de la inhabilitación para el ejercicio de actividades pesqueras."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 10,
+   "enun": "Si la normativa específica no establece un plazo máximo, ¿hasta qué fecha podía la Administración resolver el procedimiento sancionador y notificar la resolución?",
+   "opts": [
+    "Hasta el 4 de enero de 2026.",
+    "Hasta el 2 de octubre de 2025.",
+    "Hasta el 3 de octubre de 2025.",
+    "Hasta el 4 de octubre de 2025."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 11,
+   "enun": "Conforme a la Ley 39/2015, ¿qué efecto habría producido el vencimiento del plazo máximo sin que se hubiera dictado y notificado resolución expresa?",
+   "opts": [
+    "La caducidad del procedimiento, no pudiendo iniciarse, en ningún caso, un nuevo procedimiento por los mismos hechos.",
+    "La prescripción de la infracción.",
+    "La caducidad del procedimiento, sin perjuicio de la posibilidad de iniciar un nuevo procedimiento por los mismos hechos.",
+    "La declaración de no culpabilidad del presunto infractor."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 12,
+   "enun": "¿Cuándo ha de entenderse practicada la notificación de la resolución sancionadora a Pececitos S.L.?",
+   "opts": [
+    "El 26 de septiembre de 2025.",
+    "El 5 de octubre de 2025.",
+    "Transcurridos diez días naturales desde su puesta a disposición en la Dirección Electrónica Habilitada única.",
+    "Transcurridos diez días hábiles desde su puesta a disposición en la Dirección Electrónica Habilitada única."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 13,
+   "enun": "De acuerdo con las Leyes 39/2015 y 40/2015, si la resolución sancionadora hubiera sido dictada por el Secretario General de Pesca por delegación del Secretario de Estado de Pesca:",
+   "opts": [
+    "Sería nula de pleno derecho, al haberse dictado por un órgano incompetente por razón de jerarquía.",
+    "Sería anulable, ya que en procedimientos sancionadores no es posible la delegación de las competencias.",
+    "Sería nula de pleno derecho, ya que en procedimientos sancionadores no es posible la delegación de las competencias.",
+    "Sería una resolución ajustada a derecho, siempre que existiera una resolución de delegación publicada en el BOE."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 14,
+   "enun": "De acuerdo con la LPACAP, ¿cuándo será ejecutiva la resolución sancionadora dictada por el Secretario de Estado de Pesca?",
+   "opts": [
+    "Desde el 30 de septiembre de 2025, fecha en que se dictó.",
+    "Cuando no quepa contra ella ningún recurso en vía administrativa, incluido el extraordinario de revisión.",
+    "Cuando no quepa contra ella ningún recurso ordinario en vía administrativa.",
+    "Desde el 26 de septiembre de 2025, fecha en que se puso a disposición del interesado en la DEHu."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 15,
+   "enun": "Conforme a la LPACAP, si Pececitos S.L. quisiera recurrir en vía judicial la resolución dictada por el Secretario de Estado de Pesca:",
+   "opts": [
+    "Podría impugnarla directamente ante el orden jurisdiccional contencioso-administrativo.",
+    "Debería interponer previamente un recurso de alzada en vía administrativa.",
+    "Debería interponer previamente un recurso de reposición en vía administrativa.",
+    "Debería esperar a que la resolución fuera firme en vía administrativa."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 16,
+   "enun": "¿Qué órgano judicial sería competente para conocer de un eventual recurso contra la resolución dictada por el Secretario de Estado de Pesca?",
+   "opts": [
+    "El Juzgado Central de lo Contencioso-Administrativo.",
+    "La Sala de lo Contencioso-administrativo de la Audiencia nacional.",
+    "La Sala de lo Contencioso-Administrativo del Tribunal Supremo.",
+    "La Sala de lo Contencioso-Administrativo del Tribunal Superior de Justicia de Madrid."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 17,
+   "enun": "Si la legislación específica aplicable no establece un plazo de prescripción, ¿cuándo prescribirá la sanción impuesta por la comisión de una infracción muy grave?",
+   "opts": [
+    "A los cinco años.",
+    "Al año.",
+    "A los dos años.",
+    "A los tres años."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 18,
+   "enun": "De acuerdo con el artículo 30.3 de la Ley 40/2015, ¿desde cuándo comenzará a computarse el plazo de prescripción de la sanción al que se refiere la pregunta anterior?",
+   "opts": [
+    "Desde el día siguiente a aquel en que sea ejecutable la resolución sancionadora o haya transcurrido el plazo para recurrirla.",
+    "Desde el día siguiente a aquel en que se dictó la resolución sancionadora.",
+    "Desde el día siguiente a aquel en que se practicó la notificación de la resolución sancionadora.",
+    "Desde el día siguiente a aquel en que la resolución se puso a disposición de los interesados en la DEHú."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 19,
+   "enun": "En relación con el proyecto de Orden ministerial en materia sancionadora indicado en el enunciado, ¿pueden tipificarse nuevas infracciones administrativas en esta norma que se está elaborando?",
+   "opts": [
+    "Sí, puesto que con ello no se vulneraría ninguna norma.",
+    "No, solo podrían tipificarse nuevas sanciones administrativas.",
+    "No, en ningún caso.",
+    "No, aunque podrá alterarse la naturaleza o los límites de las que la Ley contempla."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 20,
+   "enun": "¿Puede el Secretario de Estado de Pesca aprobar la orden ministerial actuando por delegación del Ministro?",
+   "opts": [
+    "No, ya que la adopción de una disposición de carácter general no puede ser objeto de delegación.",
+    "No, salvo autorización expresa del Consejo de Ministros.",
+    "Sí, siempre que la delegación hubiese sido objeto de publicación en el Boletín Oficial del Estado.",
+    "Sí, al tratarse de un órgano jerárquicamente dependiente del Ministro."
+   ],
+   "c": 0,
+   "razon": ""
+  }
+ ]
+}

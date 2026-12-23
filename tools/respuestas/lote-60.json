@@ -1,0 +1,1247 @@
+{
+ "c06-comp-001": {
+  "bloque": "organos",
+  "precepto": "Art. 8.1 Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Existen excepciones: la competencia es irrenunciable, pero se puede delegar o avocar (**art. 8.1**).",
+   "No. Mezcla técnicas que **no** son excepción a que la ejerza el órgano titular: encomienda, delegación de firma y suplencia no cambian quién la tiene.",
+   "No. Faltan la avocación y, además, encomienda, delegación de firma y suplencia no son excepciones al ejercicio por el titular.",
+   "Es esta. La competencia es **irrenunciable**, salvo que se **delegue o se avoque** en los términos legales (**art. 8.1**)."
+  ],
+  "ojo": "Truco: de las cinco técnicas solo **delegación y avocación** son excepción a que ejerza el titular. Encomienda, firma y suplencia no mueven la competencia."
+ },
+ "c06-comp-002": {
+  "bloque": "organos",
+  "precepto": "Art. 8.1, párrafo 2 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Dice \"sustantivos\", y la ley dice **determinantes**. Es el cambio de una sola palabra.",
+   "Es esta. No cambia **quién es el titular**, pero sí los **elementos determinantes de su ejercicio** (**art. 8.1**, párrafo segundo).",
+   "No. Sí hay cambio en los elementos determinantes del ejercicio: por eso el que ejerce no es el titular.",
+   "No. Es lo contrario: la **titularidad no cambia** en ninguna de estas técnicas."
+  ],
+  "ojo": "En la encomienda (art. 11.2) la ley usa \"sustantivos\" y aquí \"determinantes\". Son dos artículos distintos, no los mezcles."
+ },
+ "c06-comp-003": {
+  "bloque": "organos",
+  "precepto": "Art. 8.2 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La desconcentración se hace siempre en órganos **jerárquicamente dependientes** (**art. 8.2**).",
+   "No. Desconcentrar no es mover la competencia a un órgano cualquiera: tiene que ser un **subordinado**.",
+   "No. No sale de la misma Administración: es **interna** y hacia abajo.",
+   "No. Si fuera a otra Administración sería delegación o encomienda, no desconcentración."
+  ],
+  "ojo": "Desconcentración: hacia **abajo**, a un órgano jerárquicamente dependiente, y cambia la **titularidad** (por eso se hace por norma, no por acuerdo)."
+ },
+ "c06-comp-004": {
+  "bloque": "organos",
+  "precepto": "Art. 8.3 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Si la norma no dice qué órgano, instruye y resuelve el **órgano inferior competente por materia y territorio**; si hay varios, su **superior jerárquico común** (**art. 8.3**).",
+   "No. Dice \"superior\" y la ley dice **inferior**. La regla va hacia abajo.",
+   "No. La ley exige materia **y** territorio, y el que decide entre varios es el superior común, no el que \"determine\" este.",
+   "No. No vale cualquiera: hay un orden, el inferior competente y, si hay varios, el superior común."
+  ]
+ },
+ "c06-comp-005": {
+  "bloque": "organos",
+  "precepto": "Arts. 8.2 y 9 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. En la delegación la **titularidad se queda** en el delegante. Aquí la norma **atribuye la titularidad** y el ejercicio.",
+   "No. \"Descentralización\" es transferir funciones a otra persona jurídica, no moverlas entre órganos de un mismo ministerio.",
+   "Es esta. Es **desconcentración**: una norma (el real decreto) pasa la **titularidad y el ejercicio** a un órgano **jerárquicamente dependiente** (**art. 8.2**).",
+   "No. La encomienda es para actividades **materiales o técnicas** y no cambia la titularidad (**art. 11**)."
+  ],
+  "ojo": "Pista: si cambia la **titularidad**, es desconcentración. Si el titular sigue siendo el mismo, es delegación, encomienda, firma o suplencia."
+ },
+ "c06-comp-006": {
+  "bloque": "organos",
+  "precepto": "Art. 9.1 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es más amplio: la delegación puede hacerse **aunque no haya relación jerárquica**.",
+   "Es esta. Se delega en otros órganos de la **misma Administración**, aunque **no sean jerárquicamente dependientes** (**art. 9.1**).",
+   "No. Se queda en la misma Administración (o en sus organismos públicos), no en otra distinta.",
+   "No. Ni a otra Administración ni exige jerarquía: eso sería una encomienda o un convenio."
+  ]
+ },
+ "c06-comp-007": {
+  "bloque": "organos",
+  "precepto": "Art. 9.2 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Las relaciones con las **Asambleas Legislativas de las CCAA** no se pueden delegar (**art. 9.2.a**).",
+   "No. Las **disposiciones de carácter general** no se delegan (**art. 9.2.b**).",
+   "Es esta. Lo vetado es resolver recursos **contra actos del propio órgano**. Aquí el acto es de la Subsecretaría, otro órgano, y sí se puede delegar (**art. 9.2.c**).",
+   "No. Las relaciones con la **Presidencia del Gobierno** no se delegan (**art. 9.2.a**)."
+  ],
+  "ojo": "Indelegables (art. 9.2): relaciones con Jefatura del Estado, Presidencia, Cortes y asambleas · reglamentos · recursos contra actos propios · lo que diga una ley."
+ },
+ "c06-comp-008": {
+  "bloque": "organos",
+  "precepto": "Art. 9.3 Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La publicación es obligatoria, tanto para delegar como para revocar.",
+   "No. La revocación también se publica.",
+   "No. La delegación también se publica.",
+   "Es esta. **Ambas** se publican, en el BOE, en el de la CA o en el de la provincia, según la Administración del delegante (**art. 9.3**)."
+  ]
+ },
+ "c06-comp-009": {
+  "bloque": "organos",
+  "precepto": "Arts. 9.4 y 121 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La resolución se considera dictada por el **director general** (el delegante), y él tiene superior, así que no agota la vía: procede **alzada**.",
+   "No. Igual: la reposición es solo cuando se agota la vía, y quien resuelve nunca sería el subdirector.",
+   "Es esta. Lo dictado por delegación **se considera dictado por el delegante** (**art. 9.4**). Como el director general tiene superior, procede **alzada ante su superior jerárquico** (**art. 121 Ley 39/2015**).",
+   "No. La alzada se resuelve por el **superior** del que dictó el acto, no por el propio director general."
+  ]
+ },
+ "c06-comp-010": {
+  "bloque": "organos",
+  "precepto": "Arts. 9.4 Ley 40/2015 y 114.2.b Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Procede reposición, pero la resuelve el órgano al que se atribuye el acto, que es el secretario de Estado, no el director general.",
+   "Es esta. Se considera dictada por el **secretario de Estado** (**art. 9.4**). Sus actos **ponen fin a la vía** (**art. 114.2.b Ley 39/2015**): reposición potestativa, que resuelve él.",
+   "No. No cabe alzada: la resolución del secretario de Estado ya agota la vía administrativa.",
+   "No. No cabe alzada y, además, el ministro no es quien resuelve."
+  ],
+  "ojo": "Regla rápida: lo delegado cuenta como dictado por el **delegante**. Mira si el delegante agota o no la vía."
+ },
+ "c06-comp-011": {
+  "bloque": "organos",
+  "precepto": "Art. 9.5, párrafo 2 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La ley lo permite, con un límite en el tiempo.",
+   "No. Hay un límite: no se puede delegar el mismo día que ya se ha emitido el informe preceptivo.",
+   "Es esta. Se puede delegar si se hace **antes** de emitirse el informe o dictamen preceptivo (**art. 9.5**, párrafo segundo).",
+   "No. Es justo al revés: **una vez emitido** el informe ya no se puede delegar."
+  ]
+ },
+ "c06-comp-012": {
+  "bloque": "organos",
+  "precepto": "Art. 9.5 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La regla general es que no, pero hay una salvedad.",
+   "No. La autorización no la da el órgano delegante: tiene que venir de una **ley**.",
+   "Es esta. Lo delegado no se puede re-delegar, **salvo autorización expresa de una ley** (**art. 9.5**).",
+   "No. No vale un reglamento: la ley dice **una Ley**, no \"norma con rango legal o reglamentario\"."
+  ],
+  "ojo": "El truco está en el rango: \"autorización de una **Ley**\", no de un reglamento."
+ },
+ "c06-comp-013": {
+  "bloque": "organos",
+  "precepto": "Art. 10 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Revocar del todo quitaría la delegación para todos los demás expedientes, y se quiere mantener.",
+   "No. La revocación parcial existe, pero lo que describe la pregunta es traerse **un asunto concreto**, que es avocar.",
+   "Es esta. **Avocación**: el superior se trae un asunto concreto y la delegación sigue vigente para los demás (**art. 10**).",
+   "No. La encomienda es para actividades materiales o técnicas y no mueve la competencia."
+  ]
+ },
+ "c06-comp-014": {
+  "bloque": "organos",
+  "precepto": "Art. 10.1, párrafo 2 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El subsecretario no puede avocar: la delegación fue de un órgano **no jerárquico** del secretario general técnico.",
+   "Es esta. Si se delega en órganos **no dependientes jerárquicamente**, solo avoca **el delegante** (**art. 10.1**, párrafo segundo). El SGT depende del subsecretario, no del secretario de Estado.",
+   "No. Solo uno de los dos puede avocar, el delegante.",
+   "No. Sí se puede delegar en órganos no dependientes (**art. 9.1**). Aquí precisamente se aplica la regla especial de avocación."
+  ],
+  "ojo": "Regla: en delegaciones **sin jerarquía**, avoca solo el delegante."
+ },
+ "c06-comp-015": {
+  "bloque": "organos",
+  "precepto": "Art. 10.2 Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La avocación **no se publica** y, además, aquí aparece mal la fecha.",
+   "No. No hay publicación en boletín: lo que hay es **notificación a los interesados**.",
+   "No. Falta el momento correcto: puede ser con anterioridad **o simultáneamente** a la resolución final.",
+   "Es esta. No se publica. Se **notifica a los interesados**, antes o a la vez que la resolución final (**art. 10.2**). No cabe recurso contra el acuerdo de avocación."
+  ],
+  "ojo": "Delegación y revocación se **publican** (art. 9.3). La avocación se **notifica** (art. 10.2). Es la confusión clásica."
+ },
+ "c06-comp-016": {
+  "bloque": "organos",
+  "precepto": "Art. 11.1 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. En la delegación el ejercicio pasa al delegado, aquí se encarga solo la **actividad material** y el ayuntamiento conserva los actos jurídicos.",
+   "Es esta. **Encomienda de gestión**: actividad **material o técnica** por falta de medios, y el encomendante sigue dictando los actos jurídicos (**art. 11**).",
+   "No. La delegación de firma solo cambia quién firma, no quién hace la actividad.",
+   "No. La desconcentración cambia la titularidad y es hacia órganos dependientes."
+  ]
+ },
+ "c06-comp-017": {
+  "bloque": "organos",
+  "precepto": "Art. 11.3.b Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Entre Administraciones distintas no basta un acuerdo: hace falta **convenio**.",
+   "Es esta. Entre Administraciones **distintas** se formaliza con **convenio**, publicado en el boletín de la Administración **encomendante**: aquí, el **BOP** (**art. 11.3.b**).",
+   "No. Se publica en el boletín de la Administración **encomendante**, que es el ayuntamiento, así que no el BOE.",
+   "No. La publicación es **requisito de eficacia**, no se puede omitir."
+  ],
+  "ojo": "Misma Administración: acuerdo expreso. Distintas: **convenio**. En ambos casos, publicación para que sea eficaz."
+ },
+ "c06-comp-018": {
+  "bloque": "organos",
+  "precepto": "Art. 12 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Se puede delegar la firma tanto de competencias **propias** como **delegadas** (**art. 12.1**).",
+   "Es esta. Cabe delegar la firma aunque la competencia sea delegada, y en las resoluciones **se hace constar** que se firman por delegación y la autoridad de procedencia (**art. 12.1 y 12.3**).",
+   "No. La delegación de firma **no necesita publicación** para ser válida (**art. 12.2**).",
+   "No. Delegar la firma no obliga a delegar también la competencia: de hecho la competencia no cambia."
+  ]
+ },
+ "c06-comp-019": {
+  "bloque": "organos",
+  "precepto": "Art. 13.1 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Si no hay suplente designado, la competencia la ejerce quien designe **el órgano inmediato superior** del que depende (**art. 13.1**). Aquí, el subsecretario.",
+   "No. El ministro no es el inmediato superior: entre el ministro y la Secretaría General Técnica está la Subsecretaría.",
+   "No. No puede designarlo el propio abstenido: lo hace su superior inmediato.",
+   "No. No se baja a un inferior: la regla va **hacia arriba**."
+  ]
+ },
+ "c06-comp-020": {
+  "bloque": "organos",
+  "precepto": "Art. 14.3 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Entre órganos de distintas Administraciones no hay conflicto de atribuciones.",
+   "Es esta. Solo entre órganos de la **misma Administración, no relacionados jerárquicamente** (**art. 14.3**).",
+   "No. Si hay relación jerárquica lo resuelve el superior, no hay conflicto de atribuciones.",
+   "No. La clave es que no estén relacionados jerárquicamente. \"Superior común\" no es el criterio de la ley."
+  ],
+  "ojo": "Además, solo mientras el procedimiento no haya terminado (art. 14.3)."
+ },
+ "c06-sup5-001": {
+  "bloque": "organos",
+  "precepto": "Art. 22.2 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Los acuerdos del Consejo de Ministros son para grupos o comisiones de trabajo (**art. 22.3**), no para órganos con competencia de control.",
+   "Es esta. Es interministerial, su presidente es un ministro (rango superior a director general) y controla a otros órganos: **Real Decreto** (**art. 22.2**).",
+   "No. La Orden ministerial conjunta se usa si el presidente es director general o inferior.",
+   "No. La orden de un solo ministro es para órganos **ministeriales**, no interministeriales."
+  ],
+  "ojo": "Interministerial con presidente de rango superior a director general: **Real Decreto**. Resto de interministeriales: **orden conjunta**. Ministeriales: **orden ministerial**."
+ },
+ "c06-sup5-002": {
+  "bloque": "organos",
+  "precepto": "Art. 20.1 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Con dos personas no es un órgano colegiado.",
+   "Es esta. **Tres o más** personas (**art. 20.1**).",
+   "No. Cinco es más de lo que pide la ley.",
+   "No. Siete es más de lo que pide la ley."
+  ]
+ },
+ "c06-sup5-003": {
+  "bloque": "organos",
+  "precepto": "Art. 16.1 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La ley admite una **persona al servicio de la Administración correspondiente**, que en la AGE será alguien de la AGE (**art. 16.1**).",
+   "No. Debe ser de la Administración **correspondiente**, no de cualquiera.",
+   "No. La ley no exige rango de director general ni superior.",
+   "No. Puede ser miembro del órgano, pero no es obligatorio."
+  ],
+  "ojo": "Secretario: **miembro o personal de la Administración**. Si es miembro, voz y voto. Si no lo es, voz **sin voto** (**art. 19.4.a**)."
+ },
+ "c06-sup5-004": {
+  "bloque": "organos",
+  "precepto": "Art. 19.4.a Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Sin condición de miembro no tiene voto.",
+   "No. Participa **con voz**, no sin ella.",
+   "No. Es al revés: con voz y sin voto.",
+   "Es esta. El secretario no miembro asiste **con voz y sin voto** (**art. 19.4.a**)."
+  ]
+ },
+ "c06-sup5-005": {
+  "bloque": "organos",
+  "precepto": "Art. 17.1 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Regla general: **a distancia permitido**, salvo que su reglamento interno lo prohíba expresa y excepcionalmente (**art. 17.1**).",
+   "No. La regla es la contraria: se puede, salvo prohibición expresa.",
+   "No. No es \"en todo caso\": el reglamento interno puede excluirlo.",
+   "No. Sí se puede, la ley lo permite como regla."
+  ]
+ },
+ "c06-sup5-006": {
+  "bloque": "organos",
+  "precepto": "Art. 17.2 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Se necesita la **mitad**, no la tercera parte.",
+   "Es esta. Presidente, secretario y **la mitad, al menos, de los miembros** (**art. 17.2**).",
+   "No. No hace falta mayoría, basta la mitad.",
+   "No. No hace falta la totalidad."
+  ]
+ },
+ "c06-sup5-007": {
+  "bloque": "organos",
+  "precepto": "Art. 19.3.a Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La antelación mínima es de **dos** días.",
+   "Es esta. **Dos días** de antelación mínima con el orden del día (**art. 19.3.a**).",
+   "No. Cinco es más de lo que exige la ley.",
+   "No. Setenta y dos horas serían tres días, la ley pide dos."
+  ]
+ },
+ "c06-sup5-008": {
+  "bloque": "organos",
+  "precepto": "Art. 17.2, párrafo 3 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Reunidos **el secretario y todos los miembros**, pueden constituirse sin convocatoria si **lo deciden todos** (**art. 17.2**, último párrafo).",
+   "No. No hace falta declarar urgencia: lo que se necesita es que lo decidan **todos**.",
+   "No. No basta la mayoría de miembros: tienen que estar **todos**.",
+   "No. Sí es posible en ese caso (**órgano colegiado universal**)."
+  ],
+  "ojo": "No confundas: **constituirse sin convocatoria** (todos presentes y todos de acuerdo, art. 17.2) con **tratar un punto fuera del orden del día** (todos presentes y urgencia por mayoría, art. 17.4)."
+ },
+ "c06-sup5-009": {
+  "bloque": "organos",
+  "precepto": "Art. 17.4 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La urgencia se declara por **mayoría**, no por unanimidad.",
+   "Es esta. Solo si asisten **todos** los miembros y se declara la urgencia por el **voto favorable de la mayoría** (**art. 17.4**).",
+   "No. Estar la mayoría reunida no basta: han de asistir todos.",
+   "No. Sí se puede, con esa excepción."
+  ]
+ },
+ "c06-sup5-010": {
+  "bloque": "organos",
+  "precepto": "Art. 19.3.c Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Ni puede abstenerse, ni la abstención le exoneraría de responsabilidad.",
+   "No. No puede abstenerse: es miembro nato por su cargo.",
+   "No. El voto particular no cambia nada aquí: no puede abstenerse.",
+   "Es esta. Los **miembros natos** que son autoridades o personal público **no pueden abstenerse** (**art. 19.3.c**)."
+  ],
+  "ojo": "Votar en contra **sí** exime de responsabilidad (art. 17.6). Abstenerse también, pero a los miembros natos no se les deja."
+ },
+ "c06-sup5-011": {
+  "bloque": "organos",
+  "precepto": "Art. 19.5 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Ser miembro nato impide abstenerse, pero no formular voto particular.",
+   "No. El vicepresidente puede discrepar y emitir voto particular.",
+   "Es esta. Quien discrepe puede formular voto particular **por escrito en dos días**, que se incorpora al texto aprobado (**art. 19.5**).",
+   "No. El plazo es de **dos** días, no tres."
+  ]
+ },
+ "c06-sup5-012": {
+  "bloque": "organos",
+  "precepto": "Art. 17.5 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los acuerdos se adoptan por **mayoría de votos** (**art. 17.5**).",
+   "No. No se exige mayoría cualificada.",
+   "No. No se exige mayoría cualificada de los miembros.",
+   "No. No hace falta unanimidad."
+  ]
+ },
+ "c06-sup5-013": {
+  "bloque": "organos",
+  "precepto": "Art. 19.2.d Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La ley no prevé segunda votación automática.",
+   "No. No se suspende la sesión: la ley da un criterio inmediato.",
+   "No. Un empate no hace decaer el acuerdo.",
+   "Es esta. El empate lo **dirime el voto del presidente** (**art. 19.2.d**)."
+  ]
+ },
+ "c06-sup5-014": {
+  "bloque": "organos",
+  "precepto": "Arts. 19.2 y 19.4.e Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Expedir certificaciones es función del **secretario**, no del presidente (**art. 19.4.e**).",
+   "No. Ostentar la representación **sí** es función del presidente (**art. 19.2.a**).",
+   "No. Asegurar el cumplimiento de las leyes **sí** es función del presidente (**art. 19.2.e**).",
+   "No. Dirimir empates con su voto **sí** es función del presidente (**art. 19.2.d**)."
+  ],
+  "ojo": "Presidente: representa, convoca, preside, dirime, cumple leyes, **visa** actas. Secretario: asiste, convoca por orden, actas, **certifica**."
+ },
+ "c06-sup5-015": {
+  "bloque": "organos",
+  "precepto": "Art. 17.6 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Quien **vota en contra** o **se abstiene** queda exento de la responsabilidad (**art. 17.6**). Como el ministro no puede abstenerse por ser miembro nato, la salida es votar en contra.",
+   "No. Es miembro nato, no puede abstenerse.",
+   "No. Que conste su intervención en el acta no le exime de responsabilidad.",
+   "No. Sí hay vía: votar en contra."
+  ],
+  "ojo": "Cuidado: la abstención exonera según el art. 17.6, pero a un miembro nato no se le permite abstenerse (art. 19.3.c). Por eso el camino válido aquí es el voto en contra."
+ },
+ "c06-sup5-016": {
+  "bloque": "organos",
+  "precepto": "Art. 16.2 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Presidir y moderar debates es del presidente (**art. 19.2.c**).",
+   "No. Asegurar el cumplimiento de las leyes es del presidente (**art. 19.2.e**).",
+   "Es esta. El secretario **vela por la legalidad formal y material** de las actuaciones (**art. 16.2**).",
+   "No. Convocar y fijar el orden del día lo acuerda el presidente (**art. 19.2.b**)."
+  ]
+ },
+ "c06-sup5-017": {
+  "bloque": "organos",
+  "precepto": "Art. 19.5 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Se aprueban en la **misma sesión o en la siguiente** (**art. 19.5**).",
+   "No. No es obligatorio que sea en la misma.",
+   "No. No es obligatorio que sea en la siguiente.",
+   "No. No hay plazo de tres días."
+  ]
+ },
+ "c06-sup5-018": {
+  "bloque": "organos",
+  "precepto": "Art. 19.5 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **secretario** puede certificar los acuerdos antes de aprobarse el acta, **haciendo constar** que aún no está aprobada (**art. 19.5**).",
+   "No. Certifica el secretario, no el vicepresidente.",
+   "No. El presidente **visa**, pero quien certifica es el secretario.",
+   "No. Sí se pueden emitir, con esa advertencia."
+  ]
+ },
+ "c06-sup5-019": {
+  "bloque": "organos",
+  "precepto": "Art. 19.3, último párrafo Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Tampoco es solo el presidente: puede otorgarse a cualquier miembro.",
+   "No. No se limita al presidente y vicepresidente.",
+   "No. No se limita al presidente y secretario.",
+   "Es esta. Un miembro puede **representar al órgano** si una **norma** o un **acuerdo del propio órgano** para ese caso concreto se lo atribuye (**art. 19.3**)."
+  ]
+ },
+ "c06-sup5-020": {
+  "bloque": "organos",
+  "precepto": "Art. 16.3 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Si un miembro suple al secretario, **conserva todos sus derechos** como miembro (**art. 16.3**), también el voto.",
+   "No. Quien suple al secretario **no pierde** su voto de miembro (**art. 16.3**).",
+   "No. No hay una regla de \"menor rango\".",
+   "No. La suplencia no se limita a enfermedad: también vacante y ausencia."
+  ]
+ },
+ "c06-mini3-001": {
+  "bloque": "organos",
+  "precepto": "Arts. 23 y 24 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La Ley 39/2015 regula el procedimiento, pero la abstención y la recusación están en la **Ley 40/2015**.",
+   "Es esta. **Arts. 23 y 24 de la Ley 40/2015** (sección 4.ª del capítulo II).",
+   "No. La Ley del Gobierno no regula la abstención de funcionarios en el procedimiento.",
+   "No. Esa ley es de altos cargos, no de la imparcialidad en el procedimiento."
+  ]
+ },
+ "c06-mini3-002": {
+  "bloque": "organos",
+  "precepto": "Art. 23.1 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Se abstiene y lo **comunica a su superior inmediato**, que **resolverá lo procedente** (**art. 23.1**).",
+   "No. El superior **resuelve lo procedente**, no está obligado a apartarlo siempre.",
+   "No. Se comunica al **superior inmediato**, no a quien lo designó.",
+   "No. La recusación la plantean los **interesados**, no uno mismo."
+  ]
+ },
+ "c06-mini3-003": {
+  "bloque": "organos",
+  "precepto": "Art. 23.2 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El interés personal **sí** es causa (**art. 23.2.a**).",
+   "No. La amistad íntima o enemistad manifiesta **sí** es causa (**art. 23.2.c**).",
+   "Esta es la que NO es causa, y por eso es la que hay que marcar. La ley dice **\"tener\"** un vínculo matrimonial o análogo, no \"haber tenido\" (**art. 23.2.b**).",
+   "No. Haber sido perito o testigo en el procedimiento **sí** es causa (**art. 23.2.d**)."
+  ],
+  "ojo": "Truco de redacción: \"**haber tenido**\" un vínculo no es causa, \"**tener**\" sí. Atento a los tiempos verbales."
+ },
+ "c06-mini3-004": {
+  "bloque": "organos",
+  "precepto": "Art. 23.4 y 23.5 Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No invalida todos los actos del procedimiento.",
+   "No. Tampoco todos los actos de esa persona: la ley no habla de invalidez automática.",
+   "No. No distingue entre desfavorables y favorables.",
+   "Es esta. **No implica necesariamente la invalidez** de los actos. Lo que da es **responsabilidad** (**art. 23.4 y 23.5**)."
+  ]
+ },
+ "c06-mini3-005": {
+  "bloque": "organos",
+  "precepto": "Art. 24.1 Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No hay plazo de diez días.",
+   "No. No hay plazo de quince días.",
+   "No. No tiene que ser antes de la audiencia.",
+   "Es esta. Los interesados pueden recusar **en cualquier momento** de la tramitación (**art. 24.1**)."
+  ]
+ },
+ "c06-mini3-006": {
+  "bloque": "organos",
+  "precepto": "Art. 24.2 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La ley exige **escrito**, no \"cualquier medio\".",
+   "Es esta. Se plantea **por escrito** expresando la causa (**art. 24.2**).",
+   "No. La recusación no puede plantearse de palabra, hace falta escrito.",
+   "No. No puede ser solo verbal."
+  ]
+ },
+ "c06-mini3-007": {
+  "bloque": "organos",
+  "precepto": "Art. 24.3 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El plazo es el **día siguiente**.",
+   "Es esta. **En el día siguiente** el recusado manifiesta a su superior si se da la causa (**art. 24.3**).",
+   "No. No son dos días, es solo el día siguiente a la recusación.",
+   "No. No son tres días (esos son para que el superior resuelva si el recusado lo niega)."
+  ]
+ },
+ "c06-mini3-008": {
+  "bloque": "organos",
+  "precepto": "Art. 24.3 Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No basta con que reconozca la causa: **el superior** debe apreciarla también.",
+   "No. La sustitución es **acto seguido**, no al día siguiente, y solo si aprecia la causa.",
+   "No. El plazo es acto seguido.",
+   "Es esta. Si el recusado la reconoce y el superior **aprecia la causa**, lo sustituye **acto seguido** (**art. 24.3**)."
+  ]
+ },
+ "c06-mini3-009": {
+  "bloque": "organos",
+  "precepto": "Art. 24.4 Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Acto seguido es la sustitución, no el plazo para resolver una recusación negada.",
+   "No. No es al día siguiente.",
+   "Es esta. Si el recusado niega la causa, el superior **resuelve en tres días**, tras los informes y comprobaciones oportunos (**art. 24.4**).",
+   "No. No se le mantiene sin resolver: se resuelve en tres días."
+  ],
+  "ojo": "Plazos de recusación: recusado manifiesta **al día siguiente** · superior sustituye **acto seguido** (si la reconoce) · superior resuelve **en 3 días** (si la niega)."
+ },
+ "c06-mini3-010": {
+  "bloque": "organos",
+  "precepto": "Art. 24.5 Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Contra lo resuelto no cabe recurso**, pero puede alegarse al recurrir el **acto final** (**art. 24.5**).",
+   "No. La reposición no cabe contra esta decisión.",
+   "No. La alzada no cabe contra esta decisión.",
+   "No. Ese recurso no existe en el procedimiento administrativo común."
+  ]
+ },
+ "c06-ex6-001": {
+  "bloque": "interesados",
+  "precepto": "Art. 1 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los requisitos de validez y eficacia de los actos **sí** los regula la Ley 39/2015 (título III).",
+   "No. El procedimiento administrativo común **sí** es su objeto.",
+   "Esta es la que NO regula, y por eso es la que hay que marcar. Los principios de la **responsabilidad** y la **potestad sancionadora** están en la **Ley 40/2015**.",
+   "No. Sí regula los principios de la iniciativa legislativa y la potestad reglamentaria (título VI)."
+  ],
+  "ojo": "Ley 39: procedimiento, actos, recursos e iniciativa legislativa. Ley 40: organización, responsabilidad y potestad sancionadora (principios)."
+ },
+ "c06-ex6-002": {
+  "bloque": "interesados",
+  "precepto": "Art. 3.1.c Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Tienen capacidad de obrar **cuando la Ley lo declare expresamente** (**art. 3**).",
+   "No. No basta una norma reglamentaria: se exige **ley**.",
+   "No. Un reglamento solo no sirve, hace falta ley.",
+   "No. La capacidad ante la Administración no depende de las normas mercantiles."
+  ],
+  "ojo": "Rango: **Ley**. Atento si el examen pone \"legal o reglamentaria\"."
+ },
+ "c06-ex6-003": {
+  "bloque": "interesados",
+  "precepto": "Art. 5 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Pueden actuar por **medio de representante**, no están obligados (**art. 5.1**).",
+   "No. Para declaraciones responsables y comunicaciones hay que **acreditar** la representación, no se presume.",
+   "Es esta. La representación se acredita por **cualquier medio válido en Derecho** que deje **constancia fidedigna** (**art. 5.3**).",
+   "No. Para formular solicitudes hay que acreditarla. Solo se presume en **actos de mero trámite**."
+  ]
+ },
+ "c06-ex6-004": {
+  "bloque": "actividad",
+  "precepto": "Art. 14.2 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Las personas físicas **pueden elegir** el medio (**art. 14.1**).",
+   "No. Actuar por representante no obliga por sí solo. Obliga si el representado ya lo está.",
+   "No. No son solo las personas jurídicas: hay más sujetos obligados.",
+   "Es esta. Las **entidades sin personalidad jurídica** están obligadas a relacionarse electrónicamente (**art. 14.2.b**)."
+  ],
+  "ojo": "Obligados (art. 14.2): personas jurídicas · entidades sin personalidad · profesionales colegiados · quienes representen a obligados · empleados públicos."
+ },
+ "c06-ex6-005": {
+  "bloque": "actividad",
+  "precepto": "Art. 19 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es correcta: solo es obligatoria si lo prevé una **ley**.",
+   "Esta es la falsa, y por eso es la que hay que marcar. También la comparecencia electrónica exige **norma con rango de ley** (**art. 19.1**).",
+   "No. Es correcta: la citación hace constar los efectos de no atenderla.",
+   "No. Es correcta: se entrega certificación si lo solicita el interesado."
+  ]
+ },
+ "c06-ex6-006": {
+  "bloque": "actividad",
+  "precepto": "Art. 21.3 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. En procedimientos **de oficio**, desde la **fecha del acuerdo de iniciación** (**art. 21.3.a**).",
+   "No. Es del registro del órgano **competente**, no \"de cualquier Administración\".",
+   "No. No es desde la notificación, es desde la fecha del acuerdo.",
+   "No. A solicitud no cuenta la fecha de la solicitud, sino su entrada en el registro del órgano competente."
+  ]
+ },
+ "c06-ex6-007": {
+  "bloque": "actividad",
+  "precepto": "Art. 23 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La ampliación **no puede superar el plazo establecido** para el procedimiento (**art. 23.1**).",
+   "No. El límite no es la mitad.",
+   "No. El límite no es la tercera parte.",
+   "No. El límite no es la cuarta parte."
+  ]
+ },
+ "c06-ex6-008": {
+  "bloque": "actividad",
+  "precepto": "Art. 25.1.a Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. En procedimientos de oficio de los que pueda derivar reconocimiento de derechos, el silencio es **desestimatorio**.",
+   "Es esta. Quienes hubieran **comparecido** podrán entender **desestimadas** sus pretensiones (**art. 25.1.a**).",
+   "No. La prescripción es otra figura distinta.",
+   "No. La caducidad aplica cuando el procedimiento es de efectos **desfavorables** (**art. 25.1.b**)."
+  ],
+  "ojo": "Oficio con posibles derechos: **desestimación**. Oficio con efectos desfavorables o de intervención: **caducidad**."
+ },
+ "c06-ex6-009": {
+  "bloque": "plazos",
+  "precepto": "Art. 32.2 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La ampliación general (hasta la mitad) es otra regla. Aquí se aplica **por el máximo**.",
+   "No. No se puede ampliar un plazo **ya vencido** (**art. 32.3**).",
+   "No. Los acuerdos sobre ampliación **no son recurribles** (**art. 32.3**).",
+   "Es esta. En estos casos la ampliación **por el tiempo máximo permitido** se aplica **en todo caso** (**art. 32.2**)."
+  ]
+ },
+ "c06-ex6-010": {
+  "bloque": "plazos",
+  "precepto": "Art. 33.1 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. En urgencia sí se reducen a la mitad la audiencia e información pública.",
+   "No. La práctica de pruebas también se reduce.",
+   "Es esta. No se reducen los plazos de **presentación de solicitudes y recursos** (**art. 33.1**).",
+   "No. Los informes preceptivos sí se reducen."
+  ]
+ },
+ "c06-ex6-011": {
+  "bloque": "actos",
+  "precepto": "Art. 35.1 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Admitir pruebas no exige motivación. Lo que se motiva es **rechazar** pruebas (**art. 35.1.f**).",
+   "No. Los actos de potestad **reglada** no se motivan por esta causa, sí los discrecionales (**art. 35.1.i**).",
+   "Es esta. Los que **resuelvan recursos administrativos** (**art. 35.1.b**).",
+   "No. Las propuestas se motivan en procedimientos **sancionadores**, no en los de responsabilidad patrimonial. Sí se motiva la resolución de ambos (**art. 35.1.h**)."
+  ]
+ },
+ "c06-ex6-012": {
+  "bloque": "actos",
+  "precepto": "Art. 39.1 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No es desde la notificación, la eficacia general es desde que se **dicten**.",
+   "No. No es desde la publicación.",
+   "Es esta. Producen efectos **desde la fecha en que se dicten**, salvo que se disponga otra cosa (**art. 39.1**).",
+   "No. No depende de que pongan fin a la vía."
+  ],
+  "ojo": "Otra cosa distinta: la eficacia queda **demorada** si requiere notificación o publicación (art. 39.2)."
+ },
+ "c06-ex6-013": {
+  "bloque": "actos",
+  "precepto": "Art. 39.5 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No es obligatorio: **podrá** requerir.",
+   "No. Sí puede hacer el requerimiento previo.",
+   "Es esta. **Podrá requerir** a la otra Administración que anule o revise el acto, y el procedimiento queda **suspendido** (**art. 39.5**).",
+   "No. No puede ignorar el acto que considera ilegal."
+  ]
+ },
+ "c06-ex6-014": {
+  "bloque": "actos",
+  "precepto": "Art. 40.4 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Texto íntegro** y **intento de notificación** acreditado (**art. 40.4**).",
+   "No. No exige que se haya \"practicado\", basta el **intento**.",
+   "No. Basta **un** intento acreditado.",
+   "No. Los recursos y el plazo son contenido de la notificación completa (**art. 40.2**), no el mínimo del 40.4."
+  ]
+ },
+ "c06-ex6-015": {
+  "bloque": "actos",
+  "precepto": "Art. 41.5 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Ese procedimiento es para ausencia o desconocimiento (**art. 42.2**), no para rechazo.",
+   "No. El anuncio en el BOE no es la respuesta al rechazo.",
+   "No. No se archiva ni hay desistimiento: se sigue el procedimiento.",
+   "Es esta. Se **da por efectuado el trámite** y **se sigue el procedimiento** (**art. 41.5**)."
+  ]
+ },
+ "c06-ex6-016": {
+  "bloque": "actos",
+  "precepto": "Art. 44 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Si, **intentada**, no se pudo practicar (o los interesados son desconocidos o se ignora el lugar), **anuncio en el BOE** (**art. 44**).",
+   "No. Para pluralidad indeterminada es **publicación** (art. 45), no anuncio de notificación infructuosa.",
+   "No. Los procedimientos selectivos se **publican** (**art. 45.1.b**).",
+   "No. La concurrencia competitiva también se **publica** (**art. 45.1.b**)."
+  ]
+ },
+ "c06-ex6-017": {
+  "bloque": "nulidad",
+  "precepto": "Arts. 47 y 48 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Cualquier infracción, **incluso la desviación de poder**, es causa de anulabilidad (**art. 48.1**), no \"salvo\".",
+   "No. Un defecto de forma solo es anulable si falta un requisito **indispensable** o causa indefensión (**art. 48.2**).",
+   "Es esta. La incompetencia **por razón de la jerarquía** es **anulabilidad**. Es nulo solo lo manifiesto por **materia o territorio** (**art. 47.1.b**).",
+   "No. Actuar fuera de tiempo solo anula si lo impone la naturaleza del plazo (**art. 48.3**), no \"salvo norma legal\"."
+  ],
+  "ojo": "Incompetencia: **manifiesta, materia o territorio = nulo**. **Jerarquía = anulable.**"
+ },
+ "c06-ex6-018": {
+  "bloque": "nulidad",
+  "precepto": "Art. 52 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los actos **nulos no se convalidan**.",
+   "No. Los nulos no se convalidan.",
+   "Es esta. Solo los actos **anulables** se convalidan, subsanando los vicios (**art. 52.1**).",
+   "No. La convalidación produce efectos **desde su fecha**, no desde la del acto convalidado (**art. 52.3**)."
+  ]
+ },
+ "c06-ex6-019": {
+  "bloque": "iniciacion",
+  "precepto": "Art. 56.1 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Las adopta el órgano **competente para resolver**, de oficio o a instancia de parte (**art. 56.1**).",
+   "No. No es el que inicia o instruye.",
+   "No. No es el que instruye \"o\" resuelve: es el que **resuelve**.",
+   "No. Tampoco es \"siempre de oficio\": cabe a instancia de parte."
+  ]
+ },
+ "c06-ex6-020": {
+  "bloque": "iniciacion",
+  "precepto": "Art. 62.3 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Si la denuncia alega **perjuicio patrimonial** a la Administración, la no iniciación se **motiva** y se **notifica** al denunciante (**art. 62.3**).",
+   "No. El denunciante **no es interesado** (**art. 62.5**).",
+   "No. La denuncia **no vincula** al órgano a iniciar el procedimiento, solo le da conocimiento del hecho (**art. 62.1**).",
+   "No. Solo se le exime del pago de la multa si es el primero en aportar pruebas y cumple las condiciones del **art. 62.4**, no automáticamente."
+  ]
+ },
+ "c06-ex6-021": {
+  "bloque": "iniciacion",
+  "precepto": "Art. 65.2 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es al revés: solo puede iniciarse de oficio mientras **no haya prescrito** el derecho a reclamar (**art. 65.1**).",
+   "No. El plazo de alegaciones es de **diez** días, no quince (**art. 65.2**).",
+   "Es esta. Se **instruye aunque los lesionados no se personen** en el plazo (**art. 65.2**).",
+   "No. Se pueden iniciar **de oficio** (**art. 65.1**)."
+  ]
+ },
+ "c06-ex6-022": {
+  "bloque": "iniciacion",
+  "precepto": "Art. 66.4 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No son de uso \"preferente\".",
+   "Es esta. Los modelos específicos son de **uso obligatorio** (**art. 66.4**).",
+   "No. No son voluntarios: la ley los hace **obligatorios** cuando existen.",
+   "No. No distingue entre obligados y no obligados."
+  ]
+ },
+ "c06-ex6-023": {
+  "bloque": "iniciacion",
+  "precepto": "Art. 68.1 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No depende de relacionarse o no por medios electrónicos.",
+   "Es esta. Ampliación **hasta cinco días** cuando aportar los documentos presente **dificultades especiales** (**art. 68.1**).",
+   "No. No son quince días ni depende de la vía electrónica.",
+   "No. Son cinco días, no quince."
+  ]
+ },
+ "c06-ex6-024": {
+  "bloque": "iniciacion",
+  "precepto": "Art. 69.3 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es correcta: un derecho exige una sola declaración o comunicación.",
+   "Esta es la incorrecta, y por eso es la que hay que marcar. Permiten ejercer el derecho **desde el día de su presentación**, no desde el día siguiente (**art. 69.3**).",
+   "No. Es correcta: la comunicación puede ser posterior cuando la ley lo prevea.",
+   "No. Es correcta: no se pueden exigir ambas acumulativamente."
+  ],
+  "ojo": "\"Desde el **día de su presentación**\", no \"el día siguiente\"."
+ },
+ "c06-ex6-025": {
+  "bloque": "instruccion",
+  "precepto": "Art. 70.2 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sí forma parte del expediente (el índice numerado).",
+   "No. Las diligencias para ejecutar la resolución **sí** forman parte (**art. 70.1**).",
+   "Es esta. Los **juicios de valor** emitidos por la Administración quedan fuera del expediente (**art. 70.2**).",
+   "No. Los antecedentes y fundamentos **sí** forman parte."
+  ],
+  "ojo": "Fuera del expediente: información **auxiliar o de apoyo** (borradores, notas, opiniones, resúmenes, comunicaciones internas, juicios de valor), salvo informes solicitados antes de resolver."
+ },
+ "c06-ex6-026": {
+  "bloque": "instruccion",
+  "precepto": "Art. 77.2 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Ese es el rango del período **ordinario** de prueba (de 10 a 30 días).",
+   "No. Esa horquilla no existe en la ley.",
+   "No. El máximo del período extraordinario es diez, no quince días.",
+   "Es esta. El período **extraordinario** no excederá de **diez días** (**art. 77.2**)."
+  ]
+ },
+ "c06-ex6-027": {
+  "bloque": "instruccion",
+  "precepto": "Art. 81 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es correcta: el informe del servicio es preceptivo.",
+   "Esta es la incorrecta, y por eso es la que hay que marcar. El dictamen del Consejo de Estado se emite en **dos meses**, no tres (**art. 81.2**).",
+   "No. Es correcta: a partir de **50.000 euros** el dictamen es preceptivo.",
+   "No. Es correcta: el informe del CGPJ, en dos meses."
+  ]
+ },
+ "c06-ex6-028": {
+  "bloque": "instruccion",
+  "precepto": "Art. 82 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. A veces se puede prescindir, cuando solo se tienen en cuenta alegaciones del interesado (**art. 82.4**).",
+   "Es esta. La audiencia va **antes** de pedir el dictamen del Consejo de Estado (**art. 82.1**).",
+   "No. Con urgencia el plazo se reduce a la mitad, no se fija en diez días.",
+   "No. Las pruebas **preceden** a la audiencia, no se practican al terminarla."
+  ]
+ },
+ "c06-ex6-029": {
+  "bloque": "finalizacion",
+  "precepto": "Art. 85.3 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No se exige renuncia en vía judicial.",
+   "Es esta. Condicionadas al **desistimiento o renuncia de acciones o recursos en vía administrativa** (**art. 85.3**).",
+   "No. La renuncia judicial no se pide.",
+   "No. La reposición de lo alterado es otra reducción, no la condición común."
+  ]
+ },
+ "c06-ex6-030": {
+  "bloque": "finalizacion",
+  "precepto": "Art. 88.2 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Es un máximo, no un mínimo de diez días.",
+   "No. Es un máximo, no un mínimo de quince días.",
+   "No. Es quince días, no diez.",
+   "Es esta. Plazo **no superior a quince días** para alegar sobre cuestiones conexas (**art. 88.2**)."
+  ]
+ },
+ "c06-ex6-031": {
+  "bloque": "finalizacion",
+  "precepto": "Art. 92 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El ministro puede delegar y, además, está el Consejo de Ministros.",
+   "No. No resuelve el secretario de Estado.",
+   "No. No resuelve el secretario de Estado.",
+   "Es esta. **El ministro** o **el Consejo de Ministros** (**art. 92**)."
+  ]
+ },
+ "c06-ex6-032": {
+  "bloque": "finalizacion",
+  "precepto": "Art. 96.6 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Las alegaciones de información pública no son un trámite del procedimiento simplificado.",
+   "No. El informe del servicio jurídico solo se incluye **si es preceptivo**.",
+   "Es esta. **Audiencia** solo cuando la resolución vaya a ser **desfavorable** (**art. 96.6.d**).",
+   "No. La prueba no figura entre los trámites del simplificado."
+  ],
+  "ojo": "Simplificado: **30 días** y solo los trámites tasados (inicio, subsanación, alegaciones en 5 días, audiencia si es desfavorable, informes preceptivos, resolución)."
+ },
+ "c06-ex6-033": {
+  "bloque": "revision",
+  "precepto": "Art. 106.5 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La revisión de nulidad **sí** puede iniciarse a solicitud del interesado.",
+   "No. El silencio no es estimatorio.",
+   "No. La caducidad es para los procedimientos iniciados **de oficio**.",
+   "Es esta. A solicitud, pasado el plazo (seis meses), se puede entender **desestimada** (**art. 106.5**)."
+  ]
+ },
+ "c06-ex6-034": {
+  "bloque": "revision",
+  "precepto": "Art. 107 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La declaración de lesividad **no es recurrible**, aunque puede notificarse a los interesados a efectos informativos (**art. 107.2**).",
+   "No. El plazo es de **cuatro años**, no uno.",
+   "No. El procedimiento caduca a los **seis meses**, no tres.",
+   "No. No cabe recurso alguno."
+  ]
+ },
+ "c06-ex6-035": {
+  "bloque": "recursos",
+  "precepto": "Art. 112.3 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Contra reglamentos no cabe alzada.",
+   "No. Tampoco cabe reposición contra disposiciones generales (**art. 112.3**).",
+   "No. El recurso de revisión es extraordinario y solo contra actos firmes.",
+   "Es esta. Contra disposiciones de carácter general **no cabe recurso administrativo** (**art. 112.3**), solo el contencioso."
+  ]
+ },
+ "c06-ex6-036": {
+  "bloque": "recursos",
+  "precepto": "Art. 114 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sí ponen fin los actos de los miembros y órganos del Gobierno (**art. 114.2.a**).",
+   "No. Las resoluciones de alzada **sí** ponen fin (**art. 114.1.a**).",
+   "Esta es la que NO pone fin, y por eso es la que hay que marcar. Lo dictado **por orden de un superior** no figura entre los actos que agotan la vía.",
+   "No. La resolución de la responsabilidad patrimonial **sí** pone fin, sea la relación pública o privada (**art. 114.1.e**)."
+  ]
+ },
+ "c06-ex6-037": {
+  "bloque": "recursos",
+  "precepto": "Arts. 112.1 y 125.1 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Eso es motivo para **pedir la suspensión** (**art. 117.2.a**), no para fundar la alzada.",
+   "No. Esos documentos son motivo del **extraordinario de revisión** (**art. 125.1.b**).",
+   "Es esta. Cualquier motivo de **nulidad o anulabilidad** (**arts. 47 y 48**).",
+   "No. No son todas correctas: solo una."
+  ]
+ },
+ "c06-ex6-038": {
+  "bloque": "recursos",
+  "precepto": "Art. 117.3 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Un mes**, y si no se resuelve, el acto **se entiende suspendido** (**art. 117.3**).",
+   "No. El silencio aquí **suspende**, no desestima.",
+   "No. Hay que decir \"un mes\", no \"treinta días\", y además el efecto es la suspensión.",
+   "No. El efecto del silencio es la suspensión, no la desestimación."
+  ],
+  "ojo": "Silencio en la solicitud de suspensión: **sí se suspende**. Es un caso en el que el silencio favorece al recurrente."
+ },
+ "c06-ex6-039": {
+  "bloque": "recursos",
+  "precepto": "Art. 121.2 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El plazo es de tres meses.",
+   "No. Contra la reposición no cabe reponer otra vez (**art. 124.3**).",
+   "No. Se interpone ante el **órgano que dictó el acto**, no ante su superior (**art. 125.1**).",
+   "Es esta. La alzada se puede presentar ante el **que dictó el acto** o ante el **competente para resolverla** (**art. 121.2**)."
+  ]
+ },
+ "c06-ex6-040": {
+  "bloque": "recursos",
+  "precepto": "Art. 125 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Ante el **órgano que dictó el acto**, en **tres meses** desde que la sentencia es firme (**art. 125.2**).",
+   "No. No es ante el superior y el plazo es de tres meses.",
+   "No. Es ante el que dictó, pero los cuatro años son para el **error de hecho**, no para esta causa.",
+   "No. Ni ante el superior ni cuatro años."
+  ],
+  "ojo": "**4 años** solo para el **error de hecho** (art. 125.1.a). Para las demás causas, **3 meses**."
+ },
+ "c06-sup6-001": {
+  "bloque": "actividad",
+  "precepto": "Art. 21.2 y 21.3.b Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El plazo es de **seis meses**, no de tres.",
+   "No. Esa fecha es de tres meses desde la solicitud, y el plazo es de seis.",
+   "No. Es el resultado de contar seis meses desde el 17 de noviembre, pero en un procedimiento a solicitud el plazo **no** corre desde el acuerdo de iniciación.",
+   "Es esta. En procedimientos a solicitud, el plazo corre desde que la solicitud **entra en el registro electrónico** del órgano competente: 20 de octubre de 2025 más seis meses, **20 de abril de 2026** (**art. 21.3.b**)."
+  ],
+  "ojo": "A solicitud: cuenta desde la **entrada en registro**. De oficio: desde el **acuerdo de iniciación**. La fecha de ese acuerdo en este caso es un distractor."
+ },
+ "c06-sup6-002": {
+  "bloque": "actos",
+  "precepto": "Arts. 40.4 y 43.3 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. En notificación electrónica, no hace falta que acceda: basta la puesta a disposición.",
+   "Es esta. Basta la **puesta a disposición** en la sede electrónica o en la DEHú (**art. 43.3**), que cumple la obligación del **art. 40.4**.",
+   "No. No basta dictarla y acreditar un intento físico: aquí la notificación es electrónica.",
+   "No. Los diez días son para el cursado general de la notificación (**art. 40.2**), no sirven para evitar el silencio si el plazo ya venció."
+  ]
+ },
+ "c06-sup6-003": {
+  "bloque": "actos",
+  "precepto": "Art. 40.4 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. A los solos efectos de cumplir el plazo basta el **texto íntegro** y el **intento de notificación** acreditado (**art. 40.4**).",
+   "No. No hace falta indicar si agota la vía para este efecto.",
+   "No. No hace falta la expresión de recursos para este efecto.",
+   "No. Esos dos extras son lo que exige la notificación completa (**art. 40.2**), no el mínimo del 40.4."
+  ]
+ },
+ "c06-sup6-004": {
+  "bloque": "actividad",
+  "precepto": "Art. 21.3.b Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. En un procedimiento a solicitud, ese acuerdo no marca el inicio del cómputo.",
+   "No. Tampoco marca el cómputo del plazo para notificar.",
+   "No. La notificación del acuerdo no cambia el cómputo: se cuenta desde la entrada de la solicitud en registro.",
+   "Es esta. El plazo se cuenta desde la entrada en el registro de la solicitud, así que ese acuerdo **no produce efecto** en el cómputo (**art. 21.3.b**)."
+  ]
+ },
+ "c06-sup6-005": {
+  "bloque": "actividad",
+  "precepto": "Arts. 24.1 y 24.2 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es desestimatorio: la concesión sobre dominio público lleva silencio negativo (**art. 24.1**).",
+   "Es esta. **Desestimatorio**, porque estimar transferiría al solicitante facultades sobre el **dominio público** (**art. 24.1**).",
+   "No. La prescripción es otra figura y no es efecto del silencio.",
+   "No. La caducidad es para procedimientos iniciados de oficio, no a solicitud."
+  ]
+ },
+ "c06-sup6-006": {
+  "bloque": "actividad",
+  "precepto": "Art. 24.2 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Eso es el silencio **estimatorio**, que sí es acto finalizador.",
+   "No. Se puede acreditar por cualquier medio de prueba, el certificado es solo una opción (**art. 24.4**).",
+   "Es esta. El silencio **desestimatorio** tiene los **solos efectos** de permitir recurrir (**art. 24.2**).",
+   "No. Los actos presuntos se pueden hacer valer ante cualquier persona o Administración (**art. 24.4**)."
+  ]
+ },
+ "c06-sup6-007": {
+  "bloque": "actividad",
+  "precepto": "Art. 24.3.b Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Eso es el silencio estimatorio, que no es el caso.",
+   "Es esta. Tras un silencio **desestimatorio** la Administración resuelve **sin vinculación** al sentido del silencio (**art. 24.3.b**).",
+   "No. No está limitada a estimar.",
+   "No. No está limitada a desestimar."
+  ],
+  "ojo": "Estimatorio: solo se puede dictar una resolución **confirmatoria**. Desestimatorio: **libre**."
+ },
+ "c06-sup6-008": {
+  "bloque": "actividad",
+  "precepto": "Art. 22.2.c Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es más fuerte que \"podría\": en este caso la suspensión es **automática**.",
+   "Es esta. Con la recusación el plazo **se suspende** (no es potestativo), según el **art. 22.2.c**.",
+   "No. No depende del motivo de la recusación.",
+   "No. Sí permite la suspensión."
+  ],
+  "ojo": "Art. 22.1 dice \"se **podrá** suspender\" (potestativa). Art. 22.2 dice \"se **suspenderá**\" (automática). La recusación está en el 22.2."
+ },
+ "c06-sup6-009": {
+  "bloque": "actividad",
+  "precepto": "Art. 22.2.c Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Desde que se plantea **hasta que la resuelve el superior jerárquico** del recusado (**art. 22.2.c**).",
+   "No. No empieza cuando el recusado contesta.",
+   "No. No termina cuando el recusado contesta: termina cuando lo resuelve el superior.",
+   "No. Sí suspende: la recusación es causa de suspensión del plazo (**art. 22.2.c**)."
+  ]
+ },
+ "c06-sup6-010": {
+  "bloque": "actividad",
+  "precepto": "Art. 24.3 Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es acto seguido: el recusado tiene hasta el día siguiente.",
+   "Es esta. **En el día siguiente** (**art. 24.3 Ley 40/2015**).",
+   "No. Tres días es el plazo del superior para resolver, no el del recusado.",
+   "No. Tampoco son tres días naturales: el plazo del recusado es el día siguiente."
+  ]
+ },
+ "c06-sup6-011": {
+  "bloque": "recursos",
+  "precepto": "Arts. 112.1, 114 y 121 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La directora general **tiene superior jerárquico** (la ministra), así que su resolución no agota la vía y cabe **alzada** (**art. 121**).",
+   "No. El extraordinario de revisión solo es contra actos **firmes**.",
+   "No. La reposición se reserva para actos que ponen fin a la vía, y aquí no es el caso.",
+   "No. La reposición y el contencioso no son alternativos aquí porque aún hay vía administrativa por agotar."
+  ]
+ },
+ "c06-sup6-012": {
+  "bloque": "recursos",
+  "precepto": "Art. 122.1 Ley 39/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Un mes** si el acto es expreso (**art. 122.1**).",
+   "No. Dos meses es el plazo del contencioso, no el de alzada.",
+   "No. Tres meses es el plazo máximo para **resolver** la alzada, no para interponerla.",
+   "No. Solo si el acto no es expreso, desde que se produce el silencio."
+  ]
+ },
+ "c06-sup6-013": {
+  "bloque": "recursos",
+  "precepto": "Art. 121.2 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Puede presentarse también ante quien dictó el acto.",
+   "No. El jefe de demarcación no dictó el acto ni es el que resuelve.",
+   "No. El jefe de demarcación no es ninguno de los dos órganos legitimados.",
+   "Es esta. Ante el que **dictó el acto** (la directora general) o ante el **competente para resolverlo** (la ministra) (**art. 121.2**)."
+  ]
+ },
+ "c06-sup6-014": {
+  "bloque": "recursos",
+  "precepto": "Art. 121.2 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No puede inadmitirlo por ser ella quien recibe, solo tiene que tramitarlo.",
+   "No. El plazo es de **diez** días, no quince.",
+   "Es esta. Lo remite al órgano competente en **diez días**, con su **informe** y **copia completa y ordenada del expediente** (**art. 121.2**).",
+   "No. No es ella quien lo resuelve, sino su superior."
+  ]
+ },
+ "c06-sup6-015": {
+  "bloque": "recursos",
+  "precepto": "Art. 121.1 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Es el órgano que dictó el acto, no el que resuelve la alzada.",
+   "No. Es un órgano inferior, no resuelve.",
+   "No. El Consejo de Ministros no es el superior jerárquico de la directora general.",
+   "Es esta. Resuelve el **superior jerárquico** del que dictó el acto: **la ministra** (**art. 121.1**)."
+  ]
+ },
+ "c06-sup6-016": {
+  "bloque": "recursos",
+  "precepto": "Art. 122.2 Ley 39/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El plazo para resolver es de tres meses, no uno.",
+   "Es esta. **Tres meses**, y pasado el plazo se **podrá entender desestimado** (**art. 122.2**).",
+   "No. Ni es un mes ni es estimado.",
+   "No. Los tres meses son correctos, pero el efecto es desestimatorio."
+  ],
+  "ojo": "Excepción (art. 24.1, tercer párrafo): si la alzada es contra una desestimación **presunta** y vence el plazo, se entiende **estimada**."
+ },
+ "c06-sup6-017": {
+  "bloque": "recursos",
+  "precepto": "Art. 122.3 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No se puede reponer una alzada.",
+   "No. Tampoco una segunda alzada.",
+   "No. Ese recurso no existe.",
+   "Es esta. Contra la alzada **no cabe otro recurso administrativo**, salvo el **extraordinario de revisión** en los casos del **art. 125.1** (**art. 122.3**)."
+  ]
+ },
+ "c06-sup6-018": {
+  "bloque": "recursos",
+  "precepto": "Arts. 9.4 Ley 40/2015 y 114.2.b Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Aquí no hay superior al que acudir.",
+   "No. El extraordinario de revisión solo cabe contra actos firmes.",
+   "Es esta. Por delegación se considera dictada por la **ministra**. Sus actos **ponen fin a la vía** (**art. 114.2.b**), así que cabe **reposición potestativa**.",
+   "No. No hay alzada si la dicta la ministra por delegación."
+  ]
+ },
+ "c06-sup6-019": {
+  "bloque": "recursos",
+  "precepto": "Arts. 9.4 Ley 40/2015 y 123 Ley 39/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Aunque firme ella, se considera dictada por la ministra.",
+   "No. No resuelve el Consejo de Ministros.",
+   "No. El jefe de demarcación no resuelve.",
+   "Es esta. La reposición la resuelve **el órgano que dictó el acto**. Como es por delegación, **la ministra** (**art. 123**)."
+  ]
+ },
+ "c06-sup6-020": {
+  "bloque": "recursos",
+  "precepto": "Arts. 124.1 y 124.2 Ley 39/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Eso mezcla alzada: en reposición ambos plazos son de un mes.",
+   "No. Tampoco: ambos son de un mes.",
+   "Es esta. En **reposición**: **un mes** para interponer y **un mes** para resolver (**art. 124**).",
+   "No. Tres meses es el plazo de resolución de la alzada, no de la reposición."
+  ],
+  "ojo": "Alzada: **1 mes** interponer, **3 meses** resolver. Reposición: **1 mes** y **1 mes**."
+ }
+}

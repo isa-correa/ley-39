@@ -1,0 +1,187 @@
+{
+ "name": "sup15",
+ "title": "Supuesto Práctico nº 15",
+ "caso": "En la Subdirección General de Derechos Sociales e Igualdad se están desarrollando diversas actuaciones destinadas a garantizar la igualdad de trato y de oportunidades.\n\n\nDurante la tramitación, D.ª Maite García Gómez, funcionaria del departamento, comunica que considera que ha sufrido un trato desfavorable tras reincorporarse después de su embarazo, ya que le han reincorporado a un puesto peor que el que tenía. Asimismo, manifiesta que uno de sus superiores realiza comentarios de carácter sexual que le resultan ofensivos.\n\n\nPor otra parte, D.ª Josefina Pérez, víctima de violencia de género, solicita información sobre las medidas laborales y de protección que puede ejercer como funcionaria pública y sobre las formas mediante las cuales puede acreditar su situación.\n\n\nEn otro expediente, D. Pedro López, persona con discapacidad y orientación sexual homosexual, considera que ha sufrido un trato discriminatorio en un procedimiento de selección para participar en un programa de formación. \n\n\nFinalmente, la Subdirección recibe solicitudes relacionadas con accesibilidad universal, dependencia y reconocimiento de derechos de personas afectadas por enfermedades de alta complejidad. \n\n\nBasándonos en las normas relativas a políticas de igualdad responda a las siguientes cuestiones:",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "Conforme a la Ley Orgánica 3/2007, el principio de igualdad de trato entre mujeres y hombres implica:",
+   "opts": [
+    "La obligación de tratar siempre de forma idéntica a hombres y mujeres.",
+    "La ausencia de toda discriminación directa o indirecta por razón de sexo.",
+    "La prohibición de establecer medidas de acción positiva.",
+    "La obligación de aplicar exclusivamente criterios de igualdad formal."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "El trato desfavorable que ha recibido Maite al reincorporarse, según la Ley Orgánica 3/2007 podría ser considerado:",
+   "opts": [
+    "Acoso por razón de sexo.",
+    "Discriminación indirecta.",
+    "Discriminación directa.",
+    "Acoso."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "Maite considera que los comentarios realizados por su superior tienen naturaleza sexual y le están creando un entorno intimidatorio y ofensivo. Esta conducta podría calificarse como:",
+   "opts": [
+    "Acoso por razón de sexo.",
+    "Acoso sexual.",
+    "Discriminación indirecta.",
+    "Acción positiva."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "Dentro de la Subdirección se va a constituir un órgano colegiado compuesto por 10 personas. Conforme al principio de presencia equilibrada previsto en la Ley Orgánica 3/2007, ¿qué composición sería compatible con dicho principio?",
+   "opts": [
+    "8 mujeres y 2 hombres.",
+    "6 mujeres y 4 hombres.",
+    "7 mujeres y 3 hombres.",
+    "9 mujeres y 1 hombre."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "El proyecto de disposición de carácter general se somete a aprobación del Consejo de Ministros. ¿Debe ir acompañado de informe de impacto de género?",
+   "opts": [
+    "Nunca debe analizarse el impacto de género en las disposiciones generales.",
+    "El informe de impacto de género solo es obligatorio para las leyes orgánicas.",
+    "Debe incorporarse en los términos previstos legalmente.",
+    "Solo debe elaborarse cuando la disposición afecte exclusivamente a mujeres."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "En cada Ministerio, las funciones relacionadas con el principio de igualdad entre mujeres y hombres, como por ejemplo recabar la información estadística elaborada por los órganos del Ministerio y asesorar a los mismos se encomiendan a:",
+   "opts": [
+    "Los Observatorios de Igualdad.",
+    "Las Comisiones Interministeriales de Igualdad.",
+    "Las Unidades de Igualdad.",
+    "El Consejo de Participación de Mujeres y Hombres."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 7,
+   "enun": "Josefina, funcionaria víctima de violencia de género, solicita una medida relacionada con la ordenación de su tiempo de trabajo. De acuerdo con la Ley Orgánica 1/2004:",
+   "opts": [
+    "No dispone de ningún derecho específico por su condición de funcionaria.",
+    "Puede tener derecho a la reducción o reordenación de su tiempo de trabajo.",
+    "Únicamente puede solicitar una excedencia.",
+    "Solo puede solicitar movilidad geográfica."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 8,
+   "enun": "Además, Josefina se ausenta a veces de su puesto debido a las consecuencias físicas o psicológicas derivadas de dicha situación de violencia de género. Según la Ley Orgánica 1/2004 estas ausencias:",
+   "opts": [
+    "Constituyen siempre faltas injustificadas.",
+    "Solo pueden justificarse mediante sentencia condenatoria.",
+    "Se consideran justificadas en los términos establecidos en la legislación específica.",
+    "Dan lugar automáticamente a la suspensión de funciones."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 9,
+   "enun": "¿Cuál de las siguientes puede servir para acreditar la situación de violencia de género a efectos del reconocimiento de los derechos previstos en la Ley Orgánica 1/2004?",
+   "opts": [
+    "Exclusivamente una sentencia condenatoria firme.",
+    "Una orden de protección o una resolución judicial que acuerde una medida cautelar a favor de la víctima.",
+    "Informe médico donde se especifique que ha sufrido violencia física.",
+    "La denuncia ante las Fuerzas y Cuerpos de Seguridad."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 10,
+   "enun": "Pedro afirma haber sido discriminado simultáneamente por su discapacidad y orientación sexual. Conforme a la Ley 15/2022, esta situación constituye:",
+   "opts": [
+    "Discriminación por asociación.",
+    "Discriminación indirecta.",
+    "Discriminación múltiple.",
+    "Discriminación por error."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 11,
+   "enun": "La discriminación interseccional se diferencia de la discriminación múltiple en que:",
+   "opts": [
+    "La primera exige siempre una única causa de discriminación.",
+    "En la discriminación interseccional interactúan diversas causas generando una forma específica de discriminación.",
+    "La discriminación múltiple solo existe cuando intervienen tres causas.",
+    "Ambas son idénticas."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 12,
+   "enun": "Una persona solicita que un edificio administrativo que está en proyecto sea diseñado desde el origen de manera que pueda ser utilizado por todas las personas de forma autónoma y segura, sin necesidad de adaptación ni diseño especializado. El concepto que mejor define esta exigencia es:",
+   "opts": [
+    "Normalización.",
+    "Diseño Universal.",
+    "Accesibilidad universal.",
+    "Acción positiva."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 13,
+   "enun": "Una persona solicita el reconocimiento de su situación de dependencia porque necesita ayuda para realizar varias actividades básicas de la vida diaria al menos una vez al día. Conforme a la Ley 39/2006, esta situación corresponde a:",
+   "opts": [
+    "Grado I, dependencia moderada.",
+    "Grado II, dependencia severa.",
+    "Grado III, gran dependencia.",
+    "Grado III+, dependencia extrema."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 14,
+   "enun": "¿Cuál de los siguientes servicios forma parte del catálogo de servicios de la Ley 39/2006?",
+   "opts": [
+    "Servicio de asistencia jurídica gratuita.",
+    "Servicio de teleasistencia.",
+    "Servicio de empleo protegido.",
+    "Servicio de mediación familiar."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 15,
+   "enun": "Una persona diagnosticada de ELA incluida en el ámbito de aplicación de la Ley 3/2024 solicita el reconocimiento de su situación de dependencia. Conforme a la regulación vigente:",
+   "opts": [
+    "El procedimiento tiene un plazo máximo de resolución de seis meses.",
+    "La resolución debe producirse, con carácter general, en un plazo máximo de tres meses desde la solicitud.",
+    "El procedimiento solo puede iniciarse de oficio.",
+    "La Ley 3/2024 no establece ninguna especialidad respecto de la dependencia."
+   ],
+   "c": 1,
+   "razon": ""
+  }
+ ]
+}

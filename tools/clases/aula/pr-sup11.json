@@ -1,0 +1,307 @@
+{
+ "name": "sup11",
+ "title": "Supuesto Práctico nº 11 - LJCA",
+ "caso": "Aniceto Ramírez de la Hoz, funcionario de carrera del Cuerpo General Administrativo de la Administración General del Estado, con destino definitivo en la Secretaría de Estado de Defensa, sufrió una caída el día 9 de noviembre de 2024 en las instalaciones del Ministerio de Defensa, concretamente en el edificio de acceso a la citada Secretaría de Estado.\n\n\nSegún el parte médico y el informe del servicio de prevención de riesgos laborales, el accidente se produjo al tropezar con una loseta rota que sobresalía varios centímetros sobre el nivel del suelo en una zona de paso habitual para el personal.\n\n\nComo consecuencia de la caída, Aniceto sufrió una fractura en el cúbito izquierdo, así como diversas contusiones, que le mantuvieron de baja hasta el 4 de enero de 2025, fecha en la que recibió el alta médica por curación.\n\n\nComo consecuencia de estos hechos, el pasado 5 de marzo de 2025, Aniceto presentó en la oficina de asistencia en materia de registros del Ministerio de Defensa reclamación en vía administrativa solicitando una indemnización de 38.000 euros en concepto de responsabilidad patrimonial de la Administración.\n\n\nDicha reclamación fue desestimada por silencio administrativo, por lo que Aniceto interpuso recurso contencioso-administrativo el día 7 de enero de 2026.\n\n\nEn relación con el supuesto planteado se formulan las siguientes preguntas:",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "¿Actuó correctamente Aniceto presentando la reclamación de responsabilidad patrimonial de forma presencial en la oficina de asistencia en materia de registros?",
+   "opts": [
+    "No, porque como empleado público debe relacionarse, en todo caso, a través de medios electrónicos.",
+    "Sí, porque en este caso actúa como particular y no en su condición de empleado público.",
+    "No, porque las reclamaciones de responsabilidad patrimonial deben presentarse a través de medios electrónicos.",
+    "Sí, siempre que quede debidamente acreditado en el expediente su imposibilidad de relacionarse a través de medios electrónicos."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "¿Qué órgano de la Administración General del Estado era competente para resolver la reclamación formulada por Aniceto?",
+   "opts": [
+    "El Consejo de Ministros.",
+    "El Secretario de Estado de Defensa.",
+    "El Ministro de Defensa.",
+    "El Secretario General Técnico del Ministerio de Defensa."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "¿Cuál fue el último día del plazo para resolver y notificar el procedimiento de responsabilidad patrimonial y a partir de qué día podía Aniceto entender desestimada su reclamación por silencio administrativo?",
+   "opts": [
+    "El último día fue el 5 de septiembre de 2025; podía entenderla desestimada a partir del 6 de septiembre de 2025.",
+    "El último día fue el 5 de septiembre de 2025; podía entenderla desestimada desde ese mismo día.",
+    "El último día fue el 5 de marzo de 2026; podía entenderla desestimada desde ese mismo día.",
+    "El último día fue el 5 de marzo de 2026; podía entenderla desestimada a partir del 6 de marzo de 2026"
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "De conformidad con lo dispuesto en el artículo 46.1 de la Ley 29/1998, reguladora de la Jurisdicción Contencioso-administrativa, ¿puede considerarse que el recurso contencioso-administrativo fue interpuesto dentro del plazo legalmente establecido?",
+   "opts": [
+    "No, puesto que a fecha de interposición del recurso aun no se había producido el silencio administrativo.",
+    "No, porque debió interponerse en el plazo de dos meses a partir del día siguiente a aquel en que se produjo el acto presunto.",
+    "No, porque para poder acudir a la vía judicial era preciso esperar a que la Administración resolviera de forma expresa.",
+    "Sí, porque fue presentado dentro del plazo de seis meses a partir del día siguiente a aquel en que se produjo el acto presunto."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "¿Qué órgano jurisdiccional es competente para conocer del recurso contencioso-administrativo interpuesto por Aniceto?",
+   "opts": [
+    "El Juzgado Central de lo Contencioso-Administrativo.",
+    "La Sala de lo Contencioso-Administrativo de la Audiencia Nacional.",
+    "La Sala de lo Contencioso-Administrativo del Tribunal Supremo.",
+    "La Sala de lo Contencioso-Administrativo del Tribunal Superior de Justicia."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "Señale la respuesta correcta respecto de la representación y defensa de Aniceto en el proceso contencioso-administrativo:",
+   "opts": [
+    "Puede comparecer sin abogado ni procurador, por ser empleado público y actuar en defensa de sus intereses personales.",
+    "Puede comparecer sin procurador, pero con asistencia de abogado, por razón del órgano que conocerá del recurso.",
+    "Debe comparecer asistido por abogado y representado por procurador, por razón del órgano que conocerá del recurso.",
+    "No necesita abogado ni procurador al tratarse de un recurso interpuesto frente a un acto presunto."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 7,
+   "enun": "Teniendo en cuenta que en el expediente administrativo figuraba un tercero interesado, ¿cómo debía iniciar Aniceto el recurso contencioso-administrativo?",
+   "opts": [
+    "Podía optar entre presentar el escrito de interposición o iniciar directamente el recurso mediante demanda.",
+    "A través de un escrito reducido a citar el acto impugnado y a solicitar que se tenga por interpuesto el recurso.",
+    "Mediante escrito de interposición, al que acompañará la demanda.",
+    "Necesariamente mediante demanda."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 8,
+   "enun": "Según la LJCA, admitido a trámite el recurso contencioso-administrativo, ¿cuál de las siguientes actuaciones resulta procedente?",
+   "opts": [
+    "Se dictará auto admitiendo la demanda y señalando fecha para la vista oral.",
+    "Se citará a las partes a una comparecencia previa para intentar la conciliación.",
+    "Se emplazará a Aniceto para que formule demanda sin necesidad de requerir previamente el expediente administrativo.",
+    "Se requerirá a la Administración demandada para que remita el expediente administrativo en el plazo legalmente establecido."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 9,
+   "enun": "Conforme al artículo 50 LJCA, ¿cuándo se entiende efectuado el emplazamiento de la Administración demandada?",
+   "opts": [
+    "Cuando el recurrente presenta el escrito de interposición.",
+    "Cuando se admite a trámite el recurso contencioso-administrativo.",
+    "Cuando se reclama a la Administración demandada el expediente administrativo.",
+    "Cuando la Administración demandada remite el expediente administrativo al órgano jurisdiccional."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 10,
+   "enun": "Recibida la comunicación judicial, ¿de qué plazo dispone la Administración para remitir el expediente administrativo?",
+   "opts": [
+    "Diez días.",
+    "Quince días.",
+    "Veinte días.",
+    "Treinta días."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 11,
+   "enun": "Transcurrido el plazo de remisión del expediente sin haberse recibido completo, ¿cómo actuará el órgano judicial?",
+   "opts": [
+    "Reiterará la reclamación y, si no se enviara en el término de diez días, previo apercibimiento, impondrá una multa coercitiva.",
+    "Reiterará la reclamación y, si no se enviara en el término de veinte días, previo apercibimiento, impondrá una multa coercitiva.",
+    "Reiterará la reclamación y, si no se enviara en el término de treinta días, previo apercibimiento, impondrá una multa coercitiva.",
+    "Impondrá una multa coercitiva, sin necesidad de reiterar la reclamación del expediente."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 12,
+   "enun": "¿Qué importe podrá tener la multa coercitiva a que se refiere la pregunta anterior y quién sería responsable del pago?",
+   "opts": [
+    "Entre 150 y 1200 euros, correspondiendo su abono al órgano que dictó el acto administrativo.",
+    "Hasta trescientos euros, correspondiendo su abono a la Administración demandada.",
+    "Entre 300 y 1200 euros, correspondiendo su abono a la autoridad o empleado responsable del incumplimiento.",
+    "Hasta tres mil euros, correspondiendo su abono al Abogado del Estado, en su condición de representante procesal."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 13,
+   "enun": "¿Qué efecto jurídico produce la remisión del expediente administrativo por la Administración al órgano jurisdiccional?",
+   "opts": [
+    "Se entiende que la Administración ha contestado a la demanda.",
+    "La Administración queda formalmente personada en el proceso.",
+    "Se inicia automáticamente el cómputo del plazo para que la Administración conteste a la demanda.",
+    "La remisión del expediente supone el reconocimiento implícito de los hechos alegados por el recurrente."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 14,
+   "enun": "En el expediente administrativo aparece como interesada la empresa encargada del mantenimiento del edificio en el que se produjo la caída de Aniceto. Según la Ley de la Jurisdicción Contencioso-administrativa, una vez dictada la resolución por la que se acuerda la remisión del expediente al órgano judicial, ¿cómo debió actuar la administración respecto a dicha empresa?",
+   "opts": [
+    "Debió notificarle dicha resolución en los nueve días siguientes, emplazándola para que pudiera personarse como demandada.",
+    "Debió notificarle dicha resolución en los cinco días siguientes, emplazándola para que pudiera personarse como demandante.",
+    "Debió notificarle dicha resolución en los nueve días siguientes, emplazándola para que pudiera personarse como demandante.",
+    "Debió notificarle dicha resolución en los cinco días siguientes, emplazándola para que pudiera personarse como demandada."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 15,
+   "enun": "Continuando con la pregunta anterior, ¿qué plazo debía concederse a la empresa para personarse en el proceso contencioso-administrativo?",
+   "opts": [
+    "Cinco días.",
+    "Nueve días.",
+    "Diez días.",
+    "Veinte días."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 16,
+   "enun": "Según el artículo 52.1 de la Ley de la Jurisdicción Contencioso-administrativa, recibido el expediente administrativo por el Tribunal, el letrado o letrada de la Administración de Justicia acordará su entrega a Aniceto para que deduzca la demanda en el plazo de:",
+   "opts": [
+    "Diez días.",
+    "Veinte días.",
+    "Quince días.",
+    "Cinco días."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 17,
+   "enun": "Presentada la demanda por Aniceto, se da traslado de ella a la Administración General del Estado. ¿De qué plazo dispone la Administración para contestarla?",
+   "opts": [
+    "Cinco días.",
+    "Diez días.",
+    "Quince días.",
+    "Veinte días."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 18,
+   "enun": "Si la Administración considerarse que el órgano jurisdiccional que está conociendo del asunto es incompetente por razón de la materia, ¿en qué momento procesal podría formular las correspondientes alegaciones previas?",
+   "opts": [
+    "Dentro de los primeros tres días del plazo para contestar la demanda.",
+    "Dentro de los primeros cinco días del plazo para contestar la demanda.",
+    "Dentro de los primeros ocho días del plazo para contestar la demanda.",
+    "Dentro de los primeros diez días del plazo para contestar la demanda."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 19,
+   "enun": "Señale la afirmación incorrecta en relación con la prueba en el procedimiento ordinario:",
+   "opts": [
+    "Se desarrollará con arreglo a las normas generales establecidas para el proceso civil, siendo el plazo para practicarla de 30 días.",
+    "Se podrán aportar al proceso las pruebas practicadas fuera de plazo por causas no imputables a la parte que las propuso.",
+    "El órgano jurisdiccional no podrá acordar de oficio la práctica de pruebas que no hayan sido propuestas por las partes.",
+    "El recibimiento del proceso a prueba se podrá pedir por medio de otrosí."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 20,
+   "enun": "Finalizado el período de prueba, ¿cuál de las siguientes solicitudes no se encuentra expresamente prevista en el artículo 62.1 de la Ley de la Jurisdicción Contencioso-administrativa?",
+   "opts": [
+    "Que se celebre vista.",
+    "Que se presenten conclusiones.",
+    "Que se practiquen diligencias de prueba complementarias antes de que el pleito sea declarado concluso para sentencia.",
+    "Que el pleito sea declarado concluso, sin más trámites, para sentencia."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 21,
+   "enun": "¿En qué plazo deberá dictarse sentencia en el recurso contencioso-administrativo interpuesto por Aniceto?",
+   "opts": [
+    "En el plazo de diez días desde que el pleito haya sido declarado concluso.",
+    "En el plazo de veinte días desde que el pleito haya sido declarado concluso.",
+    "En el plazo de un mes desde la finalización de la práctica de la prueba.",
+    "En el plazo de veinte días desde la finalización de la práctica de la prueba."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 22,
+   "enun": "Aniceto ha obtenido sentencia firme que condena a la Administración al pago de 38.000 euros en concepto de indemnización. Si la Administración no ejecutase voluntariamente la sentencia, ¿cuándo podría Aniceto instar su ejecución forzosa?",
+   "opts": [
+    "Transcurridos veinte días desde que se dictase la sentencia.",
+    "Transcurridos tres meses desde que la sentencia firme sea comunicada al órgano que deba cumplirla.",
+    "Transcurridos dos meses desde que la sentencia firme sea comunicada al órgano que deba cumplirla.",
+    "Transcurrido un mes desde que la sentencia firme sea comunicada al órgano que deba cumplirla."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 23,
+   "enun": "Aniceto reclamó 38.000 euros en concepto de responsabilidad patrimonial, por lo que su recurso se tramitó conforme a las reglas del procedimiento ordinario. ¿Qué cuantía no debería haber superado su pretensión para que pudiera haberse seguido el procedimiento abreviado conforme al artículo 78.1 LJCA?",
+   "opts": [
+    "12.000 euros.",
+    "18.000 euros.",
+    "30.000 euros.",
+    "60.000 euros."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 24,
+   "enun": "Continuando con la pregunta anterior, si la cuantía reclamada por Aniceto hubiera permitido tramitar el recurso por el procedimiento abreviado, ¿qué órgano jurisdiccional habría sido competente para conocer de él?",
+   "opts": [
+    "El Juzgado de lo Contencioso-Administrativo.",
+    "El Juzgado Central de lo Contencioso-Administrativo.",
+    "La Sala de lo Contencioso-Administrativo de la Audiencia Nacional.",
+    "La Sala de lo Contencioso-Administrativo del Tribunal Superior de Justicia."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 25,
+   "enun": "De haberse tramitado el recurso contencioso-administrativo por el procedimiento abreviado, ¿cómo debería haberse iniciado?",
+   "opts": [
+    "Mediante escrito sucinto, manifestando la voluntad de recurrir.",
+    "Mediante escrito reducido a citar el acto que se impugna y a solicitar que se tenga por interpuesto el recurso.",
+    "Mediante demanda, a la que se acompañarán los documentos en que el actor funde su derecho.",
+    "Mediante petición de vista y práctica de prueba, quedando diferida la demanda a un momento posterior."
+   ],
+   "c": 2,
+   "razon": ""
+  }
+ ]
+}

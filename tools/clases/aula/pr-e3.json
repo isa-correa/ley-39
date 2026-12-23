@@ -1,0 +1,127 @@
+{
+ "name": "e3",
+ "title": "Ejercicio nº 3 - SPI ¿Cómo se hace?",
+ "caso": "",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "Creación sociedad mercantil estatal.",
+   "opts": [
+    "Ley.",
+    "Acuerdo de Consejo de Ministros.",
+    "Real Decreto.",
+    "Convenio."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "Transformación Organismo autónomo en entidad pública empresarial.",
+   "opts": [
+    "Ley.",
+    "Acuerdo de Consejo de Ministros.",
+    "Real Decreto.",
+    "Convenio."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "Creación Consorcio:",
+   "opts": [
+    "Ley.",
+    "Acuerdo de Consejo de Ministros.",
+    "Real Decreto.",
+    "Convenio."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "Fusión de dos entidades públicas empresariales.",
+   "opts": [
+    "Ley.",
+    "Acuerdo de Consejo de Ministros.",
+    "Norma reglamentaria.",
+    "Convenio."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "Creación de Organismo Autónomo.",
+   "opts": [
+    "Ley.",
+    "Acuerdo de Consejo de Ministros.",
+    "Real Decreto.",
+    "Convenio."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "Estatutos de un Organismo Público.",
+   "opts": [
+    "Ley.",
+    "Acuerdo de Consejo de Ministros.",
+    "Real Decreto.",
+    "Convenio."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 7,
+   "enun": "Transformación fundación en Agencia estatal.",
+   "opts": [
+    "Ley.",
+    "Acuerdo de Consejo de Ministros.",
+    "Real Decreto.",
+    "Convenio."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 8,
+   "enun": "Creación de una fundación.",
+   "opts": [
+    "Ley.",
+    "Acuerdo de Consejo de Ministros.",
+    "Real Decreto.",
+    "Convenio."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 9,
+   "enun": "Creación Autoridad Administrativa independiente:",
+   "opts": [
+    "Ley.",
+    "Acuerdo de Consejo de Ministros.",
+    "Real Decreto.",
+    "Convenio."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 10,
+   "enun": "Transformación Agencia Estatal en entidad pública empresarial.",
+   "opts": [
+    "Ley.",
+    "Acuerdo de Consejo de Ministros.",
+    "Real Decreto.",
+    "Convenio."
+   ],
+   "c": 2,
+   "razon": ""
+  }
+ ]
+}

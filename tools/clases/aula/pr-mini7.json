@@ -1,0 +1,127 @@
+{
+ "name": "mini7",
+ "title": "Mini supuesto nº 7",
+ "caso": "Alonso Rodríguez, actuando en nombre de Investigaciones Aplicadas, S.L., presentó el 15 de enero de 2026, en el Registro Electrónico General de la Junta de Andalucía, solicitud de autorización para desarrollar actividades de investigación en materia energética. \n\n\nLa actividad objeto de autorización no supone transferir al solicitante facultades relativas al dominio público o al servicio público ni implica el ejercicio de actividades que pudieran dañar el medio ambiente.\n\n\nLa competencia para tramitar el procedimiento corresponde a la Secretaría General Técnica del Ministerio de Ciencia e Innovación y Universidades, mientras que la competencia para resolver está atribuida a la Dirección General de Planificación, órgano jerárquicamente dependiente de la Secretaría de Estado de Ciencia, Innovación y Universidades.\n\n\nLa normativa reguladora del procedimiento, el Real Decreto 847/2022, de 14 de septiembre, por el que se desarrolla la Ley del Sector Energético, establece el plazo máximo que, conforme a la Ley 39/2015, puede fijar una disposición de esta naturaleza para resolver y notificar la resolución. \n\n\nLa solicitud de autorización tuvo entrada en el Registro Electrónico General de la Administración General del Estado el 20 de marzo de 2026, si bien su tramitación no se inició hasta el día 31 de dicho mes.\n\n\nEn relación con el supuesto planteado se formulan las siguientes preguntas:",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "Tomando en consideración lo previsto en la Ley 39/2015 y en la normativa reguladora del procedimiento, ¿de qué plazo máximo dispone la Administración para resolver el procedimiento y notificar la resolución?",
+   "opts": [
+    "Un mes.",
+    "Dos meses.",
+    "Tres meses.",
+    "Seis meses."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "Según la Ley 39/2015, ¿estaba obligado Alonso Rodríguez a relacionarse con la Administración a través de medios electrónicos?",
+   "opts": [
+    "No, dado que las personas físicas elegirán si se comunican con las Administraciones a través de medios electrónicos o no.",
+    "Solo estaría obligado si desempeñase una actividad profesional que requiriese colegiación obligatoria.",
+    "Sí, pues actúa en representación de un interesado obligado a relacionarse electrónicamente con la Administración.",
+    "No, salvo que reglamentariamente se hubiera establecido dicha obligación."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "Respecto al procedimiento iniciado por Alonso Rodríguez, ¿desde cuándo comienza a contar el plazo para dictar resolución expresa?",
+   "opts": [
+    "Desde el 15 de enero de 2026.",
+    "Desde el 16 de enero de 2026.",
+    "Desde el 20 de marzo de 2026.",
+    "Desde el 31 de marzo de 2026."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "Al haberse recibido varias solicitudes de autorización de investigación en materia energética, el Secretario General Técnico se plantea proceder a la acumulación de todas ellas en un mismo procedimiento administrativo. Según la Ley 39/2015:",
+   "opts": [
+    "Contra el acuerdo de acumulación podría interponerse recurso de alzada.",
+    "La acumulación solo podría producirse a instancia de parte.",
+    "No procede la acumulación, al atribuirse la competencia para tramitar y resolver el procedimiento a órganos distintos.",
+    "La competencia para la acumulación corresponde a la Directora General de Planificación, órgano competente para resolver."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "Una vez concluida la fase de instrucción y con carácter previo a la propuesta de resolución, se concederá el trámite de audiencia al señor Rodríguez. Indique cuál es el plazo legalmente previsto para este trámite:",
+   "opts": [
+    "No inferior a diez días ni superior a quince.",
+    "No inferior a diez días ni superior a veinte.",
+    "No inferior a veinte días.",
+    "Quince días hábiles."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "El Secretario General Técnico del Ministerio acordó la apertura de un periodo de información pública. Según la Ley 39/2015:",
+   "opts": [
+    "La comparecencia en este trámite otorga, por sí misma, la condición de interesado.",
+    "La incomparecencia del señor Rodríguez en este trámite le impediría interponer recursos contra la resolución definitiva.",
+    "El plazo para formular alegaciones durante el periodo de información pública no podrá ser superior a veinte días.",
+    "El periodo de información pública debió acordarse, en su caso, por el titular de la Dirección General de Planificación."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 7,
+   "enun": "Antes de dictar resolución, la titular de la Dirección General de Planificación decidió, mediante acuerdo motivado, la realización de actuaciones complementarias indispensables para resolver el procedimiento. De acuerdo con la Ley 39/2015:",
+   "opts": [
+    "Los interesados dispondrán de un plazo de siete días para formular alegaciones antes de la realización de las mismas.",
+    "Las actuaciones complementarias deberán practicarse en un plazo no superior a quince días.",
+    "El plazo para resolver el procedimiento podrá suspenderse hasta la terminación de las actuaciones complementarias.",
+    "La competencia para acordar su realización correspondería, en su caso, al titular de la Secretaría General Técnica."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 8,
+   "enun": "La Directora General de Planificación dictó resolución definitiva con fecha 30 de septiembre de 2026, la cual fue puesta ese mismo día a disposición del interesado en la Dirección Electrónica Habilitada única. Conforme a la Ley 39/2015, dicha resolución:",
+   "opts": [
+    "Se considera dictada en plazo y produce efectos jurídicos válidos cualquiera que sea su contenido, estimatorio o desestimatorio.",
+    "Debe considerarse nula de pleno derecho al haber sido dictada fuera del plazo legalmente establecido.",
+    "Surte plenos efectos desde su fecha, cualquiera que sea su contenido, estimatorio o desestimatorio.",
+    "Solo será válida si confirma el sentido del silencio producido."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 9,
+   "enun": "En caso de que el señor Rodríguez no esté conforme con la resolución dictada por la directora general de Planificación, ¿qué recurso podría interponer?",
+   "opts": [
+    "Recurso contencioso administrativo.",
+    "Recurso de alzada.",
+    "Recurso extraordinario de revisión.",
+    "Recurso potestativo de reposición."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 10,
+   "enun": "¿Cuál es el plazo máximo para dictar y notificar la resolución del recurso al que se refiere la pregunta anterior?",
+   "opts": [
+    "Un mes desde que tenga entrada en el registro electrónico de la Administración General del Estado.",
+    "Tres meses desde que tenga entrada en el registro electrónico de la Administración General del Estado.",
+    "Tres meses desde su admisión a trámite.",
+    "Un mes desde su admisión a trámite."
+   ],
+   "c": 1,
+   "razon": ""
+  }
+ ]
+}

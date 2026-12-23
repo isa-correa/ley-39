@@ -1,0 +1,257 @@
+{
+ "name": "i3",
+ "title": "Ejercicio nº 9 - Ejercicio 3 - Verdadero o Falso",
+ "caso": "",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "La igualdad de género está presente en la Agenda 2030: concretamente en el ODS 11, que busca «lograr la igualdad de género y empoderar a todas las mujeres y las niñas».",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 1,
+   "razon": "FALSO: Es el ODS 5."
+  },
+  {
+   "n": 2,
+   "enun": "Las obligaciones establecidas en esta Ley 3/2007 serán de aplicación a toda persona, física o jurídica, que se encuentre o actúe en territorio español, cualquiera que fuese su nacionalidad, domicilio o residencia.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "El principio de igualdad de trato entre mujeres y hombres supone la ausencia de toda discriminación, directa o indirecta, por razón de sexo, y especialmente, las derivadas de la desigualdad laboral, conciliación y el estado civil.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 1,
+   "razon": "FALSO. Comprende especialmente las derivadas de la maternidad, la asunción de obligaciones familiares, el estado civil."
+  },
+  {
+   "n": 4,
+   "enun": "El Gobierno, aprobará periódicamente un Plan Estratégico de Igualdad de Oportunidades, que incluirá medidas para alcanzar el objetivo de igualdad entre mujeres y hombres y eliminar la discriminación por razón de sexo. Actualmente III Plan.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "Se otorgará preferencia, durante un año, en la adjudicación de plazas para participar en los cursos de formación, a quienes se hayan incorporado al servicio activo procedentes de una excedencia por cuidado de un familiar.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "Solo los españoles podrán recabar de los tribunales la tutela del derecho a la igualdad entre mujeres y hombres, de acuerdo con lo establecido en el artículo 53.2 de la Constitución, incluso tras la terminación de la relación en la que supuestamente se ha producido la discriminación.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 1,
+   "razon": "FALSO: Todas las personas tienen este derecho."
+  },
+  {
+   "n": 7,
+   "enun": "El Plan Nacional de Sensibilización y Prevención de la Violencia de Género se aprobará periódicamente.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 1,
+   "razon": "FALSO: Tiene carácter permanente."
+  },
+  {
+   "n": 8,
+   "enun": "Las trabajadoras víctimas de violencia de género tendrán derecho a excedencia por ese motivo, pasando a automáticamente a situación legal de desempleo.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 1,
+   "razon": "FALSO: Dara derecho al desempleo la extinción y la suspensión del contrato de trabajo."
+  },
+  {
+   "n": 9,
+   "enun": "La violencia de género se enfoca por la Ley 1/2004 de un modo integral y multidisciplinar.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 10,
+   "enun": "Las administraciones públicas promoverán, a través de homenajes y de acciones de difusión pública, el compromiso colectivo frente a la violencia contra las mujeres y el respeto por las víctimas.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 11,
+   "enun": "Se crea el Consejo Territorial de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia como instrumento de cooperación para la articulación de los servicios sociales y la promoción de la autonomía y atención a las personas en situación de dependencia.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 12,
+   "enun": "Según la Ley 39/2006 la prestación económica vinculada al servicio tendrá carácter excepcional y será preciso que se den condiciones adecuadas de convivencia y de habitabilidad de la vivienda.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 1,
+   "razon": "FALSO: Es así para la prestación económica para ser atendido por cuidadores no profesionales."
+  },
+  {
+   "n": 13,
+   "enun": "La cuantía de prestaciones económicas establecidas en la Ley 39/2006 se acordará por el Consejo Territorial del Sistema para la Autonomía y Atención a la Dependencia, para su aprobación posterior por el Gobierno mediante Real Decreto.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 14,
+   "enun": "Los beneficiarios de las prestaciones de dependencia participarán en la financiación de las mismas, según el tipo y coste del servicio y su capacidad económica personal, no se tendrá en cuenta para la determinación de la cuantía de las prestaciones económicas.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 1,
+   "razon": "FALSO: También se tiene en cuenta para la determinación de la cuantía de las prestaciones económicas."
+  },
+  {
+   "n": 15,
+   "enun": "En las ofertas de empleo público se reservará un cupo para ser cubierto por personas con discapacidad, en los términos establecidos en la normativa reguladora de la materia.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 16,
+   "enun": "Las personas con discapacidad no podrán participar en los espectáculos públicos y en las actividades recreativas, especialmente en los taurinos.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 1,
+   "razon": "FALSO: Participarán en dichos espectáculos, sin discriminaciones ni exclusiones que lesionen su derecho a ser incluidas plenamente en la comunidad."
+  },
+  {
+   "n": 17,
+   "enun": "Según la Ley 15/2022 las personas víctimas de discriminación tienen derecho a recibir asesoramiento jurídico gratuito en el momento inmediatamente posterior a la interposición de la denuncia.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 1,
+   "razon": "FALSO: Tendrán derecho en el inmediatamente previo a la interposición de la denuncia."
+  },
+  {
+   "n": 18,
+   "enun": "Según la Ley 15/22 las personas empleadoras serán igualmente responsables del daño causado cuando la discriminación, incluido el acoso, se produzca en su ámbito de organización o dirección y no hayan cumplido las obligaciones previstas en la ley.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 19,
+   "enun": "La Estrategia estatal para la igualdad de trato y no discriminación de las personas LGTBI lo elabora el Ministerio de Igualdad, siendo aprobada mediante Acuerdo del Consejo de Ministros.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 20,
+   "enun": "Todas las empresas deberán contar con un conjunto planificado de medidas y recursos para alcanzar la igualdad real y efectiva de las personas LGTBI, y un protocolo de actuación para la atención del acoso o la violencia contra las personas LGTBI.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 1,
+   "razon": "FALSO: Solo las empresas de más de cincuenta personas trabajadoras."
+  },
+  {
+   "n": 21,
+   "enun": "La resolución de la rectificación registral de la mención relativa al sexo será recurrible mediante recurso de alzada ante el Ministro de Igualdad.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 1,
+   "razon": "FALSO: Ante la Dirección General de Seguridad Jurídica y Fe Pública."
+  },
+  {
+   "n": 22,
+   "enun": "Las víctimas de violencia del colectivo LGTBI podrán solicitar a sus empleadores, que deberán atender la solicitud en la medida de sus posibilidades organizativas, la reordenación de su tiempo de trabajo, la movilidad geográfica y el cambio de centro de trabajo.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 23,
+   "enun": "Según el Real decreto 1026/2024, de 8 de octubre, el protocolo de actuación frente al acoso y la violencia contra las personas LGTBI se aplicará a las personas que trabajan en la empresa independientemente del vínculo jurídico que las una a esta, siempre que desarrollen su actividad dentro del ámbito organizativo de la empresa.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 24,
+   "enun": "Se considerará, a todos los efectos, que presentan una discapacidad en grado igual o superior al 33 %, las personas incluidas en el ámbito de aplicación de la Ley 3/2024, de 30 de octubre, que tengan reconocida la situación de dependencia en cualquiera de sus grados.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 25,
+   "enun": "Están incluidas en el ámbito de aplicación de la Ley 3/2024 las personas diagnosticadas con ELA y los que padezcan otras enfermedades y cuenten con una discapacidad de más de un 85%.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 1,
+   "razon": "FALSO: Están incluidos las personas diagnosticadas con ELA y los que padezcan otras enfermedades o procesos neurológicos irreversibles y de alta complejidad."
+  }
+ ]
+}

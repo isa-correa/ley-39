@@ -1,0 +1,107 @@
+{
+ "name": "e5",
+ "title": "Ejercicio nº 5 - Colaboración o Cooperación",
+ "caso": "",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "El desarrollo de la Plataforma Digital de Colaboración entre las AAPP, así como de otras plataformas comunes para el intercambio de datos en el ámbito de todas las administraciones públicas.",
+   "opts": [
+    "Técnica de cooperación.",
+    "Técnica de colaboración."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "La prestación de medios materiales, económicos o personales a otras Administraciones Públicas.",
+   "opts": [
+    "Técnica de cooperación.",
+    "Técnica de colaboración."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "La emisión de informes no preceptivos con el fin de que las diferentes Administraciones expresen su criterio.",
+   "opts": [
+    "Técnica de cooperación.",
+    "Técnica de colaboración."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "El deber de asistencia y auxilio, para atender las solicitudes formuladas por otras Administraciones para el mejor ejercicio de sus competencias.",
+   "opts": [
+    "Técnica de cooperación.",
+    "Técnica de colaboración."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "La participación en órganos consultivos de otras Administraciones Públicas.",
+   "opts": [
+    "Técnica de cooperación.",
+    "Técnica de colaboración."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "El suministro de información, datos, documentos que se hallen a disposición del organismo a que se dirige la solicitud y que la Administración solicitante precise para el ejercicio de sus competencias.",
+   "opts": [
+    "Técnica de cooperación.",
+    "Técnica de colaboración."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 7,
+   "enun": "La inclusión en un sistema integrado de información de las respectivas áreas personalizadas o carpetas ciudadanas.",
+   "opts": [
+    "Técnica de cooperación.",
+    "Técnica de colaboración."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 8,
+   "enun": "La participación en organismos públicos dependientes de otra Administración diferente.",
+   "opts": [
+    "Técnica de cooperación.",
+    "Técnica de colaboración."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 9,
+   "enun": "La cooperación interadministrativa para la aplicación coordinada de la normativa reguladora de una determinada materia.",
+   "opts": [
+    "Técnica de cooperación.",
+    "Técnica de colaboración."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 10,
+   "enun": "Creación y mantenimiento de sistemas integrados de información administrativa.",
+   "opts": [
+    "Técnica de cooperación.",
+    "Técnica de colaboración."
+   ],
+   "c": 1,
+   "razon": ""
+  }
+ ]
+}

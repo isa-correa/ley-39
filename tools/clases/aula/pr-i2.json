@@ -1,0 +1,187 @@
+{
+ "name": "i2",
+ "title": "Ejercicio nº 8 - Ejercicio 2 - Definiciones",
+ "caso": "",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "El estado de carácter permanente en que se encuentran las personas que precisan de la atención de otras personas o ayudas importantes para realizar actividades básicas de la vida diaria o, en el caso de las personas con discapacidad intelectual o enfermedad mental, de otros apoyos para su autonomía personal.",
+   "opts": [
+    "Discapacidad.",
+    "Autonomía.",
+    "Dependencia.",
+    "Asistencia Personal."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "Cualquier comportamiento, verbal o físico, de naturaleza sexual, que tenga el propósito o produzca el efecto de atentar contra la dignidad de una persona. En particular, se produce, cuando se crea un entorno intimidatorio, degradante u ofensivo.",
+   "opts": [
+    "Acoso por razón de sexo.",
+    "Acoso sexual.",
+    "Discriminación directa.",
+    "Discriminación indirecta."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "Cuidados prestados a personas en situación de dependencia ya sean en su hogar o en un centro por una institución pública o entidad, con y sin ánimo de lucro, o un profesional autónomo.",
+   "opts": [
+    "Asistencia Personal.",
+    "Cuidados Profesionales.",
+    "Cuidados No profesionales.",
+    "Necesidades de apoyo para la autonomía personal."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "Grado de dependencia en el que la persona necesita ayuda para realizar varias actividades básicas de la vida diaria dos o tres veces al día, pero no quiere el apoyo permanente de un cuidador, o tiene necesidades de apoyo extenso para su autonomía personal.",
+   "opts": [
+    "Grado I. Dependencia leve.",
+    "Grado I. Dependencia moderada.",
+    "Grado II. Dependencia severa.",
+    "Grado III. Gran dependencia."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "Existe cuando una persona o grupo en que se integra es objeto de un trato discriminatorio debido a su relación con otra por motivo o por razón de discapacidad.",
+   "opts": [
+    "Discriminación directa.",
+    "Discriminación indirecta.",
+    "Discriminación por asociación.",
+    "Acoso."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "Es la condición que deben cumplir los entornos, procesos, bienes, productos y servicios, para ser comprensibles y utilizables por todas las personas en condiciones de seguridad y comodidad, de la forma más autónoma y natural posible.",
+   "opts": [
+    "Vida independiente.",
+    "Normalización.",
+    "Inclusión social.",
+    "Accesibilidad universal."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 7,
+   "enun": "Es el principio en virtud del cual las organizaciones representativas de personas con discapacidad y de sus familias participan en las políticas oficiales de discapacidad.",
+   "opts": [
+    "Diseño universal.",
+    "Ajustes razonables.",
+    "Diálogo civil.",
+    "Transversalidad de las políticas en materia de discapacidad."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 8,
+   "enun": "Discriminación que se funda en una apreciación incorrecta acerca de las características de la persona o personas discriminadas.",
+   "opts": [
+    "Discriminación por error.",
+    "Discriminación múltiple.",
+    "Acoso discriminatorio.",
+    "Discriminación interseccional."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 9,
+   "enun": "Cualquier conducta realizada por razón de alguna de las causas de discriminación, con el objetivo de atentar contra la dignidad de una persona o grupo en que se integra y de crear un entorno intimidatorio, hostil, degradante, humillante u ofensivo.",
+   "opts": [
+    "Discriminación indirecta.",
+    "Discriminación por asociación.",
+    "Acoso.",
+    "Discriminación múltiple."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 10,
+   "enun": "Se produce cuando una disposición, criterio o práctica aparentemente neutros ocasiona o puede ocasionar a una o varias personas una desventaja particular con respecto a otras por razón de alguna de las causas recogidas en la Ley 15/2022.",
+   "opts": [
+    "Discriminación directa.",
+    "Discriminación indirecta.",
+    "Discriminación por asociación.",
+    "Acoso."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 11,
+   "enun": "Las diferencias de trato orientadas a prevenir, eliminar y, en su caso, compensar cualquier forma de discriminación o desventaja. Tales medidas serán aplicables mientras subsistan las situaciones de discriminación o las desventajas que las justifican y habrán de ser razonables y proporcionadas.",
+   "opts": [
+    "Inducción de discriminar.",
+    "Represalias.",
+    "Medidas de acción positiva.",
+    "Segregación escolar."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 12,
+   "enun": "La condición de aquellas personas nacidas con unas características biológicas, anatómicas o fisiológicas, una anatomía sexual, unos órganos reproductivos o un patrón cromosómico que no se corresponden con las nociones socialmente establecidas de los cuerpos masculinos o femeninos.",
+   "opts": [
+    "Intersexualidad.",
+    "Orientación sexual.",
+    "Identidad sexual.",
+    "Expresión de género."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 13,
+   "enun": "Vivencia interna e individual del sexo tal y como cada persona la siente y autodefine, pudiendo o no corresponder con el sexo asignado al nacer.",
+   "opts": [
+    "Intersexualidad.",
+    "Orientación sexual.",
+    "Identidad sexual.",
+    "Expresión de género."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 14,
+   "enun": "Manifestación que cada persona hace de su identidad sexual.",
+   "opts": [
+    "Intersexualidad.",
+    "Orientación sexual.",
+    "Identidad sexual.",
+    "Expresión de género."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 15,
+   "enun": "Toda actitud, conducta de rechazo, prejuicio, discriminación, hacia las personas LGTBI por el hecho de serlo, o ser percibidas como tales.",
+   "opts": [
+    "Lgtbifobia.",
+    "Homofobia",
+    "Acoso discriminatorio.",
+    "Transfobia."
+   ],
+   "c": 0,
+   "razon": ""
+  }
+ ]
+}

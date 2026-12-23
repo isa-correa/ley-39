@@ -1,0 +1,367 @@
+{
+ "name": "jcateo",
+ "title": "Examen nº 11 Jurisdicción Contencioso-administrativa",
+ "caso": "",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "De acuerdo con el artículo 1.1 de la LJCA, los Juzgados y Tribunales del orden contencioso-administrativo NO conocerán de las pretensiones que se deduzcan en relación con:",
+   "opts": [
+    "La actuación de las Administraciones públicas sujeta al Derecho Administrativo.",
+    "Las disposiciones generales de rango inferior a la Ley.",
+    "Los Decretos-leyes cuando no concurra el presupuesto habilitante de extraordinaria y urgente necesidad.",
+    "Los Decretos legislativos cuando excedan los límites de la delegación."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "De acuerdo con el artículo 2 de la LJCA, el orden jurisdiccional contencioso-administrativo conocerá de las cuestiones que se susciten en relación con:",
+   "opts": [
+    "Todos los actos sujetos al Derecho público adoptados por los órganos competentes del Congreso de los Diputados.",
+    "Los elementos reglados de los actos del Gobierno, cualquiera que fuese la naturaleza de dichos actos.",
+    "Los actos relativos a los efectos y la extinción de los contratos privados sujetos a la Ley de Contratos del Sector Público.",
+    "La responsabilidad patrimonial de la Administración Pública, salvo que en la producción del daño concurra con particulares."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "De conformidad con el artículo 3 de la LJCA, ¿cuál de las siguientes cuestiones NO está excluida del conocimiento del orden jurisdiccional contencioso-administrativo?",
+   "opts": [
+    "Los actos y disposiciones de las Corporaciones de Derecho público adoptados en el ejercicio de funciones públicas.",
+    "Los conflictos de jurisdicción entre los Juzgados y Tribunales y la Administración pública.",
+    "Los conflictos de atribuciones entre órganos de una misma Administración.",
+    "El recurso contencioso-disciplinario militar."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "Según el artículo 4 de la LJCA, el orden jurisdiccional contencioso-administrativo conocerá y decidirá las cuestiones prejudiciales e incidentales directamente relacionadas con un recurso contencioso-administrativo, aun cuando no pertenezcan a dicho orden. Quedan excluidas las de carácter:",
+   "opts": [
+    "Constitucional y penal.",
+    "Constitucional y civil.",
+    "Constitucional, civil y penal.",
+    "Civil y penal."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "De acuerdo con el artículo 5 de la LJCA, cuando un órgano del orden jurisdiccional contencioso-administrativo aprecie de oficio la falta de jurisdicción, antes de resolver deberá dar audiencia:",
+   "opts": [
+    "Al Ministerio Fiscal por plazo de cinco días y, evacuado dicho trámite, a las partes por idéntico plazo.",
+    "A las partes y al Ministerio Fiscal por plazo común de diez días.",
+    "A las partes y al Ministerio Fiscal por plazo común de cinco días.",
+    "Al Ministerio Fiscal por plazo de diez días y, evacuado dicho trámite, a las partes por idéntico plazo."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "Según se establece en el artículo 19 de la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa, están legitimados ante el orden jurisdiccional contencioso-administrativo:",
+   "opts": [
+    "Los sindicatos, para actuar en nombre del personal funcionario afiliado a ellos, sin necesidad de recabar su autorización expresa.",
+    "La Autoridad Independiente para la Igualdad de Trato y la No Discriminación en los litigios sobre acoso discriminatorio.",
+    "Las personas físicas o jurídicas que ostenten un derecho o interés legítimo.",
+    "Cualquier ciudadano, en ejercicio de la acción popular, en todo tipo de procesos."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 7,
+   "enun": "De acuerdo con el artículo 19.2 de la LJCA, ¿puede una Administración impugnar ante el orden jurisdiccional contencioso-administrativo un acto dictado por ella misma?",
+   "opts": [
+    "No, aunque podrá impugnar los actos y disposiciones de otras Administraciones Públicas.",
+    "No, aunque podrá revisarlo de oficio en vía administrativa.",
+    "Sí, siempre que se trate de un acto nulo de pleno derecho.",
+    "Sí, previa su declaración de lesividad para el interés público, en los términos establecidos por la ley."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 8,
+   "enun": "De acuerdo con la LJCA, están legitimados para interponer recurso contencioso-administrativo contra la actividad de una Administración pública:",
+   "opts": [
+    "Los órganos de dicha Administración y los miembros de sus órganos colegiados.",
+    "Los funcionarios de dicha Administración cuando actúen en defensa de un derecho o interés legítimo propio.",
+    "Las entidades de Derecho público, respecto de la actividad de la Administración de la que dependan.",
+    "Los particulares cuando obren por delegación o como meros agentes o mandatarios de dicha Administración."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 9,
+   "enun": "La Junta de Andalucía dicta una resolución denegando una autorización ambiental en aplicación de un Real Decreto aprobado por el Gobierno. El interesado interpone recurso contencioso-administrativo fundando su pretensión en la ilegalidad de dicho Real Decreto. Conforme al artículo 21 de la LJCA, ¿qué Administración o Administraciones tendrán la consideración de demandadas?",
+   "opts": [
+    "Exclusivamente la Administración de la Junta de Andalucía.",
+    "Exclusivamente la Administración General del Estado.",
+    "Tanto la Administración de la Junta de Andalucía como la Administración General del Estado.",
+    "La Administración de la Junta de Andalucía o la Administración General del Estado, a elección del demandante."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 10,
+   "enun": "De acuerdo con lo dispuesto en el artículo 23 de la LJCA, en sus actuaciones ante órganos unipersonales, las partes:",
+   "opts": [
+    "Deberán conferir su representación a un Procurador y serán asistidas, en todo caso, por Abogado.",
+    "Podrán conferir su representación a un Procurador y serán asistidas, en todo caso, por Abogado.",
+    "Podrán conferir su representación a un Abogado y deberán ser asistidas, en todo caso, por Procurador.",
+    "Podrán conferir su representación a un Procurador y ser asistidas por Abogado."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 11,
+   "enun": "De acuerdo con lo dispuesto en el artículo 23 de la LJCA, en sus actuaciones ante órganos colegiados, las partes:",
+   "opts": [
+    "Deberán conferir su representación a un Procurador y serán asistidas, en todo caso, por Abogado.",
+    "Podrán conferir su representación a un Procurador y serán asistidas, en todo caso, por Abogado.",
+    "Podrán conferir su representación a un Abogado y deberán ser asistidas, en todo caso, por Procurador.",
+    "Podrán conferir su representación a un Procurador y ser asistidas por Abogado."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 12,
+   "enun": "De acuerdo con el artículo 23 de la LJCA, ¿pueden los funcionarios públicos comparecer por sí mismos ante los órganos del orden jurisdiccional contencioso-administrativo, en defensa de sus derechos estatutarios, cuando se refieran a cuestiones de personal?",
+   "opts": [
+    "No, resultándoles de aplicación las reglas generales sobre representación y defensa de las partes.",
+    "Sí, salvo cuando se trate de cuestiones relativas al ejercicio de potestades disciplinarias.",
+    "Sí, salvo que se trate de cuestiones que impliquen la adquisición o pérdida de la condición de empleados públicos inamovibles.",
+    "Sí, salvo que se trate de cuestiones que impliquen la separación de empleados públicos inamovibles."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 13,
+   "enun": "Según el artículo 25 de la LJCA, ¿cuál de los siguientes actos o actuaciones NO es susceptible de recurso contencioso-administrativo?",
+   "opts": [
+    "Una disposición de carácter general.",
+    "Un acto expreso o presunto que no haya puesto fin a la vía administrativa.",
+    "La inactividad de la Administración.",
+    "Una actuación material que constituya vía de hecho."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 14,
+   "enun": "El Secretario de Estado de Industria dicta una resolución por la que se deniega a una sociedad una autorización para abrir una ITV en aplicación de una disposición de carácter general aprobada por Real Decreto del Consejo de Ministros, que esta considera ilegal. De acuerdo con el artículo 26 de la LJCA, dicha sociedad:",
+   "opts": [
+    "Puede impugnar el acto administrativo fundándose en la ilegalidad de la disposición general aplicada.",
+    "Debe impugnar directamente la disposición general.",
+    "Puede impugnar el acto administrativo, salvo que previamente se hubiera desestimado un recurso contra la disposición general.",
+    "Solo puede impugnar el acto administrativo si previamente hubiera recurrido directamente la disposición general."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 15,
+   "enun": "La mercantil Costa Azul, S.L. solicita a la Junta de Andalucía una autorización para instalar un establecimiento turístico. Para resolverla, la Junta debe tener en cuenta una licencia municipal previamente concedida por el Ayuntamiento de Marbella. Durante la tramitación del procedimiento, la Junta conoce dicha licencia y considera que ha sido otorgada ilegalmente, por lo que decide requerir al Ayuntamiento para que la anule. ¿De qué plazo dispone la Junta de Andalucía para formular este requerimiento?",
+   "opts": [
+    "Un mes.",
+    "Dos meses.",
+    "Tres meses.",
+    "En cualquier momento."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 16,
+   "enun": "El Ayuntamiento de Marbella recibe un requerimiento de la Junta de Andalucía para que deje sin efecto un acto administrativo que esta considera contrario a Derecho. Conforme a la LJCA, ¿de qué plazo dispone el Ayuntamiento para contestar al requerimiento?",
+   "opts": [
+    "Un mes; transcurrido dicho plazo sin contestación, se entenderá rechazado.",
+    "Dos meses; transcurrido dicho plazo sin contestación, se entenderá rechazado.",
+    "Un mes; transcurrido dicho plazo sin contestación, se entenderá aceptado.",
+    "Dos meses; transcurrido dicho plazo sin contestación, se entenderá aceptado."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 17,
+   "enun": "Un interesado formula una reclamación de responsabilidad patrimonial frente a la Administración General del Estado por importe de 30.050 euros, que es desestimada mediante resolución administrativa. El interesado decide interponer recurso contencioso-administrativo y pretende iniciarlo mediante demanda. De acuerdo con el artículo 45 de la LJCA, ¿podrá hacerlo?",
+   "opts": [
+    "No, el recurso debe iniciarse mediante escrito reducido a citar la actuación impugnada y solicitar que se tenga por interpuesto.",
+    "Sí, el recurso contencioso-administrativo debe iniciarse mediante demanda.",
+    "Sí, salvo que existan terceros interesados.",
+    "Sí, siempre que existan terceros interesados."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 18,
+   "enun": "La Administración General del Estado declara lesivo para el interés público un acto favorable previamente dictado por ella y decide impugnarlo ante el orden jurisdiccional contencioso-administrativo. De acuerdo con el artículo 45 de la LJCA, ¿podrá iniciar el recurso mediante demanda?",
+   "opts": [
+    "No, el recurso deberá iniciarse mediante escrito reducido a citar la actuación impugnada y solicitar que se tenga por interpuesto.",
+    "Sí, el recurso de lesividad se iniciará mediante demanda.",
+    "Sí, salvo que existan terceros interesados.",
+    "Sí, siempre que existan terceros interesados."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 19,
+   "enun": "De acuerdo con el artículo 46 de la LJCA, ¿cuál es el plazo para interponer recurso contencioso-administrativo contra un acto que ponga fin a la vía administrativa, según sea expreso o presunto?",
+   "opts": [
+    "Un mes si el acto es expreso y tres meses si es presunto.",
+    "Un mes si el acto es expreso y seis meses si es presunto.",
+    "Dos meses si el acto es expreso y tres meses si es presunto.",
+    "Dos meses si el acto es expreso y seis meses si es presunto."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 20,
+   "enun": "La Administración ocupa materialmente una finca de un particular sin haber dictado resolución alguna que ampare dicha actuación. El interesado decide interponer directamente recurso contencioso-administrativo, sin formular requerimiento previo de cesación. ¿De qué plazo dispone desde el inicio de la actuación material?",
+   "opts": [
+    "Diez días.",
+    "Veinte días.",
+    "Dos meses.",
+    "No podrá interponerlo sin haber formulado previamente requerimiento de cesación a la Administración."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 21,
+   "enun": "La Administración ocupa materialmente una finca de un particular sin haber dictado resolución alguna que ampare dicha actuación. El interesado formula requerimiento para que cese la vía de hecho. ¿De qué plazo dispone la Administración para atenderlo y, si no lo hace, de qué plazo dispone el interesado para interponer recurso contencioso-administrativo?",
+   "opts": [
+    "Diez días para atender el requerimiento y diez días para interponer el recurso.",
+    "Diez días para atender el requerimiento y dos meses para interponer el recurso.",
+    "Veinte días para atender el requerimiento y diez días para interponer el recurso.",
+    "Veinte días para atender el requerimiento y dos meses para interponer el recurso."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 22,
+   "enun": "De conformidad con el artículo 48 de la LJCA, una vez reclamado el expediente administrativo por el órgano jurisdiccional, la Administración deberá remitirlo:",
+   "opts": [
+    "En el plazo improrrogable de veinte días.",
+    "En el plazo de veinte días, prorrogable por diez días más.",
+    "En el plazo improrrogable de diez días.",
+    "En el plazo de diez días, prorrogable por otros diez."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 23,
+   "enun": "De acuerdo con el artículo 50 de la LJCA, ¿cuándo se entenderá personada la Administración demandada en el recurso contencioso-administrativo?",
+   "opts": [
+    "Cuando el órgano jurisdiccional le reclame el expediente administrativo.",
+    "Cuando remita el expediente administrativo al órgano jurisdiccional.",
+    "Cuando se le dé traslado de la demanda para su contestación.",
+    "Cuando formule contestación a la demanda."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 24,
+   "enun": "De acuerdo con la LJCA, ¿de qué plazo disponen el recurrente para formalizar la demanda y las partes demandadas para formular su contestación?",
+   "opts": [
+    "Quince días para formalizar la demanda y veinte días para su contestación.",
+    "Veinte días para formalizar la demanda y quince días para su contestación.",
+    "Quince días para formalizar la demanda e idéntico plazo para su contestación.",
+    "Veinte días para formalizar la demanda e idéntico plazo para su contestación."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 25,
+   "enun": "De acuerdo con la LJCA, ¿en cuál de los siguientes escritos NO podrá solicitarse el recibimiento del proceso a prueba?",
+   "opts": [
+    "En el escrito de demanda.",
+    "En el escrito de contestación a la demanda.",
+    "En el escrito de alegaciones complementarias.",
+    "En el escrito de interposición del recurso contencioso-administrativo."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 26,
+   "enun": "Además de la sentencia, la LJCA prevé otros modos de terminación del procedimiento contencioso-administrativo. Señale cuál de los siguientes no constituye uno de ellos:",
+   "opts": [
+    "El desistimiento.",
+    "El allanamiento.",
+    "La satisfacción extraprocesal.",
+    "El silencio procesal."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 27,
+   "enun": "De acuerdo con el artículo 78 de la LJCA, los Juzgados de lo Contencioso-Administrativo y, en su caso, los Juzgados Centrales conocerán por el procedimiento abreviado de los asuntos de su competencia que se susciten sobre las siguientes materias, excepto:",
+   "opts": [
+    "Cuestiones de personal al servicio de las Administraciones públicas.",
+    "Inadmisión de peticiones de asilo político.",
+    "Asuntos de disciplina deportiva en materia de dopaje.",
+    "Responsabilidad patrimonial de las Administraciones públicas, cualquiera que sea su cuantía."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 28,
+   "enun": "Conforme al artículo 103.1 de la LJCA, la potestad de hacer ejecutar las sentencias y demás resoluciones judiciales corresponde:",
+   "opts": [
+    "Al Juzgado o Tribunal que haya conocido del asunto en primera o única instancia.",
+    "Al órgano jurisdiccional que haya conocido del asunto en fase de recurso.",
+    "Al último órgano jurisdiccional que haya conocido del asunto, cualquiera que haya sido la instancia.",
+    "Al órgano jurisdiccional superior jerárquico de aquel que hubiera dictado la resolución ejecutada."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 29,
+   "enun": "Una sentencia firme condena a una Administración pública a reconocer a un funcionario el grado personal que le corresponde. Comunicada la sentencia al órgano responsable de su cumplimiento, la Administración no procede voluntariamente a ejecutarla. De acuerdo con la LJCA, ¿cuánto tiempo deberá transcurrir para que el interesado pueda instar su ejecución forzosa?",
+   "opts": [
+    "Diez días.",
+    "Un mes.",
+    "Dos meses.",
+    "Tres meses."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 30,
+   "enun": "De acuerdo con la LJCA, ¿cuál es, con carácter general, el plazo para interponer el recurso contencioso-administrativo por el procedimiento especial para la protección de los derechos fundamentales de la persona?",
+   "opts": [
+    "Diez días.",
+    "Quince días.",
+    "Veinte días.",
+    "Dos meses."
+   ],
+   "c": 0,
+   "razon": ""
+  }
+ ]
+}

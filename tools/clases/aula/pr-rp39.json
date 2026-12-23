@@ -1,0 +1,247 @@
+{
+ "name": "rp39",
+ "title": "Examen nº 7 Responsabilidad patrimonial (Ley 39/2015)",
+ "caso": "",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "Conforme a la sistemática de las Leyes 39/2015 y 40/2015, ¿cómo se distribuye la regulación de la responsabilidad patrimonial de las Administraciones Públicas?",
+   "opts": [
+    "La Ley 39/2015 regula tanto sus principios generales como sus especialidades procedimentales.",
+    "La Ley 39/2015 integra sus especialidades procedimentales y la Ley 40/2015 regula sus principios generales.",
+    "La Ley 39/2015 regula sus principios generales y la Ley 40/2015 integra sus especialidades procedimentales.",
+    "La Ley 40/2015 regula tanto sus principios generales como sus especialidades procedimentales."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "De acuerdo con la Ley 39/2015, ¿cómo podrá iniciarse el procedimiento de responsabilidad patrimonial de las Administraciones Públicas?",
+   "opts": [
+    "Solo de oficio, por acuerdo del órgano competente.",
+    "Solo a solicitud del interesado.",
+    "De oficio o a solicitud del interesado.",
+    "De oficio si el daño deriva del funcionamiento anormal de los servicios públicos; en los demás casos, a solicitud del interesado."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "En los procedimientos de responsabilidad patrimonial iniciados de oficio a petición razonada de otro órgano, esta deberá expresar, entre otros extremos:",
+   "opts": [
+    "La lesión producida, individualizada en una persona o grupo de personas.",
+    "La relación de causalidad entre la lesión producida y la actuación dolosa o negligente de una autoridad o empleado público.",
+    "La cuantía y el modo de la indemnización.",
+    "En caso de daños de carácter físico o psíquico, el momento de la curación o la determinación del alcance de las secuelas."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "Lucía sufrió lesiones físicas al caer en unas dependencias públicas el 10 de enero de 2025 y recibió el alta médica por curación el 18 de septiembre de 2025. El 8 de julio de 2026, el órgano competente acordó iniciar de oficio un procedimiento de responsabilidad patrimonial. ¿Fue correcta la iniciación?",
+   "opts": [
+    "No, porque la Administración solo podría iniciar de oficio el procedimiento una vez prescrito el derecho de Lucía a reclamar.",
+    "No, porque el plazo para iniciarlo finalizó el 18 de marzo de 2026.",
+    "No, porque el plazo para iniciarlo finalizó el 10 de enero de 2026.",
+    "Sí, porque el derecho de Lucía a reclamar no prescribía hasta el 18 de septiembre de 2026."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "El 8 de julio de 2026, el órgano competente acordó iniciar de oficio un procedimiento de responsabilidad patrimonial. El acuerdo fue notificado a la particular presuntamente lesionada el 14 de julio de 2026. Si no se produce ninguna suspensión ni ampliación del plazo, ¿cuál será el último día del plazo máximo para resolver y notificar la resolución?",
+   "opts": [
+    "El 14 de enero de 2027, al cumplirse seis meses desde la notificación del acuerdo de iniciación.",
+    "El 8 de julio de 2027, al cumplirse un año desde el acuerdo de iniciación.",
+    "El 8 de enero de 2027, al cumplirse seis meses desde el acuerdo de iniciación.",
+    "El 14 de julio de 2027, al cumplirse un año desde la notificación del acuerdo de iniciación."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "En un procedimiento de responsabilidad patrimonial iniciado de oficio, ¿qué plazo deberá concederse al particular presuntamente lesionado, una vez notificado el acuerdo de iniciación, para aportar alegaciones, documentos o información y proponer las pruebas pertinentes, y qué ocurrirá si no se persona?",
+   "opts": [
+    "Diez días, quedando suspendido el procedimiento hasta que se persone.",
+    "Quince días, instruyéndose el procedimiento aunque no se persone.",
+    "Quince días, quedando suspendido el procedimiento hasta que se persone.",
+    "Diez días, instruyéndose el procedimiento aunque no se persone."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 7,
+   "enun": "El 12 de febrero de 2025, durante la ejecución de unas obras municipales, resultó dañada una conducción soterrada que daba servicio a la vivienda de Marta. El daño permaneció oculto y su efecto lesivo no se manifestó hasta el 18 de septiembre de 2025, cuando aparecieron graves humedades en la vivienda. ¿Cuál será el último día para presentar la correspondiente reclamación de responsabilidad patrimonial?",
+   "opts": [
+    "El 12 de agosto de 2025.",
+    "El 12 de febrero de 2026.",
+    "El 18 de marzo de 2026.",
+    "El 18 de septiembre de 2026."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 8,
+   "enun": "El 13 de enero de 2025, una Dirección General dictó una resolución por la que denegó a Clara una autorización administrativa. Interpuesto recurso de alzada, este fue estimado mediante resolución de 17 de marzo de 2025, que anuló el acto impugnado y fue notificada a Clara el 20 de marzo de 2025. Al no ser impugnada judicialmente, la resolución adquirió firmeza el 21 de mayo de 2025. En el supuesto de que procediera reconocer el derecho a una indemnización por la anulación del acto, ¿cuál sería el último día para presentar la reclamación de responsabilidad patrimonial?",
+   "opts": [
+    "El 13 de enero de 2026.",
+    "El 17 de marzo de 2026.",
+    "El 20 de marzo de 2026.",
+    "El 21 de mayo de 2026."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 9,
+   "enun": "Laura formuló una reclamación de responsabilidad patrimonial del Estado por el funcionamiento anormal de la Administración de Justicia, solicitando una indemnización de 50.000 euros. Además del informe del servicio cuyo funcionamiento hubiera ocasionado la presunta lesión indemnizable, ¿qué otros informes o dictámenes deberán solicitarse preceptivamente?",
+   "opts": [
+    "Únicamente el dictamen del Consejo de Estado.",
+    "Únicamente el informe del Consejo General del Poder Judicial.",
+    "El dictamen del Consejo de Estado y el informe del Consejo General del Poder Judicial.",
+    "El informe del Ministerio Fiscal y el informe del Consejo General del Poder Judicial."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 10,
+   "enun": "En un procedimiento de responsabilidad patrimonial en el que resulte preceptivo el dictamen del Consejo de Estado, ¿en qué momento procedimental se efectuará la remisión de la propuesta correspondiente al órgano competente para solicitarlo?",
+   "opts": [
+    "En el plazo de cinco días a contar desde la finalización del trámite de audiencia.",
+    "En el plazo de diez días a contar desde la finalización del trámite de audiencia.",
+    "En el plazo de quince días a contar desde la finalización del trámite de audiencia.",
+    "Con anterioridad a la celebración del trámite de audiencia."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 11,
+   "enun": "Cuando, de acuerdo con el artículo 81 de la Ley 39/2015, proceda solicitar el dictamen del Consejo de Estado, ¿en qué plazo máximo deberá emitirse y qué efecto producirá su solicitud sobre el plazo para dictar resolución?",
+   "opts": [
+    "Deberá emitirse en dos meses y el plazo para dictar resolución quedará suspendido durante un máximo de dos meses.",
+    "Deberá emitirse en dos meses y el plazo para dictar resolución podrá suspenderse durante un máximo de tres meses.",
+    "Deberá emitirse en tres meses y el plazo para dictar resolución quedará suspendido durante un máximo de dos meses.",
+    "Deberá emitirse en tres meses y el plazo para dictar resolución podrá suspenderse durante un máximo de tres meses."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 12,
+   "enun": "Cuando, de acuerdo con el artículo 81 de la Ley 39/2015, proceda solicitar el informe del Consejo General del Poder Judicial, ¿en qué plazo máximo deberá evacuarse y qué efecto producirá su solicitud sobre el plazo para dictar resolución?",
+   "opts": [
+    "Deberá evacuarse en dos meses y el plazo para dictar resolución quedará suspendido durante un máximo de dos meses.",
+    "Deberá evacuarse en dos meses y el plazo para dictar resolución podrá suspenderse durante un máximo de tres meses.",
+    "Deberá evacuarse en tres meses y el plazo para dictar resolución quedará suspendido durante un máximo de dos meses.",
+    "Deberá evacuarse en tres meses y el plazo para dictar resolución podrá suspenderse durante un máximo de tres meses."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 13,
+   "enun": "Clara acudió a las dependencias de la Dirección General de Trabajo, dependiente de la Secretaría de Estado de Trabajo del Ministerio de Trabajo y Economía Social. Debido al funcionamiento defectuoso de una puerta automática, sufrió lesiones en una mano, por lo que formuló una reclamación de responsabilidad patrimonial. ¿A qué órgano corresponderá resolverla?",
+   "opts": [
+    "A la Dirección General de Trabajo.",
+    "A la Secretaría de Estado de Trabajo.",
+    "Al Ministro de Trabajo y Economía Social.",
+    "Al Consejo de Ministros."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 14,
+   "enun": "En un procedimiento de responsabilidad patrimonial iniciado a solicitud de interesado, ¿cuál es el plazo máximo para resolver y notificar?",
+   "opts": [
+    "Seis meses; vencido el plazo sin resolución expresa notificada, podrá entenderse estimada la reclamación.",
+    "Seis meses; vencido el plazo sin resolución expresa notificada, podrá entenderse desestimada la reclamación.",
+    "Tres meses; vencido el plazo sin resolución expresa notificada, podrá entenderse estimada la reclamación.",
+    "Tres meses; vencido el plazo sin resolución expresa notificada, podrá entenderse desestimada la reclamación."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 15,
+   "enun": "Elena reclamó a la Administración General del Estado una indemnización de 80.000 euros por responsabilidad patrimonial. El procedimiento concluyó mediante la formalización de un acuerdo entre las partes. Señale la afirmación correcta:",
+   "opts": [
+    "El acuerdo debe fijar la cuantía y el modo de la indemnización.",
+    "Al tratarse de una terminación convencional, no resulta preceptivo solicitar el dictamen del Consejo de Estado.",
+    "El acuerdo de terminación convencional, que no pone fin a la vía administrativa, es susceptible de recurso de alzada.",
+    "La terminación convencional únicamente es posible en procedimientos iniciados de oficio."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 16,
+   "enun": "Conforme al artículo 96 de la LPACAP, ¿en qué momento puede acordarse la tramitación simplificada de un procedimiento de responsabilidad patrimonial?",
+   "opts": [
+    "Antes de su inicio, sin que quepa oposición expresa de los interesados.",
+    "Antes de su inicio, pudiendo los interesados formular oposición expresa.",
+    "Una vez iniciado, sin que quepa oposición expresa de los interesados.",
+    "Una vez iniciado, pudiendo los interesados formular oposición expresa."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 17,
+   "enun": "La Administración General del Estado acuerda tramitar de forma simplificada una reclamación de responsabilidad patrimonial por importe de 60.000 euros. En relación con el dictamen del Consejo de Estado, señale la afirmación correcta:",
+   "opts": [
+    "Deberá emitirse en el plazo de quince días.",
+    "En el expediente remitido al Consejo de Estado no será preciso incluir una propuesta de resolución.",
+    "Desde que se solicite hasta que sea emitido se producirá la suspensión automática del plazo para resolver.",
+    "La necesidad de solicitar el dictamen obligará a continuar el procedimiento con arreglo a la tramitación ordinaria."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 18,
+   "enun": "En un procedimiento de responsabilidad patrimonial iniciado de oficio, en el que ha comparecido el interesado, transcurre el plazo máximo sin que se haya dictado y notificado resolución expresa ni formalizado, en su caso, el correspondiente acuerdo. ¿Qué consecuencia producirá el vencimiento del plazo y qué recurso podrá interponer en vía administrativa?",
+   "opts": [
+    "El interesado podrá entender desestimada su pretensión e interponer recurso de alzada.",
+    "El interesado podrá entender desestimada su pretensión e interponer recurso potestativo de reposición.",
+    "Se producirá la caducidad del procedimiento y contra la resolución que la declare procederá recurso de alzada.",
+    "Se producirá la caducidad del procedimiento y contra la resolución que la declare procederá recurso potestativo de reposición."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 19,
+   "enun": "¿Cuál de los siguientes órganos jurisdiccionales no podría conocer, en única o primera instancia, de un recurso contencioso-administrativo frente a una resolución en materia de responsabilidad patrimonial dictada en el ámbito de la Administración General del Estado?",
+   "opts": [
+    "La Sala de lo Contencioso-Administrativo del Tribunal Supremo.",
+    "La Sala de lo Contencioso-Administrativo de la Audiencia Nacional.",
+    "Los Juzgados Centrales de lo Contencioso-Administrativo.",
+    "Los Juzgados de lo Contencioso-Administrativo."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 20,
+   "enun": "Un ministro dicta resolución en un procedimiento de responsabilidad patrimonial. Si el interesado decide interponer directamente recurso contencioso-administrativo, ¿a partir de qué cuantía será competente la Sala de lo Contencioso-Administrativo de la Audiencia Nacional para conocer del recurso?",
+   "opts": [
+    "30.000 euros.",
+    "30.050 euros.",
+    "30.050,01 euros.",
+    "50.000 euros."
+   ],
+   "c": 2,
+   "razon": ""
+  }
+ ]
+}
