@@ -356,6 +356,72 @@
    "texto": "Alonso Rodríguez, actuando en nombre de Investigaciones Aplicadas, S.L., presentó el 15 de enero de 2026, en el Registro Electrónico General de la Junta de Andalucía, solicitud de autorización para desarrollar actividades de investigación en materia energética. \nLa actividad objeto de autorización no supone transferir al solicitante facultades relativas al dominio público o al servicio público ni implica el ejercicio de actividades que pudieran dañar el medio ambiente.\nLa competencia para tramitar el procedimiento corresponde a la Secretaría General Técnica del Ministerio de Ciencia e Innovación y Universidades, mientras que la competencia para resolver está atribuida a la Dirección General de Planificación, órgano jerárquicamente dependiente de la Secretaría de Estado de Ciencia, Innovación y Universidades.\nLa normativa reguladora del procedimiento, el Real Decreto 847/2022, de 14 de septiembre, por el que se desarrolla la Ley del Sector Energético, establece el plazo máximo que, conforme a la Ley 39/2015, puede fijar una disposición de esta naturaleza para resolver y notificar la resolución. \nLa solicitud de autorización tuvo entrada en el Registro Electrónico General de la Administración General del Estado el 20 de marzo de 2026, si bien su tramitación no se inició hasta el día 31 de dicho mes.\nEn relación con el supuesto planteado se formulan las siguientes preguntas:",
    "clase": 9,
    "orden": 9
+  },
+  "c10-e1": {
+   "id": "c10-e1",
+   "titulo": "Ejercicio 1 · Convenios entre Administraciones: tipos, tramitación, duración y extinción (Ley 40/2015, arts. 47 a 53)",
+   "texto": "",
+   "clase": 10,
+   "orden": 1,
+   "corto": true,
+   "test": "Ejercicio 1 · Convenios entre Administraciones: tipos, tramitación, duración y extinción (Ley 40/2015, arts. 47 a 53)"
+  },
+  "c10-e2": {
+   "id": "c10-e2",
+   "titulo": "Ejercicio 2 · Sector público institucional estatal: quién es quién (Ley 40/2015, arts. 84 a 137)",
+   "texto": "",
+   "clase": 10,
+   "orden": 2,
+   "corto": true,
+   "test": "Ejercicio 2 · Sector público institucional estatal: quién es quién (Ley 40/2015, arts. 84 a 137)"
+  },
+  "c10-e3": {
+   "id": "c10-e3",
+   "titulo": "Ejercicio 3 · Sector público institucional estatal: cómo se crea, transforma o fusiona cada entidad (Ley 40/2015, arts. 87 a 137)",
+   "texto": "",
+   "clase": 10,
+   "orden": 3,
+   "corto": true,
+   "test": "Ejercicio 3 · Sector público institucional estatal: cómo se crea, transforma o fusiona cada entidad (Ley 40/2015, arts. 87 a 137)"
+  },
+  "c10-e4": {
+   "id": "c10-e4",
+   "titulo": "Ejercicio 4 · Sector público institucional estatal: verdadero o falso (Ley 40/2015, arts. 82 a 137)",
+   "texto": "",
+   "clase": 10,
+   "orden": 4,
+   "corto": true,
+   "test": "Ejercicio 4 · Sector público institucional estatal: verdadero o falso (Ley 40/2015, arts. 82 a 137)"
+  },
+  "c10-e5": {
+   "id": "c10-e5",
+   "titulo": "Ejercicio 5 · Colaboración o cooperación entre Administraciones (Ley 40/2015, arts. 142 y 144)",
+   "texto": "",
+   "clase": 10,
+   "orden": 5,
+   "corto": true,
+   "test": "Ejercicio 5 · Colaboración o cooperación entre Administraciones (Ley 40/2015, arts. 142 y 144)"
+  },
+  "c10-e6": {
+   "id": "c10-e6",
+   "titulo": "Ejercicio 6 · Órganos de cooperación: multilaterales o bilaterales, generales o sectoriales (Ley 40/2015, arts. 146 a 154)",
+   "texto": "Señala dos respuestas correctas seleccionando entre si el órgano es: Multilateral o Bilateral; Ámbito General o Sectorial.",
+   "clase": 10,
+   "orden": 6
+  },
+  "c10-sup13": {
+   "id": "c10-sup13",
+   "titulo": "Supuesto 13 · Acuerdo entre el INAP y la Oficina de Patentes y Marcas: un convenio paso a paso (Ley 40/2015, arts. 47 a 53)",
+   "texto": "Se firma un acuerdo con efectos jurídicos entre el Instituto Nacional de Administración Pública (INAP) y la Oficina Española de Patentes y Marcas Organismo Autónomo para la cesión de uso de los servicios de la plataforma de formación basada en Moodle del INAP.\nTeniendo como fin común impulsar procesos de enseñanza y aprendizaje que contribuyan a dotar a las Administraciones públicas de personas competentes.\nDicho acuerdo fue firmado el 6 de mayo de 2026 entre la directora del INAP y el presidente de la Oficina Española de Patentes y Marcas O.A.\nSe inscribió en el Registro Electrónico Estatal de Órganos e Instrumentos de Cooperación del Sector Público Estatal, en el plazo de 5 días hábiles desde su formalización, con fecha 13 de mayo de 2026.\nPublicándose en el BOE con fecha 20 de mayo de 2026, en el plazo de 10 días hábiles desde su formalización. La duración se ha establecido en 4 años.\nSe establecen unos compromisos económicos de 550.000 euros.",
+   "clase": 10,
+   "orden": 7
+  },
+  "c10-sup14": {
+   "id": "c10-sup14",
+   "titulo": "Supuesto 14 · Reorganización de entidades y coordinación digital: sector público institucional y relaciones interadministrativas (Ley 40/2015, arts. 84 a 154)",
+   "texto": "En el Ministerio de Política Territorial y Administración Pública se ha puesto en marcha un programa destinado a mejorar la coordinación entre las distintas Administraciones Públicas en materia de servicios públicos digitales.\nPara desarrollar determinadas actuaciones, se plantea la reorganización de varias entidades del sector público institucional estatal.\nEn primer lugar, se propone que un organismo autónomo estatal pase a ser Agencia Estatal para mejorar la coordinación de sus actividades con las políticas desarrolladas por dicho departamento.\nAsimismo, se estudia la posibilidad de que una entidad pública empresarial que desarrolla actividades susceptibles de contraprestación económica modifique parte de su actividad para adaptarse a las nuevas necesidades del sector público.\nParalelamente, se plantea la creación de una fundación del sector público estatal destinada a promover proyectos de investigación y colaboración entre universidades, Administraciones Públicas y empresas. \nPor otra parte, el Ministerio participa en un consorcio junto con varias Comunidades Autónomas y entidades locales para desarrollar conjuntamente un sistema de intercambio de información administrativa.\nEn relación con las actuaciones de coordinación territorial, se convoca una Conferencia Sectorial de Transformación Digital, en la que participan representantes de la Administración General del Estado y de las Comunidades Autónomas.\nFinalmente, varias Administraciones manifiestan su intención de establecer mecanismos permanentes de colaboración para intercambiar información y facilitar el ejercicio de sus respectivas competencias.\nA la vista de la situación descrita, y de acuerdo con la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, conteste a las siguientes preguntas.",
+   "clase": 10,
+   "orden": 8
   }
  },
  "preguntas": [
@@ -35936,6 +36002,1204 @@
     "Un mes desde su admisión a trámite."
    ],
    "caso": "c09-mini7"
+  },
+  {
+   "id": "c10-e1-001",
+   "origen": "practicas",
+   "test": "Ejercicio 1 · Convenios entre Administraciones: tipos, tramitación, duración y extinción (Ley 40/2015, arts. 47 a 53)",
+   "n": 1,
+   "enunciado": "Señale la respuesta incorrecta:",
+   "opciones": [
+    "Se consideran convenios intradministrativos los firmados entre organismos públicos y entidades de derecho público vinculados o dependientes de una misma Administración Pública.",
+    "Se consideran convenios intradministrativos firmados entre dos o más Administraciones Públicas, u organismos públicos o entidades de derecho público vinculados o dependientes de distintas Administraciones públicas."
+   ]
+  },
+  {
+   "id": "c10-e1-002",
+   "origen": "practicas",
+   "test": "Ejercicio 1 · Convenios entre Administraciones: tipos, tramitación, duración y extinción (Ley 40/2015, arts. 47 a 53)",
+   "n": 2,
+   "enunciado": "Señale la respuesta incorrecta:",
+   "opciones": [
+    "Los convenios podrán tener por objeto prestaciones propias de los contratos. En tal caso, su naturaleza y régimen jurídico se ajustará a lo previsto en la legislación de contratos del sector público.",
+    "No tienen la consideración de convenios los Protocolos Generales de Actuación."
+   ]
+  },
+  {
+   "id": "c10-e1-003",
+   "origen": "practicas",
+   "test": "Ejercicio 1 · Convenios entre Administraciones: tipos, tramitación, duración y extinción (Ley 40/2015, arts. 47 a 53)",
+   "n": 3,
+   "enunciado": "Señale la respuesta correcta:",
+   "opciones": [
+    "En un Organismo Autónomo el competente para firmar un Convenio será el ministro al que este adscrito dicho organismo.",
+    "En una entidad pública empresarial podrá celebrar convenios el presidente o director de dicha entidad."
+   ]
+  },
+  {
+   "id": "c10-e1-004",
+   "origen": "practicas",
+   "test": "Ejercicio 1 · Convenios entre Administraciones: tipos, tramitación, duración y extinción (Ley 40/2015, arts. 47 a 53)",
+   "n": 4,
+   "enunciado": "Señale la respuesta incorrecta:",
+   "opciones": [
+    "Los convenios se perfeccionan una vez inscritos en el Registro Electrónico estatal de Órganos e Instrumentos de Cooperación del sector público estatal.",
+    "Los convenios serán eficaces una vez inscritos en el Registro Electrónico estatal de Órganos e Instrumentos de Cooperación del sector público estatal."
+   ]
+  },
+  {
+   "id": "c10-e1-005",
+   "origen": "practicas",
+   "test": "Ejercicio 1 · Convenios entre Administraciones: tipos, tramitación, duración y extinción (Ley 40/2015, arts. 47 a 53)",
+   "n": 5,
+   "enunciado": "Señale la respuesta correcta:",
+   "opciones": [
+    "Los convenios suscritos por la AGE facultativamente podrán ser publicados en el BOE en el plazo de 10 días hábiles desde su formalización.",
+    "El plazo para inscribir un convenio de la AGE en el Registro Electrónico estatal de Órganos e Instrumentos de Cooperación del sector público estatal es de 5 días hábiles."
+   ]
+  },
+  {
+   "id": "c10-e1-006",
+   "origen": "practicas",
+   "test": "Ejercicio 1 · Convenios entre Administraciones: tipos, tramitación, duración y extinción (Ley 40/2015, arts. 47 a 53)",
+   "n": 6,
+   "enunciado": "Señale la respuesta correcta:",
+   "opciones": [
+    "Es un trámite preceptivo la realización de una memoria donde se analice su necesidad y oportunidad, su impacto económico, el carácter no contractual de la actividad en cuestión.",
+    "Solo es necesario la autorización previa del Ministerio de Hacienda y Función Pública para la prórroga de los convenios."
+   ]
+  },
+  {
+   "id": "c10-e1-007",
+   "origen": "practicas",
+   "test": "Ejercicio 1 · Convenios entre Administraciones: tipos, tramitación, duración y extinción (Ley 40/2015, arts. 47 a 53)",
+   "n": 7,
+   "enunciado": "Señale la respuesta incorrecta:",
+   "opciones": [
+    "Los informes que sean preceptivos para suscribir un convenio de la AGE deberán deberán emitirse en un plazo máximo de siete días hábiles desde su solicitud y siempre antes de proceder al perfeccionamiento del convenio.",
+    "Los convenios que suscriba la Administración General del Estado se acompañarán de informe de su servicio jurídico y autorización del Ministerio de Presidencia."
+   ]
+  },
+  {
+   "id": "c10-e1-008",
+   "origen": "practicas",
+   "test": "Ejercicio 1 · Convenios entre Administraciones: tipos, tramitación, duración y extinción (Ley 40/2015, arts. 47 a 53)",
+   "n": 8,
+   "enunciado": "Señale la respuesta correcta:",
+   "opciones": [
+    "Los convenios deberán tener una duración determinada, que podrá ser superior a 4 años, salvo que normativamente se prevea un plazo superior.",
+    "La prórroga de un convenio deberá ser comunicada al Registro Electrónico Estatal de Órganos e Instrumentos de Cooperación."
+   ]
+  },
+  {
+   "id": "c10-e1-009",
+   "origen": "practicas",
+   "test": "Ejercicio 1 · Convenios entre Administraciones: tipos, tramitación, duración y extinción (Ley 40/2015, arts. 47 a 53)",
+   "n": 9,
+   "enunciado": "Señale la respuesta incorrecta:",
+   "opciones": [
+    "Antes de la finalización del plazo, los firmantes del convenio podrán acordar unilateralmente su prórroga por un periodo de hasta 4 años adicionales, o su extinción.",
+    "Los convenios se extinguen por el cumplimiento de las actuaciones que constituyen su objeto, o por incurrir en causa de resolución."
+   ]
+  },
+  {
+   "id": "c10-e1-010",
+   "origen": "practicas",
+   "test": "Ejercicio 1 · Convenios entre Administraciones: tipos, tramitación, duración y extinción (Ley 40/2015, arts. 47 a 53)",
+   "n": 10,
+   "enunciado": "Señale la respuesta incorrecta:",
+   "opciones": [
+    "Es causa de resolución de un convenio el transcurso del plazo de vigencia del mismo, sin haberse acordado la prórroga.",
+    "Es causa de resolución de un convenio la decisión administrativa declaratoria de la anulabilidad del convenio."
+   ]
+  },
+  {
+   "id": "c10-e1-011",
+   "origen": "practicas",
+   "test": "Ejercicio 1 · Convenios entre Administraciones: tipos, tramitación, duración y extinción (Ley 40/2015, arts. 47 a 53)",
+   "n": 11,
+   "enunciado": "Señale la respuesta correcta:",
+   "opciones": [
+    "Deberán remitirse electrónicamente a la IGAE, los convenios cuyos compromisos económicos superen 600.000 euros.",
+    "Los convenios que no tengan compromisos económicos no son necesarios que se remitan al Tribunal de Cuentas."
+   ]
+  },
+  {
+   "id": "c10-e1-012",
+   "origen": "practicas",
+   "test": "Ejercicio 1 · Convenios entre Administraciones: tipos, tramitación, duración y extinción (Ley 40/2015, arts. 47 a 53)",
+   "n": 12,
+   "enunciado": "Señale la respuesta correcta:",
+   "opciones": [
+    "La creación, modificación o extinción de los órganos de cooperación de la AGE deberá ser comunicada al Registro Electrónico estatal de Órganos e Instrumentos de Cooperación en el plazo de diez días desde que ocurra el hecho inscribible.",
+    "El Registro Electrónico estatal de Órganos e Instrumentos de Cooperación será dependiente de la Secretaría de Estado de Administraciones Públicas."
+   ]
+  },
+  {
+   "id": "c10-e2-001",
+   "origen": "practicas",
+   "test": "Ejercicio 2 · Sector público institucional estatal: quién es quién (Ley 40/2015, arts. 84 a 137)",
+   "n": 1,
+   "enunciado": "Entidades de derecho Público creadas para la realización de actividades administrativas, sean de fomento, prestación o de gestión de servicios públicos o de producción de bienes de interés público susceptibles de contraprestación; actividades de contenido económico reservadas a las Administraciones Públicas; así como la supervisión o regulación de sectores económicos, y cuyas características justifiquen su organización en régimen de descentralización funcional o de independencia.",
+   "opciones": [
+    "Organismos autónomos.",
+    "Agencias Estatales.",
+    "Organismos Públicos.",
+    "Sociedad Mercantil Estatal."
+   ]
+  },
+  {
+   "id": "c10-e2-002",
+   "origen": "practicas",
+   "test": "Ejercicio 2 · Sector público institucional estatal: quién es quién (Ley 40/2015, arts. 84 a 137)",
+   "n": 2,
+   "enunciado": "Son las entidades de derecho público que tienen atribuidas funciones de regulación o supervisión de carácter externo, sobre sectores económicos o actividades determinadas, por requerir su desempeño de independencia funcional, o una especial autonomía respecto de la AGE.",
+   "opciones": [
+    "Agencias estatales.",
+    "Las autoridades administrativas independientes.",
+    "Las sociedades mercantiles estatales.",
+    "Los consorcios."
+   ]
+  },
+  {
+   "id": "c10-e2-003",
+   "origen": "practicas",
+   "test": "Ejercicio 2 · Sector público institucional estatal: quién es quién (Ley 40/2015, arts. 84 a 137)",
+   "n": 3,
+   "enunciado": "Entidades de derecho público que se financian con ingresos de mercado, y que, junto con el ejercicio de potestades administrativas, desarrollan actividades prestacionales, de gestión de servicios públicos, o de producción de bienes de interés público susceptibles de contraprestación.",
+   "opciones": [
+    "Organismos autónomos.",
+    "Agencias Estatales.",
+    "Las autoridades administrativas independientes.",
+    "Entidad Pública Empresarial."
+   ]
+  },
+  {
+   "id": "c10-e2-004",
+   "origen": "practicas",
+   "test": "Ejercicio 2 · Sector público institucional estatal: quién es quién (Ley 40/2015, arts. 84 a 137)",
+   "n": 4,
+   "enunciado": "Entidades de derecho público, con personalidad jurídica propia y diferenciada, creadas por varias Adm. Públicas o entidades del sector público institucional entre sí, o con participación de entidades privadas, para el desarrollo de actividades de interés común a todas ellas dentro de sus competencias. Podrán realizar actividades de fomento, prestacionales, de gestión común de servicios público.",
+   "opciones": [
+    "Agencias estatales.",
+    "Las autoridades administrativas independientes.",
+    "Organismos autónomos.",
+    "Los consorcios."
+   ]
+  },
+  {
+   "id": "c10-e2-005",
+   "origen": "practicas",
+   "test": "Ejercicio 2 · Sector público institucional estatal: quién es quién (Ley 40/2015, arts. 84 a 137)",
+   "n": 5,
+   "enunciado": "Entidades de derecho público que desarrollan actividades propias de la Administración Pública de fomento, prestacionales, de gestión de servicios públicos o de producción de bienes de interés público susceptibles de contraprestación. En calidad de organizaciones instrumentales, diferenciadas y dependientes.",
+   "opciones": [
+    "Agencias estatales.",
+    "Las autoridades administrativas independientes.",
+    "Organismos autónomos.",
+    "Los consorcios."
+   ]
+  },
+  {
+   "id": "c10-e2-006",
+   "origen": "practicas",
+   "test": "Ejercicio 2 · Sector público institucional estatal: quién es quién (Ley 40/2015, arts. 84 a 137)",
+   "n": 6,
+   "enunciado": "Las que realizan actividades sin ánimo de lucro, para el cumplimiento de fines de interés general, con independencia de que el servicio se preste de forma gratuita o mediante contraprestación.",
+   "opciones": [
+    "Agencias estatales.",
+    "Las autoridades administrativas independientes",
+    "Fondos sin personalidad jurídica.",
+    "Fundación Estatal."
+   ]
+  },
+  {
+   "id": "c10-e2-007",
+   "origen": "practicas",
+   "test": "Ejercicio 2 · Sector público institucional estatal: quién es quién (Ley 40/2015, arts. 84 a 137)",
+   "n": 7,
+   "enunciado": "Masa de bienes y recursos públicos, creada por una ley y adscrita a la Administración General del Estado, que carece de personalidad jurídica.",
+   "opciones": [
+    "Agencias estatales.",
+    "Las autoridades administrativas independientes.",
+    "Fondos sin personalidad jurídica.",
+    "Fundación Estatal."
+   ]
+  },
+  {
+   "id": "c10-e2-008",
+   "origen": "practicas",
+   "test": "Ejercicio 2 · Sector público institucional estatal: quién es quién (Ley 40/2015, arts. 84 a 137)",
+   "n": 8,
+   "enunciado": "Entidad de derecho público facultada para ejercer potestades administrativas, creadas por el Gobierno para el cumplimiento de los programas correspondientes a las políticas públicas. Están dotadas de los mecanismos de autonomía funcional, responsabilidad por la gestión y control de resultados.",
+   "opciones": [
+    "Agencias estatales.",
+    "Las autoridades administrativas independientes.",
+    "Organismo autónomo.",
+    "Fundación Estatal."
+   ]
+  },
+  {
+   "id": "c10-e2-009",
+   "origen": "practicas",
+   "test": "Ejercicio 2 · Sector público institucional estatal: quién es quién (Ley 40/2015, arts. 84 a 137)",
+   "n": 9,
+   "enunciado": "Entidad privada en que la participación directa de la AGE o alguna de las entidades del sector público estatal, incluidas las sociedades mercantiles estatales sea superior al 50 por 100.",
+   "opciones": [
+    "Agencias estatales.",
+    "Las autoridades administrativas independientes.",
+    "Las sociedades mercantiles estatales.",
+    "Los consorcios."
+   ]
+  },
+  {
+   "id": "c10-e2-010",
+   "origen": "practicas",
+   "test": "Ejercicio 2 · Sector público institucional estatal: quién es quién (Ley 40/2015, arts. 84 a 137)",
+   "n": 10,
+   "enunciado": "Aquellas instituciones de educación superior de titularidad pública cuya gestión y competencias no han sido transferidas a las comunidades autónomas, dependiendo directamente del Estado.",
+   "opciones": [
+    "Las autoridades administrativas independientes.",
+    "Fondos sin personalidad jurídica.",
+    "Universidad pública no transferida.",
+    "Fundación Estatal."
+   ]
+  },
+  {
+   "id": "c10-e3-001",
+   "origen": "practicas",
+   "test": "Ejercicio 3 · Sector público institucional estatal: cómo se crea, transforma o fusiona cada entidad (Ley 40/2015, arts. 87 a 137)",
+   "n": 1,
+   "enunciado": "Creación sociedad mercantil estatal.",
+   "opciones": [
+    "Ley.",
+    "Acuerdo de Consejo de Ministros.",
+    "Real Decreto.",
+    "Convenio."
+   ]
+  },
+  {
+   "id": "c10-e3-002",
+   "origen": "practicas",
+   "test": "Ejercicio 3 · Sector público institucional estatal: cómo se crea, transforma o fusiona cada entidad (Ley 40/2015, arts. 87 a 137)",
+   "n": 2,
+   "enunciado": "Transformación Organismo autónomo en entidad pública empresarial.",
+   "opciones": [
+    "Ley.",
+    "Acuerdo de Consejo de Ministros.",
+    "Real Decreto.",
+    "Convenio."
+   ]
+  },
+  {
+   "id": "c10-e3-003",
+   "origen": "practicas",
+   "test": "Ejercicio 3 · Sector público institucional estatal: cómo se crea, transforma o fusiona cada entidad (Ley 40/2015, arts. 87 a 137)",
+   "n": 3,
+   "enunciado": "Creación Consorcio:",
+   "opciones": [
+    "Ley.",
+    "Acuerdo de Consejo de Ministros.",
+    "Real Decreto.",
+    "Convenio."
+   ]
+  },
+  {
+   "id": "c10-e3-004",
+   "origen": "practicas",
+   "test": "Ejercicio 3 · Sector público institucional estatal: cómo se crea, transforma o fusiona cada entidad (Ley 40/2015, arts. 87 a 137)",
+   "n": 4,
+   "enunciado": "Fusión de dos entidades públicas empresariales.",
+   "opciones": [
+    "Ley.",
+    "Acuerdo de Consejo de Ministros.",
+    "Norma reglamentaria.",
+    "Convenio."
+   ]
+  },
+  {
+   "id": "c10-e3-005",
+   "origen": "practicas",
+   "test": "Ejercicio 3 · Sector público institucional estatal: cómo se crea, transforma o fusiona cada entidad (Ley 40/2015, arts. 87 a 137)",
+   "n": 5,
+   "enunciado": "Creación de Organismo Autónomo.",
+   "opciones": [
+    "Ley.",
+    "Acuerdo de Consejo de Ministros.",
+    "Real Decreto.",
+    "Convenio."
+   ]
+  },
+  {
+   "id": "c10-e3-006",
+   "origen": "practicas",
+   "test": "Ejercicio 3 · Sector público institucional estatal: cómo se crea, transforma o fusiona cada entidad (Ley 40/2015, arts. 87 a 137)",
+   "n": 6,
+   "enunciado": "Estatutos de un Organismo Público.",
+   "opciones": [
+    "Ley.",
+    "Acuerdo de Consejo de Ministros.",
+    "Real Decreto.",
+    "Convenio."
+   ]
+  },
+  {
+   "id": "c10-e3-007",
+   "origen": "practicas",
+   "test": "Ejercicio 3 · Sector público institucional estatal: cómo se crea, transforma o fusiona cada entidad (Ley 40/2015, arts. 87 a 137)",
+   "n": 7,
+   "enunciado": "Transformación fundación en Agencia estatal.",
+   "opciones": [
+    "Ley.",
+    "Acuerdo de Consejo de Ministros.",
+    "Real Decreto.",
+    "Convenio."
+   ]
+  },
+  {
+   "id": "c10-e3-008",
+   "origen": "practicas",
+   "test": "Ejercicio 3 · Sector público institucional estatal: cómo se crea, transforma o fusiona cada entidad (Ley 40/2015, arts. 87 a 137)",
+   "n": 8,
+   "enunciado": "Creación de una fundación.",
+   "opciones": [
+    "Ley.",
+    "Acuerdo de Consejo de Ministros.",
+    "Real Decreto.",
+    "Convenio."
+   ]
+  },
+  {
+   "id": "c10-e3-009",
+   "origen": "practicas",
+   "test": "Ejercicio 3 · Sector público institucional estatal: cómo se crea, transforma o fusiona cada entidad (Ley 40/2015, arts. 87 a 137)",
+   "n": 9,
+   "enunciado": "Creación Autoridad Administrativa independiente:",
+   "opciones": [
+    "Ley.",
+    "Acuerdo de Consejo de Ministros.",
+    "Real Decreto.",
+    "Convenio."
+   ]
+  },
+  {
+   "id": "c10-e3-010",
+   "origen": "practicas",
+   "test": "Ejercicio 3 · Sector público institucional estatal: cómo se crea, transforma o fusiona cada entidad (Ley 40/2015, arts. 87 a 137)",
+   "n": 10,
+   "enunciado": "Transformación Agencia Estatal en entidad pública empresarial.",
+   "opciones": [
+    "Ley.",
+    "Acuerdo de Consejo de Ministros.",
+    "Real Decreto.",
+    "Convenio."
+   ]
+  },
+  {
+   "id": "c10-e4-001",
+   "origen": "practicas",
+   "test": "Ejercicio 4 · Sector público institucional estatal: verdadero o falso (Ley 40/2015, arts. 82 a 137)",
+   "n": 1,
+   "enunciado": "La integración y gestión del Inventario de Entidades del Sector Público Estatal, Autonómico y Local y su publicación dependerá del Ministerio de Presidencia.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c10-e4-002",
+   "origen": "practicas",
+   "test": "Ejercicio 4 · Sector público institucional estatal: verdadero o falso (Ley 40/2015, arts. 82 a 137)",
+   "n": 2,
+   "enunciado": "Estarán integrados dentro del sector público institucional estatal las universidades públicas no transferidas.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c10-e4-003",
+   "origen": "practicas",
+   "test": "Ejercicio 4 · Sector público institucional estatal: verdadero o falso (Ley 40/2015, arts. 82 a 137)",
+   "n": 3,
+   "enunciado": "Las autoridades administrativas independientes son definidas como organismos públicos integrados en el sector público institucional estatal.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c10-e4-004",
+   "origen": "practicas",
+   "test": "Ejercicio 4 · Sector público institucional estatal: verdadero o falso (Ley 40/2015, arts. 82 a 137)",
+   "n": 4,
+   "enunciado": "Los organismos públicos vinculados o dependientes de la Administración General del Estado, se clasifican en: Organismos Autónomos, Entidades Públicas Empresariales y Agencias estatales.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c10-e4-005",
+   "origen": "practicas",
+   "test": "Ejercicio 4 · Sector público institucional estatal: verdadero o falso (Ley 40/2015, arts. 82 a 137)",
+   "n": 5,
+   "enunciado": "El control de eficacia de las entidades integrantes del sector público institucional estatal será ejercido por el Departamento al que estén adscritos, a través de las inspecciones de servicios.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c10-e4-006",
+   "origen": "practicas",
+   "test": "Ejercicio 4 · Sector público institucional estatal: verdadero o falso (Ley 40/2015, arts. 82 a 137)",
+   "n": 6,
+   "enunciado": "Todas las entidades del sector público institucional estatal están sujetas desde su creación hasta su extinción a la supervisión continua del Consejo de Ministros.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c10-e4-007",
+   "origen": "practicas",
+   "test": "Ejercicio 4 · Sector público institucional estatal: verdadero o falso (Ley 40/2015, arts. 82 a 137)",
+   "n": 7,
+   "enunciado": "Las mancomunidades están integradas en el sector público institucional estatal.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c10-e4-008",
+   "origen": "practicas",
+   "test": "Ejercicio 4 · Sector público institucional estatal: verdadero o falso (Ley 40/2015, arts. 82 a 137)",
+   "n": 8,
+   "enunciado": "La transformación de un Organismo Autónomo en una Agencia Estatal se llevará a cabo mediante Real Decreto, aunque suponga modificación de la Ley de creación.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c10-e4-009",
+   "origen": "practicas",
+   "test": "Ejercicio 4 · Sector público institucional estatal: verdadero o falso (Ley 40/2015, arts. 82 a 137)",
+   "n": 9,
+   "enunciado": "La creación de los organismos públicos se efectuará por Real Decreto de Consejo de Ministros.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c10-e4-010",
+   "origen": "practicas",
+   "test": "Ejercicio 4 · Sector público institucional estatal: verdadero o falso (Ley 40/2015, arts. 82 a 137)",
+   "n": 10,
+   "enunciado": "Los Estatutos de los organismos públicos se aprobarán por Real Decreto del Consejo de Ministros, a propuesta conjunta del Ministerio de Hacienda y El Ministerio al que el organismo esté vinculado o sea dependiente.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c10-e4-011",
+   "origen": "practicas",
+   "test": "Ejercicio 4 · Sector público institucional estatal: verdadero o falso (Ley 40/2015, arts. 82 a 137)",
+   "n": 11,
+   "enunciado": "Las entidades públicas empresariales desarrollan actividades propias de la Administración Pública de fomento, prestacionales, de gestión de servicios públicos o de producción de bienes de interés público susceptibles de contraprestación.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c10-e4-012",
+   "origen": "practicas",
+   "test": "Ejercicio 4 · Sector público institucional estatal: verdadero o falso (Ley 40/2015, arts. 82 a 137)",
+   "n": 12,
+   "enunciado": "El personal al servicio de los organismos autónomos será funcionario o laboral, y se regirá por el Estatuto Básico del Empleado Público y demás normativa de los funcionarios públicos, o la normativa laboral.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c10-e4-013",
+   "origen": "practicas",
+   "test": "Ejercicio 4 · Sector público institucional estatal: verdadero o falso (Ley 40/2015, arts. 82 a 137)",
+   "n": 13,
+   "enunciado": "Los Organismos Autónomos podrán financiarse con los ingresos que se deriven de sus operaciones, obtenidos como contraprestación de sus actividades comerciales.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c10-e4-014",
+   "origen": "practicas",
+   "test": "Ejercicio 4 · Sector público institucional estatal: verdadero o falso (Ley 40/2015, arts. 82 a 137)",
+   "n": 14,
+   "enunciado": "Las Agencias Estatales son entidades de derecho público creadas por el Gobierno para el cumplimiento de los programas correspondientes a las políticas públicas que desarrolle la AGE en el ámbito de sus competencias.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c10-e4-015",
+   "origen": "practicas",
+   "test": "Ejercicio 4 · Sector público institucional estatal: verdadero o falso (Ley 40/2015, arts. 82 a 137)",
+   "n": 15,
+   "enunciado": "Las autoridades administrativas independientes actuarán, en el desarrollo de su actividad y para el cumplimiento de sus fines, de forma dependiente de un Ministerio.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c10-e4-016",
+   "origen": "practicas",
+   "test": "Ejercicio 4 · Sector público institucional estatal: verdadero o falso (Ley 40/2015, arts. 82 a 137)",
+   "n": 16,
+   "enunciado": "Las autoridades administrativas independientes se crearán por Ley.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c10-e4-017",
+   "origen": "practicas",
+   "test": "Ejercicio 4 · Sector público institucional estatal: verdadero o falso (Ley 40/2015, arts. 82 a 137)",
+   "n": 17,
+   "enunciado": "Los Consorcios se crearán por Real Decreto de Consejo de Ministros.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c10-e4-018",
+   "origen": "practicas",
+   "test": "Ejercicio 4 · Sector público institucional estatal: verdadero o falso (Ley 40/2015, arts. 82 a 137)",
+   "n": 18,
+   "enunciado": "La creación de Fundaciones del Sector Público Estatal se realizará por Ley.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c10-e4-019",
+   "origen": "practicas",
+   "test": "Ejercicio 4 · Sector público institucional estatal: verdadero o falso (Ley 40/2015, arts. 82 a 137)",
+   "n": 19,
+   "enunciado": "La creación de fondos carentes de personalidad jurídica se efectuará por Convenio.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c10-e4-020",
+   "origen": "practicas",
+   "test": "Ejercicio 4 · Sector público institucional estatal: verdadero o falso (Ley 40/2015, arts. 82 a 137)",
+   "n": 20,
+   "enunciado": "En los consorcios en los que participe la Administración General del Estado o sus organismos públicos y entidades vinculados o dependientes se requerirá que su creación se autorice por ley.",
+   "opciones": [
+    "VERDADERO.",
+    "FALSO."
+   ]
+  },
+  {
+   "id": "c10-e5-001",
+   "origen": "practicas",
+   "test": "Ejercicio 5 · Colaboración o cooperación entre Administraciones (Ley 40/2015, arts. 142 y 144)",
+   "n": 1,
+   "enunciado": "El desarrollo de la Plataforma Digital de Colaboración entre las AAPP, así como de otras plataformas comunes para el intercambio de datos en el ámbito de todas las administraciones públicas.",
+   "opciones": [
+    "Técnica de cooperación.",
+    "Técnica de colaboración."
+   ]
+  },
+  {
+   "id": "c10-e5-002",
+   "origen": "practicas",
+   "test": "Ejercicio 5 · Colaboración o cooperación entre Administraciones (Ley 40/2015, arts. 142 y 144)",
+   "n": 2,
+   "enunciado": "La prestación de medios materiales, económicos o personales a otras Administraciones Públicas.",
+   "opciones": [
+    "Técnica de cooperación.",
+    "Técnica de colaboración."
+   ]
+  },
+  {
+   "id": "c10-e5-003",
+   "origen": "practicas",
+   "test": "Ejercicio 5 · Colaboración o cooperación entre Administraciones (Ley 40/2015, arts. 142 y 144)",
+   "n": 3,
+   "enunciado": "La emisión de informes no preceptivos con el fin de que las diferentes Administraciones expresen su criterio.",
+   "opciones": [
+    "Técnica de cooperación.",
+    "Técnica de colaboración."
+   ]
+  },
+  {
+   "id": "c10-e5-004",
+   "origen": "practicas",
+   "test": "Ejercicio 5 · Colaboración o cooperación entre Administraciones (Ley 40/2015, arts. 142 y 144)",
+   "n": 4,
+   "enunciado": "El deber de asistencia y auxilio, para atender las solicitudes formuladas por otras Administraciones para el mejor ejercicio de sus competencias.",
+   "opciones": [
+    "Técnica de cooperación.",
+    "Técnica de colaboración."
+   ]
+  },
+  {
+   "id": "c10-e5-005",
+   "origen": "practicas",
+   "test": "Ejercicio 5 · Colaboración o cooperación entre Administraciones (Ley 40/2015, arts. 142 y 144)",
+   "n": 5,
+   "enunciado": "La participación en órganos consultivos de otras Administraciones Públicas.",
+   "opciones": [
+    "Técnica de cooperación.",
+    "Técnica de colaboración."
+   ]
+  },
+  {
+   "id": "c10-e5-006",
+   "origen": "practicas",
+   "test": "Ejercicio 5 · Colaboración o cooperación entre Administraciones (Ley 40/2015, arts. 142 y 144)",
+   "n": 6,
+   "enunciado": "El suministro de información, datos, documentos que se hallen a disposición del organismo a que se dirige la solicitud y que la Administración solicitante precise para el ejercicio de sus competencias.",
+   "opciones": [
+    "Técnica de cooperación.",
+    "Técnica de colaboración."
+   ]
+  },
+  {
+   "id": "c10-e5-007",
+   "origen": "practicas",
+   "test": "Ejercicio 5 · Colaboración o cooperación entre Administraciones (Ley 40/2015, arts. 142 y 144)",
+   "n": 7,
+   "enunciado": "La inclusión en un sistema integrado de información de las respectivas áreas personalizadas o carpetas ciudadanas.",
+   "opciones": [
+    "Técnica de cooperación.",
+    "Técnica de colaboración."
+   ]
+  },
+  {
+   "id": "c10-e5-008",
+   "origen": "practicas",
+   "test": "Ejercicio 5 · Colaboración o cooperación entre Administraciones (Ley 40/2015, arts. 142 y 144)",
+   "n": 8,
+   "enunciado": "La participación en organismos públicos dependientes de otra Administración diferente.",
+   "opciones": [
+    "Técnica de cooperación.",
+    "Técnica de colaboración."
+   ]
+  },
+  {
+   "id": "c10-e5-009",
+   "origen": "practicas",
+   "test": "Ejercicio 5 · Colaboración o cooperación entre Administraciones (Ley 40/2015, arts. 142 y 144)",
+   "n": 9,
+   "enunciado": "La cooperación interadministrativa para la aplicación coordinada de la normativa reguladora de una determinada materia.",
+   "opciones": [
+    "Técnica de cooperación.",
+    "Técnica de colaboración."
+   ]
+  },
+  {
+   "id": "c10-e5-010",
+   "origen": "practicas",
+   "test": "Ejercicio 5 · Colaboración o cooperación entre Administraciones (Ley 40/2015, arts. 142 y 144)",
+   "n": 10,
+   "enunciado": "Creación y mantenimiento de sistemas integrados de información administrativa.",
+   "opciones": [
+    "Técnica de cooperación.",
+    "Técnica de colaboración."
+   ]
+  },
+  {
+   "id": "c10-e6-001",
+   "origen": "practicas",
+   "test": "Ejercicio 6 · Órganos de cooperación: multilaterales o bilaterales, generales o sectoriales (Ley 40/2015, arts. 146 a 154)",
+   "n": 1,
+   "enunciado": "Conferencia de Presidentes.",
+   "opciones": [
+    "Multilateral.",
+    "Bilateral.",
+    "Ámbito General.",
+    "Ámbito Sectorial."
+   ],
+   "caso": "c10-e6"
+  },
+  {
+   "id": "c10-e6-002",
+   "origen": "practicas",
+   "test": "Ejercicio 6 · Órganos de cooperación: multilaterales o bilaterales, generales o sectoriales (Ley 40/2015, arts. 146 a 154)",
+   "n": 2,
+   "enunciado": "Conferencias Sectoriales.",
+   "opciones": [
+    "Multilateral.",
+    "Bilateral.",
+    "Ámbito General.",
+    "Ámbito Sectorial."
+   ],
+   "caso": "c10-e6"
+  },
+  {
+   "id": "c10-e6-003",
+   "origen": "practicas",
+   "test": "Ejercicio 6 · Órganos de cooperación: multilaterales o bilaterales, generales o sectoriales (Ley 40/2015, arts. 146 a 154)",
+   "n": 3,
+   "enunciado": "Comisiones bilaterales de cooperación.",
+   "opciones": [
+    "Multilateral.",
+    "Bilateral.",
+    "Ámbito General.",
+    "Ámbito Sectorial."
+   ],
+   "caso": "c10-e6"
+  },
+  {
+   "id": "c10-e6-004",
+   "origen": "practicas",
+   "test": "Ejercicio 6 · Órganos de cooperación: multilaterales o bilaterales, generales o sectoriales (Ley 40/2015, arts. 146 a 154)",
+   "n": 4,
+   "enunciado": "Comisiones territoriales de coordinación.",
+   "opciones": [
+    "Multilateral.",
+    "Bilateral.",
+    "Ámbito General.",
+    "Ámbito Sectorial."
+   ],
+   "caso": "c10-e6"
+  },
+  {
+   "id": "c10-sup13-001",
+   "origen": "practicas",
+   "test": "Supuesto 13 · Acuerdo entre el INAP y la Oficina de Patentes y Marcas: un convenio paso a paso (Ley 40/2015, arts. 47 a 53)",
+   "n": 1,
+   "enunciado": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\nCon respecto al acuerdo con efectos jurídicos entre el INAP y la Oficina Española de Patentes y Marcas, ¿qué figura jurídica sería necesario emplear?",
+   "opciones": [
+    "Protocolo General de Actuación.",
+    "Un convenio.",
+    "Un contrato de gestión de servicios.",
+    "Una entidad de derecho público."
+   ],
+   "caso": "c10-sup13"
+  },
+  {
+   "id": "c10-sup13-002",
+   "origen": "practicas",
+   "test": "Supuesto 13 · Acuerdo entre el INAP y la Oficina de Patentes y Marcas: un convenio paso a paso (Ley 40/2015, arts. 47 a 53)",
+   "n": 2,
+   "enunciado": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\nConsiderando que dicho acuerdo fuera considerado un convenio, de acuerdo con la Ley 40/2015, ¿de qué tipo de convenio se trataría?",
+   "opciones": [
+    "Convenio interadministrativo.",
+    "Convenio privado.",
+    "Convenio intradministrativo.",
+    "Convenio subadministrativo."
+   ],
+   "caso": "c10-sup13"
+  },
+  {
+   "id": "c10-sup13-003",
+   "origen": "practicas",
+   "test": "Supuesto 13 · Acuerdo entre el INAP y la Oficina de Patentes y Marcas: un convenio paso a paso (Ley 40/2015, arts. 47 a 53)",
+   "n": 3,
+   "enunciado": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\n¿Son órganos competentes para celebrar el acuerdo los presidentes y directores mencionados en el supuesto?",
+   "opciones": [
+    "No, los órganos competentes serían los Ministros.",
+    "No, solo puede celebrar acuerdos los Ministros y Secretarios de Estado.",
+    "Sí, pero sería necesario autorización del Consejo de Ministros.",
+    "Sí, son órganos competentes."
+   ],
+   "caso": "c10-sup13"
+  },
+  {
+   "id": "c10-sup13-004",
+   "origen": "practicas",
+   "test": "Supuesto 13 · Acuerdo entre el INAP y la Oficina de Patentes y Marcas: un convenio paso a paso (Ley 40/2015, arts. 47 a 53)",
+   "n": 4,
+   "enunciado": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\n¿En qué fecha se ha perfeccionado este acuerdo con efectos jurídicos?",
+   "opciones": [
+    "El 13 de mayo de 2026, cuando se inscribió en el Registro Electrónico Estatal de Órganos e Instrumentos de Cooperación del Sector Público Estatal.",
+    "El 20 de mayo de 2026, cuando se publicó en el BOE.",
+    "El 6 de mayo fecha en la que se firmó, ya que se perfeccionan por la prestación del consentimiento de las partes.",
+    "En fecha 21 de mayo al día siguiente de su publicación en el BOE."
+   ],
+   "caso": "c10-sup13"
+  },
+  {
+   "id": "c10-sup13-005",
+   "origen": "practicas",
+   "test": "Supuesto 13 · Acuerdo entre el INAP y la Oficina de Patentes y Marcas: un convenio paso a paso (Ley 40/2015, arts. 47 a 53)",
+   "n": 5,
+   "enunciado": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\n¿En qué fecha resultará eficaz este acuerdo con efectos jurídicos?",
+   "opciones": [
+    "El 13 de mayo de 2026, cuando se inscribió en el Registro Electrónico Estatal de Órganos e Instrumentos de Cooperación del Sector Público Estatal.",
+    "El 20 de mayo de 2026, cuando se publicó en el BOE.",
+    "El 6 de mayo fecha en la que se firmó.",
+    "En el mismo momento que se formalizó."
+   ],
+   "caso": "c10-sup13"
+  },
+  {
+   "id": "c10-sup13-006",
+   "origen": "practicas",
+   "test": "Supuesto 13 · Acuerdo entre el INAP y la Oficina de Patentes y Marcas: un convenio paso a paso (Ley 40/2015, arts. 47 a 53)",
+   "n": 6,
+   "enunciado": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\n¿Se ha realizado de manera correcta la inscripción del acuerdo en el Registro Electrónico Estatal de Órganos e Instrumentos de Cooperación del Sector Público Estatal?",
+   "opciones": [
+    "Sí, aunque no era necesaria la inscripción solo sus modificaciones.",
+    "No, tenía un plazo de 3 días hábiles.",
+    "Es correcta, ya que esta dentro de los 10 días hábiles desde su formalización.",
+    "Sí, es correcta."
+   ],
+   "caso": "c10-sup13"
+  },
+  {
+   "id": "c10-sup13-007",
+   "origen": "practicas",
+   "test": "Supuesto 13 · Acuerdo entre el INAP y la Oficina de Patentes y Marcas: un convenio paso a paso (Ley 40/2015, arts. 47 a 53)",
+   "n": 7,
+   "enunciado": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\n¿Es correcta la publicación realizada en el BOE?",
+   "opciones": [
+    "No, no es necesaria su publicación en el BOE.",
+    "No, debía haberse publicado a los 5 días de su formalización.",
+    "Sí, aunque disponía del plazo de 3 meses para realizar la publicación.",
+    "Sí, la publicación se debe realizar en el plazo de 10 días hábiles desde su formalización."
+   ],
+   "caso": "c10-sup13"
+  },
+  {
+   "id": "c10-sup13-008",
+   "origen": "practicas",
+   "test": "Supuesto 13 · Acuerdo entre el INAP y la Oficina de Patentes y Marcas: un convenio paso a paso (Ley 40/2015, arts. 47 a 53)",
+   "n": 8,
+   "enunciado": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\nSeñale cual de estos es un trámite preceptivo para la realización de este acuerdo:",
+   "opciones": [
+    "Publicar previa a la firma el acuerdo dando un plazo de audiencia pública.",
+    "Contar con autorización de la IGAE.",
+    "Realizar una memoria justificativa donde analice su necesidad y oportunidad, su impacto económico, el carácter no contractual de la actividad.",
+    "Inscribirlo en el Punto de acceso General Electrónico."
+   ],
+   "caso": "c10-sup13"
+  },
+  {
+   "id": "c10-sup13-009",
+   "origen": "practicas",
+   "test": "Supuesto 13 · Acuerdo entre el INAP y la Oficina de Patentes y Marcas: un convenio paso a paso (Ley 40/2015, arts. 47 a 53)",
+   "n": 9,
+   "enunciado": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\nLa duración del acuerdo entre el INAP y la Oficina Española de Patentes y Marcas, ¿estaría dentro del plazo establecido en el artículo 49 de la Ley 40/2015?",
+   "opciones": [
+    "Sí, no podrá ser superior a cuatro años, salvo que normativamente se prevea un plazo superior.",
+    "Sí, la duración en ningún caso podrá ser superior a cuatro años.",
+    "Sí, ya que la duración no podrá ser superior a cinco años.",
+    "No, ya que la duración no podrá ser superior a dos años."
+   ],
+   "caso": "c10-sup13"
+  },
+  {
+   "id": "c10-sup13-010",
+   "origen": "practicas",
+   "test": "Supuesto 13 · Acuerdo entre el INAP y la Oficina de Patentes y Marcas: un convenio paso a paso (Ley 40/2015, arts. 47 a 53)",
+   "n": 10,
+   "enunciado": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\nUna vez finalizado el acuerdo, ¿podría establecerse una prorroga del mismo?",
+   "opciones": [
+    "No, ya que no puede prorrogarse una vez finalizado.",
+    "Sí, unánimemente podrán establecer una prórroga por un periodo de hasta cuatro años adicionales.",
+    "Sí, de hasta 3 años de duración.",
+    "Sí, salvo oposición de una de las partes, siendo el plazo máximo de cuatro años."
+   ],
+   "caso": "c10-sup13"
+  },
+  {
+   "id": "c10-sup13-011",
+   "origen": "practicas",
+   "test": "Supuesto 13 · Acuerdo entre el INAP y la Oficina de Patentes y Marcas: un convenio paso a paso (Ley 40/2015, arts. 47 a 53)",
+   "n": 11,
+   "enunciado": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\nSegún la Ley 40/2015, ¿deberá remitirse este acuerdo al Tribunal de Cuentas?",
+   "opciones": [
+    "Sí, todos los convenios deben remitirse al Tribunal de Cuentas.",
+    "Si, al establecer compromisos superiores a 300.000 euros.",
+    "No, ya que no es superior a 600.000 euros.",
+    "No, no es necesaria la remisión al Tribunal de Cuentas ningún acuerdo con efectos jurídicos."
+   ],
+   "caso": "c10-sup13"
+  },
+  {
+   "id": "c10-sup13-012",
+   "origen": "practicas",
+   "test": "Supuesto 13 · Acuerdo entre el INAP y la Oficina de Patentes y Marcas: un convenio paso a paso (Ley 40/2015, arts. 47 a 53)",
+   "n": 12,
+   "enunciado": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\nSi se produce la remisión al Tribunal de Cuentas, ¿en qué plazo debe realizarse?",
+   "opciones": [
+    "Dentro de los seis meses desde la formalización.",
+    "En el plazo de 10 días hábiles desde la inscripción en el REOICO.",
+    "Dentro de los tres meses siguientes a su suscripción.",
+    "En el plazo de 5 días hábiles desde su formalización."
+   ],
+   "caso": "c10-sup13"
+  },
+  {
+   "id": "c10-sup13-013",
+   "origen": "practicas",
+   "test": "Supuesto 13 · Acuerdo entre el INAP y la Oficina de Patentes y Marcas: un convenio paso a paso (Ley 40/2015, arts. 47 a 53)",
+   "n": 13,
+   "enunciado": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\nHabiendo trascurrido el plazo de vigencia del acuerdo se produce:",
+   "opciones": [
+    "La prórroga automática del mismo por 4 años más.",
+    "La extinción del mismo, si no había sido prorrogado.",
+    "La prórroga automática del mismo por 2 años más.",
+    "Deberá publicarse la finalización en el plazo de 10 días."
+   ],
+   "caso": "c10-sup13"
+  },
+  {
+   "id": "c10-sup13-014",
+   "origen": "practicas",
+   "test": "Supuesto 13 · Acuerdo entre el INAP y la Oficina de Patentes y Marcas: un convenio paso a paso (Ley 40/2015, arts. 47 a 53)",
+   "n": 14,
+   "enunciado": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\n¿Cuál de estas NO son causa de resolución de los Convenios establecidos en la Ley 40/2015?",
+   "opciones": [
+    "El acuerdo unilateral de una de las partes firmantes del mismo.",
+    "El transcurso del plazo de vigencia, sin haberse acordado la prórroga del mismo.",
+    "El incumplimiento de las obligaciones y compromisos asumidos por parte de alguno de los firmantes.",
+    "Por decisión judicial declaratoria de la nulidad del convenio."
+   ],
+   "caso": "c10-sup13"
+  },
+  {
+   "id": "c10-sup13-015",
+   "origen": "practicas",
+   "test": "Supuesto 13 · Acuerdo entre el INAP y la Oficina de Patentes y Marcas: un convenio paso a paso (Ley 40/2015, arts. 47 a 53)",
+   "n": 15,
+   "enunciado": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\nSe procede una modificación en el acuerdo, dicha modificación:",
+   "opciones": [
+    "Deberá ser comunicada por el órgano que lo haya suscrito, al Registro Electrónico estatal de Órganos e Instrumentos de Cooperación en el plazo de siete días desde que ocurra el hecho inscribible.",
+    "Deberá ser publicada en el BOE por el órgano que lo haya suscrito, en el plazo de cinco días desde que ocurra el hecho inscribible.",
+    "Deberá ser comunicada por el órgano que lo haya suscrito, al Registro Electrónico estatal de Órganos e Instrumentos de Cooperación en el plazo de cinco días desde que ocurra el hecho inscribible.",
+    "Deberá ser publicada en el BOE por el órgano que lo haya suscrito, en el plazo de diez días desde que ocurra el hecho inscribible."
+   ],
+   "caso": "c10-sup13"
+  },
+  {
+   "id": "c10-sup14-001",
+   "origen": "practicas",
+   "test": "Supuesto 14 · Reorganización de entidades y coordinación digital: sector público institucional y relaciones interadministrativas (Ley 40/2015, arts. 84 a 154)",
+   "n": 1,
+   "enunciado": "La transformación de organismo autónomo a Agencia Estatal deberá realizarse:",
+   "opciones": [
+    "Mediante ley.",
+    "Mediante Real Decreto del Consejo de Ministros.",
+    "Mediante orden del ministro competente, con independencia de la entidad de que se trate.",
+    "Mediante resolución de la Intervención General de la Administración del Estado."
+   ],
+   "caso": "c10-sup14"
+  },
+  {
+   "id": "c10-sup14-002",
+   "origen": "practicas",
+   "test": "Supuesto 14 · Reorganización de entidades y coordinación digital: sector público institucional y relaciones interadministrativas (Ley 40/2015, arts. 84 a 154)",
+   "n": 2,
+   "enunciado": "¿Cuál de las siguientes entidades forma parte del sector público institucional estatal de acuerdo con el artículo 84 de la Ley 40/2015?",
+   "opciones": [
+    "Las Universidades públicas transferidas.",
+    "Las sociedades mercantiles estatales.",
+    "Los órganos constitucionales del Estado.",
+    "Los partidos políticos."
+   ],
+   "caso": "c10-sup14"
+  },
+  {
+   "id": "c10-sup14-003",
+   "origen": "practicas",
+   "test": "Supuesto 14 · Reorganización de entidades y coordinación digital: sector público institucional y relaciones interadministrativas (Ley 40/2015, arts. 84 a 154)",
+   "n": 3,
+   "enunciado": "Respecto de la adscripción de las entidades del sector público institucional estatal, señale la respuesta correcta:",
+   "opciones": [
+    "Todas las entidades deben estar adscritas directamente al Ministerio de Hacienda.",
+    "Estarán adscritas directamente a la AGE o a través de otro organismo público.",
+    "Solo pueden estar adscritas a una Secretaría de Estado.",
+    "La adscripción únicamente determina cuestiones presupuestarias y nunca afecta al control de la entidad."
+   ],
+   "caso": "c10-sup14"
+  },
+  {
+   "id": "c10-sup14-004",
+   "origen": "practicas",
+   "test": "Supuesto 14 · Reorganización de entidades y coordinación digital: sector público institucional y relaciones interadministrativas (Ley 40/2015, arts. 84 a 154)",
+   "n": 4,
+   "enunciado": "La entidad pública empresarial mencionada en el supuesto se caracteriza porque:",
+   "opciones": [
+    "Se financia exclusivamente mediante transferencias de los Presupuestos Generales del Estado.",
+    "Se financia mayoritariamente con ingresos de mercado en los términos establecidos por la Ley 40/2015.",
+    "Carece de personalidad jurídica propia.",
+    "Solo puede realizar actividades administrativas."
+   ],
+   "caso": "c10-sup14"
+  },
+  {
+   "id": "c10-sup14-005",
+   "origen": "practicas",
+   "test": "Supuesto 14 · Reorganización de entidades y coordinación digital: sector público institucional y relaciones interadministrativas (Ley 40/2015, arts. 84 a 154)",
+   "n": 5,
+   "enunciado": "En relación con las entidades públicas empresariales, indique cuál de las siguientes afirmaciones es correcta:",
+   "opciones": [
+    "Se rigen siempre exclusivamente por el Derecho administrativo.",
+    "Se rigen por el Derecho privado, excepto en la formación de la voluntad de sus órganos, en el ejercicio de las potestades administrativas que tengan atribuidas y en los aspectos específicamente regulados para ellas en la Ley 40/2015.",
+    "Se rigen siempre exclusivamente por el Derecho privado, incluso cuando ejercen potestades administrativas.",
+    "Se consideran órganos administrativos sin personalidad jurídica."
+   ],
+   "caso": "c10-sup14"
+  },
+  {
+   "id": "c10-sup14-006",
+   "origen": "practicas",
+   "test": "Supuesto 14 · Reorganización de entidades y coordinación digital: sector público institucional y relaciones interadministrativas (Ley 40/2015, arts. 84 a 154)",
+   "n": 6,
+   "enunciado": "Una fundación del sector público estatal:",
+   "opciones": [
+    "Puede ejercer potestades públicas con carácter general por pertenecer al sector público.",
+    "Tiene necesariamente la consideración de organismo autónomo.",
+    "Se integra en el sector público institucional estatal.",
+    "Tiene la consideración de Administración Pública a todos los efectos."
+   ],
+   "caso": "c10-sup14"
+  },
+  {
+   "id": "c10-sup14-007",
+   "origen": "practicas",
+   "test": "Supuesto 14 · Reorganización de entidades y coordinación digital: sector público institucional y relaciones interadministrativas (Ley 40/2015, arts. 84 a 154)",
+   "n": 7,
+   "enunciado": "La creación del consorcio al que hace referencia se realizará:",
+   "opciones": [
+    "Exclusivamente mediante ley estatal.",
+    "Mediante convenio, que será objeto de publicación en el BOE, junto con los estatutos.",
+    "Mediante orden ministerial.",
+    "Por acuerdo de la Conferencia Sectorial correspondiente, sin necesidad de convenio."
+   ],
+   "caso": "c10-sup14"
+  },
+  {
+   "id": "c10-sup14-008",
+   "origen": "practicas",
+   "test": "Supuesto 14 · Reorganización de entidades y coordinación digital: sector público institucional y relaciones interadministrativas (Ley 40/2015, arts. 84 a 154)",
+   "n": 8,
+   "enunciado": "La supervisión continua de las entidades del sector público institucional estatal se realiza:",
+   "opciones": [
+    "Por el Tribunal de Cuentas.",
+    "Por el Ministerio de Hacienda, a través de la Intervención General de la Administración del Estado.",
+    "Por el Consejo de Estado.",
+    "Por el Ministerio de adscripción."
+   ],
+   "caso": "c10-sup14"
+  },
+  {
+   "id": "c10-sup14-009",
+   "origen": "practicas",
+   "test": "Supuesto 14 · Reorganización de entidades y coordinación digital: sector público institucional y relaciones interadministrativas (Ley 40/2015, arts. 84 a 154)",
+   "n": 9,
+   "enunciado": "El sistema de supervisión continua de las entidades integrantes del sector público institucional estatal tiene por objeto comprobar, entre otros aspectos:",
+   "opciones": [
+    "Exclusivamente la legalidad de los contratos administrativos celebrados.",
+    "La subsistencia de las razones que justificaron su creación y su sostenibilidad financiera.",
+    "Únicamente el cumplimiento de los objetivos presupuestarios anuales.",
+    "La adecuación de las entidades a las decisiones de las Conferencias Sectoriales."
+   ],
+   "caso": "c10-sup14"
+  },
+  {
+   "id": "c10-sup14-010",
+   "origen": "practicas",
+   "test": "Supuesto 14 · Reorganización de entidades y coordinación digital: sector público institucional y relaciones interadministrativas (Ley 40/2015, arts. 84 a 154)",
+   "n": 10,
+   "enunciado": "La transformación de las entidades integrantes del sector público institucional estatal:",
+   "opciones": [
+    "Supone necesariamente la extinción de su personalidad jurídica.",
+    "Alterará las condiciones financieras de las obligaciones asumidas",
+    "La transformación tendrá lugar conservando su personalidad jurídica.",
+    "Solo puede producirse mediante una ley orgánica."
+   ],
+   "caso": "c10-sup14"
+  },
+  {
+   "id": "c10-sup14-011",
+   "origen": "practicas",
+   "test": "Supuesto 14 · Reorganización de entidades y coordinación digital: sector público institucional y relaciones interadministrativas (Ley 40/2015, arts. 84 a 154)",
+   "n": 11,
+   "enunciado": "Entre las técnicas de colaboración entre Administraciones Públicas previstas en la Ley 40/2015 se encuentra:",
+   "opciones": [
+    "El suministro de información.",
+    "La participación en órganos consultivos de otras Administraciones Públicas.",
+    "La delegación obligatoria de competencias.",
+    "La emisión de informes no preceptivos."
+   ],
+   "caso": "c10-sup14"
+  },
+  {
+   "id": "c10-sup14-012",
+   "origen": "practicas",
+   "test": "Supuesto 14 · Reorganización de entidades y coordinación digital: sector público institucional y relaciones interadministrativas (Ley 40/2015, arts. 84 a 154)",
+   "n": 12,
+   "enunciado": "Según el artículo 140 de la Ley 40/2015, las relaciones entre las Administraciones Públicas se regirán, entre otros, por el principio de:",
+   "opciones": [
+    "Supremacía de la Administración General del Estado sobre las restantes administraciones Públicas.",
+    "Lealtad institucional.",
+    "Dependencia jerárquica.",
+    "Unidad orgánica."
+   ],
+   "caso": "c10-sup14"
+  },
+  {
+   "id": "c10-sup14-013",
+   "origen": "practicas",
+   "test": "Supuesto 14 · Reorganización de entidades y coordinación digital: sector público institucional y relaciones interadministrativas (Ley 40/2015, arts. 84 a 154)",
+   "n": 13,
+   "enunciado": "Una Comunidad Autónoma solicita a la Administración General del Estado determinada información necesaria para ejercer sus competencias. Conforme al principio de colaboración:",
+   "opciones": [
+    "La Administración General del Estado puede negarse siempre a facilitarla por tratarse de Administraciones distintas.",
+    "La información únicamente podrá proporcionarse mediante una ley.",
+    "La solicitud deberá dirigirse necesariamente al Consejo de Ministros.",
+    "La Administración solicitada deberá facilitar la información, salvo que exista una causa legal que lo impida."
+   ],
+   "caso": "c10-sup14"
+  },
+  {
+   "id": "c10-sup14-014",
+   "origen": "practicas",
+   "test": "Supuesto 14 · Reorganización de entidades y coordinación digital: sector público institucional y relaciones interadministrativas (Ley 40/2015, arts. 84 a 154)",
+   "n": 14,
+   "enunciado": "La Conferencia Sectorial convocada en el supuesto es:",
+   "opciones": [
+    "Un órgano de cooperación multilateral y de ámbito sectorial determinado.",
+    "Una entidad del sector público institucional estatal con personalidad jurídica propia.",
+    "Un órgano jerárquicamente dependiente del Ministerio convocante.",
+    "Una comisión administrativa de carácter exclusivamente consultivo."
+   ],
+   "caso": "c10-sup14"
+  },
+  {
+   "id": "c10-sup14-015",
+   "origen": "practicas",
+   "test": "Supuesto 14 · Reorganización de entidades y coordinación digital: sector público institucional y relaciones interadministrativas (Ley 40/2015, arts. 84 a 154)",
+   "n": 15,
+   "enunciado": "En una Conferencia Sectorial, las decisiones que expresan un compromiso de actuación de obligado cumplimiento adoptan la forma de:",
+   "opciones": [
+    "Recomendaciones.",
+    "Acuerdos.",
+    "Dictámenes.",
+    "Instrucciones."
+   ],
+   "caso": "c10-sup14"
   }
  ],
  "clases": {
@@ -35965,6 +37229,9 @@
   },
   "9": {
    "nombre": "Jurisdicción contencioso-administrativa"
+  },
+  "10": {
+   "nombre": "Convenios, sector público institucional y cooperación"
   }
  }
 }
