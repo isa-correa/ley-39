@@ -28,7 +28,7 @@ BLOQUES = [("fuentes", "Fuentes del Derecho"), ("interesados", "Interesados y re
            ("instruccion", "Ordenación e instrucción (arts. 70 a 83)"),
            ("finalizacion", "Finalización y ejecución (arts. 84 a 105)"), ("revision", "Revisión de oficio (arts. 106 a 111)"),
            ("recursos", "Recursos administrativos (arts. 112 a 126)"), ("iniciativa", "Iniciativa legislativa (arts. 127 a 133)"),
-           ("organos", "Órganos y competencia (Ley 40/2015, arts. 5 a 22)"),
+           ("organos", "Órganos y competencia (Ley 40/2015, arts. 1 a 24)"),
            ("responsabilidad", "Potestad sancionadora y responsabilidad patrimonial (Ley 40/2015, arts. 25 a 37)"),
            ("sector", "Sector público institucional y convenios (Ley 40/2015)")]
 # Segundo tema: Ley 9/2017 de Contratos del Sector Público y materias afines.
