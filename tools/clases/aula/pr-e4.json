@@ -1,0 +1,207 @@
+{
+ "name": "e4",
+ "title": "Ejercicio nº 4 - SPI Verdadero o Falso",
+ "caso": "",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "La integración y gestión del Inventario de Entidades del Sector Público Estatal, Autonómico y Local y su publicación dependerá del Ministerio de Presidencia.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 1,
+   "razon": "FALSO: Depende de la Intervención General de la Administración del Estado."
+  },
+  {
+   "n": 2,
+   "enun": "Estarán integrados dentro del sector público institucional estatal las universidades públicas no transferidas.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "Las autoridades administrativas independientes son definidas como organismos públicos integrados en el sector público institucional estatal.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 1,
+   "razon": "FALSO. Las autoridades administrativas independientes aunque están integrados en el sector público institucional estatal, no son definidos como organismos públicos."
+  },
+  {
+   "n": 4,
+   "enun": "Los organismos públicos vinculados o dependientes de la Administración General del Estado, se clasifican en: Organismos Autónomos, Entidades Públicas Empresariales y Agencias estatales.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "El control de eficacia de las entidades integrantes del sector público institucional estatal será ejercido por el Departamento al que estén adscritos, a través de las inspecciones de servicios.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "Todas las entidades del sector público institucional estatal están sujetas desde su creación hasta su extinción a la supervisión continua del Consejo de Ministros.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 1,
+   "razon": "FALSO: Todas las entidades del sector público institucional estatal están sujetas desde su creación hasta su extinción a la supervisión continua del Ministerio de Hacienda, a través de la Intervención General de la Administración del Estado."
+  },
+  {
+   "n": 7,
+   "enun": "Las mancomunidades están integradas en el sector público institucional estatal.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 1,
+   "razon": "FALSO: No es una de las entidades incluidas."
+  },
+  {
+   "n": 8,
+   "enun": "La transformación de un Organismo Autónomo en una Agencia Estatal se llevará a cabo mediante Real Decreto, aunque suponga modificación de la Ley de creación.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 1,
+   "razon": "FALSO: La transformación en agencias estatales deberá efectuarse por ley."
+  },
+  {
+   "n": 9,
+   "enun": "La creación de los organismos públicos se efectuará por Real Decreto de Consejo de Ministros.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 1,
+   "razon": "FALSO: Se efectuará por Ley."
+  },
+  {
+   "n": 10,
+   "enun": "Los Estatutos de los organismos públicos se aprobarán por Real Decreto del Consejo de Ministros, a propuesta conjunta del Ministerio de Hacienda y El Ministerio al que el organismo esté vinculado o sea dependiente.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 11,
+   "enun": "Las entidades públicas empresariales desarrollan actividades propias de la Administración Pública de fomento, prestacionales, de gestión de servicios públicos o de producción de bienes de interés público susceptibles de contraprestación.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 1,
+   "razon": "FALSO: es la definición de Organismos Autónomos."
+  },
+  {
+   "n": 12,
+   "enun": "El personal al servicio de los organismos autónomos será funcionario o laboral, y se regirá por el Estatuto Básico del Empleado Público y demás normativa de los funcionarios públicos, o la normativa laboral.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 13,
+   "enun": "Los Organismos Autónomos podrán financiarse con los ingresos que se deriven de sus operaciones, obtenidos como contraprestación de sus actividades comerciales.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 1,
+   "razon": "FALSO: Esta financiación es propia de las Entidades Públicas Empresariales."
+  },
+  {
+   "n": 14,
+   "enun": "Las Agencias Estatales son entidades de derecho público creadas por el Gobierno para el cumplimiento de los programas correspondientes a las políticas públicas que desarrolle la AGE en el ámbito de sus competencias.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 15,
+   "enun": "Las autoridades administrativas independientes actuarán, en el desarrollo de su actividad y para el cumplimiento de sus fines, de forma dependiente de un Ministerio.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 1,
+   "razon": "FALSO: Las autoridades administrativas independientes actuarán, en el desarrollo de su actividad y para el cumplimiento de sus fines, con independencia de cualquier interés empresarial o comercial."
+  },
+  {
+   "n": 16,
+   "enun": "Las autoridades administrativas independientes se crearán por Ley.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 17,
+   "enun": "Los Consorcios se crearán por Real Decreto de Consejo de Ministros.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 1,
+   "razon": "FALSO: Los consorcios se crearán mediante convenio suscrito por las Administraciones, organismos públicos o entidades participantes."
+  },
+  {
+   "n": 18,
+   "enun": "La creación de Fundaciones del Sector Público Estatal se realizará por Ley.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 19,
+   "enun": "La creación de fondos carentes de personalidad jurídica se efectuará por Convenio.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 1,
+   "razon": "FALSO: La creación de fondos carentes de personalidad jurídica se efectuará por Ley."
+  },
+  {
+   "n": 20,
+   "enun": "En los consorcios en los que participe la Administración General del Estado o sus organismos públicos y entidades vinculados o dependientes se requerirá que su creación se autorice por ley.",
+   "opts": [
+    "VERDADERO.",
+    "FALSO."
+   ],
+   "c": 0,
+   "razon": ""
+  }
+ ]
+}

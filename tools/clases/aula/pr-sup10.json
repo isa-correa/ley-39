@@ -1,0 +1,247 @@
+{
+ "name": "sup10",
+ "title": "Supuesto práctico nº 10 - Sancionador (2)",
+ "caso": "D. Ramón Chiva Torres, mediante escrito dirigido a la Confederación Hidrográfica del Tajo, Organismo Autónomo adscrito al Ministerio para la Transición Ecológica y el Reto Demográfico, reconoció haber realizado vertidos ilegales en el cauce del Río Guadarrama, junto a la Comunidad de Bienes “Hermanos Torres C.B.”, entidad sin personalidad jurídica constituida por sus dos primos hermanos.\n\n\nLos hechos relatados constituyen una infracción tipificada en el Real Decreto Legislativo 1/2001, de 20 de julio, por el que se aprueba el texto refundido de la Ley de Aguas, por lo que la Confederación Hidrográfica decidió abrir un periodo de actuaciones previas con el fin de conocer las circunstancias del caso concreto y la conveniencia o no de iniciar un procedimiento sancionador.\n\n\nLa competencia para iniciar y resolver un procedimiento sancionador en materia de aguas se atribuye al Presidente de la Confederación, mientras que la instrucción del procedimiento corresponde al Comisario de Aguas, órgano jerárquicamente dependiente de aquél.\n\n\nIgualmente, con carácter previo a la incoación del procedimiento sancionador, se acordó, de forma motivada, la adopción de una medida provisional consistente en el cierre temporal de las instalaciones de la Comunidad de Bienes “Hermanos Torres C.B.”.\n\n\nCon fecha 10 de marzo de 2026, el Presidente de la Confederación, máximo órgano de dirección unipersonal, dictó acuerdo de iniciación del procedimiento sancionador por la presunta comisión de una infracción, inicialmente calificada como muy grave, por la que los presuntos responsables podrían ser sancionados con multa de 500.000,01 a 1.000.000 de euros cada uno de ellos.\n\n\nDicho acuerdo, que confirmaba la medida provisional impuesta, fue notificado a los interesados por medios electrónicos el 15 de marzo, si bien, no se practicó aviso de su puesta a disposición, a pesar de que la Administración disponía de los datos de contacto electrónico de los presuntos infractores.\n\n\nEn la fase la instrucción se practicó, entre otras, prueba consistente en la emisión de informe de la Oficina de Planificación Hidrológica de la Confederación Hidrográfica del Tajo, la cual determinó el carácter contaminante de los vertidos emitidos en el Río Guadarrama.\n\n\nInstruido el procedimiento, el Comisario de Aguas formuló una propuesta de resolución en la que calificó la infracción como muy grave. La propuesta fue notificada a los interesados, concediéndoles un plazo de quince días para formular alegaciones.\n\n\nFinalmente, el 5 de junio de 2026, el Presidente de la Confederación Hidrográfica dictó resolución sancionadora, en la que calificó como grave la infracción cometida e impuso sendas multas a la \"Comunidad de Bienes Hermanos Torres C.B.\" y al señor Chiva Torres, por importe de 250.000 euros cada una de ellas. La resolución sancionadora se notificó a los interesados con fecha 9 de junio.\n\n\nEn relación con el supuesto planteado, se formulan las siguientes preguntas:",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "A la vista de los datos facilitados, ¿fue correcto notificar por medios electrónicos el acuerdo de iniciación del procedimiento a la Comunidad de Bienes “Hermanos Torres C.B.”?",
+   "opts": [
+    "No, ya que las Comunidades de Bienes no están obligadas a relacionarse a través de medios electrónicos.",
+    "Sí, ya que las entidades sin personalidad jurídica son sujetos obligados a relacionarse a través de medios electrónicos.",
+    "Sí, al tratarse de un procedimiento de carácter sancionador iniciado por denuncia.",
+    "No, dado que no se practicó, con carácter previo, aviso de la puesta a disposición por medios electrónicos."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "Indique la respuesta correcta en relación con las actuaciones previas realizadas por la Confederación Hidrográfica del Tajo:",
+   "opts": [
+    "Su realización solo es posible en procedimientos de naturaleza sancionadora.",
+    "Se limitará a la identificación de la persona o personas presuntamente responsables.",
+    "Serán realizadas por los órganos que tengan atribuidas funciones de investigación, averiguación e inspección en la materia.",
+    "Se realizarán una vez iniciado el procedimiento, pero con carácter previo a la notificación del acuerdo de iniciación."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "De acuerdo con el artículo 56 de la Ley 39/2015, en el presente supuesto, ¿qué órgano u órganos eran competentes para adoptar la medida provisional consistente en el cierre temporal de las instalaciones de la Comunidad de Bienes “Hermanos Torres C.B.”?",
+   "opts": [
+    "El Comisario de Aguas, exclusivamente.",
+    "El Presidente de la Confederación Hidrográfica, exclusivamente.",
+    "El Comisario de Aguas o el Presidente de la Confederación Hidrográfica.",
+    "No es posible adoptar medidas provisionales con carácter previo a la iniciación de un procedimiento."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "Según dispone el artículo 56 de la Ley 39/2015, el acuerdo de iniciación del procedimiento sancionador hubo de dictarse:",
+   "opts": [
+    "Dentro de los 10 días siguientes a la adopción de la medida provisional.",
+    "Dentro de los 15 días siguientes a la adopción de la medida provisional.",
+    "Dentro de los 20 días siguientes a la adopción de la medida provisional.",
+    "Con carácter previo a la adopción de la medida provisional."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "¿Qué recurso cabría interponer contra el acuerdo de iniciación dictado por el Presidente de la Confederación Hidrográfica, en el que se confirma la medida provisional previamente adoptada?",
+   "opts": [
+    "Recurso de alzada.",
+    "Recurso potestativo de reposición.",
+    "Recurso de queja.",
+    "No cabe recurso alguno, sin perjuicio del procedente contra la resolución que ponga fin al procedimiento."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "Señale la respuesta incorrecta en relación con el inicio de los procedimientos de naturaleza sancionadora, según la Ley 39/2015:",
+   "opts": [
+    "El acuerdo de iniciación se notificará a los interesados, entendiendo en todo caso por tal al inculpado.",
+    "Se iniciarán siempre de oficio por acuerdo del órgano competente.",
+    "Excepcionalmente, la calificación inicial de los hechos puede realizarse en una fase posterior mediante un Pliego de cargos.",
+    "Se encomendará a órganos distintos el inicio del procedimiento y la resolución del mismo."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 7,
+   "enun": "El artículo 64 de la Ley 39/2015 determina el contenido mínimo del acuerdo de iniciación. Indique cuál de los siguientes aspectos no debe figurar necesariamente en el mismo:",
+   "opts": [
+    "Identificación de la persona o personas presuntamente responsables.",
+    "Identificación del instructor y, en su caso, Secretario del procedimiento, con expresa indicación del régimen de recusación.",
+    "Indicación del derecho a formular alegaciones y a la audiencia en el procedimiento y de los plazos para su ejercicio.",
+    "Indicación de que, de no efectuar alegaciones, el acuerdo de iniciación se convertirá en la resolución del procedimiento."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 8,
+   "enun": "Según el artículo 77 de la Ley 39/2015, ¿qué carácter tiene el informe emitido por la Oficina de Planificación Hidrológica?",
+   "opts": [
+    "Preceptivo.",
+    "Preceptivo y vinculante.",
+    "Facultativo y no vinculante.",
+    "Vinculante."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 9,
+   "enun": "Según el artículo 77 de la Ley 39/2015, finalizado el periodo ordinario de prueba, si el órgano instructor lo considera necesario, ¿podría decidir la apertura de un período extraordinario de prueba?",
+   "opts": [
+    "Sí, tanto de oficio como a petición de los interesados, por un plazo no superior a diez días.",
+    "Sí, tanto de oficio como a petición de los interesados, por un plazo no superior a quince días.",
+    "Sí, de oficio, por un plazo no superior a quince días.",
+    "Sí, a petición de los interesados, por un plazo no superior a diez días."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 10,
+   "enun": "¿Podría haberse acordado la tramitación simplificada de este procedimiento?",
+   "opts": [
+    "No, dado que la infracción se calificó como muy grave en el acuerdo de iniciación.",
+    "Sí, dado que la infracción se calificó como grave en el acuerdo de iniciación.",
+    "Sí, salvo que exista oposición expresa del interesado.",
+    "No, en materia sancionadora no se prevé la tramitación simplificada del procedimiento."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 11,
+   "enun": "De acuerdo con el artículo 85 de la Ley 39/2015, ¿qué consecuencia produciría el pago voluntario por el presunto responsable en cualquier momento anterior a la resolución?",
+   "opts": [
+    "El reconocimiento de la responsabilidad del infractor.",
+    "La terminación del procedimiento, incluso en lo relativo a la reposición de la situación alterada.",
+    "La aplicación de una reducción de, al menos, el 20 % sobre el importe de la sanción propuesta.",
+    "La renuncia a cualquier acción o recurso contra la sanción, tanto en vía administrativa como judicial."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 12,
+   "enun": "Según el artículo 89 de la Ley 39/2015, ¿en cuál de los siguientes supuestos el órgano instructor resolverá la finalización del procedimiento, con archivo de las actuaciones, sin que sea necesaria la formulación de la propuesta de resolución?",
+   "opts": [
+    "Cuando se concluyera, en cualquier momento, que ha prescrito la sanción.",
+    "Cuando los hechos probados constituyan, de modo manifiesto, infracción administrativa.",
+    "Cuando la persona o personas responsables aparezcan exentos de responsabilidad.",
+    "Cuando, iniciado el procedimiento sancionador, el infractor reconozca su responsabilidad."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 13,
+   "enun": "Según el artículo 35 de la Ley 39/2015, tratándose de un procedimiento de carácter sancionador, ¿debió el instructor motivar la propuesta de resolución?",
+   "opts": [
+    "No es necesario motivar la propuesta de resolución, sino únicamente la resolución del procedimiento.",
+    "Sí, tanto la propuesta de resolución como la resolución definitiva deben ser motivadas.",
+    "Únicamente si se hubiese separado del informe emitido por la Oficina de Planificación Hidrológica.",
+    "Únicamente si en el procedimiento se hubiera rechazado alguna prueba propuesta por el interesado."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 14,
+   "enun": "De acuerdo con la Ley 39/2015, si la propuesta de resolución calificó la infracción como muy grave, ¿podía el Presidente de la Confederación Hidrográfica calificarla como grave en la resolución?",
+   "opts": [
+    "Sí, la resolución puede efectuar una valoración jurídica distinta de los hechos determinados en el procedimiento.",
+    "Sí, pero debió notificarlo a los inculpados para que aportasen las alegaciones que estimasen pertinentes en el plazo de 10 días.",
+    "Sí, pero debió notificarlo a los inculpados para que aportasen las alegaciones que estimasen pertinentes en el plazo de 15 días.",
+    "No, la resolución puede aceptar hechos distintos a los determinados en el procedimiento, pero no alterar su valoración jurídica."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 15,
+   "enun": "La norma reguladora del procedimiento sancionador no establece el plazo máximo para resolver y notificar la resolución. Según la Ley 39/2015, ¿cuál es dicho plazo máximo y desde cuándo se computa?",
+   "opts": [
+    "3 meses, contados desde el 10 de marzo de 2026.",
+    "3 meses, contados desde el 15 de marzo de 2026.",
+    "6 meses, contados desde el 10 de marzo de 2026.",
+    "6 meses, contados desde el 15 de marzo de 2026."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 16,
+   "enun": "Según la LPACAP, ¿qué efecto produciría el vencimiento del plazo máximo establecido sin dictar y notificar resolución expresa?",
+   "opts": [
+    "Que el denunciante pueda entender desestimadas sus pretensiones por silencio administrativo.",
+    "La caducidad del procedimiento, salvo que la cuestión afectara al interés general o fuera conveniente su esclarecimiento.",
+    "La prescripción de la infracción, salvo que esta causara un perjuicio en el patrimonio de las Administraciones Públicas.",
+    "La caducidad del procedimiento, en todo caso."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 17,
+   "enun": "Sabiendo que el señor Chiva Torres fue el primero en aportar elementos de prueba que permitieron iniciar el procedimiento, que reparó el perjuicio causado al patrimonio de la Administración Pública, que cesó en la comisión de la infracción y que, además, no destruyó elementos de pruebas, ¿fue correcta la sanción que se le impuso?",
+   "opts": [
+    "Sí, dado que ha participado en la comisión de la infracción al igual que “Hermanos Torres C.B.”.",
+    "No, dado que es una persona individual, mientras que “Hermanos Torres C.B.” se compone de una pluralidad de infractores.",
+    "No, puesto que se le debió reducir el importe de la multa en, al menos, el 20 %.",
+    "No, puesto que se le debió eximir del pago de la multa."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 18,
+   "enun": "¿Qué recurso administrativo cabía interponer contra la resolución sancionadora notificada el 9 de junio y en qué plazo?",
+   "opts": [
+    "Recurso de alzada, en el plazo de un mes.",
+    "Recurso potestativo de reposición, en el plazo de un mes.",
+    "Recurso de alzada, en el plazo de tres meses.",
+    "Recurso potestativo de reposición, en el plazo de tres meses."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 19,
+   "enun": "Conforme a la Ley 39/2015, ¿cuándo será ejecutiva la resolución sancionadora dictada en este procedimiento?",
+   "opts": [
+    "Cuando frente a ella no quepa recurso en vía administrativa, incluido el potestativo de reposición.",
+    "Cuando frente a ella no quepa recurso en vía administrativa, salvo el potestativo de reposición.",
+    "Desde la fecha en que se dictó la resolución.",
+    "Desde la fecha en que se notificó la resolución."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 20,
+   "enun": "Si la ley específica en la materia no regula plazo de prescripción, ¿cuándo prescribirá la sanción impuesta?",
+   "opts": [
+    "A los tres años, contados desde el día en que la infracción se hubiera cometido.",
+    "A los dos años, contados desde el día en que la infracción se hubiera cometido.",
+    "A los tres años, contados desde el día siguiente a aquel en que sea ejecutable la resolución.",
+    "A los dos años, contados desde el día siguiente a aquel en que sea ejecutable la resolución."
+   ],
+   "c": 3,
+   "razon": ""
+  }
+ ]
+}

@@ -1,0 +1,487 @@
+{
+ "name": "ex6",
+ "title": "Examen nº 6 (LPACAP)",
+ "caso": "",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "Señale cuál de las siguientes materias NO es objeto de regulación en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas:",
+   "opts": [
+    "Los requisitos de validez y eficacia de los actos administrativos.",
+    "El procedimiento administrativo común a todas las Administraciones Públicas.",
+    "Los principios del sistema de responsabilidad de las Administraciones Públicas y de la potestad sancionadora.",
+    "Los principios a los que se ha de ajustar el ejercicio de la iniciativa legislativa y la potestad reglamentaria."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "De acuerdo con el artículo 3 de la Ley 39/2015, los grupos de afectados, las uniones y entidades sin personalidad jurídica y los patrimonios independientes o autónomos tendrán capacidad de obrar ante las Administraciones Públicas:",
+   "opts": [
+    "Cuando la Ley así lo declare expresamente.",
+    "Cuando una norma legal o reglamentaria así lo declare expresamente.",
+    "Cuando una norma reglamentaria así lo declare expresamente.",
+    "Cuando ostenten capacidad de obrar con arreglo a las normas mercantiles."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "Señale la respuesta correcta en relación con el régimen de representación regulado en el artículo 5 de la Ley 39/2015:",
+   "opts": [
+    "Los interesados con capacidad de obrar deberán actuar por medio de representante.",
+    "Para presentar declaraciones responsables o comunicaciones se presumirá la representación.",
+    "La representación podrá acreditarse mediante cualquier medio válido en Derecho que deje constancia fidedigna de su existencia.",
+    "Para formular solicitudes se presumirá la representación."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "Estarán obligados a relacionarse a través de medios electrónicos con las Administraciones Públicas para la realización de cualquier trámite de un procedimiento administrativo:",
+   "opts": [
+    "Quienes lo promuevan como titulares de derechos o intereses legítimos individuales o colectivos.",
+    "Quienes actúen por medio de representante.",
+    "Las personas jurídicas, únicamente.",
+    "Las entidades sin personalidad jurídica."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "Señale la respuesta incorrecta en relación con la comparecencia de las personas ante las oficinas públicas, de acuerdo con lo establecido en el artículo 19 de la Ley 39/2015:",
+   "opts": [
+    "Sólo será obligatoria cuando así esté previsto en una norma con rango de ley.",
+    "En el caso de comparecencia por medios electrónicos, su obligatoriedad podrá establecerse mediante norma reglamentaria.",
+    "En los casos en que proceda la comparecencia, la correspondiente citación hará constar expresamente los efectos de no atenderla.",
+    "Las Administraciones Públicas entregarán al interesado certificación acreditativa de la comparecencia cuando así lo solicite."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "De acuerdo con el artículo 21.3 de la Ley 39/2015, el plazo máximo en el que debe notificarse la resolución expresa se contará:",
+   "opts": [
+    "En los procedimientos iniciados de oficio, desde la fecha del acuerdo de iniciación.",
+    "En los procedimientos iniciados a solicitud del interesado, desde la fecha en que la solicitud haya tenido entrada en el registro electrónico de cualquier Administración.",
+    "En los procedimientos iniciados de oficio, desde la fecha de notificación del acuerdo de iniciación.",
+    "En los procedimientos iniciados a solicitud del interesado, desde la fecha de la solicitud."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 7,
+   "enun": "De acuerdo con el artículo 23 de la Ley 39/2015, cuando se hayan agotado los medios personales y materiales disponibles a los que se refiere el apartado 5 del artículo 21, se podrá acordar de manera motivada la ampliación del plazo máximo de resolución y notificación, no pudiendo ser éste:",
+   "opts": [
+    "Superior al establecido para la tramitación del procedimiento.",
+    "Superior a la mitad del establecido para la tramitación del procedimiento.",
+    "Superior a la tercera parte del establecido para la tramitación del procedimiento.",
+    "Superior a la cuarta parte del establecido para la tramitación del procedimiento."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 8,
+   "enun": "Según establece el artículo 25 de la Ley 39/2015, en los procedimientos iniciados de oficio de los que pudiera derivarse el reconocimiento o, en su caso, la constitución de derechos, el vencimiento del plazo máximo establecido sin que se haya dictado y notificado resolución expresa determinará que los interesados que hubieren comparecido puedan entender:",
+   "opts": [
+    "Estimadas sus pretensiones por silencio administrativo.",
+    "Desestimadas sus pretensiones por silencio administrativo.",
+    "Prescritos sus derechos.",
+    "Caducado el procedimiento."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 9,
+   "enun": "De acuerdo con el artículo 32 de la Ley 39/2015, en el caso de procedimientos tramitados por las misiones diplomáticas y oficinas consulares, así como en aquellos que, sustanciándose en el interior, exijan cumplimentar algún trámite en el extranjero o en los que intervengan interesados residentes fuera de España:",
+   "opts": [
+    "La Administración podrá conceder una ampliación de los plazos establecidos, que no exceda de la mitad de los mismos.",
+    "Podrá ser objeto de ampliación un plazo ya vencido.",
+    "Los acuerdos sobre ampliación de plazos o sobre su denegación serán susceptibles de recurso.",
+    "La ampliación de los plazos por el tiempo máximo permitido se aplicará en todo caso."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 10,
+   "enun": "Según el artículo 33 de la Ley 39/2015, cuando razones de interés público lo aconsejen, se podrá acordar, de oficio o a petición del interesado, la aplicación al procedimiento de la tramitación de urgencia, por la cual se reducirán a la mitad los plazos establecidos para el procedimiento ordinario, salvo los relativos a:",
+   "opts": [
+    "Los trámites de audiencia e información pública.",
+    "La práctica de las pruebas.",
+    "La presentación de solicitudes y recursos.",
+    "La emisión de informes preceptivos."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 11,
+   "enun": "De acuerdo con el artículo 35 de la Ley 39/2015, serán motivados, con sucinta referencia de hechos y fundamentos de derecho:",
+   "opts": [
+    "Los actos que admitan pruebas propuestas por los interesados.",
+    "Los actos que se dicten en el ejercicio de potestades regladas.",
+    "Los actos que resuelvan recursos administrativos.",
+    "Las propuestas de resolución en los procedimientos de responsabilidad patrimonial."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 12,
+   "enun": "Conforme al artículo 39 de la Ley 39/2015, los actos de las Administraciones Públicas sujetos al Derecho Administrativo se presumirán válidos y producirán efectos:",
+   "opts": [
+    "Desde la fecha en que se notifiquen, salvo que en ellos se disponga otra cosa.",
+    "Desde la fecha en que se publiquen, salvo que en ellos se disponga otra cosa.",
+    "Desde la fecha en que se dicten, salvo que en ellos se disponga otra cosa.",
+    "Desde la fecha en que pongan fin a la vía administrativa, salvo que en ellos se disponga otra cosa."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 13,
+   "enun": "Según el artículo 39.5 de la Ley 39/2015, cuando una Administración Pública tenga que dictar, en el ámbito de sus competencias, un acto que necesariamente tenga por base otro dictado por una Administración Pública distinta y aquélla entienda que es ilegal:",
+   "opts": [
+    "Deberá requerir a ésta previamente para que anule o revise el acto.",
+    "Deberá interponer recurso contencioso-administrativo contra el acto, sin posibilidad de requerimiento previo.",
+    "Podrá requerir a ésta para que anule o revise el acto, quedando suspendido el procedimiento para dictar resolución.",
+    "Podrá resolver, de forma motivada, inobservando el acto que considera ilegal dictado por la otra Administración Pública."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 14,
+   "enun": "Establece el artículo 40.4 de la Ley 39/2015 que, a los solos efectos de entender cumplida la obligación de notificar dentro del plazo máximo de duración de los procedimientos, será suficiente la notificación que contenga, cuando menos:",
+   "opts": [
+    "El texto íntegro de la resolución, así como el intento de notificación debidamente acreditado.",
+    "El texto íntegro de la resolución, así como la práctica de la notificación debidamente acreditado.",
+    "El texto íntegro de la resolución, así como dos intentos de notificación debidamente acreditados.",
+    "El texto íntegro de la resolución, con indicación de los recursos que procedan y el plazo para interponerlos."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 15,
+   "enun": "De acuerdo con el artículo 41.5 de la Ley 39/2015, cuando el interesado o su representante rechace la notificación de una actuación administrativa, se hará constar en el expediente, especificándose las circunstancias del intento de notificación y el medio:",
+   "opts": [
+    "Repitiendo el intento de notificación por una sola vez y en una hora distinta dentro de los tres días siguientes.",
+    "Procediendo a la notificación del acto por medio de un anuncio publicado en el «Boletín Oficial del Estado».",
+    "Dando por efectuado el trámite y archivándose el procedimiento, previa resolución de desistimiento dictada al efecto.",
+    "Dando por efectuado el trámite y siguiéndose el procedimiento."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 16,
+   "enun": "De acuerdo con lo previsto en el artículo 44 de la Ley 39/2015, ¿en cuál de los siguientes supuestos la notificación se hará por medio de un anuncio publicado en el Boletín Oficial del Estado?",
+   "opts": [
+    "Cuando intentada ésta, no se hubiese podido practicar.",
+    "Cuando el acto tenga por destinatario a una pluralidad indeterminada de personas.",
+    "Cuando se trate de actos integrantes de un procedimiento selectivo.",
+    "Cuando se trate de actos integrantes de un procedimiento de concurrencia competitiva."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 17,
+   "enun": "De acuerdo con lo dispuesto en los artículos 47 y 48 de la Ley 39/2015, ¿cuál de los siguientes actos de las Administraciones Públicas son anulables?",
+   "opts": [
+    "Los que incurran en cualquier infracción del ordenamiento jurídico, salvo la desviación de poder.",
+    "Los que incurran en cualquier defecto de forma.",
+    "Los dictados por órgano incompetente por razón de la jerarquía.",
+    "Los producidos fuera del tiempo establecido para ellos, salvo que una norma legal establezca expresamente lo contrario."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 18,
+   "enun": "Señale la respuesta correcta respecto a la convalidación de los actos administrativos regulada en el artículo 52 de la Ley 39/2015:",
+   "opts": [
+    "La Administración podrá convalidar los actos nulos o anulables, subsanando los vicios de que adolezcan.",
+    "La Administración podrá convalidar los actos nulos, subsanando los vicios de que adolezcan.",
+    "La Administración podrá convalidar los actos anulables, subsanando los vicios de que adolezcan.",
+    "Con carácter general, el acto de convalidación producirá efecto desde la fecha en que se dictó el acto convalidado."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 19,
+   "enun": "Conforme al artículo 56 de la Ley 39/2015, iniciado el procedimiento, las medidas provisionales precisas para asegurar la eficacia de la resolución que pudiera recaer, si existiesen elementos de juicio suficientes para ello, se acordarán por:",
+   "opts": [
+    "El órgano administrativo competente para resolver el procedimiento, de oficio o a instancia de parte.",
+    "El órgano administrativo competente para iniciar o instruir el procedimiento, de oficio o a instancia de parte.",
+    "El órgano administrativo competente para instruir o resolver el procedimiento, de oficio o a instancia de parte.",
+    "El órgano administrativo competente para instruir o resolver el procedimiento, siempre de oficio."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 20,
+   "enun": "De acuerdo con el artículo 62 de la Ley 39/2015, cuando la denuncia invocara un perjuicio en el patrimonio de las Administraciones Públicas:",
+   "opts": [
+    "La no iniciación del procedimiento deberá ser motivada y se notificará al denunciante la decisión de si se ha iniciado o no.",
+    "El denunciante adquirirá la condición de interesado en el procedimiento.",
+    "La denuncia vincula al órgano competente para iniciar el procedimiento.",
+    "El denunciante, en caso de haber participado en la comisión de la infracción quedará eximido de responsabilidad."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 21,
+   "enun": "De acuerdo con lo previsto en el artículo 65 de la Ley 39/2015, ¿cuál de las siguientes es una especialidad en el inicio de oficio de los procedimientos de responsabilidad patrimonial?",
+   "opts": [
+    "El acuerdo de iniciación solo podrá adoptarse una vez que haya prescrito el derecho a la reclamación del interesado.",
+    "El acuerdo de iniciación se notificará a los interesados, concediéndoles un plazo de quince días para aportar alegaciones.",
+    "El procedimiento iniciado se instruirá aunque los particulares presuntamente lesionados no se personen en el plazo establecido.",
+    "Los procedimientos de responsabilidad patrimonial solo podrán iniciarse por reclamación del interesado."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 22,
+   "enun": "De acuerdo con lo previsto en el artículo 66, cuando la Administración en un procedimiento concreto establezca expresamente modelos específicos de presentación de solicitudes:",
+   "opts": [
+    "Estos serán de uso preferente por los interesados.",
+    "Estos serán de uso obligatorio por los interesados.",
+    "Estos serán de uso voluntario por los interesados.",
+    "Estos serán de uso obligatorio para los interesados que se relacionen por medios electrónicos y de uso voluntario para el resto."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 23,
+   "enun": "De conformidad con el artículo 68 de la Ley 39/2015, si la solicitud de iniciación no reúne los requisitos que señala el artículo 66 u otros exigidos por la legislación específica aplicable, se requerirá al interesado para que subsane la falta o acompañe los documentos preceptivos en un plazo de diez días, el cual siempre que no se trate de procedimientos selectivos o de concurrencia competitiva, podrá ser ampliado prudencialmente:",
+   "opts": [
+    "Hasta cinco días, cuando los interesados no estén obligados a relacionarse por medios electrónicos.",
+    "Hasta cinco días, cuando la aportación de los documentos requeridos presente dificultades especiales.",
+    "Hasta quince días, cuando los interesados no estén obligados a relacionarse por medios electrónicos.",
+    "Hasta quince días, cuando la aportación de los documentos requeridos presente dificultades especiales."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 24,
+   "enun": "Señale la respuesta incorrecta en relación con las declaraciones responsables y las comunicaciones a las que se refiere el artículo 69 de la Ley 39/2015:",
+   "opts": [
+    "Para el reconocimiento de un mismo derecho únicamente será exigible una declaración responsable o una comunicación.",
+    "Permitirán el reconocimiento o ejercicio de un derecho o el inicio de una actividad desde el día siguiente a su presentación.",
+    "Cuando la legislación lo prevea expresamente, la comunicación podrá presentarse con posterioridad al inicio de la actividad.",
+    "Para iniciar una misma actividad, no cabrá exigir acumulativamente una declaración responsable y una comunicación."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 25,
+   "enun": "De acuerdo con el artículo 70 de la Ley 39/2015, no formará parte del expediente administrativo:",
+   "opts": [
+    "Un índice numerado de todos los documentos que contenga cuando se remita.",
+    "Las diligencias encaminadas a ejecutar la resolución administrativa.",
+    "Los juicios de valor emitidos por las Administraciones Públicas.",
+    "Los documentos y actuaciones que sirven de antecedente y fundamento a la resolución administrativa."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 26,
+   "enun": "Según el artículo 77 de la Ley 39/2015, cuando lo considere necesario, el instructor, a petición de los interesados, podrá decidir la apertura de un período extraordinario de prueba por un plazo:",
+   "opts": [
+    "No superior a treinta días ni inferior a diez.",
+    "No inferior a diez días ni superior a quince.",
+    "No superior a quince días.",
+    "No superior a diez días."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 27,
+   "enun": "Señale la respuesta incorrecta en relación con la solicitud de informes y dictámenes en los procedimientos de responsabilidad patrimonial tramitados por la Administración General del Estado:",
+   "opts": [
+    "Será preceptivo solicitar informe al servicio cuyo funcionamiento haya ocasionado la presunta lesión indemnizable.",
+    "El dictamen del Consejo de Estado, cuando proceda, se emitirá en el plazo máximo de tres meses.",
+    "Cuando la indemnización reclamada sea igual o superior a 50.000 € será preceptivo solicitar dictamen del Consejo de Estado.",
+    "El informe del Consejo General del Poder Judicial, cuando proceda, será evacuado en el plazo máximo de dos meses."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 28,
+   "enun": "Señale la respuesta correcta en relación con el trámite de audiencia al que se refiere el artículo 82 de la Ley 39/2015:",
+   "opts": [
+    "En ningún caso se podrá prescindir del trámite de audiencia.",
+    "Será anterior a la solicitud del Dictamen del Consejo de Estado, en el caso que este formara parte del procedimiento.",
+    "Cuando se declare la urgencia del procedimiento, la audiencia a los interesados tendrá una duración de diez hábiles.",
+    "Durante el trámite de audiencia los interesados propondrán pruebas, las cuales serán practicadas a la finalización de dicho trámite."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 29,
+   "enun": "El artículo 85 de la Ley 39/2015 contempla, en determinados supuestos, la aplicación de reducciones de, al menos, el 20 % sobre el importe de la sanción propuesta, siendo éstas acumulables entre sí. La efectividad de las citadas reducciones estará condicionada a:",
+   "opts": [
+    "El desistimiento o renuncia de cualquier acción o recurso contra la sanción, tanto en vía administrativa como judicial.",
+    "El desistimiento o renuncia de cualquier acción o recurso en vía administrativa contra la sanción.",
+    "El desistimiento o renuncia de cualquier acción o recurso en vía judicial contra la sanción.",
+    "La reparación del perjuicio causado mediante la reposición de la situación alterada."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 30,
+   "enun": "De acuerdo con el artículo 88 de la Ley 39/2015, el órgano competente para resolver el procedimiento podría pronunciarse sobre cuestiones conexas que no hubieran sido planteadas por los interesados, poniéndolo antes de manifiesto a aquellos para que formulen las alegaciones que estimen pertinentes y aporten, en su caso, los medios de prueba, para lo que se les concederá un plazo:",
+   "opts": [
+    "No inferior a 10 días.",
+    "No inferior a quince días.",
+    "No superior a diez días.",
+    "No superior a quince días."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 31,
+   "enun": "Conforme a lo dispuesto en el artículo 92 de la Ley 39/2015, en el ámbito de la Administración General del Estado, los procedimientos de responsabilidad patrimonial se resolverán por:",
+   "opts": [
+    "El Ministro respectivo, sin que dicha competencia pueda ser delegada.",
+    "El Ministro o el Secretario de Estado respectivo.",
+    "El Ministro o el Secretario de Estado respectivo, o por el Consejo de Ministros.",
+    "El Ministro respectivo o por el Consejo de Ministros."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 32,
+   "enun": "Establece el artículo 96 de la LPAC, que puede formar parte de la tramitación del procedimiento simplificado:",
+   "opts": [
+    "Las alegaciones formuladas en el periodo de información pública.",
+    "El informe del servicio jurídico, en todo caso.",
+    "El trámite de audiencia, únicamente cuando la resolución vaya a ser desfavorable para el interesado.",
+    "El resultado de las pruebas practicadas."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 33,
+   "enun": "De conformidad con el artículo 106.5 de la Ley 39/2015, si un procedimiento de revisión de oficio se hubiera iniciado a solicitud de interesado, transcurrido el plazo máximo sin dictarse resolución:",
+   "opts": [
+    "Un procedimiento de revisión de oficio de actos nulos no puede iniciarse a solicitud de interesado.",
+    "Se podrá entender la solicitud estimada por silencio administrativo.",
+    "Se producirá la caducidad del procedimiento.",
+    "Se podrá entender la solicitud desestimada por silencio administrativo."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 34,
+   "enun": "Según establece el artículo 107 de la Ley 39/2015, la declaración de lesividad de actos anulables:",
+   "opts": [
+    "No será susceptible de recurso, si bien podrá notificarse a los interesados a los meros efectos informativos.",
+    "No podrá adoptarse una vez transcurrido un año desde que se dictó el acto administrativo.",
+    "Debe dictarse en el plazo de tres meses desde la iniciación del procedimiento o se producirá la caducidad de este.",
+    "Será susceptible de recurso de reposición ante el mismo órgano que la dictó."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 35,
+   "enun": "Según la Ley 39/2015, ¿qué recurso administrativo cabrá interponer contra las disposiciones administrativas de carácter general?",
+   "opts": [
+    "Recurso de alzada.",
+    "Recurso de reposición.",
+    "Recurso de revisión.",
+    "No procede recurso alguno en vía administrativa."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 36,
+   "enun": "De acuerdo con lo previsto en el artículo 114 de la Ley 39/2015, NO ponen fin a la vía administrativa:",
+   "opts": [
+    "Los actos administrativos de los miembros y órganos del Gobierno.",
+    "Las resoluciones de los recursos de alzada.",
+    "Las resoluciones que se dicten por orden de un superior jerárquico.",
+    "La resolución administrativa de los procedimientos de responsabilidad patrimonial que deriven de una relación privada."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 37,
+   "enun": "¿En qué deberá fundarse la interposición del recurso de alzada?",
+   "opts": [
+    "En que la ejecución pudiera causar perjuicios de imposible o difícil reparación.",
+    "En que aparezcan documentos de valor esencial que, aunque sean posteriores, evidencien el error de la resolución recurrida.",
+    "En cualquiera de los motivos de nulidad o anulabilidad previstos en los artículos 47 y 48 de la Ley 39/2015.",
+    "Todas las respuestas son correctas."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 38,
+   "enun": "Una vez que la solicitud de suspensión de la ejecución del acto impugnado haya tenido entrada en el registro electrónico de la Administración u organismo competente para decidir sobre ella, ¿en qué plazo deberá dictarse y notificarse resolución expresa?",
+   "opts": [
+    "En el plazo de un mes; transcurrido este sin resolución expresa, la ejecución del acto impugnado se entenderá suspendida.",
+    "En el plazo de un mes; transcurrido este sin resolución expresa, la solicitud de suspensión se entenderá desestimada.",
+    "En el plazo de treinta días; transcurrido este sin resolución expresa, la ejecución del acto impugnado se entenderá suspendida.",
+    "En el plazo de treinta días; transcurrido este sin resolución expresa, la solicitud de suspensión se entenderá desestimada."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 39,
+   "enun": "En virtud de la regulación que sobre los recursos administrativos contiene la Ley 39/2015, de 1 de octubre, indique cuál de las siguientes afirmaciones es correcta:",
+   "opts": [
+    "En el recurso de alzada, el plazo máximo para dictar y notificar la resolución será de un mes.",
+    "Contra la resolución de un recurso de reposición podrá interponerse de nuevo dicho recurso.",
+    "El recurso extraordinario de revisión deberá interponerse ante el órgano administrativo superior del que dictó el acto recurrido.",
+    "El recurso de alzada podrá interponerse ante el órgano que dictó el acto que se impugna o ante el competente para resolverlo."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 40,
+   "enun": "Según la Ley 39/2015, contra un acto firme en vía administrativa dictado como consecuencia de prevaricación declarada como tal en sentencia judicial firme cabe interponer recurso extraordinario de revisión:",
+   "opts": [
+    "Ante el órgano administrativo que lo dictó en el plazo de 3 meses desde que la sentencia judicial quedó firme.",
+    "Ante el superior jerárquico del órgano administrativo que lo dictó en el plazo de 4 años desde que la sentencia quedó firme.",
+    "Ante el órgano administrativo que lo dictó en el plazo de 4 años desde que la sentencia judicial quedó firme.",
+    "Ante el superior jerárquico del órgano administrativo que lo dictó en el plazo de 3 meses desde que la sentencia quedó firme."
+   ],
+   "c": 0,
+   "razon": ""
+  }
+ ]
+}

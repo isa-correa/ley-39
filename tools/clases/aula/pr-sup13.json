@@ -1,0 +1,187 @@
+{
+ "name": "sup13",
+ "title": "Supuesto Práctico nº 13",
+ "caso": "Se firma un acuerdo con efectos jurídicos entre el Instituto Nacional de Administración Pública (INAP) y la Oficina Española de Patentes y Marcas Organismo Autónomo para la cesión de uso de los servicios de la plataforma de formación basada en Moodle del INAP.\n\n\nTeniendo como fin común impulsar procesos de enseñanza y aprendizaje que contribuyan a dotar a las Administraciones públicas de personas competentes.\n\n\nDicho acuerdo fue firmado el 6 de mayo de 2026 entre la directora del INAP y el presidente de la Oficina Española de Patentes y Marcas O.A.\n\n\nSe inscribió en el Registro Electrónico Estatal de Órganos e Instrumentos de Cooperación del Sector Público Estatal, en el plazo de 5 días hábiles desde su formalización, con fecha 13 de mayo de 2026.\n\n\nPublicándose en el BOE con fecha 20 de mayo de 2026, en el plazo de 10 días hábiles desde su formalización. La duración se ha establecido en 4 años.\n\n\nSe establecen unos compromisos económicos de 550.000 euros.",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\nCon respecto al acuerdo con efectos jurídicos entre el INAP y la Oficina Española de Patentes y Marcas, ¿qué figura jurídica sería necesario emplear?",
+   "opts": [
+    "Protocolo General de Actuación.",
+    "Un convenio.",
+    "Un contrato de gestión de servicios.",
+    "Una entidad de derecho público."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\nConsiderando que dicho acuerdo fuera considerado un convenio, de acuerdo con la Ley 40/2015, ¿de qué tipo de convenio se trataría?",
+   "opts": [
+    "Convenio interadministrativo.",
+    "Convenio privado.",
+    "Convenio intradministrativo.",
+    "Convenio subadministrativo."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\n¿Son órganos competentes para celebrar el acuerdo los presidentes y directores mencionados en el supuesto?",
+   "opts": [
+    "No, los órganos competentes serían los Ministros.",
+    "No, solo puede celebrar acuerdos los Ministros y Secretarios de Estado.",
+    "Sí, pero sería necesario autorización del Consejo de Ministros.",
+    "Sí, son órganos competentes."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\n¿En qué fecha se ha perfeccionado este acuerdo con efectos jurídicos?",
+   "opts": [
+    "El 13 de mayo de 2026, cuando se inscribió en el Registro Electrónico Estatal de Órganos e Instrumentos de Cooperación del Sector Público Estatal.",
+    "El 20 de mayo de 2026, cuando se publicó en el BOE.",
+    "El 6 de mayo fecha en la que se firmó, ya que se perfeccionan por la prestación del consentimiento de las partes.",
+    "En fecha 21 de mayo al día siguiente de su publicación en el BOE."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\n¿En qué fecha resultará eficaz este acuerdo con efectos jurídicos?",
+   "opts": [
+    "El 13 de mayo de 2026, cuando se inscribió en el Registro Electrónico Estatal de Órganos e Instrumentos de Cooperación del Sector Público Estatal.",
+    "El 20 de mayo de 2026, cuando se publicó en el BOE.",
+    "El 6 de mayo fecha en la que se firmó.",
+    "En el mismo momento que se formalizó."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\n¿Se ha realizado de manera correcta la inscripción del acuerdo en el Registro Electrónico Estatal de Órganos e Instrumentos de Cooperación del Sector Público Estatal?",
+   "opts": [
+    "Sí, aunque no era necesaria la inscripción solo sus modificaciones.",
+    "No, tenía un plazo de 3 días hábiles.",
+    "Es correcta, ya que esta dentro de los 10 días hábiles desde su formalización.",
+    "Sí, es correcta."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 7,
+   "enun": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\n¿Es correcta la publicación realizada en el BOE?",
+   "opts": [
+    "No, no es necesaria su publicación en el BOE.",
+    "No, debía haberse publicado a los 5 días de su formalización.",
+    "Sí, aunque disponía del plazo de 3 meses para realizar la publicación.",
+    "Sí, la publicación se debe realizar en el plazo de 10 días hábiles desde su formalización."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 8,
+   "enun": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\nSeñale cual de estos es un trámite preceptivo para la realización de este acuerdo:",
+   "opts": [
+    "Publicar previa a la firma el acuerdo dando un plazo de audiencia pública.",
+    "Contar con autorización de la IGAE.",
+    "Realizar una memoria justificativa donde analice su necesidad y oportunidad, su impacto económico, el carácter no contractual de la actividad.",
+    "Inscribirlo en el Punto de acceso General Electrónico."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 9,
+   "enun": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\nLa duración del acuerdo entre el INAP y la Oficina Española de Patentes y Marcas, ¿estaría dentro del plazo establecido en el artículo 49 de la Ley 40/2015?",
+   "opts": [
+    "Sí, no podrá ser superior a cuatro años, salvo que normativamente se prevea un plazo superior.",
+    "Sí, la duración en ningún caso podrá ser superior a cuatro años.",
+    "Sí, ya que la duración no podrá ser superior a cinco años.",
+    "No, ya que la duración no podrá ser superior a dos años."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 10,
+   "enun": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\nUna vez finalizado el acuerdo, ¿podría establecerse una prorroga del mismo?",
+   "opts": [
+    "No, ya que no puede prorrogarse una vez finalizado.",
+    "Sí, unánimemente podrán establecer una prórroga por un periodo de hasta cuatro años adicionales.",
+    "Sí, de hasta 3 años de duración.",
+    "Sí, salvo oposición de una de las partes, siendo el plazo máximo de cuatro años."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 11,
+   "enun": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\nSegún la Ley 40/2015, ¿deberá remitirse este acuerdo al Tribunal de Cuentas?",
+   "opts": [
+    "Sí, todos los convenios deben remitirse al Tribunal de Cuentas.",
+    "Si, al establecer compromisos superiores a 300.000 euros.",
+    "No, ya que no es superior a 600.000 euros.",
+    "No, no es necesaria la remisión al Tribunal de Cuentas ningún acuerdo con efectos jurídicos."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 12,
+   "enun": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\nSi se produce la remisión al Tribunal de Cuentas, ¿en qué plazo debe realizarse?",
+   "opts": [
+    "Dentro de los seis meses desde la formalización.",
+    "En el plazo de 10 días hábiles desde la inscripción en el REOICO.",
+    "Dentro de los tres meses siguientes a su suscripción.",
+    "En el plazo de 5 días hábiles desde su formalización."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 13,
+   "enun": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\nHabiendo trascurrido el plazo de vigencia del acuerdo se produce:",
+   "opts": [
+    "La prórroga automática del mismo por 4 años más.",
+    "La extinción del mismo, si no había sido prorrogado.",
+    "La prórroga automática del mismo por 2 años más.",
+    "Deberá publicarse la finalización en el plazo de 10 días."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 14,
+   "enun": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\n¿Cuál de estas NO son causa de resolución de los Convenios establecidos en la Ley 40/2015?",
+   "opts": [
+    "El acuerdo unilateral de una de las partes firmantes del mismo.",
+    "El transcurso del plazo de vigencia, sin haberse acordado la prórroga del mismo.",
+    "El incumplimiento de las obligaciones y compromisos asumidos por parte de alguno de los firmantes.",
+    "Por decisión judicial declaratoria de la nulidad del convenio."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 15,
+   "enun": "En relación con el supuesto planteado, se formulan las siguientes preguntas:\n\n\nSe procede una modificación en el acuerdo, dicha modificación:",
+   "opts": [
+    "Deberá ser comunicada por el órgano que lo haya suscrito, al Registro Electrónico estatal de Órganos e Instrumentos de Cooperación en el plazo de siete días desde que ocurra el hecho inscribible.",
+    "Deberá ser publicada en el BOE por el órgano que lo haya suscrito, en el plazo de cinco días desde que ocurra el hecho inscribible.",
+    "Deberá ser comunicada por el órgano que lo haya suscrito, al Registro Electrónico estatal de Órganos e Instrumentos de Cooperación en el plazo de cinco días desde que ocurra el hecho inscribible.",
+    "Deberá ser publicada en el BOE por el órgano que lo haya suscrito, en el plazo de diez días desde que ocurra el hecho inscribible."
+   ],
+   "c": 2,
+   "razon": ""
+  }
+ ]
+}

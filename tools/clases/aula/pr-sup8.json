@@ -1,0 +1,247 @@
+{
+ "name": "sup8",
+ "title": "Supuesto Práctico nº 8 - LPACAP",
+ "caso": "D. Marcos Valverde Pardo, funcionario del Cuerpo General Administrativo de la Administración General del Estado, ha obtenido destino como Jefe de Negociado en la Oficina de Asistencia en Materia de Registro (OAMR) del Ministerio para la Transformación Digital y de la Función Pública, en Madrid. El martes 8 de abril de 2025, durante su jornada en la OAMR, comparecen varias personas para presentar escritos y recibir orientación, cada una con una casuística diferente:\n\n\n1. D. Víctor Alcaraz Lázaro, actuando en nombre y representación de “Escena Ribereña, S.L.”, comparece en la OAMR para presentar en soporte papel una solicitud dirigida a la Confederación Hidrográfica del Duero, interesando autorización para instalar durante dos semanas una estructura desmontable para un evento cultural en la margen del río Pisuerga, ocupando parte del cauce y su ribera inmediata. En el escrito se hace constar la inminencia del evento y se solicita la tramitación de urgencia, interesando asimismo que se indique el plazo máximo para resolver y notificar y el efecto de la falta de resolución en plazo.\n\n\n2. Dª Natalia Vergara Mena comparece en la OAMR para presentar, en nombre de su hijo Hugo Vergara (16 años), un escrito dirigido al Ministerio de Cultura solicitando la inscripción de Hugo en un programa educativo para jóvenes organizado por un museo estatal, consistente en varias sesiones presenciales durante el mes siguiente. Natalia pregunta si Hugo podría firmar y presentar el escrito por sí mismo o si debe hacerlo ella como representante.\n\n\n3. D. Xoán Soutelo Ribeiro, autónomo y residente en A Coruña, comparece en la Oficina de Asistencia en Materia de Registro para presentar un escrito de subsanación en un procedimiento administrativo tramitado por la Dirección Territorial de Comercio de Galicia, adscrita al Ministerio de Economía, Comercio y Empresa, con sede en Vigo.\n\n\nAl presentar la solicitud que dio lugar al procedimiento, Xoán indicó su domicilio como lugar para la práctica de las notificaciones, sin optar por recibirlas por medios electrónicos. Asimismo, facilitó una dirección de correo electrónico. El 8 de marzo de 2025 recibió un aviso indicándole que desde ese mismo día se encontraba a su disposición en la DEHú una notificación. Sin embargo, Xoán no accedió a su contenido hasta el día 2 de abril de 2025, comprobando entonces que se trataba de un requerimiento de subsanación en el que se le concedía un plazo de diez días.\n\n\n4. D. Ernesto Varela Souto comparece como representante de “Voltix Movilidad, S.L.”. La empresa comercializa patinetes eléctricos y, tras varias incidencias comunicadas por distintos servicios de consumo, la Administración apreció indicios de un posible riesgo inmediato para la seguridad de los usuarios, por lo que adoptó una medida provisional consistente en la retirada cautelar del mercado de un lote concreto de productos, mediante un acto dictado el martes 4 de marzo de 2025, que fue notificado ese mismo día por medios no electrónicos, mediante entrega directa por un empleado público de la Administración notificante.\n\n\nPosteriormente, a resultas de las actuaciones practicadas, el martes 25 de marzo de 2025, el Director General de Consumo, jerárquicamente dependiente del Secretario General de Consumo y Juego, dictó acuerdo de iniciación de un procedimiento sancionador contra “Voltix Movilidad, S.L.”, confirmando las medidas provisionales adoptadas.\n\n\nResponda a las siguientes cuestiones que se le plantean:",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "¿Actuó correctamente D. Víctor Alcaraz presentando en soporte papel la solicitud dirigida a la Confederación Hidrográfica del Duero?",
+   "opts": [
+    "Sí, dado que las personas físicas pueden elegir en todo momento la forma en que se comunican con las Administraciones Públicas.",
+    "No, puesto que actuaba en representación de una persona jurídica.",
+    "Sí, salvo que se hallara en el ejercicio de una actividad profesional para la que se requiera colegiación obligatoria.",
+    "No, salvo que quedara acreditado que no tenía acceso y disponibilidad de los medios electrónicos necesarios."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "Si el órgano competente apreciara que la solicitud presentada por D. Víctor Alcaraz debió presentarse a través de medios electrónicos, ¿qué actuación administrativa procedería?",
+   "opts": [
+    "Acordar su no tramitación, notificándolo al interesado.",
+    "Requerir la presentación electrónica, manteniéndose como fecha de presentación la del asiento registral practicado en la OAMR.",
+    "Requerir la presentación electrónica, considerándose como fecha de presentación aquella en la que se realice la subsanación.",
+    "Inadmitir la solicitud mediante resolución motivada, por apreciarse un defecto insubsanable."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "El plazo máximo para resolver y notificar en el procedimiento iniciado a solicitud de D. Víctor se fija por disposición reglamentaria. Conforme al artículo 21.2 de la Ley 39/2015, dicho plazo no podrá exceder de:",
+   "opts": [
+    "Tres meses.",
+    "Seis meses.",
+    "Doce meses.",
+    "No existe límite máximo si el plazo lo fija una disposición reglamentaria."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "Transcurrido el plazo máximo para resolver y notificar sin que se haya dictado y notificado resolución expresa en el procedimiento instado por “Escena Ribereña, S.L.”, la mercantil podrá entender que:",
+   "opts": [
+    "Se ha acordado la inadmisión de su solicitud.",
+    "Se ha producido la caducidad del procedimiento.",
+    "Su solicitud ha sido estimada por silencio administrativo.",
+    "Su solicitud ha sido desestimada por silencio administrativo."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "Continuando con la pregunta anterior, vencido el plazo máximo para resolver y notificar, ¿mantiene la Administración la obligación de dictar resolución expresa en el procedimiento instado por Escena Ribereña S.L.?",
+   "opts": [
+    "No, vencido el plazo máximo para resolver, la Administración queda exonerada de dictar resolución expresa.",
+    "Sí, pero la resolución expresa posterior solo podría dictarse en caso de desestimar las pretensiones de Escena Ribereña, S.L.",
+    "Sí, pero la resolución expresa posterior solo podría dictarse en caso de estimar las pretensiones de Escena Ribereña, S.L.",
+    "Sí, pudiendo la resolución expresa posterior estimar o desestimar las pretensiones de Escena Ribereña, S.L."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "Si la resolución expresa posterior se dictara por el Comisario de Aguas actuando por delegación del Presidente de la Confederación Hidrográfica del Duero O.A., ¿qué recurso administrativo cabría interponer contra la misma?",
+   "opts": [
+    "Recurso potestativo de reposición ante el Presidente de la Confederación Hidrográfica del Duero.",
+    "Recurso de alzada ante el Presidente de la Confederación Hidrográfica del Duero.",
+    "Recurso potestativo de reposición ante el Comisario de Aguas.",
+    "Recurso de alzada ante el Comisario de Aguas."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 7,
+   "enun": "Si se hubiese acordado la tramitación de urgencia en el procedimiento, ¿de qué plazo dispondría “Escena Ribereña, S.L.” para interponer el recurso administrativo al que se refiere la pregunta anterior?",
+   "opts": [
+    "Un mes, a contar desde el día siguiente al de su notificación.",
+    "Quince días hábiles, a contar desde el día siguiente al de su notificación, por aplicación de la tramitación de urgencia.",
+    "Quince días naturales, a contar desde el día siguiente al de su notificación, por aplicación de la tramitación de urgencia.",
+    "Diez días hábiles, a contar desde el día siguiente al de su notificación, por aplicación de la tramitación de urgencia."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 8,
+   "enun": "De acuerdo con la Ley 39/2015, ¿actúa correctamente Natalia Vergara Mena presentando la solicitud de inscripción de su hijo Hugo en soporte papel en una OAMR?",
+   "opts": [
+    "Sí, dado que las personas físicas deben relacionarse, en todo caso, a través de medios no electrónicos.",
+    "Sí, dado que ostenta la condición de interesada en el procedimiento.",
+    "Sí, dado que actúa en representación de un interesado que no está obligado a relacionarse electrónicamente con la Administración.",
+    "No, dado que actúa en representación de un menor."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 9,
+   "enun": "A tenor del artículo 66 de la Ley 39/2015, la solicitud de inscripción en el programa educativo para jóvenes NO deberá contener, necesariamente:",
+   "opts": [
+    "El código de identificación del órgano, centro o unidad administrativa a la que se dirige.",
+    "Identificación del medio electrónico, o en su defecto, lugar físico en que desea que se practique la notificación.",
+    "Una dirección de correo electrónico donde la Administración Pública avise del envío o puesta a disposición de la notificación.",
+    "Los hechos, razones y petición en que se concrete, con toda claridad, la solicitud."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 10,
+   "enun": "En el procedimiento de inscripción de Hugo en el programa educativo, el órgano competente ha establecido expresamente un modelo específico de solicitud. Conforme al artículo 66.6 de la Ley 39/2015, dicho modelo será:",
+   "opts": [
+    "De uso obligatorio para los interesados.",
+    "De uso voluntario para los interesados.",
+    "De uso preferente para los interesados.",
+    "De uso voluntario, salvo para los interesados obligados a relacionarse por medios electrónicos."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 11,
+   "enun": "De acuerdo con el tenor literal del artículo 66.3 de la Ley 39/2015, presentada en la oficina de asistencia en materia de registro la solicitud de inscripción de su hijo Hugo, Dª Natalia podrá exigir:",
+   "opts": [
+    "Un recibo consistente en una copia autenticada del documento de que se trate.",
+    "Un recibo que acredite la fecha y hora de presentación, así como los documentos que, en su caso, acompañen la solicitud.",
+    "Un recibo que incluya la fecha de presentación y el número de identificación profesional del funcionario que practica el asiento.",
+    "Un recibo que acredite la fecha y hora de presentación."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 12,
+   "enun": "¿Podría Hugo Vergara presentar la solicitud de inscripción en el programa educativo por sí mismo, sin intervención de su madre?",
+   "opts": [
+    "No, puesto que los menores de edad carecen de capacidad de obrar en sus actuaciones ante las Administraciones Públicas.",
+    "No, necesitará, en todo caso, que le asista la persona que ejerza la patria potestad, tutela o curatela.",
+    "Sí, siempre que el ordenamiento jurídico le permita actuar por sí mismo en el ejercicio y defensa de ese derecho o interés.",
+    "Sí, por tratarse de una actividad educativa dirigida a jóvenes."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 13,
+   "enun": "De acuerdo con la Ley 39/2015, atendiendo a su condición de trabajador autónomo, ¿está obligado Xoán Soutelo Ribeiro a relacionarse con las Administraciones Públicas por medios electrónicos?",
+   "opts": [
+    "Sí, dada su condición de autónomo debe relacionarse por medios electrónicos en todos sus trámites con la Administración.",
+    "Sí, pero solo para los trámites y actuaciones que realice en ejercicio de su actividad profesional.",
+    "No, salvo que su actividad profesional requiera colegiación obligatoria y solo cuando actúe en el ejercicio de dicha actividad.",
+    "No, solo las personas jurídicas están obligadas a relacionarse electrónicamente con las Administraciones Públicas."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 14,
+   "enun": "En relación con el procedimiento administrativo tramitado por la Dirección Territorial de Comercio de Galicia, el 8 de abril de 2025, cuando Xoán Soutelo Ribeiro compareció en la OAMR, ¿había expirado el plazo de subsanación?",
+   "opts": [
+    "Sí, porque el plazo se computa desde el 9 de marzo de 2025, día siguiente a la puesta a disposición de la notificación en la DEHú.",
+    "Sí, porque al no acceder en 10 días naturales, la notificación se tuvo por rechazada, iniciándose el cómputo desde entonces.",
+    "No, porque el plazo se computa desde el 3 de abril de 2025, día siguiente al acceso al contenido de la notificación en la DEHú.",
+    "No, porque el cómputo del plazo no se inicia hasta que la notificación se practique en el domicilio indicado por el interesado."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 15,
+   "enun": "D. Xoán Soutelo Ribeiro desea presentar su escrito de subsanación utilizando el gallego, que es su lengua habitual. ¿Podría hacerlo?",
+   "opts": [
+    "No, ya que el escrito se dirige a un órgano de la Administración General del Estado.",
+    "Sí, siempre que no existan otros interesados en el procedimiento.",
+    "Sí, salvo que concurrieran varios interesados en el procedimiento, y existiera discrepancia en cuanto a la lengua.",
+    "Sí, ya que el escrito se dirige a un órgano de la Administración General del Estado con sede en Galicia."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 16,
+   "enun": "De acuerdo con el artículo 56 de la Ley 39/2015, ¿qué órgano era competente para adoptar la medida provisional consistente en la retirada cautelar del mercado de un lote de productos de la mercantil “Voltix Movilidad, S.L.”, adoptada con anterioridad a la iniciación del procedimiento administrativo correspondiente?",
+   "opts": [
+    "El órgano competente para iniciar o instruir el procedimiento.",
+    "El órgano competente para iniciar o resolver el procedimiento.",
+    "El órgano competente para instruir o resolver el procedimiento.",
+    "El órgano competente para resolver el procedimiento."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 17,
+   "enun": "¿Fue conforme a Derecho que la Administración practicara la notificación del acto dictado el 4 de marzo de 2025 mediante entrega directa por un empleado público, pese a ir dirigida a una persona jurídica?",
+   "opts": [
+    "No, al dirigirse a una persona jurídica, la notificación debió practicarse por medios electrónicos.",
+    "Sí, en caso de que la notificación por dicho medio resultara necesaria para asegurar la eficacia de la actuación administrativa.",
+    "No, salvo que Voltix Movilidad S.L. hubiera optado voluntariamente por relacionarse por medios no electrónicos.",
+    "Sí, las medidas provisionales se notifican, en todo caso, mediante la entrega directa de un empleado público."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 18,
+   "enun": "De acuerdo con la Ley 39/2015, las medidas provisionales acordadas antes de la iniciación del procedimiento administrativo deberán ser confirmadas, modificadas o levantadas en el acuerdo de iniciación del procedimiento correspondiente, que deberá efectuarse:",
+   "opts": [
+    "Dentro de los veinte días siguientes a su adopción.",
+    "Dentro de los quince días siguientes a su adopción.",
+    "Dentro de los diez días siguientes a su adopción.",
+    "Dentro de los cinco días siguientes a su adopción."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 19,
+   "enun": "Atendiendo a los datos obrantes en el supuesto, ¿a partir de qué día quedarían sin efecto las medidas provisionales adoptadas en caso de que no se hubiera acordado la iniciación del procedimiento sancionador?",
+   "opts": [
+    "A partir del 19 de marzo (miércoles).",
+    "A partir del 20 de marzo (jueves).",
+    "A partir del 25 de marzo (martes).",
+    "A partir del 26 de marzo (miércoles)."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 20,
+   "enun": "¿Qué recurso administrativo cabría interponer contra el acto administrativo de 25 de marzo de 2025, por el que se acuerda la iniciación de un procedimiento sancionador contra \"Voltix Movilidad S.L.\", confirmando las medidas provisionales adoptadas?",
+   "opts": [
+    "Recurso potestativo de reposición.",
+    "Recurso de alzada.",
+    "Recurso de revisión.",
+    "Contra los actos de trámite no cabe interponer recurso alguno."
+   ],
+   "c": 1,
+   "razon": ""
+  }
+ ]
+}

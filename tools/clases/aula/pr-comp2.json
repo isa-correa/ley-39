@@ -1,0 +1,187 @@
+{
+ "name": "comp2",
+ "title": "Examen nº 13 Competencias JCA (2)",
+ "caso": "",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "Conocerá de las resoluciones dictadas por el Tribunal-Administrativo Central de Recursos Contractuales:",
+   "opts": [
+    "Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia.",
+    "Sala de lo Contencioso-administrativo de la Audiencia Nacional.",
+    "Juzgado de lo Contencioso-administrativo.",
+    "Juzgado Central de lo Contencioso-administrativo."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "Conocerá de los actos y disposiciones de las Juntas Electorales Provinciales y de Comunidades Autónomas:",
+   "opts": [
+    "Sala de lo Contencioso-administrativo Audiencia Nacional.",
+    "Sala de lo Contencioso-administrativo del Tribunal Supremo.",
+    "Sala de lo Contencioso-administrativo Tribunal Superior de Justicia.",
+    "Juzgado de lo Contencioso-administrativo."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "Conocerá de los actos y resoluciones de los órganos de las Comunidades Autónomas competentes para la aplicación de la Ley de Defensa de la Competencia:",
+   "opts": [
+    "Juzgado de lo Contencioso-administrativo.",
+    "Juzgado Central de lo Contencioso-administrativo.",
+    "Sala de lo Contencioso-administrativo del Tribunal Supremo.",
+    "Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "Conocerán de las autorizaciones para la entrada e inspección de domicilios, locales, terrenos y medios de transporte que haya sido acordado por la Comisión Nacional de la Competencia:",
+   "opts": [
+    "Juzgado Central de lo Contencioso-administrativo.",
+    "Juzgado de lo Contencioso-administrativo.",
+    "Sala de lo Contencioso-administrativo de la Audiencia Nacional.",
+    "Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "Conocerá en primera o única instancia de los recursos contra las resoluciones dictadas por los Ministros y Secretarios de Estado en materia de responsabilidad patrimonial cuando no exceda de 30.050 €:",
+   "opts": [
+    "Juzgado de lo Contencioso-administrativo.",
+    "Juzgado Central de lo Contencioso-administrativo.",
+    "Sala de lo Contencioso-administrativo del Tribunal Supremo.",
+    "Sala de lo Contencioso-administrativo de la Audiencia Nacional."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "Conocerá en única instancia de los recursos que se deduzcan en relación con los actos de las Entidades locales y de las Administraciones de las Comunidades Autónomas cuyo conocimiento no esté atribuido a los Juzgados de lo Contencioso-administrativo:",
+   "opts": [
+    "Sala de Contencioso-administrativo del Tribunal Superior de Justicia.",
+    "Sala de Contencioso-administrativo de la audiencia Nacional.",
+    "Sala de Contencioso-administrativo del Tribunal Supremo.",
+    "Juzgado Central de lo Contencioso-administrativo."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 7,
+   "enun": "Conocerá en única o primera instancia de los recursos que se deduzcan frente a disposiciones y actos de la administración periférica del Estado y de las Comunidades Autónomas:",
+   "opts": [
+    "Juzgado Central de lo Contencioso-administrativo.",
+    "Juzgado de lo Contencioso-administrativo.",
+    "Sala de lo Contencioso-administrativo del Tribunal Supremo.",
+    "Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 8,
+   "enun": "Conocerá de los recursos contra los actos de los Ministros y Secretarios de Estado cuando rectifiquen en vía de recurso o procedimiento de fiscalización los dictados por otro órgano o entidad con competencia en todo el territorio nacional:",
+   "opts": [
+    "Sala de lo Contencioso-administrativo Tribunal Superior de Justicia.",
+    "Juzgado de lo Contencioso-administrativo.",
+    "Sala de lo Contencioso-administrativo Audiencia Nacional.",
+    "Juzgado Central de lo contencioso administrativa."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 9,
+   "enun": "Conocerá de las impugnaciones contra actos de las Juntas Electorales de Zona:",
+   "opts": [
+    "Juzgado de lo Contencioso-administrativo.",
+    "Sala de lo Contencioso-administrativo del Tribunal Supremo.",
+    "Sala de lo Contencioso-administrativo de la Audiencia Nacional.",
+    "Juzgado Central de lo Contencioso-administrativo."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 10,
+   "enun": "Conocerá de los recursos contra los actos dictados por la Comisión de Vigilancia de Actividades de Financiación del Terrorismo:",
+   "opts": [
+    "Sala de lo Contencioso-administrativo del Tribunal Supremo.",
+    "Juzgado Central de lo Contencioso-administrativo.",
+    "Sala de lo Contencioso-administrativo de la Audiencia Nacional.",
+    "Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 11,
+   "enun": "Conocerá de las resoluciones dictadas por el Tribunal Económico-Administrativo Central en materia de tributos cedidos:",
+   "opts": [
+    "Sala de lo Contencioso-administrativo del Tribunal Supremo.",
+    "Juzgado Central de lo Contencioso-administrativo.",
+    "Sala de lo contencioso del Tribunal Superior de Justicia.",
+    "Juzgado Central de lo Contencioso-administrativo."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 12,
+   "enun": "Conocerá de la prohibición o la propuesta de modificación de reuniones:",
+   "opts": [
+    "Juzgado de lo Contencioso-administrativo.",
+    "Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia.",
+    "Sala de lo Contencioso-administrativo de la Audiencia Nacional.",
+    "Sala de lo Contencioso-administrativo del Tribunal Supremo."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 13,
+   "enun": "Conocerá de los recursos que se deduzcan en relación con los actos y disposiciones del Consejo General del Poder Judicial:",
+   "opts": [
+    "Sala de lo Contencioso-administrativo del Tribunal Supremo.",
+    "Juzgado Central de lo Contencioso-administrativo.",
+    "Juzgado de lo Contencioso-administrativo.",
+    "Sala de lo Contencioso-administrativo Tribunal Superior Justicia."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 14,
+   "enun": "Conocerá en primera o única instancia de los recursos contra actos y disposiciones generales de los organismos públicos con personalidad jurídica propia y entidades pertenecientes al sector público estatal con competencia en todo el territorio nacional:",
+   "opts": [
+    "Juzgados de lo Contencioso-administrativo.",
+    "Sala de lo Contencioso-administrativo de la Audiencia Nacional.",
+    "Juzgado Central de lo Contencioso-administrativo.",
+    "Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 15,
+   "enun": "Conocerá del recurso de casación de cualquier modalidad y los correspondientes recursos de queja:",
+   "opts": [
+    "Sala de lo Contencioso-administrativo Tribunal Superior de Justicia.",
+    "Sala de lo Contencioso-administrativo Audiencia Nacional.",
+    "Sala de lo Contencioso-administrativo Tribunal Supremo.",
+    "Juzgado de lo Contencioso-administrativo."
+   ],
+   "c": 2,
+   "razon": ""
+  }
+ ]
+}

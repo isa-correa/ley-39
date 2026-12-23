@@ -1,0 +1,127 @@
+{
+ "name": "mini6",
+ "title": "Mini supuesto nº 6",
+ "caso": "Con fecha 16 de febrero de 2026, la Ministra para la Transición Ecológica dictó resolución administrativa por la que se aprueba el deslinde del tramo de costa comprendido entre la playa de Los Peligros y el límite del término municipal de Camargo (Cantabria).\n\n\nEl procedimiento de deslinde fue iniciado de oficio mediante acuerdo de iniciación de fecha 23 de febrero de 2024, el cual fue notificado el 26 de febrero de 2024 a los propietarios de las fincas colindantes, dada su condición de titulares de derechos que podrían resultar afectados por la decisión que en el mismo se adopte.\n\n\nEl deslinde del dominio público marítimo-terrestre es un procedimiento administrativo que regula la Ley 22/1988, de Costas, a través del cual se identifica y se separa la zona que forma parte del dominio público de la colindante perteneciente a otros propietarios. De acuerdo con la Ley de Costas, el plazo para notificar la resolución de los procedimientos de deslinde es de 24 meses.\n\n\nCon fecha 27 de febrero de 2026 se notificó por medios no electrónicos a D. Marcos Bravo, propietario de una finca colindante, la resolución por la que se aprueba el deslinde; no obstante, el señor Bravo ya conocía el contenido de la resolución, pues el sábado 21 de febrero de 2026 había accedido a su contenido, de forma voluntaria, a través de la Dirección Electrónica Habilitada Única.\n\n\nPor su parte, el viernes 20 de febrero de 2026, a las 14:00 horas, se realizó el primer intento de notificación de la resolución de deslinde a doña Laura Roldán, otra de las interesadas en el procedimiento, si bien no fue posible su práctica por encontrarse esta ausente en su domicilio (lugar indicado a efecto de notificaciones); por ello, se realizó un nuevo intento el 25 de febrero a las 19:00 horas, haciéndose entrega de la notificación a doña Laura.\n\n\nEn relación con el supuesto planteado se formulan las siguientes preguntas:",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "De conformidad con la Ley 39/2015, de 1 de octubre, ¿ostentaba D. Marcos Bravo la consideración de interesado en el procedimiento de deslinde del tramo de costa comprendido entre la playa de Los Peligros y el límite del término municipal de Camargo?",
+   "opts": [
+    "No, al tratarse de un procedimiento iniciado de oficio.",
+    "No, salvo que se hubiera personado en el procedimiento antes de dictarse la resolución definitiva.",
+    "Sí, siempre que se hubiese personado en el procedimiento con anterioridad al trámite de audiencia.",
+    "Sí, como titular de un derecho que puede resultar afectado por la decisión que se adopte en el procedimiento."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "Según la Ley 39/2015, ¿desde cuándo se inicia el cómputo del plazo máximo en que debe notificarse la resolución a los interesados?",
+   "opts": [
+    "Desde el 23 de febrero de 2024, fecha del acuerdo de iniciación.",
+    "Desde el 24 de febrero de 2024, día siguiente a la fecha del acuerdo de iniciación.",
+    "Desde el 26 de febrero de 2024, fecha de notificación del acuerdo de iniciación a los interesados.",
+    "Desde el 27 de febrero de 2024, día siguiente a la fecha de notificación del acuerdo de iniciación a los interesados."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "Según la Ley 39/2015, ¿puede la norma reguladora del procedimiento de deslinde fijar un plazo máximo de 24 meses para dictar resolución y notificarla?",
+   "opts": [
+    "No, el plazo de resolución solo puede exceder de 12 meses cuando concurran graves razones de interés público.",
+    "No, el plazo de resolución no puede exceder de 12 meses, en ningún caso.",
+    "Sí, al tratarse de una norma con rango de ley.",
+    "No, el plazo de resolución nunca podrá exceder de 6 meses."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "Don Marcos Bravo, a quien se entregó en papel la resolución el 27 de febrero de 2026, considera que el procedimiento de deslinde ha caducado. ¿Es correcta su apreciación?",
+   "opts": [
+    "Sí, porque el plazo máximo para resolver y notificar finalizaba el lunes 23 de febrero de 2026.",
+    "Sí, porque el plazo máximo para resolver y notificar finalizaba el jueves 26 de febrero de 2026.",
+    "No, porque el plazo máximo para resolver y notificar finalizaba el viernes 27 de febrero de 2026.",
+    "No, porque la notificación electrónica se entendió practicada el sábado 21 de febrero de 2026."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "¿Qué recurso administrativo podrá interponer D. Marcos Bravo contra el acto administrativo por el que se aprueba el deslinde?",
+   "opts": [
+    "Recurso de alzada.",
+    "Recurso potestativo de reposición.",
+    "Recurso contencioso-administrativo.",
+    "No podrá interponer recurso alguno."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "Hasta qué fecha podría interponer D. Marcos el recurso administrativo a que se refiere la pregunta anterior y de qué plazo máximo dispondría la Administración para dictar y notificar su resolución?",
+   "opts": [
+    "Hasta el 21 de marzo de 2026 (sábado), siendo el plazo máximo para dictar y notificar la resolución del recurso un mes.",
+    "Hasta el 23 de marzo de 2026 (lunes), siendo el plazo máximo para dictar y notificar la resolución del recurso un mes.",
+    "Hasta el 27 de marzo de 2026 (miércoles), siendo el plazo máximo para dictar y notificar la resolución del recurso tres meses.",
+    "D. Marcos no se encuentra legitimado para la interposición de recurso alguno."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 7,
+   "enun": "A fecha 28 de marzo de 2026, D. Marcos no ha interpuesto recurso en vía administrativa. Señale la respuesta correcta:",
+   "opts": [
+    "La resolución es firme a todos los efectos.",
+    "Aún podría interponer recurso contencioso-administrativo.",
+    "Únicamente cabría la interposición del recurso extraordinario de revisión.",
+    "El plazo para la interposición del recurso en vía administrativa es de 3 meses, por lo que aún no habría expirado el plazo."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 8,
+   "enun": "¿De qué plazo disponía el señor Bravo para acceder a la notificación puesta a su disposición a través de medios electrónicos?",
+   "opts": [
+    "Diez días hábiles, entendiéndose rechazada en caso de no haber accedido a su contenido.",
+    "Diez días naturales, entendiéndose practicada en caso de no haber accedido a su contenido.",
+    "Diez días naturales, entendiéndose rechazada en caso de no haber accedido a su contenido.",
+    "No estaba sujeto a plazo alguno, pues no tenía obligación de acceder a su contenido a través de medios electrónicos."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 9,
+   "enun": "De acuerdo con el artículo 42 de la Ley 39/2015, ¿es conforme a derecho la notificación practicada a Dª. Laura Roldán?",
+   "opts": [
+    "Sí, es conforme a derecho.",
+    "No, al no haberse realizado el segundo intento dentro del siguiente día hábil.",
+    "No, al haberse realizado el segundo intento después de las 18:00 horas.",
+    "No, al no haberse realizado el segundo intento dentro de los tres días siguientes."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 10,
+   "enun": "A los solos efectos de entender cumplida la obligación de notificar dentro del plazo máximo de duración del procedimiento, ¿qué fecha deberá tomarse en consideración respecto de doña Laura Roldán?",
+   "opts": [
+    "El 20 de febrero de 2026, fecha en la que se efectuó el primer intento de notificación debidamente acreditado.",
+    "El 25 de febrero de 2026, fecha en que se le hizo entrega de la notificación.",
+    "La fecha de la puesta a disposición de la notificación en la dirección electrónica habilitada única.",
+    "La fecha en que se produzca el acceso al contenido de la notificación por medios electrónicos."
+   ],
+   "c": 0,
+   "razon": ""
+  }
+ ]
+}

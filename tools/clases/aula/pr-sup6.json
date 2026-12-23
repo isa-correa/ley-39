@@ -1,0 +1,247 @@
+{
+ "name": "sup6",
+ "title": "Supuesto Práctico 6",
+ "caso": "Con fecha 20 de octubre de 2025, la empresa Ned España Distribución Gas, S.A.U. presentó, a través del Registro Electrónico General de la Administración General del Estado, una solicitud dirigida a la Demarcación de Costas en Asturias del Ministerio para la Transición Ecológica y el Reto Demográfico, para obtener una concesión de ocupación del dominio público marítimo-terrestre para el proyecto «Gasificación del término municipal de Coaña».\n\n\nEl 17 de noviembre de 2025, esta Demarcación dictó acuerdo por el que se inicia la tramitación del expediente, informando asimismo a la empresa de que el plazo máximo para resolver y notificar el expediente era de seis meses y la competencia para resolver correspondía a la Directora General de la Costa y el Mar, órgano jerárquicamente dependiente de la Ministra.\n\n\nEn relación con el expediente de concesión de ocupación del dominio público marítimo-terrestre para el proyecto «Gasificación del término municipal de Coaña», se formulan las siguientes preguntas:",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "¿En qué fecha concluirá el plazo máximo para dictar y notificar la resolución expresa que ponga fin al procedimiento?",
+   "opts": [
+    "El 17 de febrero de 2026, o el primer día hábil siguiente, en el caso de que dicho día fuera inhábil.",
+    "El 20 de enero de 2026, o el primer día hábil siguiente, en el caso de que dicho día fuera inhábil.",
+    "El 17 de mayo de 2026, o el primer día hábil siguiente, en el caso de que dicho día fuera inhábil.",
+    "El 20 de abril de 2026, o el primer día hábil siguiente, en el caso de que dicho día fuera inhábil."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "Conforme a la LPACAP, en la fecha a la que se refiere la pregunta anterior, y a efecto de evitar que se produzca el silencio administrativo, será preciso, al menos, que la resolución que ponga fin al procedimiento administrativo:",
+   "opts": [
+    "Haya sido notificada al interesado, mediante el acceso de este, o de su representante, al contenido de la resolución.",
+    "Haya sido puesta a disposición del interesado en la sede electrónica de la Administración u Organismo actuante o en la DEHú.",
+    "Haya sido dictada, debiendo constar en el expediente el intento de notificación en el lugar físico señalado por el interesado.",
+    "Haya sido dictada, disponiendo la Administración de un plazo de diez días hábiles para proceder a su notificación."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "A los solos efectos de entender cumplida la obligación de notificar dentro del plazo máximo de duración del procedimiento, será suficiente la notificación que contenga, cuando menos:",
+   "opts": [
+    "El texto íntegro de la resolución.",
+    "El texto íntegro de la resolución, con indicación de si pone fin o no a la vía administrativa.",
+    "El texto íntegro de la resolución, con la expresión de los recursos que procedan.",
+    "El texto íntegro de la resolución, con indicación de si pone fin o no a la vía administrativa y de los recursos que procedan."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "En el enunciado del supuesto se indica que el 17 de noviembre de 2025, la Demarcación de Costas en Asturias dictó acuerdo de iniciación de la tramitación del expediente de concesión de ocupación del dominio publico-marítimo terrestre. A efectos del cómputo del plazo máximo para dictar y notificar la resolución, ¿qué efectos jurídicos produce dicho acuerdo?",
+   "opts": [
+    "Determina la fecha de inicio del cómputo del plazo máximo para dictar la resolución.",
+    "Determina la fecha de inicio del cómputo del plazo máximo para notificar la resolución.",
+    "Su notificación al interesado determinará la fecha de inicio del cómputo del plazo para dictar y notificar la resolución.",
+    "No produce ningún efecto jurídico en relación con el cómputo del plazo máximo para dictar y notificar la resolución."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "Si no se dictara y notificara la resolución en plazo, ¿qué efecto produciría el silencio administrativo?",
+   "opts": [
+    "Estimatorio.",
+    "Desestimatorio.",
+    "Prescripción del derecho.",
+    "Caducidad del procedimiento."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "Continuando con la pregunta anterior, señale la respuesta correcta en relación con el silencio administrativo producido:",
+   "opts": [
+    "Tendrá a todos los efectos la consideración de acto administrativo finalizador del procedimiento.",
+    "Su existencia únicamente podrá acreditarse mediante el certificado acreditativo del silencio producido.",
+    "Producirá los solos efectos de permitir a los interesados la interposición de los recursos que resulten procedentes.",
+    "El acto producido por silencio solo se podrá hacer valer ante la Administración General del Estado."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 7,
+   "enun": "Transcurrido el plazo máximo para dictar y notificar la resolución, ¿podría dictarse aún resolución expresa?",
+   "opts": [
+    "No, dado que el silencio producido tiene a todos los efectos la consideración de acto finalizador del procedimiento.",
+    "Sí, sin vinculación alguna al sentido del silencio.",
+    "Sólo podría dictarse en caso de que la futura resolución estimara las pretensiones del solicitante.",
+    "Sólo podría dictarse en caso de que la futura resolución desestimara las pretensiones del solicitante."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 8,
+   "enun": "Si la empresa promoviera la recusación del funcionario encargado de la tramitación del procedimiento, ¿cabría suspender el transcurso del plazo máximo legal para resolver y notificar?",
+   "opts": [
+    "Sí, dicho plazo podría suspenderse.",
+    "Sí, dicho plazo se suspendería.",
+    "Únicamente si la recusación se funda en la amistad íntima o enemistad manifiesta del funcionario con alguno de los interesados.",
+    "No, el incidente de recusación no permite la suspensión del plazo máximo para resolver y notificar."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 9,
+   "enun": "Promovida la recusación, ¿durante cuánto tiempo estaría suspendido, en su caso, el transcurso del plazo máximo legal para resolver el procedimiento y notificar la resolución?",
+   "opts": [
+    "Desde que esta se plantee hasta que sea resuelta por el superior jerárquico del recusado.",
+    "Desde que el recusado manifieste si se da o no en él la causa alegada hasta la resolución de la recusación.",
+    "Desde que esta se plantee hasta que el recusado manifieste a su inmediato superior si se da o no en él la causa alegada.",
+    "El incidente de recusación no permite la suspensión del plazo máximo para resolver y notificar."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 10,
+   "enun": "Planteada la recusación, ¿en qué momento deberá el recusado manifestar a su inmediato superior si se da o no en él la causa alegada?",
+   "opts": [
+    "En el mismo día, acto seguido a su presentación.",
+    "En el día siguiente.",
+    "En el plazo de tres días.",
+    "En el plazo de tres días naturales."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 11,
+   "enun": "Conforme al régimen general de recursos administrativos establecido en la LPACAP, si finalmente la Directora General de la Costa y el Mar, en el ejercicio de su propia competencia, dictase resolución denegando la ocupación del dominio público marítimo-terrestre, ¿qué recurso administrativo cabría interponer contra dicha resolución?",
+   "opts": [
+    "Recurso de alzada.",
+    "Recurso extraordinario de revisión.",
+    "Recurso potestativo de reposición.",
+    "A elección del interesado, recurso potestativo de reposición o recurso contencioso-administrativo."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 12,
+   "enun": "¿En qué plazo deberá interponerse el recurso administrativo al que se refiere la pregunta anterior?",
+   "opts": [
+    "Un mes.",
+    "Dos meses.",
+    "Tres meses.",
+    "En cualquier momento."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 13,
+   "enun": "¿Ante qué órgano podría interponerse el recurso contra la resolución dictada por la Directora General de la Costa y el Mar?",
+   "opts": [
+    "Únicamente ante la Ministra para la Transición Ecológica y el Reto Demográfico.",
+    "Ante la Directora General de la Costa y el Mar o ante el Jefe de Demarcación de Costas en Asturias.",
+    "Ante la Ministra para la Transición Ecológica y el Reto Demográfico o ante el Jefe de Demarcación de Costas en Asturias.",
+    "Ante la Ministra para la Transición Ecológica y el Reto Demográfico o ante la Directora General de la Costa y el Mar."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 14,
+   "enun": "Si la empresa interpusiera ante la Directora General de la Costa y el Mar el recurso administrativo al que se refieren las preguntas anteriores, ¿cómo debería proceder esta?",
+   "opts": [
+    "Inadmitiéndolo.",
+    "Remitiéndolo al órgano competente en el plazo de 15 días, con su informe y con una copia completa y ordenada del expediente.",
+    "Remitiéndolo al órgano competente en el plazo de 10 días, con su informe y con una copia completa y ordenada del expediente.",
+    "Resolviéndolo y notificando la resolución al interesado."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 15,
+   "enun": "Interpuesto por la empresa el recurso administrativo contra la resolución dictada por la Directora General de la Costa y el Mar, ¿qué órgano sería competente para resolverlo?",
+   "opts": [
+    "La Directora General de la Costa y el Mar.",
+    "El Jefe de Demarcación de Costas en Asturias.",
+    "El Consejo de Ministros.",
+    "La Ministra para la Transición Ecológica y el Reto Demográfico."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 16,
+   "enun": "¿Cuál es el plazo máximo para dictar y notificar la resolución del recurso al que se refieren las preguntas anteriores y qué efecto produciría el transcurso de dicho plazo sin hacerlo?",
+   "opts": [
+    "Un mes; transcurrido dicho plazo, el recurso podría entenderse desestimado.",
+    "Tres meses; transcurrido dicho plazo, el recurso podría entenderse desestimado.",
+    "Un mes; transcurrido dicho plazo, el recurso podría entenderse estimado.",
+    "Tres meses; transcurrido dicho plazo, el recurso podría entenderse estimado."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 17,
+   "enun": "Una vez resuelto el recurso al que se refieren las preguntas anteriores, ¿cabría interponer otro recurso en vía administrativa?",
+   "opts": [
+    "Sí, recurso potestativo de reposición.",
+    "Sí, recurso de alzada.",
+    "Sí, recurso extraordinario de apelación.",
+    "No, salvo el recurso extraordinario de revisión, en los casos establecidos en el artículo 125.1."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 18,
+   "enun": "En el caso hipotético de que la Directora General de la Costa y el Mar hubiese dictado la resolución por delegación de la Ministra, ¿qué recurso administrativo cabría interponer contra dicha resolución?",
+   "opts": [
+    "Recurso de alzada.",
+    "Recurso extraordinario de revisión.",
+    "Recurso potestativo de reposición.",
+    "A elección del interesado, recurso de alzada o recurso potestativo de reposición."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 19,
+   "enun": "Continuando la hipótesis de que la Directora General de la Costa y el Mar hubiese resuelto actuando por delegación de la Ministra, ¿qué órgano sería competente para resolver el recurso administrativo interpuesto?",
+   "opts": [
+    "La Directora General de la Costa y el Mar.",
+    "El Consejo de Ministros.",
+    "El Jefe de la Demarcación de Costas en Asturias.",
+    "La Ministra para la Transición Ecológica y el Reto Demográfico."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 20,
+   "enun": "Finalmente, en el supuesto de delegación de competencias planteado en las dos preguntas anteriores, ¿cuáles serían los plazos de interposición y resolución del recurso procedente?",
+   "opts": [
+    "Un mes para su interposición y tres meses para su resolución.",
+    "Tres meses para su interposición y un mes para su resolución.",
+    "Un mes, tanto para su interposición como para su resolución.",
+    "Tres meses, tanto para su interposición como para su resolución."
+   ],
+   "c": 2,
+   "razon": ""
+  }
+ ]
+}

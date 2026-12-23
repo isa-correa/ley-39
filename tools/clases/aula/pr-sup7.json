@@ -1,0 +1,367 @@
+{
+ "name": "sup7",
+ "title": "Supuesto práctico nº 7 - Responsabilidad patrimonial",
+ "caso": "Tras superar las pruebas selectivas de acceso al Cuerpo General Administrativo de la Administración General del Estado, Álvaro Sampedro Varela fue nombrado funcionario de carrera del Subgrupo C1, obteniendo destino en la Secretaría General Técnica del Ministerio de Sanidad, donde se tramitan, entre otros, los siguientes procedimientos administrativos de responsabilidad patrimonial:\n\n\nProcedimiento administrativo nº 1.\n\n\nEl 18 de julio de 2024, D. Sergio Mena sufrió un accidente en el edificio de la Secretaría de Estado de Sanidad, al tropezar con una baldosa suelta sin señalizar en una zona de paso. Sufrió lesiones que requirieron tratamiento médico hasta el 2 de septiembre de 2024, fecha en la que recibió el alta médica por curación.\n\n\nEl 29 de agosto de 2025, Dª Teresa Lobo Santacruz, abogada colegiada, actuando en representación del señor Mena, presentó reclamación de responsabilidad patrimonial en el registro electrónico del Ayuntamiento de Majadahonda. La reclamación tuvo entrada en el Registro Electrónico General de la Administración General del Estado el 4 de septiembre de 2025. El importe reclamado ascendía a 35.000 euros.\n\n\nTramitado el procedimiento, el Secretario de Estado de Sanidad dictó resolución administrativa desestimatoria, que fue puesta a disposición en la dirección electrónica habilitada única (DEHú) asociada a la señora Lobo Santacruz el 3 de marzo de 2026 (martes), accediendo a su contenido el 13 de marzo de 2026 (viernes).\n\n\nProcedimiento administrativo nº 2.\n\n\nEl 9 de abril de 2024, D. Pablo Rojas Martín acudió a la Unidad Departamental de Información Administrativa del Ministerio de Sanidad para solicitar información sobre trámites sanitarios previos a un viaje a Tailandia. Mientras realizaba la consulta, colocó su teléfono móvil sobre el mostrador de atención para consultar la documentación del viaje. En ese momento, una ordenanza del edificio, al desplazar una mesa auxiliar para reorganizar la sala, golpeó el mostrador y el teléfono cayó al suelo, rompiéndose.\n\n\nEl 2 de abril de 2025, D. Pablo Rojas presentó reclamación de responsabilidad patrimonial por importe de 689,90 euros en la Oficina de Asistencia en Materia de Registro del Ministerio de Sanidad.\n\n\nProcedimiento administrativo nº 3.\n\n\nEl 12 de febrero de 2025, Dª Lucía Serrano Vidal acudió a un Centro de Vacunación Internacional del Ministerio de Sanidad para recibir la vacunación indicada en su consulta previa al viaje. En el acto de administración, por una confusión en la identificación de dos viales colocados conjuntamente en la mesa de preparación, se le administró por error un preparado distinto del previsto.\n\n\nComo consecuencia, la interesada presentó una reacción adversa que requirió asistencia médica, recibiendo el alta por curación el 18 de febrero de 2025. Tras el parte interno emitido por el propio servicio de Sanidad Exterior, la Secretaría General Técnica del Ministerio de Sanidad acordó el inicio de oficio de un procedimiento de responsabilidad patrimonial el 3 de marzo de 2025, notificándolo a la interesada.\n\n\nEn relación con el supuesto planteado se formulan las siguientes preguntas:",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "En relación con el accidente sufrido por Sergio Mena, ¿se presentó en plazo la reclamación de responsabilidad patrimonial, teniendo en cuenta que esta no entró en el Registro Electrónico de la Administración General del Estado hasta el 4 de septiembre de 2025?",
+   "opts": [
+    "No, puesto que el derecho a reclamar prescribía el 18 de julio de 2025.",
+    "No, puesto que el derecho a reclamar prescribía el 2 de septiembre de 2025.",
+    "Sí, puesto que el derecho a reclamar prescribía el 2 de septiembre de 2026.",
+    "Sí, la reclamación de responsabilidad patrimonial se presentó en plazo."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "¿Podía Teresa Lobo Santacruz formular reclamación en materia de responsabilidad patrimonial en representación de Sergio Mena, teniendo en cuenta que este ostentaba plena capacidad de obrar?",
+   "opts": [
+    "Sí, en procedimientos de responsabilidad patrimonial el interesado debe actuar asistido por abogado.",
+    "Sí, en los procedimientos administrativos los interesados con capacidad de obrar pueden actuar por medio de representante.",
+    "Sí, pero solo si la representación figuraba inscrita en el registro electrónico general de apoderamientos.",
+    "No, en los procedimientos administrativos solo los interesados sin capacidad de obrar pueden actuar por medio de representante."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "¿Debió doña Teresa Lobo Santacruz acreditar la representación para formular la reclamación de responsabilidad patrimonial?",
+   "opts": [
+    "No, su condición de abogada colegiada determina la presunción de validez de la representación.",
+    "No, al tratarse de un acto de mero trámite.",
+    "Sí, resultando precisa su inscripción en el registro electrónico de apoderamientos de la Administración General del Estado.",
+    "Sí, mediante cualquier medio válido en Derecho que deje constancia fidedigna de su existencia."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "¿Cómo debería proceder el órgano competente para tramitar el procedimiento si estimase que la representación no ha quedado suficientemente acreditada?",
+   "opts": [
+    "Debería conceder un plazo de diez días para subsanar el defecto, o superior si las circunstancias del caso así lo requieren.",
+    "Debería conceder un plazo de quince para subsanar el defecto, considerándose como fecha de presentación la de subsanación.",
+    "Debería considerar que el acto es inválido, dictando resolución de archivo del procedimiento.",
+    "Debería considerar que el acto es válido, dado que en este caso no se exige acreditación de la representación."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "Teniendo en cuenta que el importe reclamado asciende a 35.000 euros, ¿qué informes y/o dictámenes debieron recabarse preceptivamente en la tramitación del procedimiento iniciado a instancia del señor Mena?",
+   "opts": [
+    "Informe del servicio cuyo funcionamiento ocasionó la presunta lesión indemnizable y dictamen del Consejo de Estado.",
+    "Únicamente dictamen del Consejo de Estado.",
+    "Únicamente informe del servicio cuyo funcionamiento ocasionó la presunta lesión indemnizable.",
+    "Ninguno, si bien el instructor pudo recabar cuantos informes facultativos estimara conveniente."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "En su opinión, ¿se produjo el silencio administrativo en el procedimiento administrativo seguido a instancia de D. Sergio Mena?",
+   "opts": [
+    "Sí, que en este caso tenía carácter estimatorio.",
+    "Sí, que en este caso tenía carácter desestimatorio.",
+    "Sí, que en este caso determinó la caducidad del procedimiento.",
+    "No, la Administración cumplió su obligación de resolver y notificar dentro del plazo máximo legalmente establecido."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 7,
+   "enun": "¿Hasta que fecha disponía la señora Lobo Santacruz para acceder al contenido de la notificación puesta a su disposición en la DEHú antes de que esta se entendiera rechazada?",
+   "opts": [
+    "Hasta el 13 de marzo (viernes).",
+    "Hasta el 14 de marzo (sábado).",
+    "Hasta el 17 de marzo (martes).",
+    "La notificación electrónica en ningún caso podría entenderse rechazada, dado que el interesado es una persona física."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 8,
+   "enun": "Atendiendo a la competencia del órgano que la dicta, ¿incurre en algún vicio la resolución por la que se desestima la reclamación de responsabilidad patrimonial formulada por la señora Lobo en representación del señor Mena?",
+   "opts": [
+    "Sí, incurre en vicio de nulidad.",
+    "Sí, incurre en vicio de anulabilidad.",
+    "Sí, incurre en irregularidad no invalidante.",
+    "No, la resolución es completamente válida."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 9,
+   "enun": "¿Qué día finaliza el plazo para interponer recurso administrativo contra la resolución desestimatoria recaída en el procedimiento de responsabilidad patrimonial seguido a instancia del señor Mena?",
+   "opts": [
+    "El lunes 13 de abril de 2026.",
+    "El martes 14 de abril de 2026.",
+    "El lunes 15 de junio de 2026.",
+    "El viernes 3 de abril de 2026."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 10,
+   "enun": "Si el señor Mena optara por acudir directamente a la vía judicial, ¿qué órgano jurisdiccional sería competente para conocer del recurso contencioso-administrativo interpuesto frente a la resolución dictada por el Secretario de Estado de Sanidad?",
+   "opts": [
+    "La Sección de lo Contencioso-Administrativo del Tribunal Central de Instancia.",
+    "La Sala de lo Contencioso Administrativo del Tribunal Superior de Justicia de Madrid.",
+    "La Sala de lo Contencioso-Administrativo de la Audiencia Nacional.",
+    "El señor Mena no puede acudir directamente a la vía judicial; previamente debe agotar la vía administrativa."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 11,
+   "enun": "En relación con los daños materiales sufridos por D. Pablo Rojas Martín, de acuerdo con la Ley 39/2015, ¿cuándo prescribía su derecho a reclamar la responsabilidad patrimonial de la Administración?",
+   "opts": [
+    "El 9 de septiembre de 2024 (lunes).",
+    "El 9 de diciembre de 2024 (lunes).",
+    "El 9 de abril de 2025 (miércoles).",
+    "Con los datos que obran en el enunciado no es posible determinar la fecha de finalización del plazo para reclamar."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 12,
+   "enun": "¿Actuó correctamente D. Pablo presentando su reclamación en la Oficina de Asistencia en Materia de Registro del Ministerio de Sanidad?",
+   "opts": [
+    "No, debió presentarla en el registro electrónico de alguno de los sujetos a los que se refiere el artículo 2.1 de la Ley 39/2015.",
+    "No, debió presentarla en el registro electrónico general de la Administración General del Estado.",
+    "Sí, ya que debía presentarla en alguna oficina de asistencia en materia de registros de la Administración General del Estado.",
+    "Sí, aunque también podía presentarla en cualquiera de los lugares previstos en el artículo 16.4 de la Ley 39/2015."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 13,
+   "enun": "¿Qué día finalizaba el plazo para resolver y notificar en el procedimiento iniciado por reclamación de D. Pablo Rojas?",
+   "opts": [
+    "El 2 de julio de 2025 (miércoles).",
+    "El 2 de octubre de 2025 (jueves).",
+    "El 3 de octubre de 2025 (viernes).",
+    "El 2 de abril de 2026 (jueves)."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 14,
+   "enun": "Si la Administración considerara más adecuado para lograr la reparación debida suministrar un nuevo teléfono móvil a D. Pablo, ¿podría sustituir la indemnización procedente por una compensación en especie?",
+   "opts": [
+    "No, en ningún caso.",
+    "Sí, cuando convenga al interés público, sin que quepa oposición de D. Pablo.",
+    "Sí, cuando convenga al interés público, siempre que exista acuerdo con D. Pablo.",
+    "No, salvo que no existiera crédito adecuado y suficiente en el presupuesto vigente."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 15,
+   "enun": "La Administración decidió incoar de oficio un procedimiento de exigencia de responsabilidad patrimonial contra el ordenanza que se encargó de reorganizar la sala, pues consideró que, al desplazar la mesa, incurrió en negligencia leve. Señale la respuesta correcta:",
+   "opts": [
+    "La Administración no podría, en tal caso, exigir responsabilidad al personal a su servicio.",
+    "La Administración no puede, en ningún caso, exigir responsabilidad al personal a su servicio.",
+    "La Administración solo puede exigir responsabilidad al personal a su servicio que hubiera actuado de forma dolosa.",
+    "La Administración, cuando hubiere indemnizado a los lesionados, exigirá en todo caso responsabilidad al personal a su servicio."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 16,
+   "enun": "En relación con los daños sufridos por Dª Lucía Serrano Vidal, ¿actuó correctamente la Administración iniciando de oficio un procedimiento de responsabilidad patrimonial?",
+   "opts": [
+    "No, los procedimientos de responsabilidad patrimonial solo pueden iniciarse a solicitud del interesado.",
+    "No, ya que aún no había finalizado el plazo del que disponía la interesada para reclamar.",
+    "Sí, ya que el derecho de la interesada a reclamar no prescribía hasta el 12 de febrero de 2026.",
+    "Sí, ya que el derecho de la interesada a reclamar no prescribía hasta el 18 de febrero de 2026."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 17,
+   "enun": "Notificado a Dª Lucía el acuerdo de iniciación del procedimiento, ¿qué plazo se le debió conceder para formular alegaciones y proponer pruebas?",
+   "opts": [
+    "Diez días.",
+    "Quince días.",
+    "Cinco días.",
+    "Veinte días."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 18,
+   "enun": "¿Qué efecto produciría el transcurso del plazo a que se refiere la pregunta anterior sin que la señora Serrano Vidal se hubiese personado en el procedimiento?",
+   "opts": [
+    "Se entendería que desiste del procedimiento.",
+    "Se entendería que renuncia a su derecho.",
+    "Se le advertiría que transcurridos tres meses se produciría la caducidad del procedimiento.",
+    "Se continuaría la instrucción del procedimiento."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 19,
+   "enun": "En el procedimiento iniciado de oficio, el órgano instructor solicitó informe del servicio cuyo funcionamiento habría ocasionado la presunta lesión indemnizable. ¿Qué carácter tenía ese informe y en qué plazo debió emitirse?",
+   "opts": [
+    "Preceptivo, no pudiendo exceder de diez días el plazo de su emisión.",
+    "Preceptivo, no pudiendo exceder de quince días el plazo de su emisión.",
+    "Facultativo, no pudiendo exceder de diez días el plazo de su emisión.",
+    "Facultativo, no pudiendo exceder de quince días el plazo de su emisión."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 20,
+   "enun": "Solicitado el informe al que se refiere la pregunta anterior, ¿pudo suspenderse el transcurso del plazo máximo legal para resolver y notificar la resolución por el tiempo que mediase entre la petición y la recepción del mismo?",
+   "opts": [
+    "Sí, sin que el plazo de suspensión pudiera exceder de quince días.",
+    "Sí, sin que el plazo de suspensión pudiera exceder de dos meses.",
+    "Sí, sin que el plazo de suspensión pudiera exceder de tres meses.",
+    "Solicitado el informe, el transcurso del plazo máximo legal para resolver y notificar la resolución debió suspenderse."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 21,
+   "enun": "Consta que, en el procedimiento administrativo nº 3, atendiendo a la cuantía de la indemnización, se solicitó dictamen del Consejo de Estado. ¿A partir de qué cuantía resulta preceptivo dicho dictamen?",
+   "opts": [
+    "30.000 €.",
+    "30.050 €.",
+    "50.000,01 €.",
+    "50.000 €."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 22,
+   "enun": "Solicitado el dictamen del Consejo de Estado, ¿en qué plazo debió emitirse teniendo en cuenta que el procedimiento seguía la tramitación ordinaria?",
+   "opts": [
+    "Diez días.",
+    "Quince días.",
+    "Dos meses.",
+    "Tres meses."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 23,
+   "enun": "Señale la respuesta correcta en relación con el dictamen del Consejo de Estado al que se refieren las preguntas anteriores:",
+   "opts": [
+    "La resolución del procedimiento no puede separarse del dictamen del Consejo de Estado.",
+    "La audiencia a los interesados debe realizarse con anterioridad a la solicitud del dictamen.",
+    "Desde que se solicita el dictamen hasta que este sea emitido, se produce la suspensión automática del plazo para resolver.",
+    "Únicamente se pronunciará sobre la relación de causalidad entre el funcionamiento del servicio público y la lesión producida."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 24,
+   "enun": "Indique qué día finaliza el plazo para resolver y notificar el procedimiento de responsabilidad patrimonial iniciado de oficio:",
+   "opts": [
+    "El miércoles 3 de septiembre de 2025.",
+    "El miércoles 18 de febrero de 2026.",
+    "El martes 3 de marzo de 2026.",
+    "Para determinar el último día del plazo es preciso conocer la fecha en que se notificó el acuerdo de inicio a la interesada."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 25,
+   "enun": "Si transcurriera el plazo máximo para resolver y notificar sin que el órgano competente hubiese dictado y notificado la resolución, Lucía Serrano Vidal podría entender que:",
+   "opts": [
+    "Sus pretensiones han sido desestimadas por silencio administrativo.",
+    "Sus pretensiones han sido estimadas por silencio administrativo.",
+    "Se ha producido la caducidad del procedimiento.",
+    "Su derecho a ser indemnizada ha prescrito."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 26,
+   "enun": "Indique cuál de los siguientes NO es un requisito necesario para que el órgano competente pueda acordar la tramitación simplificada de un procedimiento de responsabilidad patrimonial ya iniciado:",
+   "opts": [
+    "Que considere inequívoca la relación de causalidad entre el funcionamiento del servicio público y la lesión.",
+    "Que considere inequívoca la valoración del daño.",
+    "Que considere inequívoco el cálculo de la cuantía de la indemnización.",
+    "Que no sea preceptivo el Dictamen del Consejo de Estado."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 27,
+   "enun": "Salvo que reste menos para su tramitación ordinaria, el procedimiento tramitado de manera simplificada deberá ser resuelto en el plazo de:",
+   "opts": [
+    "Treinta días, a contar desde el día en que se notifique al interesado el acuerdo de tramitación simplificada.",
+    "Treinta días, a contar desde el siguiente a aquel en que se notifique al interesado el acuerdo de tramitación simplificada.",
+    "Un mes, a contar desde el día en que se notifique al interesado el acuerdo de tramitación simplificada.",
+    "Un mes, a contar desde el día siguiente a aquel en que se notifique al interesado el acuerdo de tramitación simplificada."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 28,
+   "enun": "Según el artículo 36 de la Ley 40/2015, de 1 de octubre, ¿desde qué momento podría la Administración, en su caso, exigir de oficio la responsabilidad en que hubieran incurrido por dolo, o culpa o negligencia graves sus autoridades y demás personal a su servicio?",
+   "opts": [
+    "Desde que se produce el hecho lesivo.",
+    "Desde que se inicia el procedimiento de responsabilidad patrimonial.",
+    "Desde la firmeza de la resolución que pone fin al procedimiento de responsabilidad patrimonial.",
+    "Desde que hubiere indemnizado a los lesionados."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 29,
+   "enun": "El procedimiento para la exigencia de la responsabilidad patrimonial de las autoridades y personal al servicio de las Administraciones Públicas constará, entre otros, del siguiente trámite:",
+   "opts": [
+    "Alegaciones durante un plazo de cinco días.",
+    "Práctica de las pruebas admitidas durante un plazo de quince días.",
+    "Audiencia durante un plazo de quince días.",
+    "Resolución por el órgano competente en el plazo de diez días."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 30,
+   "enun": "¿Qué recurso administrativo cabría interponer frente a la resolución declaratoria de responsabilidad dictada en el procedimiento de exigencia de responsabilidad al personal al servicio de las Administraciones Públicas?",
+   "opts": [
+    "Contra la resolución declaratoria de responsabilidad no cabe recurso en vía administrativa.",
+    "Alzada o reposición, atendiendo al rango jerárquico del órgano que dictase la resolución declaratoria de responsabilidad.",
+    "Reposición.",
+    "Alzada."
+   ],
+   "c": 2,
+   "razon": ""
+  }
+ ]
+}

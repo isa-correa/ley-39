@@ -1,0 +1,247 @@
+{
+ "name": "sa40",
+ "title": "Examen nº 10 Potestad sancionadora (Ley 40/2015)",
+ "caso": "",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "De acuerdo con el artículo 25 de la Ley 40/2015, ¿qué rango deben tener, respectivamente, la norma que reconozca la potestad sancionadora de las Administraciones Públicas y la disposición que atribuya el ejercicio de dicha potestad a sus órganos administrativos?",
+   "opts": [
+    "Rango de ley en ambos casos.",
+    "Rango legal o reglamentario en ambos casos.",
+    "Rango de ley para reconocer la potestad sancionadora y rango legal o reglamentario para la atribución de su ejercicio.",
+    "Rango legal o reglamentario para reconocer la potestad sancionadora y rango de ley para la atribución de su ejercicio."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "Conforme al artículo 25 de la Ley 40/2015, ¿en cuál de los siguientes ámbitos resultan aplicables los principios de la potestad sancionadora regulados en el capítulo III de su título preliminar?",
+   "opts": [
+    "En el ejercicio de la potestad disciplinaria respecto del personal al servicio de las Administraciones Públicas.",
+    "En el ejercicio de la potestad sancionadora en las relaciones reguladas por la legislación de contratos.",
+    "En el ejercicio de la potestad sancionadora en las relaciones reguladas por la legislación patrimonial.",
+    "En todos los ámbitos indicados, con independencia de la naturaleza disciplinaria, contractual o patrimonial de la relación."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "Con carácter general y de acuerdo con el artículo 26 de la Ley 40/2015, ¿qué disposiciones sancionadoras serán aplicables a los hechos que constituyan una infracción administrativa?",
+   "opts": [
+    "Las vigentes en el momento de iniciarse el procedimiento sancionador.",
+    "Las vigentes en el momento de producirse los hechos.",
+    "Las vigentes en el momento de imponerse la sanción.",
+    "Las vigentes en el momento en que la sanción deba producir sus efectos."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "¿Qué principio impide aplicar a una infracción administrativa una disposición sancionadora desfavorable aprobada con posterioridad a su comisión?",
+   "opts": [
+    "Legalidad.",
+    "Irretroactividad.",
+    "Tipicidad.",
+    "Proporcionalidad."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "De acuerdo con el artículo 26 de la Ley 40/2015, las disposiciones sancionadoras producirán efecto retroactivo cuando favorezcan al presunto infractor o al infractor. ¿A cuál de los siguientes aspectos no alcanza dicha retroactividad?",
+   "opts": [
+    "A la tipificación de la infracción.",
+    "A la tipificación de la sanción.",
+    "A los plazos de prescripción de las infracciones y de las sanciones.",
+    "Al plazo máximo para resolver y notificar la resolución en los procedimientos de naturaleza sancionadora."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "Conforme al artículo 27 de la Ley 40/2015, solo constituyen infracciones administrativas las vulneraciones del ordenamiento jurídico previstas como tales por una ley. ¿A qué principio responde esta previsión?",
+   "opts": [
+    "Al principio de legalidad.",
+    "Al principio de proporcionalidad.",
+    "Al principio de tipicidad.",
+    "Al principio de irretroactividad."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 7,
+   "enun": "De acuerdo con el artículo 27 de la Ley 40/2015, las normas definidoras de infracciones y sanciones no serán susceptibles de aplicación analógica. Esta prohibición responde al principio de:",
+   "opts": [
+    "Legalidad.",
+    "Proporcionalidad.",
+    "Tipicidad.",
+    "Irretroactividad."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 8,
+   "enun": "Conforme a lo previsto en el artículo 27 de la Ley 40/2015, las disposiciones reglamentarias de desarrollo podrán:",
+   "opts": [
+    "Constituir nuevas infracciones, pero no nuevas sanciones.",
+    "Constituir nuevas sanciones, pero no nuevas infracciones.",
+    "Constituir nuevas infracciones y nuevas sanciones cuando desarrollen una ley.",
+    "Introducir especificaciones o graduaciones al cuadro de infracciones o sanciones establecidas legalmente."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 9,
+   "enun": "Conforme al artículo 28 de la Ley 40/2015, ¿podrá ser sancionada una persona que, habiendo actuado con la diligencia debida, haya realizado objetivamente un hecho constitutivo de infracción administrativa?",
+   "opts": [
+    "Sí, siempre que la Administración acredite que la conducta produjo el resultado prohibido por la norma.",
+    "Sí, porque la realización objetiva del hecho determina por sí sola la responsabilidad administrativa.",
+    "No, porque solo puede ser sancionada quien resulte responsable del hecho a título de dolo o culpa grave.",
+    "No, porque solo puede ser sancionada quien resulte responsable del hecho a título de dolo o culpa."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 10,
+   "enun": "Conforme al artículo 28.3 de la Ley 40/2015, cuando el cumplimiento de una obligación establecida por una norma con rango de ley corresponda conjuntamente a varias personas y la sanción sea pecuniaria, estas responderán:",
+   "opts": [
+    "En todo caso, de forma solidaria.",
+    "En todo caso, de forma mancomunada.",
+    "De forma solidaria, salvo que sea posible individualizar la sanción en función del grado de participación de cada responsable.",
+    "Mancomunadamente, salvo que sea posible individualizar la sanción en función del grado de participación de cada responsable."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 11,
+   "enun": "De acuerdo con la Ley 40/2015, ¿pueden las sanciones administrativas implicar privación de libertad?",
+   "opts": [
+    "No, en ningún caso.",
+    "Sí, tanto directa como subsidiariamente.",
+    "No directamente, aunque sí subsidiariamente.",
+    "Sí, excepcionalmente, cuando lo autorice una norma con rango de ley."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 12,
+   "enun": "De acuerdo con el artículo 29.2 de la Ley 40/2015, el establecimiento de sanciones pecuniarias deberá prever que la comisión de la infracción tipificada no resulte más beneficiosa para el infractor que el cumplimiento de la norma infringida. ¿A qué principio de la potestad sancionadora responde esta exigencia?",
+   "opts": [
+    "Legalidad.",
+    "Proporcionalidad.",
+    "Responsabilidad.",
+    "Tipicidad."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 13,
+   "enun": "De acuerdo con el artículo 29 de la Ley 40/2015, señale cuál de los siguientes no es uno de los criterios que deben considerarse especialmente para graduar una sanción:",
+   "opts": [
+    "El grado de culpabilidad o la existencia de intencionalidad.",
+    "La continuidad o persistencia en la conducta infractora.",
+    "La naturaleza de los perjuicios causados.",
+    "La reincidencia por la comisión, en el término de dos años, de más de una infracción de la misma naturaleza."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 14,
+   "enun": "Conforme al artículo 29 de la Ley 40/2015, cuando de la comisión de una infracción derive necesariamente la comisión de otra u otras, ¿qué sanción deberá imponerse?",
+   "opts": [
+    "Únicamente la correspondiente a la infracción más grave cometida.",
+    "Las correspondientes a todas las infracciones cometidas, aplicadas en su grado inferior.",
+    "Las correspondientes a todas las infracciones cometidas, aplicadas en su grado superior.",
+    "Únicamente la correspondiente a la infracción más leve cometida, aplicada en su grado superior."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 15,
+   "enun": "Conforme al artículo 29 de la Ley 40/2015, cuando lo justifique la debida adecuación entre la sanción aplicable y la gravedad del hecho constitutivo de la infracción, el órgano competente para resolver:",
+   "opts": [
+    "Podrá imponer la sanción en el grado superior.",
+    "Podrá imponer la sanción en el grado inferior.",
+    "Deberá imponer la sanción en el grado superior.",
+    "Podrá acordar la no imposición de sanción alguna."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 16,
+   "enun": "Cuando las leyes que las establezcan no fijen los plazos de prescripción, ¿cuándo prescribirán las infracciones muy graves y las sanciones impuestas por su comisión?",
+   "opts": [
+    "A los dos años en ambos casos.",
+    "A los tres años en ambos casos.",
+    "A los dos años las infracciones y a los tres años las sanciones.",
+    "A los tres años las infracciones y a los dos años las sanciones."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 17,
+   "enun": "Un infractor persiste de forma continuada en la comisión de una infracción leve. Si la ley que la tipifica no fija plazo, ¿cuándo se producirá su prescripción?",
+   "opts": [
+    "A los seis meses desde que comenzó la conducta infractora.",
+    "A los seis meses desde que finalizó la conducta infractora.",
+    "Al año desde que comenzó la conducta infractora.",
+    "Al año desde que finalizó la conducta infractora."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 18,
+   "enun": "Si la ley no fija plazo, ¿cuándo prescribirá una sanción impuesta por una infracción leve?",
+   "opts": [
+    "A los seis meses desde el día siguiente a aquel en que sea ejecutable la resolución sancionadora.",
+    "A los seis meses desde el día siguiente a aquel en que se notifique la resolución sancionadora.",
+    "Al año desde el día siguiente a aquel en que sea ejecutable la resolución sancionadora.",
+    "Al año desde el día siguiente a aquel en que se notifique la resolución sancionadora."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 19,
+   "enun": "El 1 de septiembre de 2024 se cometió una infracción grave y la ley que la tipifica no establece su plazo de prescripción. Conforme al artículo 30 de la Ley 40/2015, ¿cuál de las siguientes actuaciones interrumpiría la prescripción de la infracción?",
+   "opts": [
+    "La iniciación del procedimiento sancionador, con conocimiento del interesado, antes del 2 de septiembre de 2027.",
+    "La resolución del procedimiento sancionador antes del 2 de septiembre de 2027.",
+    "La iniciación del procedimiento sancionador, con conocimiento del interesado, antes del 2 de septiembre de 2026.",
+    "La resolución del procedimiento sancionador antes del 2 de septiembre de 2026."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 20,
+   "enun": "De acuerdo con el artículo 30 de la Ley 40/2015, si un expediente sancionador permaneciera paralizado por causa no imputable al presunto responsable, ¿cuánto tiempo deberá durar dicha paralización para que se reinicie el plazo de prescripción de la infracción?",
+   "opts": [
+    "Más de un mes.",
+    "Más de dos meses.",
+    "Más de tres meses.",
+    "Más de seis meses."
+   ],
+   "c": 0,
+   "razon": ""
+  }
+ ]
+}

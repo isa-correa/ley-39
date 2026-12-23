@@ -1,0 +1,127 @@
+{
+ "name": "e2",
+ "title": "Ejercicio nº 2 - SPI QUIEN ES QUIEN",
+ "caso": "",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "Entidades de derecho Público creadas para la realización de actividades administrativas, sean de fomento, prestación o de gestión de servicios públicos o de producción de bienes de interés público susceptibles de contraprestación; actividades de contenido económico reservadas a las Administraciones Públicas; así como la supervisión o regulación de sectores económicos, y cuyas características justifiquen su organización en régimen de descentralización funcional o de independencia.",
+   "opts": [
+    "Organismos autónomos.",
+    "Agencias Estatales.",
+    "Organismos Públicos.",
+    "Sociedad Mercantil Estatal."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "Son las entidades de derecho público que tienen atribuidas funciones de regulación o supervisión de carácter externo, sobre sectores económicos o actividades determinadas, por requerir su desempeño de independencia funcional, o una especial autonomía respecto de la AGE.",
+   "opts": [
+    "Agencias estatales.",
+    "Las autoridades administrativas independientes.",
+    "Las sociedades mercantiles estatales.",
+    "Los consorcios."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "Entidades de derecho público que se financian con ingresos de mercado, y que, junto con el ejercicio de potestades administrativas, desarrollan actividades prestacionales, de gestión de servicios públicos, o de producción de bienes de interés público susceptibles de contraprestación.",
+   "opts": [
+    "Organismos autónomos.",
+    "Agencias Estatales.",
+    "Las autoridades administrativas independientes.",
+    "Entidad Pública Empresarial."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "Entidades de derecho público, con personalidad jurídica propia y diferenciada, creadas por varias Adm. Públicas o entidades del sector público institucional entre sí, o con participación de entidades privadas, para el desarrollo de actividades de interés común a todas ellas dentro de sus competencias. Podrán realizar actividades de fomento, prestacionales, de gestión común de servicios público.",
+   "opts": [
+    "Agencias estatales.",
+    "Las autoridades administrativas independientes.",
+    "Organismos autónomos.",
+    "Los consorcios."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "Entidades de derecho público que desarrollan actividades propias de la Administración Pública de fomento, prestacionales, de gestión de servicios públicos o de producción de bienes de interés público susceptibles de contraprestación. En calidad de organizaciones instrumentales, diferenciadas y dependientes.",
+   "opts": [
+    "Agencias estatales.",
+    "Las autoridades administrativas independientes.",
+    "Organismos autónomos.",
+    "Los consorcios."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "Las que realizan actividades sin ánimo de lucro, para el cumplimiento de fines de interés general, con independencia de que el servicio se preste de forma gratuita o mediante contraprestación.",
+   "opts": [
+    "Agencias estatales.",
+    "Las autoridades administrativas independientes",
+    "Fondos sin personalidad jurídica.",
+    "Fundación Estatal."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 7,
+   "enun": "Masa de bienes y recursos públicos, creada por una ley y adscrita a la Administración General del Estado, que carece de personalidad jurídica.",
+   "opts": [
+    "Agencias estatales.",
+    "Las autoridades administrativas independientes.",
+    "Fondos sin personalidad jurídica.",
+    "Fundación Estatal."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 8,
+   "enun": "Entidad de derecho público facultada para ejercer potestades administrativas, creadas por el Gobierno para el cumplimiento de los programas correspondientes a las políticas públicas. Están dotadas de los mecanismos de autonomía funcional, responsabilidad por la gestión y control de resultados.",
+   "opts": [
+    "Agencias estatales.",
+    "Las autoridades administrativas independientes.",
+    "Organismo autónomo.",
+    "Fundación Estatal."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 9,
+   "enun": "Entidad privada en que la participación directa de la AGE o alguna de las entidades del sector público estatal, incluidas las sociedades mercantiles estatales sea superior al 50 por 100.",
+   "opts": [
+    "Agencias estatales.",
+    "Las autoridades administrativas independientes.",
+    "Las sociedades mercantiles estatales.",
+    "Los consorcios."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 10,
+   "enun": "Aquellas instituciones de educación superior de titularidad pública cuya gestión y competencias no han sido transferidas a las comunidades autónomas, dependiendo directamente del Estado.",
+   "opts": [
+    "Las autoridades administrativas independientes.",
+    "Fondos sin personalidad jurídica.",
+    "Universidad pública no transferida.",
+    "Fundación Estatal."
+   ],
+   "c": 2,
+   "razon": ""
+  }
+ ]
+}

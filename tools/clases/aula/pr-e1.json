@@ -1,0 +1,127 @@
+{
+ "name": "e1",
+ "title": "Ejercicio nº 1 - Convenios",
+ "caso": "",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "Señale la respuesta incorrecta:",
+   "opts": [
+    "Se consideran convenios intradministrativos los firmados entre organismos públicos y entidades de derecho público vinculados o dependientes de una misma Administración Pública.",
+    "Se consideran convenios intradministrativos firmados entre dos o más Administraciones Públicas, u organismos públicos o entidades de derecho público vinculados o dependientes de distintas Administraciones públicas."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "Señale la respuesta incorrecta:",
+   "opts": [
+    "Los convenios podrán tener por objeto prestaciones propias de los contratos. En tal caso, su naturaleza y régimen jurídico se ajustará a lo previsto en la legislación de contratos del sector público.",
+    "No tienen la consideración de convenios los Protocolos Generales de Actuación."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "Señale la respuesta correcta:",
+   "opts": [
+    "En un Organismo Autónomo el competente para firmar un Convenio será el ministro al que este adscrito dicho organismo.",
+    "En una entidad pública empresarial podrá celebrar convenios el presidente o director de dicha entidad."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "Señale la respuesta incorrecta:",
+   "opts": [
+    "Los convenios se perfeccionan una vez inscritos en el Registro Electrónico estatal de Órganos e Instrumentos de Cooperación del sector público estatal.",
+    "Los convenios serán eficaces una vez inscritos en el Registro Electrónico estatal de Órganos e Instrumentos de Cooperación del sector público estatal."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "Señale la respuesta correcta:",
+   "opts": [
+    "Los convenios suscritos por la AGE facultativamente podrán ser publicados en el BOE en el plazo de 10 días hábiles desde su formalización.",
+    "El plazo para inscribir un convenio de la AGE en el Registro Electrónico estatal de Órganos e Instrumentos de Cooperación del sector público estatal es de 5 días hábiles."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "Señale la respuesta correcta:",
+   "opts": [
+    "Es un trámite preceptivo la realización de una memoria donde se analice su necesidad y oportunidad, su impacto económico, el carácter no contractual de la actividad en cuestión.",
+    "Solo es necesario la autorización previa del Ministerio de Hacienda y Función Pública para la prórroga de los convenios."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 7,
+   "enun": "Señale la respuesta incorrecta:",
+   "opts": [
+    "Los informes que sean preceptivos para suscribir un convenio de la AGE deberán deberán emitirse en un plazo máximo de siete días hábiles desde su solicitud y siempre antes de proceder al perfeccionamiento del convenio.",
+    "Los convenios que suscriba la Administración General del Estado se acompañarán de informe de su servicio jurídico y autorización del Ministerio de Presidencia."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 8,
+   "enun": "Señale la respuesta correcta:",
+   "opts": [
+    "Los convenios deberán tener una duración determinada, que podrá ser superior a 4 años, salvo que normativamente se prevea un plazo superior.",
+    "La prórroga de un convenio deberá ser comunicada al Registro Electrónico Estatal de Órganos e Instrumentos de Cooperación."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 9,
+   "enun": "Señale la respuesta incorrecta:",
+   "opts": [
+    "Antes de la finalización del plazo, los firmantes del convenio podrán acordar unilateralmente su prórroga por un periodo de hasta 4 años adicionales, o su extinción.",
+    "Los convenios se extinguen por el cumplimiento de las actuaciones que constituyen su objeto, o por incurrir en causa de resolución."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 10,
+   "enun": "Señale la respuesta incorrecta:",
+   "opts": [
+    "Es causa de resolución de un convenio el transcurso del plazo de vigencia del mismo, sin haberse acordado la prórroga.",
+    "Es causa de resolución de un convenio la decisión administrativa declaratoria de la anulabilidad del convenio."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 11,
+   "enun": "Señale la respuesta correcta:",
+   "opts": [
+    "Deberán remitirse electrónicamente a la IGAE, los convenios cuyos compromisos económicos superen 600.000 euros.",
+    "Los convenios que no tengan compromisos económicos no son necesarios que se remitan al Tribunal de Cuentas."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 12,
+   "enun": "Señale la respuesta correcta:",
+   "opts": [
+    "La creación, modificación o extinción de los órganos de cooperación de la AGE deberá ser comunicada al Registro Electrónico estatal de Órganos e Instrumentos de Cooperación en el plazo de diez días desde que ocurra el hecho inscribible.",
+    "El Registro Electrónico estatal de Órganos e Instrumentos de Cooperación será dependiente de la Secretaría de Estado de Administraciones Públicas."
+   ],
+   "c": 1,
+   "razon": ""
+  }
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "name": "i1",
+ "title": "Ejercicio nº 7 - Ejercicio 1 - Igualdad",
+ "caso": "",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "Señale la respuesta incorrecta:",
+   "opts": [
+    "El artículo 9.2 de la Constitución Española consagra la obligación de los poderes públicos de promover las condiciones para que la igualdad del individuo y de los grupos en que se integra sean reales y efectivas.",
+    "El artículo 14 de la Constitución Española consagra la obligación de los poderes públicos de promover las condiciones para que la igualdad del individuo y de los grupos en que se integra sean reales y efectivas."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "Señale la respuesta incorrecta:",
+   "opts": [
+    "El Ministerio de Hacienda creará un distintivo para reconocer a aquellas empresas que destaquen por la aplicación de políticas de igualdad de trato y de oportunidades con sus trabajadores y trabajadoras.",
+    "Las Administraciones públicas, en el ámbito de sus respectivas competencias y en aplicación del principio de igualdad entre mujeres y hombres, deberán evaluar periódicamente la efectividad del principio de igualdad en sus respectivos ámbitos de actuación."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "Señale la respuesta correcta:",
+   "opts": [
+    "Los planes de igualdad, contendrán un conjunto ordenado de medidas evaluables dirigidas a remover los obstáculos que impiden o dificultan la igualdad efectiva de mujeres y hombres.",
+    "Todas las empresas están obligadas a negociar un plan de igualdad con la representación legal de los trabajadores."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "Señale la respuesta incorrecta:",
+   "opts": [
+    "Las medidas de acción positiva a favor de las mujeres no podrán ser adoptadas en el ámbito privado.",
+    "Los actos y las cláusulas de los negocios jurídicos que constituyan o causen discriminación por razón de sexo se considerarán nulos y sin efecto, y darán lugar a responsabilidad."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "Señale la respuesta correcta:",
+   "opts": [
+    "El Gobierno elaborará un informe periódico sobre el conjunto de sus actuaciones, en relación con la efectividad del principio de igualdad entre mujeres y hombres dando cuenta al Ministerio de Igualdad.",
+    "Las Entidades Locales integrarán el derecho de igualdad en el ejercicio de sus competencias y colaborarán, a tal efecto, con el resto de las Administraciones públicas."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "Señale la respuesta correcta:",
+   "opts": [
+    "El Gobierno aprobará un Plan para la Igualdad entre mujeres y hombres en la AGE y en los organismos públicos vinculados o dependientes de ella al inicio de cada legislatura y será evaluado semestralmente por el Consejo de Ministros.",
+    "Las empresas podrán asumir la realización voluntaria de acciones de responsabilidad social, consistentes en medidas económicas, comerciales, laborales, asistenciales o de otra naturaleza, destinadas a promover condiciones de igualdad entre las mujeres y los hombres en el seno de la empresa o en su entorno social."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 7,
+   "enun": "Señale la respuesta incorrecta:",
+   "opts": [
+    "La violencia de género también comprende la violencia que con el objetivo de causar perjuicio o daño a las mujeres se ejerza sobre sus familiares o allegados menores de edad.",
+    "La Ley 1/2004 tiene por objeto actuar contra la violencia ejercida sobre las mujeres por quienes sean o hayan sido sus cónyuges, o quienes estén o hayan estado ligados a ellas por relaciones similares de afectividad, que hayan sido convivientes."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 8,
+   "enun": "Señale la respuesta correcta:",
+   "opts": [
+    "Se considerará acoso la publicidad que utilice la imagen de la mujer con carácter vejatorio o discriminatorio.",
+    "La Delegación del Gobierno contra la Violencia de Género elaborará el Informe anual de evaluación del Plan Estatal de Sensibilización y Prevención de la Violencia de Género y lo remitirá a las Cortes Generales."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 9,
+   "enun": "Señale la respuesta incorrecta:",
+   "opts": [
+    "Estará legitimado para ejercitar ante los Tribunales la acción de cesación de publicidad ilícita por utilizar en forma vejatoria la imagen de la mujer La Comisión interministerial para la igualdad de género.",
+    "Con el fin de garantizar la efectiva igualdad entre hombres y mujeres, las Administraciones educativas velarán para que en todos los materiales educativos se eliminen los estereotipos sexistas o discriminatorios y fomenten el igual valor de hombres y mujeres."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 10,
+   "enun": "Señale la respuesta incorrecta:",
+   "opts": [
+    "En el marco de los planes anuales de empleo a se desarrollará un programa de acción específico para las víctimas de violencia de género inscritas como demandantes de empleo.",
+    "Las ausencias o faltas de puntualidad al trabajo motivadas por la situación física o psicológica derivada de la violencia de género se considerarán justificadas, y no serán remuneradas."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 11,
+   "enun": "Señale la respuesta correcta:",
+   "opts": [
+    "El Sistema para la Autonomía y Atención a la Dependencia responderá a una acción coordinada y cooperativa en el que solo participa la AGE y las Comunidades Autónomas.",
+    "La Administración General del Estado garantiza un contenido mínimo común de derechos en el Sistema para la Autonomía y Atención a la Dependencia para todo el territorio."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 12,
+   "enun": "Señale la respuesta correcta:",
+   "opts": [
+    "La financiación pública del nivel mínimo de protección del Sistema para la Autonomía y Atención a la Dependencia correrá a cuenta de la AGE que fijará anualmente los recursos económicos en la Ley de Presupuestos Generales del Estado.",
+    "El nivel mínimo de protección garantizado para cada uno de los beneficiarios del Sistema para la Autonomía y Atención a la Dependencia será determinada por el Gobierno, oído al Ministerio de Igualdad."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 13,
+   "enun": "Señale la respuesta incorrecta:",
+   "opts": [
+    "Las prestaciones económicas establecidas en la Ley 39/2006 serán incompatibles entre sí, y con los servicios del catálogo. Como excepción, será compatibles con los servicios de Centro de día.",
+    "Los servicios de la Ley 39/2006 serán incompatibles entre sí, a excepción del servicio de teleasistencia que será compatible con los servicios de prevención de las situaciones de dependencia y promoción de la autonomía personal, ayuda a domicilio y centro de día y de noche."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 14,
+   "enun": "Señale la respuesta correcta:",
+   "opts": [
+    "Las personas que tengan reconocido un Grado III+ de dependencia extrema tendrán reconocido el acceso a una prestación económica vinculada al servicio, que únicamente podrá ser destinada a ayuda a domicilio, o a una prestación económica de asistencia personal.",
+    "Se crea un nuevo Grado IV de dependencia máxima, que incluye a las personas que, teniendo reconocido el Grado III de dependencia están diagnosticadas con Esclerosis Lateral Amiotrófica."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 15,
+   "enun": "Señale la respuesta correcta:",
+   "opts": [
+    "La acreditación del grado de discapacidad reconocido por el órgano competente tendrá validez exclusivamente en el ámbito autonómico.",
+    "Corresponde a los servicios públicos de empleo la orientación y colocación en igualdad de condiciones de las personas con discapacidad que se encuentren en situación de búsqueda de empleo."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 16,
+   "enun": "Señale la respuesta incorrecta:",
+   "opts": [
+    "El Ministerio de empleo deberá velar particularmente por el respeto del derecho a la igualdad de trato y no discriminación en el acceso al empleo y en las condiciones de trabajo.",
+    "El empleador no podrá preguntar sobre las condiciones de salud del aspirante al puesto, según se establece en la Ley 15/2022."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 17,
+   "enun": "Señale la respuesta correcta según la Ley 15/2022:",
+   "opts": [
+    "Cuando la parte actora alegue discriminación y aporte indicios fundados sobre su existencia corresponderá a la parte demandada la aportación de una justificación de las medidas adoptadas y de su proporcionalidad incluso en procesos penales.",
+    "La persona física o jurídica que cause discriminación reparará el daño causado proporcionando una indemnización y restituyendo a la víctima a la situación anterior al incidente discriminatorio, cuando sea posible."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 18,
+   "enun": "Señale la respuesta incorrecta:",
+   "opts": [
+    "Los poderes públicos, promoverán campañas de sensibilización, divulgación y fomento del respeto a la diversidad dirigidas a toda la sociedad, en materia de orientación sexual, identidad sexual, expresión de género, características sexuales y a la diversidad familiar.",
+    "Los poderes públicos fomentarán que se les diferencie con respecto al resto a las víctimas de discriminación por ser del colectivo LGTBI."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 19,
+   "enun": "Señale la respuesta incorrecta:",
+   "opts": [
+    "Podrá solicitar por sí misma ante el Registro Civil la rectificación de la mención registral relativa al sexo toda persona de nacionalidad española, mayor de dieciséis años que presente los informes médicos que justifiquen el cambio.",
+    "Tras la rectificación de la mención registral relativa al sexo, a petición de la persona interesada las autoridades procederán a la expedición de un nuevo DNI ajustado a la inscripción registral rectificada, con el mismo número."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 20,
+   "enun": "Señale la respuesta incorrecta:",
+   "opts": [
+    "En el ámbito de aplicación de la Ley 3/2024 se encuentran personas que padezcan enfermedades o procesos neurológicos reversibles y de alta complejidad.",
+    "Según se establece en la Ley 3/2024 el Gobierno creará y regulará el Registro Estatal de Enfermedades Neurodegenerativas."
+   ],
+   "c": 0,
+   "razon": ""
+  }
+ ]
+}

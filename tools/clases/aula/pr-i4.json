@@ -1,0 +1,127 @@
+{
+ "name": "i4",
+ "title": "Ejercicio nº 10 - Ejercicio 4 - Órganos",
+ "caso": "",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "El órgano colegiado responsable de la coordinación de las políticas y medidas adoptadas por los departamentos ministeriales con la finalidad de garantizar el derecho a la igualdad entre mujeres y hombres y promover su efectividad.",
+   "opts": [
+    "Consejo de Participación de la Mujer.",
+    "Comisión Interministerial de Igualdad entre mujeres y hombres.",
+    "Unidades de igualdad.",
+    "Observatorio Estatal de Violencia sobre la Mujer."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "Órgano de asesoramiento cauce para la participación de las mujeres en la consecución efectiva del principio de igualdad.",
+   "opts": [
+    "Consejo de Participación de la Mujer.",
+    "Comisión Interministerial de Igualdad entre mujeres y hombres.",
+    "Unidades de igualdad.",
+    "Observatorio Estatal de Violencia sobre la Mujer."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "El órgano encargado de formular las políticas públicas en relación con la violencia de género a desarrollar por el Gobierno. Además, elabora la Macroencuesta de Violencia contra las Mujeres y coordina e impulsa cuantas acciones se realicen en materia de violencia de género.",
+   "opts": [
+    "Consejo de Participación de la Mujer.",
+    "Observatorio Estatal de Violencia sobre la Mujer.",
+    "Delegación del Gobierno contra la Violencia de Género.",
+    "Comisión Interministerial de Igualdad entre mujeres y hombres."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "Instrumento de cooperación para la articulación de los servicios sociales, y la promoción de la autonomía y atención a la dependencia.",
+   "opts": [
+    "Observatorio Estatal de la Discapacidad.",
+    "Consejo territorial de servicios sociales y del sistema para la autonomía y atención a la Dependencia.",
+    "El Consejo Nacional de la Discapacidad.",
+    "El Consejo Estatal de Organizaciones no Gubernamentales de Acción Social."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "El órgano colegiado interministerial, de carácter consultivo, en él se institucionaliza la colaboración para la definición y coordinación de las políticas públicas que garanticen los derechos de las personas con discapacidad.",
+   "opts": [
+    "Observatorio Estatal de la Discapacidad.",
+    "El Consejo Estatal de Personas Mayores.",
+    "El Consejo Nacional de la Discapacidad.",
+    "El Consejo Estatal de Organizaciones no Gubernamentales de Acción Social."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "Es un instrumento técnico de la AGE, de promoción y orientación de las políticas públicas de conformidad con la Convención Internacional sobre los derechos de las personas con discapacidad. Se encarga de la recopilación, sistematización, actualización, generación y difusión de información relacionada con el ámbito de la discapacidad.",
+   "opts": [
+    "Observatorio Estatal de la Discapacidad.",
+    "El Consejo Estatal de Personas Mayores.",
+    "El Consejo Nacional de la Discapacidad.",
+    "Consejo territorial de servicios sociales y del sistema para la autonomía y atención."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 7,
+   "enun": "Instrumento principal de colaboración territorial de la AGE para el impulso, desarrollo y coordinación de las políticas y los objetivos establecidos en la Ley 15/2022, integral para la igualdad de trato y la no discriminación.",
+   "opts": [
+    "La estrategia estatal para la inclusión social de las personas trans.",
+    "Comité consultivo del sistema para la autonomía y atención a la dependencia.",
+    "La estrategia estatal para la igualdad de trato y la no discriminación.",
+    "Autoridad independiente para la igualdad de trato y la no discriminación."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 8,
+   "enun": "Autoridad encargada de proteger y promover la igualdad de trato y no discriminación de las personas por razón de las causas previstos en la Ley 15/2022.",
+   "opts": [
+    "La estrategia estatal para la inclusión social de las personas trans.",
+    "Comité consultivo del sistema para la autonomía y atención a la dependencia.",
+    "La estrategia estatal para la igualdad de trato y la no discriminación.",
+    "Autoridad independiente para la igualdad de trato y la no discriminación."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 9,
+   "enun": "Órgano de participación ciudadana en materia de derechos y libertades de las personas LGTBI.",
+   "opts": [
+    "La estrategia estatal para la inclusión social de las personas trans.",
+    "Consejo de participación de las personas LGTBI.",
+    "La estrategia estatal para la igualdad de trato y la no discriminación.",
+    "Autoridad independiente para la igualdad de trato y la no discriminación."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 10,
+   "enun": "Es el instrumento principal de colaboración territorial para el impulso y desarrollo de las políticas básicas y los objetivos generales establecidos en la Ley 4/2023 para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI.",
+   "opts": [
+    "La estrategia estatal para la igualdad de trato y no discriminación de las personas LGTBI.",
+    "La estrategia estatal para la inclusión social de las personas trans.",
+    "La estrategia estatal para la igualdad de trato y la no discriminación.",
+    "Consejo de participación de las personas LGTBI."
+   ],
+   "c": 0,
+   "razon": ""
+  }
+ ]
+}

@@ -169,6 +169,13 @@ for p in salida:
     if "caso" in p:
         hechas[p["caso"]] = hechas.get(p["caso"], 0) + 1
 casos = [{**c, "texto": dar_formato(c.get("texto", ""))} for k, c in D["casos"].items() if hechas.get(k) == total.get(k)]
+# Cuestionarios de clase sin enunciado común (casos con "test"): su lista de preguntas sale de las que llevan ese nombre de test.
+for c in casos:
+    if c.get("test"):
+        ps = sorted((p for p in salida if "caso" not in p and p["test"] == c["test"]), key=lambda p: p["n"])
+        if len(ps) == sum(1 for p in D["preguntas"] if "caso" not in p and p["test"] == c["test"]):
+            c["ids"] = [p["id"] for p in ps]
+casos = [c for c in casos if not c.get("test") or c.get("ids")]
 ok = {c["id"] for c in casos}
 salida = [p for p in salida if "caso" not in p or p["caso"] in ok]
 
@@ -187,7 +194,7 @@ def tema(id_, nombre, bloques, pred):
     ps = [p for p in salida if pred(p)]
     cs = [c for c in casos if pred({"caso": c["id"], "bloque": None})]
     return {"id": id_, "nombre": nombre, "bloques": [{"id": a, "nombre": b} for a, b in bloques],
-            "calendarios": D["calendarios"], "casos": cs, "preguntas": ps}
+            "calendarios": D["calendarios"], "clases": D.get("clases", {}), "casos": cs, "preguntas": ps}
 bc = {b for b, _ in BLOQUES_C}
 def es_c(p):
     return p["caso"] in CASOS_C if p.get("caso") else p["bloque"] in bc

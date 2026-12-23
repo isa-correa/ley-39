@@ -1,0 +1,68 @@
+{
+ "name": "e6",
+ "title": "Ejercicio nº 6 - Órganos de cooperación",
+ "caso": "Señala dos respuestas correctas seleccionando entre si el órgano es: Multilateral o Bilateral; Ámbito General o Sectorial.",
+ "multi": true,
+ "qs": [
+  {
+   "n": 1,
+   "enun": "Conferencia de Presidentes.",
+   "opts": [
+    "Multilateral.",
+    "Bilateral.",
+    "Ámbito General.",
+    "Ámbito Sectorial."
+   ],
+   "c": [
+    0,
+    2
+   ],
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "Conferencias Sectoriales.",
+   "opts": [
+    "Multilateral.",
+    "Bilateral.",
+    "Ámbito General.",
+    "Ámbito Sectorial."
+   ],
+   "c": [
+    0,
+    3
+   ],
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "Comisiones bilaterales de cooperación.",
+   "opts": [
+    "Multilateral.",
+    "Bilateral.",
+    "Ámbito General.",
+    "Ámbito Sectorial."
+   ],
+   "c": [
+    1,
+    2
+   ],
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "Comisiones territoriales de coordinación.",
+   "opts": [
+    "Multilateral.",
+    "Bilateral.",
+    "Ámbito General.",
+    "Ámbito Sectorial."
+   ],
+   "c": [
+    0,
+    2
+   ],
+   "razon": ""
+  }
+ ]
+}

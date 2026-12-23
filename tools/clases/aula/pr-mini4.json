@@ -1,0 +1,55 @@
+{
+ "name": "mini4",
+ "title": "Mini Supuesto 4",
+ "caso": "En la AEMET se encuentran en un proceso de gestión de una mudanza por cambio de sede que afecta a una de sus delegaciones territoriales, que se desplazará a otra localidad.\n\n\nDurante el proceso de la obra, una persona que caminaba por la calle tuvo daños físicos por un accidente y responsabilizó del mismo a la AEMET. Como consecuencia, a solicitud de interesado se inició un expediente de responsabilidad patrimonial de la Administración pública.\n\n\nResponda a las siguientes cuestiones que se le plantean:",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "Con respecto al expediente de responsabilidad patrimonial de la Administración pública, según el artículo 81 de la Ley 39/2015, de 1 de octubre, de Procedimiento Administrativo Común de las Administraciones Públicas, ¿en cuál de los siguientes casos será preceptivo solicitar dictamen del Consejo de Estado?",
+   "opts": [
+    "Cuando las indemnizaciones estimadas sean de cuantía igual o superior a 20.000 euros.",
+    "Cuando las indemnizaciones estimadas sean de cuantía igual o superior a 30.000 euros.",
+    "Cuando las indemnizaciones reclamadas sean de cuantía igual o superior a 50.000 euros",
+    "Cuando las indemnizaciones reclamadas sean de cuantía igual o superior a 40.000 euros"
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "En base al artículo 91 de la Ley 39/2015, de 1 de octubre, de Procedimiento Administrativo Común de las Administraciones Públicas, si el procedimiento de responsabilidad patrimonial se inició el 31/08/2022, y no ha recaído ni se ha notificado resolución expresa, indique la respuesta correcta:",
+   "opts": [
+    "El plazo concluirá el 01/11/2022 y podrá entenderse que la resolución es contraria a la indemnización del particular.",
+    "El plazo concluirá el 30/11/2022 y podrá entenderse que la resolución es favorable a la indemnización del particular.",
+    "El plazo concluirá el 28/02/2023 y podrá entenderse que la resolución es contraria a la indemnización del particular",
+    "El plazo concluirá el 01/03/2023 y podrá entenderse que la resolución es favorable a la indemnización del particular."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "Atendiendo a lo dispuesto en el artículo 34 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, la cuantía de la indemnización se calculará con referencia al día en que la lesión efectivamente se produjo, sin perjuicio de su actualización a la fecha en que se ponga fin al procedimiento de responsabilidad y de los intereses que procedan. ¿Con arreglo a qué índice se realiza la citada actualización?",
+   "opts": [
+    "Índice de Garantía de la Competitividad.",
+    "Índice Promedio de Compensación.",
+    "Índice General de Indemnización.",
+    "Índice de Compensación Armonizada."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "Finalmente, la resolución administrativa del procedimiento de responsabilidad patrimonial iniciado a instancia de interesado resulta ser desestimatoria. Indique qué recurso sería procedente presentar frente a esta resolución.",
+   "opts": [
+    "Recurso de alzada. El plazo para la interposición del recurso de alzada será de un mes, por ser un acto expreso.",
+    "Potestativo de revisión. El plazo para la interposición del recurso de revisión será de tres meses, por ser un acto expreso.",
+    "Por tratarse de un acto firme en vía administrativa, procederá el recurso extraordinario de revisión.",
+    "Recurso contencioso-administrativo."
+   ],
+   "c": 3,
+   "razon": ""
+  }
+ ]
+}

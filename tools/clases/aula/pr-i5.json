@@ -1,0 +1,271 @@
+{
+ "name": "i5",
+ "title": "Ejercicio nº 11 - Ejercicio 5 - Igualdad en números",
+ "caso": "",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "Periodicidad para aprobar Plan Estratégico de Igualdad de Oportunidades:",
+   "opts": [
+    "Anual.",
+    "Cuatrienal.",
+    "Al inicio de cada legislatura.",
+    "Periódicamente."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "Plazo preferencia en la adjudicación de plazas para participar en los cursos de formación a quienes se hayan incorporado al servicio activo procedentes del permiso de maternidad o paternidad o reingresado desde la situación de excedencia por razones de guarda legal y atención a personas mayores dependientes o personas con discapacidad.",
+   "opts": [
+    "6 meses.",
+    "1 año.",
+    "2 años.",
+    "18 meses."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "Porcentaje que se reserva en las convocatorias de los cursos de formación, para las empleadas públicas que reúnan los requisitos establecidos, con el fin de facilitar la promoción profesional de las empleadas públicas en el acceso a puestos directivos:",
+   "opts": [
+    "60%.",
+    "30%.",
+    "50%.",
+    "40%."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "Periodicidad para aprobar el Plan para la Igualdad entre mujeres y hombres en la Administración General del Estado y en los organismos públicos vinculados o dependientes de ella:",
+   "opts": [
+    "Anual.",
+    "Cuatrienal.",
+    "Al inicio de cada legislatura.",
+    "Periódicamente."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "¿Cada cuanto se evalúa por el Consejo de Ministros el Plan para la Igualdad entre mujeres y hombres en la Administración General del Estado y en los organismos públicos vinculados o dependientes de ella?",
+   "opts": [
+    "Anualmente.",
+    "Cada dos años.",
+    "Semestralmente.",
+    "Cada cambio de plan."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "Las empresas que formalicen contratos de interinidad para sustituir a trabajadoras víctimas de violencia de género tendrán derecho a una bonificación de las cuotas empresariales a la Seguridad Social por contingencias comunes del:",
+   "opts": [
+    "70%.",
+    "80%.",
+    "100%.",
+    "50%."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 7,
+   "enun": "La Delegación del Gobierno contra la Violencia de Género realizará y publicará los resultados de la Macroencuesta de violencia contra la mujer con una periodicidad mínima:",
+   "opts": [
+    "Anual.",
+    "Trienal.",
+    "Cuatrienal.",
+    "Cada dos años."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 8,
+   "enun": "Una persona con Dependencia moderada, ¿cuántas veces al día necesita ayuda para realizar varias actividades básicas de la vida diaria?",
+   "opts": [
+    "Varias.",
+    "Dos o tres veces.",
+    "Al menos una vez al día.",
+    "Más de tres veces al día."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 9,
+   "enun": "Una persona con Dependencia severa, ¿cuántas veces al día necesita ayuda para realizar varias actividades básicas de la vida diaria?",
+   "opts": [
+    "Varias.",
+    "Dos o tres veces.",
+    "Al menos una vez al día.",
+    "Más de tres veces al día."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 10,
+   "enun": "Una persona con gran dependencia, ¿cuántas veces al día necesita ayuda para realizar varias actividades básicas de la vida diaria?",
+   "opts": [
+    "Varias.",
+    "Dos o tres veces.",
+    "Al menos una vez al día.",
+    "Más de tres veces al día."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 11,
+   "enun": "Según el RD 1/2013 se considerará que presentan una discapacidad las personas que la tengan reconocida en un grado igual o superior al:",
+   "opts": [
+    "75%.",
+    "40%.",
+    "33%.",
+    "40%."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 12,
+   "enun": "En los centros especiales de empleo, ¿qué porcentaje de la plantilla estará constituida por personas con discapacidad?",
+   "opts": [
+    "Al menos el 70%.",
+    "Al menos el 80%.",
+    "Al menos el 50%.",
+    "El 100%."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 13,
+   "enun": "¿Cuál es la cuota de reserva de puestos de trabajo para personas con discapacidad para empresas de mas de 50 trabajadores?",
+   "opts": [
+    "7%.",
+    "5%.",
+    "No existe obligación.",
+    "2%."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 14,
+   "enun": "¿Qué periodicidad tiene La Estrategia Estatal para la Igualdad de Trato y la No Discriminación establecida en la Ley 15/22?",
+   "opts": [
+    "Anual",
+    "Trienal.",
+    "Cuatrienal.",
+    "Cada dos años."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 15,
+   "enun": "El Consejo de Participación de las Personas LGTBI presentará una memoria a las Cortes Generales detallando su actividad, reuniones y actuaciones con carácter:",
+   "opts": [
+    "Anual.",
+    "Trienal.",
+    "Semestral.",
+    "Trimestral."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 16,
+   "enun": "¿Qué periodicidad tiene Estrategia estatal para la igualdad de trato y no discriminación de las personas LGTBI?",
+   "opts": [
+    "Anual.",
+    "Trienal.",
+    "Cuatrienal.",
+    "Cada dos años."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 17,
+   "enun": "¿A partir de qué edad podrá solicitar por sí misma una persona ante el Registro Civil la rectificación de la mención registral relativa al sexo?",
+   "opts": [
+    "13 años.",
+    "18 años.",
+    "12 años.",
+    "16 años."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 18,
+   "enun": "En el procedimiento de rectificación de la mención registral relativa al sexo, ¿cuál es el plazo máximo para que la persona encargada del Registro Civil cite a la persona legitimada para que comparezca de nuevo y ratifique su solicitud?",
+   "opts": [
+    "No viene establecido.",
+    "1 mes desde la primera comparecencia.",
+    "3 meses desde la primera comparecencia.",
+    "6 meses desde la recepción de la solicitud."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 19,
+   "enun": "En el procedimiento de rectificación de la mención registral relativa al sexo, ¿cuál es el plazo máximo para resolver?",
+   "opts": [
+    "6 meses.",
+    "3 meses desde la fecha de la segunda comparecencia.",
+    "3 meses desde la primera comparecencia.",
+    "Un mes a contar desde la fecha de la segunda comparecencia."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 20,
+   "enun": "El plazo máximo para la resolución de procedimientos sancionadores establecidos en la Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI será de:",
+   "opts": [
+    "12 meses.",
+    "6 meses.",
+    "2 meses.",
+    "3 meses."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 21,
+   "enun": "El plazo máximo de resolución del procedimiento de urgencia para la revisión del grado de discapacidad en el caso de personas con ELA y otras enfermedades o procesos de alta complejidad y curso irreversible será:",
+   "opts": [
+    "6 meses.",
+    "2 meses.",
+    "3 meses.",
+    "1 mes."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 22,
+   "enun": "El plazo máximo de resolución del procedimiento para la calificación y revisión del grado de dependencia y del derecho a las prestaciones del Sistema y para la revisión del programa individual de atención en el caso de personas con ELA y otras enfermedades o procesos de alta complejidad y curso irreversible será:",
+   "opts": [
+    "6 meses.",
+    "3 meses.",
+    "2 meses.",
+    "1 mes."
+   ],
+   "c": 1,
+   "razon": ""
+  }
+ ]
+}

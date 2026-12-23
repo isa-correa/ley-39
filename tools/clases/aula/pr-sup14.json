@@ -1,0 +1,187 @@
+{
+ "name": "sup14",
+ "title": "Supuesto Práctico nº 14",
+ "caso": "En el Ministerio de Política Territorial y Administración Pública se ha puesto en marcha un programa destinado a mejorar la coordinación entre las distintas Administraciones Públicas en materia de servicios públicos digitales.\n\n\nPara desarrollar determinadas actuaciones, se plantea la reorganización de varias entidades del sector público institucional estatal.\n\n\nEn primer lugar, se propone que un organismo autónomo estatal pase a ser Agencia Estatal para mejorar la coordinación de sus actividades con las políticas desarrolladas por dicho departamento.\n\n\nAsimismo, se estudia la posibilidad de que una entidad pública empresarial que desarrolla actividades susceptibles de contraprestación económica modifique parte de su actividad para adaptarse a las nuevas necesidades del sector público.\n\n\nParalelamente, se plantea la creación de una fundación del sector público estatal destinada a promover proyectos de investigación y colaboración entre universidades, Administraciones Públicas y empresas. \n\n\nPor otra parte, el Ministerio participa en un consorcio junto con varias Comunidades Autónomas y entidades locales para desarrollar conjuntamente un sistema de intercambio de información administrativa.\n\n\nEn relación con las actuaciones de coordinación territorial, se convoca una Conferencia Sectorial de Transformación Digital, en la que participan representantes de la Administración General del Estado y de las Comunidades Autónomas.\n\n\nFinalmente, varias Administraciones manifiestan su intención de establecer mecanismos permanentes de colaboración para intercambiar información y facilitar el ejercicio de sus respectivas competencias.\n\n\nA la vista de la situación descrita, y de acuerdo con la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, conteste a las siguientes preguntas.",
+ "qs": [
+  {
+   "n": 1,
+   "enun": "La transformación de organismo autónomo a Agencia Estatal deberá realizarse:",
+   "opts": [
+    "Mediante ley.",
+    "Mediante Real Decreto del Consejo de Ministros.",
+    "Mediante orden del ministro competente, con independencia de la entidad de que se trate.",
+    "Mediante resolución de la Intervención General de la Administración del Estado."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 2,
+   "enun": "¿Cuál de las siguientes entidades forma parte del sector público institucional estatal de acuerdo con el artículo 84 de la Ley 40/2015?",
+   "opts": [
+    "Las Universidades públicas transferidas.",
+    "Las sociedades mercantiles estatales.",
+    "Los órganos constitucionales del Estado.",
+    "Los partidos políticos."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 3,
+   "enun": "Respecto de la adscripción de las entidades del sector público institucional estatal, señale la respuesta correcta:",
+   "opts": [
+    "Todas las entidades deben estar adscritas directamente al Ministerio de Hacienda.",
+    "Estarán adscritas directamente a la AGE o a través de otro organismo público.",
+    "Solo pueden estar adscritas a una Secretaría de Estado.",
+    "La adscripción únicamente determina cuestiones presupuestarias y nunca afecta al control de la entidad."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 4,
+   "enun": "La entidad pública empresarial mencionada en el supuesto se caracteriza porque:",
+   "opts": [
+    "Se financia exclusivamente mediante transferencias de los Presupuestos Generales del Estado.",
+    "Se financia mayoritariamente con ingresos de mercado en los términos establecidos por la Ley 40/2015.",
+    "Carece de personalidad jurídica propia.",
+    "Solo puede realizar actividades administrativas."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 5,
+   "enun": "En relación con las entidades públicas empresariales, indique cuál de las siguientes afirmaciones es correcta:",
+   "opts": [
+    "Se rigen siempre exclusivamente por el Derecho administrativo.",
+    "Se rigen por el Derecho privado, excepto en la formación de la voluntad de sus órganos, en el ejercicio de las potestades administrativas que tengan atribuidas y en los aspectos específicamente regulados para ellas en la Ley 40/2015.",
+    "Se rigen siempre exclusivamente por el Derecho privado, incluso cuando ejercen potestades administrativas.",
+    "Se consideran órganos administrativos sin personalidad jurídica."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 6,
+   "enun": "Una fundación del sector público estatal:",
+   "opts": [
+    "Puede ejercer potestades públicas con carácter general por pertenecer al sector público.",
+    "Tiene necesariamente la consideración de organismo autónomo.",
+    "Se integra en el sector público institucional estatal.",
+    "Tiene la consideración de Administración Pública a todos los efectos."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 7,
+   "enun": "La creación del consorcio al que hace referencia se realizará:",
+   "opts": [
+    "Exclusivamente mediante ley estatal.",
+    "Mediante convenio, que será objeto de publicación en el BOE, junto con los estatutos.",
+    "Mediante orden ministerial.",
+    "Por acuerdo de la Conferencia Sectorial correspondiente, sin necesidad de convenio."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 8,
+   "enun": "La supervisión continua de las entidades del sector público institucional estatal se realiza:",
+   "opts": [
+    "Por el Tribunal de Cuentas.",
+    "Por el Ministerio de Hacienda, a través de la Intervención General de la Administración del Estado.",
+    "Por el Consejo de Estado.",
+    "Por el Ministerio de adscripción."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 9,
+   "enun": "El sistema de supervisión continua de las entidades integrantes del sector público institucional estatal tiene por objeto comprobar, entre otros aspectos:",
+   "opts": [
+    "Exclusivamente la legalidad de los contratos administrativos celebrados.",
+    "La subsistencia de las razones que justificaron su creación y su sostenibilidad financiera.",
+    "Únicamente el cumplimiento de los objetivos presupuestarios anuales.",
+    "La adecuación de las entidades a las decisiones de las Conferencias Sectoriales."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 10,
+   "enun": "La transformación de las entidades integrantes del sector público institucional estatal:",
+   "opts": [
+    "Supone necesariamente la extinción de su personalidad jurídica.",
+    "Alterará las condiciones financieras de las obligaciones asumidas",
+    "La transformación tendrá lugar conservando su personalidad jurídica.",
+    "Solo puede producirse mediante una ley orgánica."
+   ],
+   "c": 2,
+   "razon": ""
+  },
+  {
+   "n": 11,
+   "enun": "Entre las técnicas de colaboración entre Administraciones Públicas previstas en la Ley 40/2015 se encuentra:",
+   "opts": [
+    "El suministro de información.",
+    "La participación en órganos consultivos de otras Administraciones Públicas.",
+    "La delegación obligatoria de competencias.",
+    "La emisión de informes no preceptivos."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 12,
+   "enun": "Según el artículo 140 de la Ley 40/2015, las relaciones entre las Administraciones Públicas se regirán, entre otros, por el principio de:",
+   "opts": [
+    "Supremacía de la Administración General del Estado sobre las restantes administraciones Públicas.",
+    "Lealtad institucional.",
+    "Dependencia jerárquica.",
+    "Unidad orgánica."
+   ],
+   "c": 1,
+   "razon": ""
+  },
+  {
+   "n": 13,
+   "enun": "Una Comunidad Autónoma solicita a la Administración General del Estado determinada información necesaria para ejercer sus competencias. Conforme al principio de colaboración:",
+   "opts": [
+    "La Administración General del Estado puede negarse siempre a facilitarla por tratarse de Administraciones distintas.",
+    "La información únicamente podrá proporcionarse mediante una ley.",
+    "La solicitud deberá dirigirse necesariamente al Consejo de Ministros.",
+    "La Administración solicitada deberá facilitar la información, salvo que exista una causa legal que lo impida."
+   ],
+   "c": 3,
+   "razon": ""
+  },
+  {
+   "n": 14,
+   "enun": "La Conferencia Sectorial convocada en el supuesto es:",
+   "opts": [
+    "Un órgano de cooperación multilateral y de ámbito sectorial determinado.",
+    "Una entidad del sector público institucional estatal con personalidad jurídica propia.",
+    "Un órgano jerárquicamente dependiente del Ministerio convocante.",
+    "Una comisión administrativa de carácter exclusivamente consultivo."
+   ],
+   "c": 0,
+   "razon": ""
+  },
+  {
+   "n": 15,
+   "enun": "En una Conferencia Sectorial, las decisiones que expresan un compromiso de actuación de obligado cumplimiento adoptan la forma de:",
+   "opts": [
+    "Recomendaciones.",
+    "Acuerdos.",
+    "Dictámenes.",
+    "Instrucciones."
+   ],
+   "c": 1,
+   "razon": ""
+  }
+ ]
+}
