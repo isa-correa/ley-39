@@ -9,7 +9,7 @@ import glob, json, os, re, sys, fitz
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(RAIZ, "tools"))
 from marcas import citas, BLOQUES_L39
-MAX_POR_PREGUNTA = 5  # apuntes como máximo en el botón de una pregunta
+MAX_POR_PREGUNTA = 12  # tope de seguridad: el visor desliza, pero un precepto muy amplio no debe arrastrar decenas de hojas flojas
 ZOOM = 2.2
 
 # id: (pdf, título, artículos que se muestran, bloque, grupo dentro del bloque, artículos extra para el buscador)
@@ -112,7 +112,7 @@ for q, r in RESP.items():
                   if cit & c and ((bloque_de[e] == "b0") == (b == "fuentes")))
     lista_q = esq_preg.setdefault(q, [])
     for c in cand:
-        if len(lista_q) >= MAX_POR_PREGUNTA: break
+        if MAX_POR_PREGUNTA and len(lista_q) >= MAX_POR_PREGUNTA: break
         if c[3] not in lista_q: lista_q.append(c[3])
 esq_preg = {k: v for k, v in esq_preg.items() if v}
 
