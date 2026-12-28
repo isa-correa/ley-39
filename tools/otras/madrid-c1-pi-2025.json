@@ -1,0 +1,268 @@
+{
+ "id": "mad25pi",
+ "oposicion": "Comunidad de Madrid · Administrativo C1 (promoción interna) · 2026",
+ "test": "Comunidad de Madrid, Administrativo C1 promoción interna (Orden 1070/2025), primer ejercicio de 7/6/2026",
+ "fuente": "Plantilla correctora provisional del tribunal. Respuestas contrastadas con el BOE.",
+ "url": "https://www.comunidad.madrid/",
+ "preguntas": [
+  {
+   "n": 7,
+   "enunciado": "Según el artículo 128.2 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones públicas, los reglamentos y disposiciones administrativas:",
+   "opciones": [
+    "Podrán regular aquellas materias que la Constitución o los Estatutos de Autonomía reconocen de la competencia de las Cortes Generales o de las Asambleas Legislativas de las Comunidades Autónomas, si así se autoriza mediante Ley.",
+    "Podrán tipificar delitos, faltas o infracciones administrativas.",
+    "No podrán establecer tributos, exacciones parafiscales u otras cargas o prestaciones personales o patrimoniales de carácter público."
+   ],
+   "bloque": "iniciativa",
+   "precepto": "Art. 128.2 de la Ley 39/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. Los reglamentos **no pueden** regular las materias reservadas a las Cortes Generales o a las Asambleas legislativas, y la ley no prevé que se les pueda autorizar (**art. 128.2**).",
+    "No. Los reglamentos **no pueden** tipificar delitos, faltas ni infracciones administrativas (**art. 128.2**).",
+    "Es esta. El **art. 128.2** dice que los reglamentos no pueden establecer tributos, exacciones parafiscales ni otras cargas o prestaciones personales o patrimoniales de carácter público."
+   ]
+  },
+  {
+   "n": 8,
+   "enunciado": "Conforme al artículo 109.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, indique en cuál de estos casos podrán las Administraciones Públicas revocar sus actos de gravamen o desfavorables:",
+   "opciones": [
+    "Mientras no haya transcurrido el plazo de prescripción, siempre que tal revocación no constituya dispensa o exención no permitida por las leyes, ni sea contraria al principio de igualdad, al interés público o al ordenamiento jurídico.",
+    "En cualquier momento, siempre que tal revocación no constituya dispensa o exención no permitida por las leyes , ni sea contraria al interés público o al ordenamiento jurídico.",
+    "Mientras no haya transcurrido el plazo de prescripción, los errores materiales, de hecho, o aritméticos existentes en dichos actos."
+   ],
+   "bloque": "revision",
+   "precepto": "Art. 109.1 de la Ley 39/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 109.1** permite revocar los actos de gravamen o desfavorables mientras no haya transcurrido el plazo de prescripción, siempre que no suponga dispensa o exención no permitida por las leyes ni sea contraria al principio de igualdad, al interés público o al ordenamiento jurídico.",
+    "No. No se puede revocar “en cualquier momento”: el límite es el plazo de prescripción. Además, a esta opción le falta el límite del principio de igualdad (**art. 109.1**).",
+    "No. Mezcla dos reglas. Los errores materiales, de hecho o aritméticos se pueden rectificar **en cualquier momento** (**art. 109.2**). La revocación de actos de gravamen (**art. 109.1**) es otra cosa y tiene el límite de la prescripción."
+   ],
+   "ojo": "Revocar (art. 109.1) es retirar un acto desfavorable. Rectificar (art. 109.2) es corregir un error material, y se puede hacer en cualquier momento."
+  },
+  {
+   "n": 9,
+   "enunciado": "De conformidad con el artículo 41.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, con independencia del medio utilizado, las notificaciones serán válidas siempre que permitan tener:",
+   "opciones": [
+    "Constancia de su envío o puesta a disposición, de la recepción por el interesado, del canal utilizado, de sus fechas y horas, del contenido íntegro, y de la identidad fidedigna del remitente y destinatario de la misma.",
+    "Constancia de su envío o puesta a disposición, de la recepción o acceso por el interesado o su representante, de sus fechas y horas, del contenido íntegro, y de la identidad fidedigna del remitente y destinatario de la misma.",
+    "Constancia de su envío o puesta a disposición, de la recepción o acceso por el interesado o su representante, de sus fechas y horas, del contenido íntegro, y de la identidad fidedigna del destinatario de la misma."
+   ],
+   "bloque": "actos",
+   "precepto": "Art. 41.1 de la Ley 39/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. Cambia “recepción o acceso por el interesado o su representante” por “recepción por el interesado” y añade “del canal utilizado”, que la ley no pide (**art. 41.1**).",
+    "Es esta. El **art. 41.1** exige que la notificación permita tener constancia de su envío o puesta a disposición, de la recepción o acceso por el interesado o su representante, de sus fechas y horas, del contenido íntegro y de la identidad fidedigna del remitente y del destinatario.",
+    "No. Le falta la identidad fidedigna del **remitente**: la ley exige la del remitente y la del destinatario (**art. 41.1**)."
+   ]
+  },
+  {
+   "n": 10,
+   "enunciado": "De acuerdo con el artículo 14.2 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, especifique cuál de los siguientes sujetos, en todo caso, estará obligado a relacionarse a través de medios electrónicos con las Administraciones Publicas para la realización de cualquier trámite de un procedimiento administrativo:",
+   "opciones": [
+    "Registradores de la propiedad.",
+    "Representantes de los interesados.",
+    "Cualquier persona física en el ejercicio de cualquier actividad profesional."
+   ],
+   "bloque": "actividad",
+   "precepto": "Art. 14.2.c) de la Ley 39/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 14.2.c)** obliga a relacionarse electrónicamente a quienes ejerzan una actividad profesional para la que se requiera colegiación obligatoria, y dentro de ese colectivo incluye en todo caso a notarios y registradores de la propiedad y mercantiles.",
+    "No. Los representantes solo están obligados cuando representan a un interesado que esté obligado a relacionarse electrónicamente (**art. 14.2.d**), no en todo caso.",
+    "No. Solo están obligados los profesionales cuya actividad requiera **colegiación obligatoria** (**art. 14.2.c**), no cualquier persona física que ejerza cualquier actividad profesional."
+   ]
+  },
+  {
+   "n": 11,
+   "enunciado": "Según el artículo 25.2 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, en los supuestos en los que un procedimiento iniciado de oficio, se hubiera paralizado por causa imputable al interesado:",
+   "opciones": [
+    "Prescribirá su acción.",
+    "Caducará su acción.",
+    "Se interrumpirá el cómputo del plazo para resolver y notificar la resolución."
+   ],
+   "bloque": "actividad",
+   "precepto": "Art. 25.2 de la Ley 39/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. El **art. 25.2** no habla de prescripción: dice que se interrumpe el cómputo del plazo para resolver y notificar.",
+    "No. La caducidad por paralización imputable al interesado es de los procedimientos iniciados a solicitud (**art. 95.1**). En los iniciados de oficio, el **art. 25.2** dice que se interrumpe el cómputo del plazo para resolver.",
+    "Es esta. El **art. 25.2** dice que, si un procedimiento iniciado de oficio se paraliza por causa imputable al interesado, se interrumpe el cómputo del plazo para resolver y notificar la resolución."
+   ]
+  },
+  {
+   "n": 12,
+   "enunciado": "Conforme al artículo 60 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, la orden superior emitida para la iniciación de un procedimiento de naturaleza sancionadora, expresará:",
+   "opciones": [
+    "En la medida de lo posible, la persona o personas presuntamente responsables; las conductas o hechos que pudieran constituir infracción administrativa y su tipificación; así como el lugar, la fecha, o fechas o período de tiempo continuado en que los hechos se produjeron.",
+    "Necesariamente la persona o personas presuntamente responsables; las conductas o hechos que pudieran constituir infracción administrativa y su tipificación; así como el lugar, la fecha, o fechas o período de tiempo continuado en que los hechos se produjeron.",
+    "Necesariamente, la persona o personas presuntamente responsables; los hechos que pudieran constituir infracción administrativa y su tipificación; en la medida de lo posible, el lugar, la fecha, o fechas o período de tiempo continuado en que los hechos se produjeron; así como el responsable de la investigación del hecho."
+   ],
+   "bloque": "iniciacion",
+   "precepto": "Art. 60.2 de la Ley 39/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 60.2** dice que, en los procedimientos sancionadores, la orden superior expresará, en la medida de lo posible, las personas presuntamente responsables, las conductas o hechos que pudieran constituir infracción y su tipificación, y el lugar, la fecha o el período en que se produjeron.",
+    "No. La ley no dice “necesariamente”: dice “en la medida de lo posible” (**art. 60.2**). En una orden superior los datos pueden no estar todos aún.",
+    "No. Mezcla lo que es necesario y lo que es “en la medida de lo posible”. El **art. 60.2** aplica esa cautela a todo el contenido, incluidos los responsables y los hechos."
+   ]
+  },
+  {
+   "n": 13,
+   "enunciado": "De acuerdo con el artículo 85.2 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, señale la respuesta correcta, en relación con la terminación en los procedimientos sancionadores:",
+   "opciones": [
+    "Si iniciado un procedimiento sancionador, el infractor reconoce su responsabilidad cuando la sanción tenga únicamente carácter pecuniario, el órgano competente para resolver el procedimiento aplicará reducciones de, al menos, el 50 % sobre el importe de la sanción propuesta.",
+    "Cuando la sanción tenga únicamente carácter pecuniario, el pago voluntario por el presunto responsable, en cualquier momento anterior a la resolución, no implicará la terminación del procedimiento.",
+    "Cuando quepa imponer una sanción pecuniaria y otra de carácter no pecuniario pero se ha justificado la improcedencia de la segunda, el pago voluntario por el presunto responsable, en cualquier momento anterior a la resolución, implicará la terminación del procedimiento."
+   ],
+   "bloque": "finalizacion",
+   "precepto": "Art. 85.2 de la Ley 39/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. La reducción mínima por reconocimiento de responsabilidad es del **20 %**, no del 50 % (**art. 85.3**), y se puede acumular con la del pago voluntario.",
+    "No. El pago voluntario del presunto responsable, antes de la resolución, **sí** implica la terminación del procedimiento (**art. 85.2**).",
+    "Es esta. El **art. 85.2** dice que, cuando quepa una sanción pecuniaria y otra no pecuniaria pero se ha justificado la improcedencia de la segunda, el pago voluntario antes de la resolución implica la terminación del procedimiento."
+   ]
+  },
+  {
+   "n": 16,
+   "enunciado": "En relación con el derecho que tendrán los particulares a ser indemnizados por las Administraciones Públicas, el artículo 32.1 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, establece que",
+   "opciones": [
+    "La anulación en vía administrativa o por el orden jurisdiccional contencioso- administrativo de los actos presupone el derecho a la indemnización.",
+    "La anulación en vía administrativa o por el orden jurisdiccional contencioso administrativo de los actos o disposiciones administrativas no presupone, por sí misma, derecho a la indemnización.",
+    "Los particulares deberán ser indemnizados de toda lesión que sufran en sus bienes y derechos, siempre que la lesión sea consecuencia del funcionamiento normal de las Administraciones Públicas."
+   ],
+   "bloque": "responsabilidad",
+   "precepto": "Art. 32.1 de la Ley 40/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. Es al revés: la anulación de los actos no presupone, por sí misma, derecho a indemnización (**art. 32.1**).",
+    "Es esta. El **art. 32.1 de la Ley 40/2015** dice que la anulación en vía administrativa o por el orden contencioso-administrativo de los actos o disposiciones no presupone, por sí misma, derecho a la indemnización.",
+    "No. El **art. 32.1** cubre el funcionamiento **normal o anormal** de los servicios públicos. Esta opción deja fuera lo anormal."
+   ]
+  },
+  {
+   "n": 18,
+   "enunciado": "De conformidad con el artículo 26.2 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, las disposiciones sancionadoras producirán efecto retroactivo en cuanto favorezcan al presunto infractor o al infractor:",
+   "opciones": [
+    "Tanto en lo referido a la tipificación de la infracción como a la sanción y a sus plazos de prescripción, incluso respecto de las sanciones pendientes de cumplimiento al entrar en vigor la nueva disposición.",
+    "Las disposiciones sancionadoras no pueden tener un efecto retroactivo respecto a las sanciones pendientes de cumplimiento al entrar en vigor la nueva disposición.",
+    "Las disposiciones sancionadoras no podrán tener efecto retroactivo en lo referido a la tipificación de la infracción y a sus plazos de prescripción."
+   ],
+   "bloque": "responsabilidad",
+   "precepto": "Art. 26.2 de la Ley 40/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 26.2** dice que las disposiciones sancionadoras favorables tienen efecto retroactivo en la tipificación, en la sanción y en los plazos de prescripción, incluso respecto de las sanciones pendientes de cumplimiento.",
+    "No. Las disposiciones sancionadoras favorables **sí** tienen efecto retroactivo, también sobre las sanciones pendientes de cumplimiento (**art. 26.2**).",
+    "No. También tienen efecto retroactivo en la tipificación y en los plazos de prescripción cuando favorezcan al infractor (**art. 26.2**)."
+   ]
+  },
+  {
+   "n": 19,
+   "enunciado": "Conforme al artículo 31.1 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, no podrán sancionarse los hechos:",
+   "opciones": [
+    "Que lo hayan sido administrativamente, en los casos en que se aprecie identidad del sujeto y fundamento.",
+    "Que lo hayan sido penal o administrativamente, en los casos en que se aprecie identidad del sujeto, hecho y fundamento.",
+    "Que lo hayan sido penalmente, en los casos en que no se aprecie identidad del sujeto y fundamento."
+   ],
+   "bloque": "responsabilidad",
+   "precepto": "Art. 31.1 de la Ley 40/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. Es incompleta: el **art. 31.1** vale para hechos sancionados penal **o** administrativamente, y exige identidad de sujeto, **hecho** y fundamento.",
+    "Es esta. El **art. 31.1** recoge el principio “non bis in idem”: no se pueden sancionar los hechos que ya lo hayan sido penal o administrativamente, cuando haya identidad de sujeto, hecho y fundamento.",
+    "No. Está al revés: lo que impide sancionar es que **sí** se aprecie la identidad, no que no se aprecie (**art. 31.1**)."
+   ]
+  },
+  {
+   "n": 22,
+   "enunciado": "Señale cuál de los siguientes contratos tiene la consideración de contrato privado según lo dispuesto en el artículo 26.1 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014:",
+   "opciones": [
+    "Todos los contratos celebrados por las Administraciones Públicas, cualquiera que sea su objeto, salvo los contratos administrativos típicos.",
+    "Los celebrados por entidades del sector público que no reúnan la condición de poder adjudicador.",
+    "Los celebrados por entidades del sector público que tengan la condición de poder adjudicador, cuando su objeto sea la ejecución de obras o la prestación de servicios."
+   ],
+   "bloque": "lcsp-general",
+   "precepto": "Art. 26.1 de la Ley 9/2017 (LCSP)",
+   "correcta": 1,
+   "justificaciones": [
+    "No. Las Administraciones solo celebran contratos privados cuando el objeto es distinto de los contratos administrativos típicos **y de los especiales** (**art. 26.1.a**). Esta opción olvida los especiales y dice “cualquiera que sea su objeto”.",
+    "Es esta. El **art. 26.1.c)** considera contratos privados los celebrados por entidades del sector público que no reúnan la condición de poder adjudicador.",
+    "No. Los contratos de entidades que son poder adjudicador sin ser Administración Pública son privados, pero por esa condición y no por el objeto (**art. 26.1.b**). Aquí se limita a obras o servicios, y eso no lo exige la ley."
+   ],
+   "ojo": "Los contratos privados del art. 26.1 son tres grupos: Administraciones con objeto distinto de los administrativos, poderes adjudicadores que no son Administración, y entidades que no son poder adjudicador.",
+   "revisar": "La opción 3 es defendible a medias (art. 26.1.b). Se sigue la plantilla correctora provisional del tribunal."
+  },
+  {
+   "n": 23,
+   "enunciado": "Indique la respuesta correcta, en relación a la tramitación urgente del expediente de contratación prevista en el artículo 119.2 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014:",
+   "opciones": [
+    "Se adoptará cuando la Administración tenga que actuar de manera inmediata a causa de acontecimientos catastróficos, de situaciones que supongan grave peligro o de necesidades que afecten a la defensa nacional.",
+    "Los expedientes gozarán de preferencia para su despacho por los distintos órganos que intervengan en la tramitación, que dispondrán de un plazo de diez días para emitir los respectivos informes o cumplimentar los trámites correspondientes.",
+    "El plazo de inicio de la ejecución del contrato no podrá exceder de un mes, contado desde la formalización."
+   ],
+   "bloque": "lcsp-preparacion",
+   "precepto": "Art. 119.2.c) de la Ley 9/2017 (LCSP)",
+   "correcta": 2,
+   "justificaciones": [
+    "No. Eso describe la tramitación de **emergencia** (**art. 120**), no la urgente (**art. 119**).",
+    "No. En la tramitación urgente los órganos disponen de **cinco días** para emitir informes, prorrogables hasta diez si el expediente es complejo (**art. 119.2.a**). Aquí dicen diez directamente.",
+    "Es esta. El **art. 119.2.c)** dice que, en la tramitación urgente, el plazo de inicio de la ejecución del contrato no podrá exceder de un mes, contado desde la formalización."
+   ],
+   "ojo": "Urgencia (art. 119): informes en cinco días y plazos a la mitad. Emergencia (art. 120): actuar de inmediato, sin expediente."
+  },
+  {
+   "n": 28,
+   "enunciado": "El artículo 70.4 de la Ley 39/2015, de 1 de octubre, de Procedimiento Administrativo Común de las Administraciones Públicas, establece que no formará parte del expediente administrativo la información que tenga carácter auxiliar o de apoyo, como la contenida en aplicaciones, ficheros y bases de datos informáticas, notas, borradores, opiniones, resúmenes, comunicaciones e informes internos o entre órganos o entidades administrativas, así como los juicios de valor emitidos por las Administraciones Públicas, salvo que se trate de informes:",
+   "opciones": [
+    "Preceptivos y facultativos, solicitados antes de la resolución administrativa que ponga fin al procedimiento.",
+    "Preceptivos y facultativos, solicitados después de la resolución administrativa que ponga fin al procedimiento.",
+    "Preceptivos y vinculantes, solicitados antes de la resolución administrativa que ponga fin al procedimiento."
+   ],
+   "bloque": "instruccion",
+   "precepto": "Art. 70.4 de la Ley 39/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 70.4** deja fuera del expediente la información auxiliar o de apoyo (notas, borradores, opiniones, comunicaciones e informes internos...), salvo los informes preceptivos y facultativos solicitados antes de la resolución que ponga fin al procedimiento.",
+    "No. Los informes que sí forman parte del expediente son los solicitados **antes** de la resolución, no después (**art. 70.4**).",
+    "No. La ley dice “preceptivos y facultativos”, no “preceptivos y vinculantes” (**art. 70.4**)."
+   ]
+  },
+  {
+   "n": 57,
+   "enunciado": "La cuantía de la indemnización en los procedimientos de responsabilidad patrimonial, de conformidad con el artículo 34.3 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público:",
+   "opciones": [
+    "Se calculará con referencia al mes en que la lesión efectivamente se produjo.",
+    "Se calculará con referencia a la fecha en que se inicie el procedimiento de responsabilidad patrimonial.",
+    "Se calculará con referencia al día en que la lesión efectivamente se produjo."
+   ],
+   "bloque": "responsabilidad",
+   "precepto": "Art. 34.3 de la Ley 40/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. La cuantía se calcula con referencia al **día** en que la lesión se produjo, no al mes (**art. 34.3**).",
+    "No. La referencia no es la fecha de inicio del procedimiento, sino el día en que la lesión efectivamente se produjo (**art. 34.3**). Luego se actualiza a la fecha en que se ponga fin al procedimiento.",
+    "Es esta. El **art. 34.3** dice que la cuantía de la indemnización se calcula con referencia al día en que la lesión efectivamente se produjo, sin perjuicio de su actualización a la fecha en que se ponga fin al procedimiento."
+   ]
+  },
+  {
+   "n": 59,
+   "enunciado": "El artículo 56.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, expresa que se podrán adoptar las medidas provisionales que se estimen oportunas para asegurar la eficacia de la resolución que pudiera recaer:",
+   "opciones": [
+    "Antes de iniciar el procedimiento, el órgano administrativo competente para iniciar o instruir, de oficio a instancia de parte y de forma motivada, en los casos en que existiesen elementos de juicio suficientes para ello.",
+    "Antes de iniciar el procedimiento, el órgano administrativo competente para resolver, de oficio o a instancia de parte y de forma motivada.",
+    "Iniciado el procedimiento, el órgano administrativo competente para resolver, de oficio o a instancia de parte y de forma motivada."
+   ],
+   "bloque": "iniciacion",
+   "precepto": "Art. 56.1 de la Ley 39/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. Las medidas **antes** de iniciar el procedimiento son excepcionales y de urgencia inaplazable (**art. 56.2**). El **art. 56.1** habla de procedimiento ya iniciado.",
+    "No. Es el supuesto del **art. 56.2** (antes de iniciar el procedimiento), no el del 56.1. Además, en el 56.1 el órgano competente es el que resuelve.",
+    "Es esta. El **art. 56.1** dice que, iniciado el procedimiento, el órgano competente para resolver puede adoptar, de oficio o a instancia de parte y de forma motivada, las medidas provisionales que estime oportunas para asegurar la eficacia de la resolución."
+   ]
+  }
+ ]
+}

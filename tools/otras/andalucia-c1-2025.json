@@ -1,0 +1,506 @@
+{
+ "id": "and25",
+ "oposicion": "Junta de Andalucía · Administrativo C1 (promoción interna) · OEP 2024",
+ "test": "Junta de Andalucía, Cuerpo General de Administrativos C1.1000 (promoción interna, OEP 2024), ejercicio único de 21/9/2025",
+ "fuente": "Plantilla provisional del IAAP, confirmada como definitiva por acuerdo de la Comisión de Selección (30/9/2025).",
+ "url": "https://www.juntadeandalucia.es/organismos/iaap/servicios/anuncios/detalle/607954.html",
+ "preguntas": [
+  {
+   "n": 2,
+   "enunciado": "Según el artículo 40.4 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, a los solos efectos de entender cumplida la obligación de notificar dentro del plazo máximo de duración de los procedimientos, será suficiente la notificación que contenga, cuando menos:",
+   "opciones": [
+    "El texto íntegro de la resolución.",
+    "El texto íntegro de la resolución, así como el intento de notificación debidamente acreditado.",
+    "El texto íntegro de la resolución, así como la indicación de si pone fin o no a la vía administrativa."
+   ],
+   "bloque": "actos",
+   "precepto": "Art. 40.4 de la Ley 39/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. Con el texto íntegro de la resolución no basta: el **art. 40.4** exige además el intento de notificación debidamente acreditado.",
+    "Es esta. El **art. 40.4** dice que, a los solos efectos de entender cumplida la obligación de notificar dentro del plazo máximo, basta una notificación que contenga, cuando menos, el texto íntegro de la resolución y el intento de notificación debidamente acreditado.",
+    "No. Indicar si la resolución pone fin o no a la vía administrativa es un requisito de la notificación completa (**art. 40.2**), pero para cumplir el plazo máximo el **art. 40.4** pide el texto íntegro y el intento de notificación acreditado."
+   ],
+   "ojo": "El art. 40.2 pide una notificación completa (recursos, órgano, plazo, vía administrativa). El 40.4 baja el listón solo para entender cumplido el plazo de resolver."
+  },
+  {
+   "n": 6,
+   "enunciado": "El artículo 1.2 del Código Civil establece que carecerán de validez las disposiciones:",
+   "opciones": [
+    "Que contradigan otra de rango superior.",
+    "No sancionadas.",
+    "Que contradigan otra disposición legal."
+   ],
+   "bloque": "fuentes",
+   "precepto": "Art. 1.2 del Código Civil",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 1.2 del Código Civil** dice que carecerán de validez las disposiciones que contradigan otra de rango superior.",
+    "No. “No sancionadas” no es criterio del **art. 1.2 CC**. La validez depende del rango de la norma, no de que haya sido sancionada o no.",
+    "No. No basta con contradecir cualquier otra disposición: tiene que ser **de rango superior** (**art. 1.2 CC**). Entre normas del mismo rango no hay invalidez: la posterior deroga a la anterior (**art. 2.2 CC**)."
+   ]
+  },
+  {
+   "n": 7,
+   "enunciado": "Sobre el ejercicio de la potestad reglamentaria, establece el artículo 128.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, que corresponde:",
+   "opciones": [
+    "Al Gobierno de la Nación, exclusivamente.",
+    "Al Gobierno de la Nación y a los órganos de Gobierno de las Comunidades Autónomas, siempre con control de sus respectivos parlamentos.",
+    "Al Gobierno de la Nación, a los órganos de Gobierno de las Comunidades Autónomas y a los órganos de gobierno locales, de acuerdo con lo previsto en la Constitución, los Estatutos de Autonomía y la Ley reguladora de las Bases del Régimen Local."
+   ],
+   "bloque": "iniciativa",
+   "precepto": "Art. 128.1 de la Ley 39/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. La potestad reglamentaria no es exclusiva del Gobierno de la Nación (**art. 128.1**).",
+    "No. Faltan los órganos de gobierno locales, y la ley no habla de “control de sus respectivos parlamentos” como condición.",
+    "Es esta. El **art. 128.1** atribuye la potestad reglamentaria al Gobierno de la Nación, a los órganos de gobierno de las Comunidades Autónomas, de acuerdo con sus Estatutos, y a los órganos de gobierno locales, conforme a la Constitución, los Estatutos y la Ley de Bases del Régimen Local."
+   ]
+  },
+  {
+   "n": 11,
+   "enunciado": "Establece el artículo 39.3 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, que excepcionalmente, podrá otorgarse eficacia retroactiva a los actos administrativos cuando:",
+   "opciones": [
+    "Siempre se puede otorgar eficacia retroactiva a un acto administrativo.",
+    "Se dicten en sustitución de actos anulados.",
+    "En ningún caso se puede otorgar eficacia retroactiva a un acto administrativo."
+   ],
+   "bloque": "actos",
+   "precepto": "Art. 39.3 de la Ley 39/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. “Siempre” es falso: el **art. 39.3** dice que la eficacia retroactiva es excepcional.",
+    "Es esta. El **art. 39.3** permite excepcionalmente la eficacia retroactiva cuando se dicten actos en sustitución de actos anulados (y también cuando produzcan efectos favorables al interesado, con los requisitos que fija).",
+    "No. “En ningún caso” es falso: la ley sí la permite, de forma excepcional (**art. 39.3**)."
+   ]
+  },
+  {
+   "n": 14,
+   "enunciado": "Según el artículo 112.3 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, contra las disposiciones administrativas de carácter general:",
+   "opciones": [
+    "No cabrá recurso en vía administrativa.",
+    "Se podrá presentar recurso de revisión.",
+    "Se podrá presentar recurso extraordinario de revisión."
+   ],
+   "bloque": "recursos",
+   "precepto": "Art. 112.3 de la Ley 39/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 112.3** dice que contra las disposiciones administrativas de carácter general no cabrá recurso en vía administrativa. Se impugnan directamente ante la jurisdicción contencioso-administrativa.",
+    "No. Contra los reglamentos no cabe ningún recurso en vía administrativa (**art. 112.3**). Además, “recurso de revisión” a secas no es uno de los recursos administrativos de la Ley 39/2015 (son alzada, reposición y extraordinario de revisión).",
+    "No. El recurso extraordinario de revisión (**art. 125**) se interpone contra **actos firmes** en vía administrativa, no contra disposiciones generales, para las que el **art. 112.3** excluye todo recurso administrativo."
+   ]
+  },
+  {
+   "n": 16,
+   "enunciado": "Según lo dispuesto en el artículo 1 del Código civil, las normas jurídicas contenidas en los tratados internacionales no serán de aplicación directa en España en tanto:",
+   "opciones": [
+    "Su aprobación en el Congreso.",
+    "Su aprobación en el Congreso y en el Senado.",
+    "No hayan pasado a formar parte del ordenamiento interno mediante su publicación íntegra en el Boletín Oficial del Estado."
+   ],
+   "bloque": "fuentes",
+   "precepto": "Art. 1.5 del Código Civil",
+   "correcta": 2,
+   "justificaciones": [
+    "No. La aprobación en el Congreso es un trámite previo, pero lo que hace que un tratado sea de aplicación directa en España es su publicación íntegra en el BOE (**art. 1.5 CC**).",
+    "No. La aprobación en el Congreso y en el Senado no sustituye a la publicación: el **art. 1.5 CC** exige que el tratado haya pasado a formar parte del ordenamiento interno mediante su publicación íntegra en el BOE.",
+    "Es esta. El **art. 1.5 del Código Civil** dice que los tratados internacionales no son de aplicación directa en España en tanto no hayan pasado a formar parte del ordenamiento interno mediante su publicación íntegra en el BOE. Lo mismo recoge el **art. 96.1 de la Constitución**."
+   ]
+  },
+  {
+   "n": 17,
+   "enunciado": "Según el artículo 40 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, toda notificación de un acto administrativo deberá ser cursada:",
+   "opciones": [
+    "Dentro del plazo de diez días a partir de la fecha en que el acto haya sido dictado.",
+    "Dentro del plazo de quince días a partir de la fecha en que se dictó el acto.",
+    "Dentro del plazo de diez días a partir del día siguiente de la fecha en que se haya dictado el acto."
+   ],
+   "bloque": "actos",
+   "precepto": "Art. 40.2 de la Ley 39/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 40.2** dice que toda notificación deberá ser cursada dentro del plazo de diez días a partir de la fecha en que el acto haya sido dictado.",
+    "No. El plazo es de **diez días**, no de quince (**art. 40.2**).",
+    "No. El plazo de diez días es el correcto, pero el **art. 40.2** lo cuenta “a partir de la fecha en que el acto haya sido dictado”, no “a partir del día siguiente”. Es una palabra cambiada."
+   ],
+   "ojo": "La clave se queda con la literalidad del art. 40.2. Es una pregunta de memoria del texto del artículo."
+  },
+  {
+   "n": 19,
+   "enunciado": "Según se establece en el artículo 34 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, en materia de responsabilidad patrimonial la cuantía de la indemnización procedente podrá sustituirse por una compensación en especie:",
+   "opciones": [
+    "En ningún caso.",
+    "Sólo cuando resulte más adecuado para lograr la reparación debida y convenga al interés público y el interesado así lo solicite.",
+    "Cuando resulte más adecuado para lograr la reparación debida y convenga al interés público, siempre que exista acuerdo con el interesado."
+   ],
+   "bloque": "responsabilidad",
+   "precepto": "Art. 34.4 de la Ley 40/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. “En ningún caso” es falso: el **art. 34.4** permite sustituir la indemnización por una compensación en especie.",
+    "No. Casi: el **art. 34.4** exige que sea más adecuado para lograr la reparación debida, que convenga al interés público y que **exista acuerdo con el interesado**. No basta con que el interesado lo solicite.",
+    "Es esta. El **art. 34.4** permite sustituir la indemnización por una compensación en especie, o abonarla en pagos periódicos, cuando resulte más adecuado para lograr la reparación debida y convenga al interés público, siempre que exista acuerdo con el interesado."
+   ]
+  },
+  {
+   "n": 20,
+   "enunciado": "La notificaciones se practicarán preferentemente, según establece el artículo 41.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas:",
+   "opciones": [
+    "Por medios electrónicos.",
+    "En el domicilio.",
+    "Personalmente."
+   ],
+   "bloque": "actos",
+   "precepto": "Art. 41.1 de la Ley 39/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 41.1** dice que las notificaciones se practicarán preferentemente por medios electrónicos y, en todo caso, cuando el interesado esté obligado a recibirlas así.",
+    "No. El domicilio ya no es el medio preferente. Las notificaciones no electrónicas solo caben en supuestos concretos (**art. 41.1**, letras a y b).",
+    "No. La notificación personal, por entrega directa, es una excepción para casos concretos (comparecencia espontánea o necesidad de asegurar la eficacia de la actuación), no la regla (**art. 41.1**)."
+   ]
+  },
+  {
+   "n": 26,
+   "enunciado": "¿A qué figura jurídica hace referencia el artículo 10.1 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, cuando un órgano administrativo superior reclama para sí el conocimiento de un asunto cuya resolución corresponda ordinariamente o por delegación a sus órganos administrativos dependientes?:",
+   "opciones": [
+    "Suplencia.",
+    "Avocación.",
+    "Revocación."
+   ],
+   "bloque": "organos",
+   "precepto": "Art. 10 de la Ley 40/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. La suplencia (**art. 13**) es la sustitución temporal del titular de un órgano por ausencia, vacante o enfermedad. No hay un órgano superior que reclame un asunto.",
+    "Es esta. El **art. 10.1** llama avocación a que un órgano superior reclame para sí el conocimiento de un asunto cuya resolución corresponda ordinariamente o por delegación a sus órganos dependientes.",
+    "No. La revocación es retirar un acto por la propia Administración (**art. 109 de la Ley 39/2015**). Aquí no se retira nada, sino que un órgano superior asume un asunto."
+   ]
+  },
+  {
+   "n": 31,
+   "enunciado": "Establece el artículo 35.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, que serán motivados, con sucinta referencia de hechos y fundamentos de derecho:",
+   "opciones": [
+    "Los actos que rechacen pruebas propuestas por los interesados.",
+    "Los actos que limiten derechos objetivos o intereses de terceros.",
+    "Los actos que se dicten en el ejercicio de potestades regladas."
+   ],
+   "bloque": "actos",
+   "precepto": "Art. 35.1 de la Ley 39/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 35.1.f)** obliga a motivar, con sucinta referencia de hechos y fundamentos de derecho, los actos que rechacen pruebas propuestas por los interesados.",
+    "No. La ley habla de actos que limiten **derechos subjetivos o intereses legítimos** (**art. 35.1.a**), no “derechos objetivos o intereses de terceros”.",
+    "No. Se motivan los actos dictados en ejercicio de potestades **discrecionales** (**art. 35.1.i**), no los de potestades regladas."
+   ]
+  },
+  {
+   "n": 33,
+   "enunciado": "Dispone el artículo 45.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, que los actos administrativos serán objeto de publicación cuando:",
+   "opciones": [
+    "Así lo establezcan normas reguladoras con fuerza de ley.",
+    "Así lo establezcan las normas reguladoras de cada procedimiento o cuando lo aconsejen razones de interés público apreciadas por el órgano competente.",
+    "Así lo determine el superior jerárquico."
+   ],
+   "bloque": "actos",
+   "precepto": "Art. 45.1 de la Ley 39/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. El **art. 45.1** no habla de “normas con fuerza de ley”, sino de las normas reguladoras de cada procedimiento o de razones de interés público.",
+    "Es esta. El **art. 45.1** dice que los actos serán objeto de publicación cuando lo establezcan las normas reguladoras de cada procedimiento o cuando lo aconsejen razones de interés público apreciadas por el órgano competente.",
+    "No. La publicación no depende de lo que determine el superior jerárquico: la aprecia el órgano competente por razones de interés público (**art. 45.1**)."
+   ]
+  },
+  {
+   "n": 35,
+   "enunciado": "De conformidad con lo previsto en el artículo 91.3 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Púbicas, los procedimientos en materia de responsabilidad patrimonial deberán resolverse y notificarse en el plazo de 6 meses y la falta de notificación de resolución expresa o, en su caso, la falta de formalización de acuerdo, tendrá efectos:",
+   "opciones": [
+    "Desestimatorios.",
+    "Estimatorios.",
+    "Nulos."
+   ],
+   "bloque": "finalizacion",
+   "precepto": "Art. 91.3 de la Ley 39/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 91.3** dice que, pasados seis meses sin resolución expresa notificada (o sin acuerdo formalizado), podrá entenderse que la resolución es contraria a la indemnización del particular. Es decir, el silencio es desestimatorio.",
+    "No. El silencio en responsabilidad patrimonial no es estimatorio: se entiende contrario a la indemnización (**art. 91.3**).",
+    "No. La falta de resolución no produce nulidad: el efecto es de silencio desestimatorio (**art. 91.3**)."
+   ]
+  },
+  {
+   "n": 39,
+   "enunciado": "Cuando la Administración tenga que actuar de manera inmediata a causa de acontecimientos catastróficos, de situaciones que supongan grave peligro o de necesidades que afecten a la defensa nacional, conforme al artículo 120 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público:",
+   "opciones": [
+    "Acordada la apertura del procedimiento de adjudicación, los plazos establecidos en la Ley de Contratos del Sector Público se reducirán a la mitad.",
+    "El plazo de inicio de la ejecución de las prestaciones no podrá ser superior a un mes desde la adopción del acuerdo.",
+    "Los expedientes se tramitarán siguiendo el mismo procedimiento que los ordinarios, pero con las especialidades para estos casos establecidas durante toda la ejecución del contrato."
+   ],
+   "bloque": "lcsp-preparacion",
+   "precepto": "Art. 120.1 de la Ley 9/2017 (LCSP)",
+   "correcta": 1,
+   "justificaciones": [
+    "No. La reducción de plazos a la mitad es de la tramitación **urgente** (**art. 119 LCSP**), no de la de emergencia.",
+    "Es esta. En la tramitación de emergencia (**art. 120 LCSP**), el plazo de inicio de la ejecución de las prestaciones no podrá ser superior a un mes desde la adopción del acuerdo. Si se supera, hay que tramitar un procedimiento ordinario.",
+    "No. En la emergencia no se sigue el procedimiento ordinario: se puede ejecutar lo necesario o contratar libremente, sin obligación de tramitar expediente de contratación ni sujetarse a requisitos formales (**art. 120 LCSP**)."
+   ],
+   "ojo": "No confundas emergencia (art. 120) con urgencia (art. 119): la urgencia reduce plazos a la mitad, la emergencia permite actuar sin expediente."
+  },
+  {
+   "n": 42,
+   "enunciado": "Según establece el artículo 24.1 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, ¿en qué momento podrá promoverse la recusación por parte de los interesados?:",
+   "opciones": [
+    "En cualquier momento de la tramitación del procedimiento.",
+    "En cualquier momento antes del trámite de audiencia.",
+    "En cualquier momento antes de la resolución del procedimiento."
+   ],
+   "bloque": "organos",
+   "precepto": "Art. 24.1 de la Ley 40/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 24.1** dice que la recusación puede promoverse por los interesados en cualquier momento de la tramitación del procedimiento.",
+    "No. La ley no limita la recusación a antes del trámite de audiencia: se puede promover en cualquier momento de la tramitación (**art. 24.1**).",
+    "No. El **art. 24.1** no la limita a “antes de la resolución”: dice “en cualquier momento de la tramitación del procedimiento”. Parece lo mismo, pero la clave oficial se queda con el texto literal."
+   ]
+  },
+  {
+   "n": 46,
+   "enunciado": "Contra las resoluciones adoptadas en materia de recusación, el artículo 24.5 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, establece que:",
+   "opciones": [
+    "Cabrá recurso de revisión.",
+    "Cabrá recurso de reposición.",
+    "No cabrá recurso, sin perjuicio de la posibilidad de alegar la recusación al interponer el recurso que proceda contra el acto que ponga fin al procedimiento."
+   ],
+   "bloque": "organos",
+   "precepto": "Art. 24.5 de la Ley 40/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. Contra las resoluciones en materia de recusación no cabe ningún recurso, tampoco el de revisión (**art. 24.5**).",
+    "No. No cabe recurso de reposición contra esas resoluciones (**art. 24.5**).",
+    "Es esta. El **art. 24.5** dice que no cabrá recurso, sin perjuicio de poder alegar la recusación al interponer el recurso que proceda contra el acto que ponga fin al procedimiento."
+   ]
+  },
+  {
+   "n": 48,
+   "enunciado": "Según se establece en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, cuando en una solicitud, escrito o comunicación figuren varios interesados, las actuaciones a que den lugar se efectuarán con:",
+   "opciones": [
+    "El representante o el interesado que expresamente hayan señalado, y, en su defecto, con el que figure en primer término.",
+    "Cualquiera de los que figuren en la solicitud, escrito o comunicación.",
+    "El que figure en primer lugar."
+   ],
+   "bloque": "interesados",
+   "precepto": "Art. 7 de la Ley 39/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 7** dice que, cuando en una solicitud figuren varios interesados, las actuaciones se efectuarán con el representante o el interesado que expresamente hayan señalado y, en su defecto, con el que figure en primer término.",
+    "No. No vale “cualquiera”: la Administración se dirige al representante o interesado señalado expresamente (**art. 7**).",
+    "No. Ir al que figure en primer lugar es solo la regla subsidiaria, cuando no se haya señalado a nadie expresamente (**art. 7**)."
+   ]
+  },
+  {
+   "n": 49,
+   "enunciado": "La dirección electrónica, disponible para los ciudadanos a través de redes de telecomunicaciones, cuya titularidad corresponde a una Administración Pública, o bien a una o varios organismos públicos o entidades de Derecho Público en el ejercicio de sus competencias, según el artículo 38.1 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, se denomina:",
+   "opciones": [
+    "Registro electrónico.",
+    "Sede electrónica.",
+    "Portal electrónico."
+   ],
+   "bloque": "organos",
+   "precepto": "Art. 38.1 de la Ley 40/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. El registro electrónico sirve para presentar documentos, no es la dirección electrónica de titularidad administrativa a la que se refiere el **art. 38.1**.",
+    "Es esta. El **art. 38.1** define la sede electrónica como la dirección electrónica, disponible para los ciudadanos a través de redes de telecomunicaciones, cuya titularidad corresponde a una Administración Pública o a organismos públicos o entidades de Derecho Público en el ejercicio de sus competencias.",
+    "No. “Portal electrónico” no es la figura que define el **art. 38.1**."
+   ]
+  },
+  {
+   "n": 52,
+   "enunciado": "Según la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, la práctica de prueba se encuadra dentro de:",
+   "opciones": [
+    "La instrucción del procedimiento.",
+    "La finalización del procedimiento.",
+    "La iniciación del procedimiento."
+   ],
+   "bloque": "instruccion",
+   "precepto": "Art. 77 de la Ley 39/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. La prueba (**art. 77**) está dentro de la fase de **instrucción** del procedimiento, junto con los demás actos de instrucción (**art. 75**).",
+    "No. La finalización es la fase de la resolución y de otras formas de terminar el procedimiento, no la de la práctica de prueba.",
+    "No. La iniciación es la fase en que el procedimiento empieza (de oficio o a solicitud). La prueba se practica después, en la instrucción."
+   ]
+  },
+  {
+   "n": 56,
+   "enunciado": "Dispone el artículo 21.2 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, con relación a la obligación de resolver, que el plazo máximo en el que debe notificarse la resolución expresa de un procedimiento:",
+   "opciones": [
+    "No podrá exceder, con carácter general, de 2 meses.",
+    "Será el fijado por la norma reguladora del correspondiente procedimiento.",
+    "No podrá exceder, con carácter general, de 3 meses."
+   ],
+   "bloque": "actividad",
+   "precepto": "Art. 21.2 de la Ley 39/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. El plazo máximo no tiene un tope general de dos meses: lo fija la norma reguladora del procedimiento (**art. 21.2**).",
+    "Es esta. El **art. 21.2** dice que el plazo máximo para notificar la resolución expresa será el fijado por la norma reguladora del procedimiento, que no podrá exceder de seis meses salvo que una norma con rango de ley fije uno mayor o lo prevea el Derecho de la UE.",
+    "No. Tres meses es el plazo **supletorio** cuando la norma reguladora no fija ninguno (**art. 21.3**), no un tope general."
+   ]
+  },
+  {
+   "n": 59,
+   "enunciado": "Según se establece en el artículo 47.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, son actos nulos de pleno derecho:",
+   "opciones": [
+    "La desviación de poder.",
+    "La realización de actuaciones administrativas fuera de plazo.",
+    "Los dictados por órgano manifiestamente incompetente por razón de la materia o del territorio."
+   ],
+   "bloque": "nulidad",
+   "precepto": "Art. 47.1 de la Ley 39/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. La desviación de poder no está en la lista de nulidad de pleno derecho del **art. 47.1**: es causa de anulabilidad (**art. 48.1**).",
+    "No. Las actuaciones fuera de plazo no producen por sí mismas nulidad de pleno derecho: solo si así lo impone la naturaleza del término o plazo (**art. 48.3**, anulabilidad).",
+    "Es esta. El **art. 47.1.b)** declara nulos de pleno derecho los actos dictados por órgano manifiestamente incompetente por razón de la materia o del territorio."
+   ]
+  },
+  {
+   "n": 64,
+   "enunciado": "El artículo 13 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, dispone que, entre los derechos de las personas en sus relaciones con las Administraciones Públicas, se encuentra el derecho:",
+   "opciones": [
+    "A exigir las responsabilidades de las Administraciones Públicas y autoridades, cuando así lo estimen conveniente.",
+    "A cumplir con sus obligaciones financieras a través de los medios de pago elegidos por los interesados.",
+    "Ninguna respuesta es correcta."
+   ],
+   "bloque": "actividad",
+   "precepto": "Art. 13 de la Ley 39/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. El **art. 13.f)** reconoce el derecho a exigir las responsabilidades de las Administraciones y autoridades “cuando así corresponda legalmente”, no “cuando así lo estimen conveniente”.",
+    "No. El derecho a cumplir las obligaciones de pago por medios electrónicos está recogido entre los derechos de los interesados en el procedimiento (**art. 53.1.h**), no en el art. 13.",
+    "Es esta. Ninguna de las dos primeras recoge fielmente un derecho del **art. 13**: la primera cambia “cuando así corresponda legalmente” y la segunda es un derecho del **art. 53.1.h**."
+   ],
+   "ojo": "Pregunta de “ninguna es correcta”: hay que descartar las otras dos comparándolas con el texto."
+  },
+  {
+   "n": 69,
+   "enunciado": "Dispone el artículo 95.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, que si un procedimiento iniciado a solicitud del interesado se ve paralizado por causa imputable al mismo:",
+   "opciones": [
+    "La Administración transcurridos tres meses, acordará de oficio la suspensión del procedimiento.",
+    "La Administración le advertirá que, transcurridos tres meses, se producirá la caducidad del procedimiento.",
+    "La Administración deberá advertirle que, transcurridos tres meses, se producirá la desestimación de la solicitud por silencio."
+   ],
+   "bloque": "finalizacion",
+   "precepto": "Art. 95.1 de la Ley 39/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. No se acuerda de oficio la suspensión: se advierte al interesado de que, pasados tres meses, se producirá la caducidad (**art. 95.1**).",
+    "Es esta. El **art. 95.1** dice que, si el procedimiento iniciado a solicitud del interesado se paraliza por causa imputable a este, la Administración le advertirá de que, pasados tres meses, se producirá la caducidad del procedimiento.",
+    "No. El efecto de la paralización imputable al interesado es la **caducidad**, no la desestimación por silencio (**art. 95.1**)."
+   ]
+  },
+  {
+   "n": 73,
+   "enunciado": "Conforme al artículo 23 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, contra el acuerdo de la Administración de ampliación del plazo máximo para resolver y notificar:",
+   "opciones": [
+    "Podrá plantearse recurso administrativo en los casos de dispensa o exención no permitida por las leyes.",
+    "Podrá plantearse recurso administrativo en cualquier caso.",
+    "No cabrá recurso alguno."
+   ],
+   "bloque": "actividad",
+   "precepto": "Art. 23.2 de la Ley 39/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. El **art. 23.2** no prevé excepción alguna: contra el acuerdo de ampliación del plazo no cabe recurso.",
+    "No. No cabe recurso en ningún caso (**art. 23.2**).",
+    "Es esta. El **art. 23.2** dice que contra el acuerdo que resuelva sobre la ampliación de plazos no cabrá recurso alguno."
+   ]
+  },
+  {
+   "n": 80,
+   "enunciado": "El artículo 30.5 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, establece respecto al cómputo de plazos administrativos, que cuando el último día del plazo sea inhábil:",
+   "opciones": [
+    "Se entenderá prorrogado al primer día hábil siguiente.",
+    "Se entenderá prorrogado al primer día natural siguiente.",
+    "Se entiende que el plazo finaliza el día hábil anterior."
+   ],
+   "bloque": "plazos",
+   "precepto": "Art. 30.5 de la Ley 39/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 30.5** dice que, cuando el último día del plazo sea inhábil, se entenderá prorrogado al primer día hábil siguiente.",
+    "No. La prórroga va al primer día **hábil** siguiente, no al primer día natural (**art. 30.5**).",
+    "No. El plazo no se adelanta: se prorroga hasta el primer día hábil siguiente (**art. 30.5**)."
+   ]
+  },
+  {
+   "n": 84,
+   "enunciado": "Según el artículo 126 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, transcurrido el plazo de tres meses desde la interposición del recurso extraordinario de revisión sin haberse dictado y notificado la resolución, se entenderá:",
+   "opciones": [
+    "Desestimado, quedando expedita la vía jurisdiccional penal.",
+    "Desestimado, quedando expedita la vía jurisdiccional contencioso-administrativa.",
+    "Inadmitido, quedando expedita la vía jurisdiccional correspondiente."
+   ],
+   "bloque": "recursos",
+   "precepto": "Art. 126.3 de la Ley 39/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. Es desestimado, sí, pero queda expedita la vía contencioso-administrativa, no la penal (**art. 126.3**).",
+    "Es esta. El **art. 126.3** dice que, transcurrido el plazo de tres meses desde la interposición del recurso extraordinario de revisión sin resolución notificada, se entenderá desestimado, quedando expedita la vía jurisdiccional contencioso-administrativa.",
+    "No. El efecto del silencio no es la inadmisión, sino la desestimación (**art. 126.3**)."
+   ]
+  },
+  {
+   "n": 90,
+   "enunciado": "Si la Administración acuerda disponer la acumulación de un procedimiento con otros con los que guarde identidad sustancial o íntima conexión, dispone el artículo 57 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, que el interesado podrá presentar los siguientes recursos administrativos:",
+   "opciones": [
+    "Recurso de revisión, en caso de que se produzca indefensión o perjuicio irreparable a derechos e intereses legítimos.",
+    "Solicitud de revocación del acto que dispone la acumulación.",
+    "Contra el acuerdo de acumulación no procederá recurso alguno."
+   ],
+   "bloque": "iniciacion",
+   "precepto": "Art. 57 de la Ley 39/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. Contra el acuerdo de acumulación no procede ningún recurso, tampoco el de revisión (**art. 57**).",
+    "No. La ley no prevé solicitud de revocación: el **art. 57** dice que no procede recurso alguno.",
+    "Es esta. El **art. 57** dice que contra el acuerdo de acumulación no procederá recurso alguno."
+   ]
+  },
+  {
+   "n": 93,
+   "enunciado": "De conformidad con el artículo 4.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, se considera interesado en un procedimiento administrativo:",
+   "opciones": [
+    "Las personas físicas o jurídicas que ostenten capacidad de obrar.",
+    "Quien presente un escrito en un registro de una Administración Pública.",
+    "Quienes lo promuevan como titulares de derechos o intereses legítimos individuales o colectivos."
+   ],
+   "bloque": "interesados",
+   "precepto": "Art. 4.1 de la Ley 39/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. La capacidad de obrar es un requisito para actuar ante la Administración (**art. 3**), pero no define quién es interesado (**art. 4.1**).",
+    "No. Presentar un escrito en un registro no convierte a nadie en interesado: lo es quien tiene derechos o intereses legítimos en juego (**art. 4.1**).",
+    "Es esta. El **art. 4.1.a)** considera interesados a quienes promuevan el procedimiento como titulares de derechos o intereses legítimos, individuales o colectivos."
+   ]
+  },
+  {
+   "n": 100,
+   "enunciado": "Según establece el artículo 32.2 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, para ser indemnizado por las Administraciones Públicas, el daño alegado por un particular deberá ser:",
+   "opciones": [
+    "Efectivo, doloso y culposo.",
+    "Efectivo, evaluable económicamente e individualizado con relación a una persona o grupo de personas.",
+    "Efectivo, referido a una persona concreta y ratificado por un Juzgado."
+   ],
+   "bloque": "responsabilidad",
+   "precepto": "Art. 32.2 de la Ley 40/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. El daño no tiene que ser doloso ni culposo: la responsabilidad patrimonial es objetiva y se exige un daño efectivo, evaluable económicamente e individualizado (**art. 32.2**).",
+    "Es esta. El **art. 32.2** exige que el daño alegado sea efectivo, evaluable económicamente e individualizado con relación a una persona o grupo de personas.",
+    "No. No hace falta que un Juzgado ratifique nada: el daño debe ser efectivo, evaluable económicamente e individualizado (**art. 32.2**)."
+   ]
+  }
+ ]
+}

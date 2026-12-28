@@ -20,6 +20,14 @@ Los apuntes del profesor ya están completos: Fuentes del Derecho y la Ley 39/20
 
 No es una procedencia: la pregunta sigue siendo Oficial, de Votaciones o la que sea, y además lleva la marca. En Examen, la casilla «Solo estrella y clave de examen» deja solo esas preguntas; sin marcarla, salen mezcladas con el resto. La marca se ve en la cabecera de la pregunta y en Soluciones, donde la justificación dice además qué comentó el profesor.
 
+## Otras administraciones
+
+Preguntas oficiales de exámenes de otras administraciones (Comunidad de Madrid, Junta de Andalucía...) sobre materias que también entran en el temario: Ley 39, Ley 40, LJCA, Fuentes del Derecho y Contratos. Van en `tools/otras/*.json`, uno por convocatoria, con `id`, `oposicion` (el rótulo que sale en la pregunta), `test`, `fuente`, y las preguntas con su respuesta razonada. `construir.py` las mete con el origen «Otras administraciones» y cada una se reparte por su tema y bloque como las demás. La clave de respuesta sale de la plantilla oficial de la convocatoria, y se contrasta con el BOE.
+
+Para añadir una convocatoria: se baja el cuestionario y la plantilla definitiva, se queda uno con las preguntas de nuestras normas, se comprueba que no estén ya (por opciones, no por enunciado: la fórmula «Ley 39/2015, de 1 de octubre, del Procedimiento…» se repite en todas), y se escribe el JSON. Las que ya estaban en Votaciones con su rótulo entre paréntesis, como «(Comunidad de Madrid C1 – 2026)», no se repiten.
+
+Hoy hay 90 preguntas: Madrid C1 2026 (7; la 18 y la 44 ya estaban en Votaciones), Madrid C1 promoción interna 2026 (15 del primer llamamiento y 17 del extraordinario), Madrid C1 2023 (5 y 2 del extraordinario), Andalucía C1 promoción interna OEP 2024 (29) y Andalucía Gestión Administrativa A2 promoción interna OEP 2024 (15). Las claves de Madrid son de la plantilla provisional del tribunal. Pendiente: las preguntas de Contratos que quedan en Andalucía C1, A1, y las diputaciones y ayuntamientos.
+
 ## Estadísticas
 
 Cada tema y bloque muestra preguntas dominadas, falladas y pendientes. En Examen solo salen las pendientes: una pregunta acertada ya no vuelve a salir y una fallada solo sale en «Repasar solo las falladas» (si la aciertas ahí, pasa a dominada). Las que dejas en blanco siguen pendientes. Cuando quedan menos pendientes que el número elegido, el examen se hace con las que quedan. «Reiniciar estadísticas» lo pone todo a cero y vuelven a salir todas.
