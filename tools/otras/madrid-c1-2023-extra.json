@@ -1,0 +1,47 @@
+{
+ "id": "mad23x",
+ "oposicion": "Comunidad de Madrid · Administrativo C1 · 2023",
+ "test": "Comunidad de Madrid, Administrativo C1 acceso libre (Orden 1926/2023), llamamiento extraordinario",
+ "fuente": "Plantilla correctora provisional del tribunal. Respuestas contrastadas con el BOE.",
+ "url": "https://www.comunidad.madrid/",
+ "preguntas": [
+  {
+   "n": 21,
+   "enunciado": "Según la Ley 39/2015, de 1 de octubre, los trámites que deban ser cumplimentados por los interesados deberán realizarse en un plazo de:",
+   "opciones": [
+    "En el plazo de 7 días a partir del día siguiente a la notificación del acto.",
+    "En el plazo de 15 días a partir del día siguiente a la notificación del acto.",
+    "En el plazo de 10 días a partir del día siguiente a la notificación del acto.",
+    "En el plazo de 8 días a partir del día siguiente a la notificación del acto."
+   ],
+   "bloque": "instruccion",
+   "precepto": "Art. 73.1 de la Ley 39/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. El plazo no es de siete días: es de diez (**art. 73.1**).",
+    "No. El plazo no es de quince días: es de diez (**art. 73.1**).",
+    "Es esta. El **art. 73.1** dice que los trámites que deban cumplimentar los interesados se realizarán en el plazo de diez días a partir del siguiente al de la notificación del acto, salvo que la norma fije otro.",
+    "No. El plazo no es de ocho días: es de diez (**art. 73.1**)."
+   ]
+  },
+  {
+   "n": 33,
+   "enunciado": "Atendiendo a lo dispuesto en el artículo 13 de la ley 9/2017 de 8 de noviembre, de contratos del sector público:",
+   "opciones": [
+    "Se considera obra completa, la susceptible de ser entregada al uso general o al servicio correspondiente, aunque no comprenda todos y cada uno de los elementos que sean precisos para la utilización de la misma.",
+    "Podrán contratarse obras definidas mediante proyectos independientes relativos a cada una de las partes de una obra completa, siempre que estas sean susceptibles de utilización independiente, en el sentido del uso general o del servicio, o puedan ser sustancialmente definidas y preceda autorización administrativa del órgano de contratación que funde la conveniencia de la referida contratación.",
+    "La concesión de obras es un contrato que tiene por objeto la realización por el concesionario de algunas de las prestaciones que constituyen el objeto típico del contrato de obras , incluidas las de restauración y reparación de construcciones existentes, así como la conservación y mantenimiento de los elementos construidos, y en el que la contraprestación a favor de aquel consiste, o bien únicamente en el derecho a explotar la obra en el sentido del apartado cuarto siguiente, o bien en dicho derecho acompañado del de percibir un precio.",
+    "Ninguna de las anteriores."
+   ],
+   "bloque": "lcsp-general",
+   "precepto": "Art. 13.3 de la Ley 9/2017 (LCSP)",
+   "correcta": 1,
+   "justificaciones": [
+    "No. La obra completa es la que se puede entregar al uso general o al servicio **y comprende todos y cada uno de los elementos** necesarios para su utilización (**art. 13.3**). La opción dice lo contrario.",
+    "Es esta. El **art. 13.3** permite contratar obras definidas mediante proyectos independientes de cada parte de una obra completa, si son susceptibles de utilización independiente o pueden definirse sustancialmente, y previa autorización administrativa del órgano de contratación.",
+    "No. Esa es la definición de la concesión de obras, que está en el **art. 14.1**, no en el 13.",
+    "No. Hay una opción correcta, la segunda, así que “ninguna” no vale."
+   ]
+  }
+ ]
+}

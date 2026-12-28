@@ -11,7 +11,7 @@
     t.bloques.forEach(function (b) { BLOQUES[b.id] = b.nombre; });
     Object.keys(t.calendarios || {}).forEach(function (k) { CALENDARIOS[k] = t.calendarios[k]; });
   });
-  var ORIGENES = [["oficiales", "Oficiales"], ["votaciones", "Votaciones"], ["autoevaluacion", "Autoevaluación"], ["practicas", "Clases prácticas"]];
+  var ORIGENES = [["oficiales", "Oficiales"], ["votaciones", "Votaciones"], ["autoevaluacion", "Autoevaluación"], ["practicas", "Clases prácticas"], ["otras", "Otras administraciones"]];
   var NOMBRE_ORIGEN = {}; ORIGENES.forEach(function (o) { NOMBRE_ORIGEN[o[0]] = o[1]; });
   NOMBRE_ORIGEN.refuerzo = "Hecho por Claude"; /* Ejercicios hechos aparte: solo salen en Supuestos. */
   /* Lo que el profesor marca en sus apuntes como muy preguntado o poco preguntado (sale de tools/marcas.py). */
@@ -21,6 +21,9 @@
     if (!p.marca) return "";
     var n = p.marca.nivel, icono = n === "estrella" ? ICONOS.estrella : n === "clave" ? ICONOS.estrellaHueca : "";
     return '<span class="sello ' + n + '">' + icono + MARCAS[n] + "</span>";
+  }
+  function htmlOposicion(p) {
+    return p.oposicion ? '<p class="oposicion">Pregunta oficial de ' + esc(p.oposicion) + "</p>" : "";
   }
   function htmlNotaMarca(p) {
     return p.marca ? '<p class="ojo nota-profe"><b>' + (p.marca.nivel === "poco" ? "Poco preguntado" : "El profesor") + ":</b> " + esc(p.marca.nota) + "</p>" : "";
@@ -600,7 +603,7 @@
     h += '<div class="cuenta" aria-label="Pregunta ' + (ses.pos + 1) + " de " + ses.ids.length + '">' + numero + " de " + ses.ids.length + "</div>" + htmlReloj() + "</header>";
     h += '<div class="progreso" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + pct + '" aria-label="Avance del examen"><i style="width:' + pct + '%"></i></div>';
     h += '<div class="pila"><div class="tarjeta"><div class="tarjeta-cuerpo" data-scroll>';
-    h += '<div class="col-preg" data-scroll><div class="etiqueta"><span>' + esc(BLOQUES[p.bloque]) + "</span>" + htmlMarca(p) + "</div>";
+    h += '<div class="col-preg" data-scroll><div class="etiqueta"><span>' + esc(BLOQUES[p.bloque]) + "</span>" + htmlMarca(p) + "</div>" + htmlOposicion(p);
     h += '<h1 class="enunciado" id="enunciado" tabindex="-1">' + esc(p.enunciado) + "</h1>";
     if (p.calendario) h += '<button class="btn-apoyo" data-a="calendario" data-v="' + p.calendario + '">' + ICONOS.calendario + "Ver calendario</button>";
     h += '</div><div class="col-opc" data-scroll>' + htmlOpciones(p, r, respondida);
@@ -706,7 +709,7 @@
     h += '<section class="lista-preg" data-flip-id="lista" aria-label="Preguntas" tabindex="0">' + consigna(c);
     ses.ids.forEach(function (id, n) {
       var p = PREGUNTAS[id], r = ses.resp[id];
-      h += '<article class="preg">' + (p.marca ? '<p class="etiqueta">' + htmlMarca(p) + "</p>" : "") + "<h3><span>" + (n + 1) + ".</span> " + esc(p.enunciado) + "</h3>";
+      h += '<article class="preg">' + (p.marca ? '<p class="etiqueta">' + htmlMarca(p) + "</p>" : "") + htmlOposicion(p) + "<h3><span>" + (n + 1) + ".</span> " + esc(p.enunciado) + "</h3>";
       if (p.calendario) h += '<button class="btn-apoyo" data-a="calendario" data-v="' + p.calendario + '">' + ICONOS.calendario + "Ver calendario</button>";
       if (esMulti(p)) h += '<p class="nota">Marca todas las correctas. Solo cuenta si marcas exactamente las que son.</p>';
       h += '<div class="opciones" role="group" aria-label="Opciones de la pregunta ' + (n + 1) + '">';
@@ -800,7 +803,7 @@
     var p = PREGUNTAS[id], r = ses.resp[id], e = estado(id);
     var rotulo = { acierto: ["estado-ok", "Acertada"], fallo: ["estado-ko", "Fallada"], blanco: ["estado-nu", "En blanco"] }[e];
     var h = '<article class="resultado" id="res-' + id + '" tabindex="-1" data-estado="' + e + '"' + (esClave(p) ? ' data-clave="1"' : "") + '><div class="resultado-cab"><span>Pregunta ' + (n + 1) + " · " + esc(NOMBRE_ORIGEN[p.origen] || "") + htmlMarca(p) + '</span><span class="' + rotulo[0] + '">' + rotulo[1] + "</span></div>";
-    h += '<p class="resultado-q">' + esc(p.enunciado) + "</p>";
+    h += htmlOposicion(p) + '<p class="resultado-q">' + esc(p.enunciado) + "</p>";
     if (p.calendario) h += '<button class="btn-apoyo" data-a="calendario" data-v="' + p.calendario + '">' + ICONOS.calendario + "Ver calendario</button>";
     var ok = esMulti(p) ? p.correctas : [p.correcta], mias = marcadas(r);
     p.opciones.forEach(function (o, i) {

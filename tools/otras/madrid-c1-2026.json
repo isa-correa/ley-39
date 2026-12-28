@@ -1,0 +1,149 @@
+{
+ "id": "mad26",
+ "oposicion": "Comunidad de Madrid · Administrativo C1 · 2026",
+ "test": "Comunidad de Madrid, Administrativo C1 (Orden 1070/2025), primer ejercicio de 7/6/2026",
+ "fuente": "Plantilla correctora provisional publicada por la Comunidad de Madrid. Preguntas 18 y 44 omitidas: ya están en Votaciones.",
+ "url": "https://www.comunidad.madrid/servicios/empleo/administrativos-c1-2025",
+ "preguntas": [
+  {
+   "n": 12,
+   "enunciado": "De conformidad con el artículo 18 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, señale cuál de estas opciones es la correcta en relación con los órganos colegiados:",
+   "opciones": [
+    "Podrán grabarse las sesiones que celebre, sólo si el órgano lo acuerda previamente y deberá conservarse de forma que se garantice la integridad y autenticidad de los ficheros. Solo tendrá acceso el Presidente y el Secretario del órgano colegiado.",
+    "Podrán grabarse las sesiones que celebre y deberán conservarse de forma que se garantice la integridad y autenticidad de los ficheros y el acceso a los mismos por parte de los miembros del órgano colegiado.",
+    "Podrán grabarse las sesiones que celebre y deberá conservarse de forma que se garantice la integridad y autenticidad de los ficheros. Solo tendrá acceso el Presidente y el Secretario del órgano colegiado.",
+    "Podrán grabarse las sesiones que celebre sólo si el órgano lo acuerda previamente y deberá conservarse de forma que se garantice la integridad y autenticidad de los ficheros y el acceso a los mismos por parte de los miembros del órgano colegiado."
+   ],
+   "bloque": "organos",
+   "precepto": "Art. 18 de la Ley 40/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. Falla en dos cosas: el **art. 18** no pide un acuerdo previo del órgano para grabar (simplemente “podrán grabarse”), y el acceso a los ficheros no es solo del Presidente y del Secretario, sino de los miembros del órgano colegiado.",
+    "Es esta. El **art. 18 de la Ley 40/2015** dice que las sesiones podrán grabarse y que los ficheros deben conservarse de forma que se garantice su integridad y autenticidad y el acceso a ellos por parte de los miembros del órgano colegiado.",
+    "No. La grabación y la integridad están bien dichas, pero el acceso no queda reservado al Presidente y al Secretario: lo tienen los miembros del órgano colegiado (**art. 18**).",
+    "No. Es casi la correcta, pero añade que la grabación solo procede “si el órgano lo acuerda previamente”. Esa condición no aparece en el **art. 18**: basta con que “podrán grabarse”. Es la trampa de la pregunta."
+   ],
+   "ojo": "Las cuatro opciones se parecen mucho. Se distinguen por dos detalles: si hace falta acuerdo previo para grabar (no) y quién accede a los ficheros (los miembros del órgano)."
+  },
+  {
+   "n": 13,
+   "enunciado": "Según el artículo 22 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, indique en cuál de los siguientes casos, el transcurso del plazo máximo legal para resolver un procedimiento y notificar la resolución se podrá suspender:",
+   "opciones": [
+    "Cuando exista un procedimiento no finalizado en el ámbito de la Unión Europea que condicione directamente el contenido de la resolución de que se trate, desde que se tenga constancia de su existencia, lo que deberá ser comunicado a los interesados, hasta que se resuelva, lo que también habrá de ser notificado.",
+    "Cuando deban realizarse pruebas técnicas propuestas por los interesados, con un tiempo máximo de un mes para la incorporación de los resultados al expediente.",
+    "Cuando se soliciten informes preceptivos a un órgano de la misma Administración, durante el tiempo necesario para la incorporación de los resultados al expediente.",
+    "Cuando se soliciten informes preceptivos a un órgano de distinta Administración, durante el tiempo necesario para la incorporación de los resultados al expediente."
+   ],
+   "bloque": "actividad",
+   "precepto": "Art. 22.1.c) de la Ley 39/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 22.1.c)** permite suspender el plazo máximo para resolver cuando hay un procedimiento no finalizado en la Unión Europea que condiciona directamente el contenido de la resolución. La suspensión va desde que se tiene constancia de su existencia hasta que se resuelve, y ambos momentos se comunican a los interesados.",
+    "No. Las pruebas técnicas o análisis contradictorios propuestos por los interesados sí suspenden el plazo (**art. 22.1.e**), pero “durante el tiempo necesario para la incorporación de los resultados al expediente”. El tope de un mes no existe en la ley.",
+    "No es la opción que se busca. Los informes preceptivos sí pueden suspender el plazo (**art. 22.1.d**), pero por el tiempo que medie entre la petición y la recepción del informe, ambas comunicadas a los interesados, y con un tope de tres meses. Aquí se omite ese tope y se cambia la fórmula.",
+    "No es la opción que se busca, por lo mismo: el **art. 22.1.d** habla de informes de un órgano “de la misma o distinta Administración”, con comunicación a los interesados y un máximo de tres meses. La opción lo reduce a “el tiempo necesario” y deja fuera esos límites."
+   ],
+   "ojo": "La opción del procedimiento europeo es la única que copia el art. 22.1.c) casi palabra por palabra. Cuidado con los plazos y los topes: tres meses en los informes preceptivos, ningún tope fijo en las pruebas técnicas.",
+   "revisar": "Las opciones 3 y 4 también describen causas de suspensión (art. 22.1.d, informes preceptivos), solo que sin el tope de tres meses. Se sigue la plantilla correctora provisional del tribunal."
+  },
+  {
+   "n": 14,
+   "enunciado": "De conformidad con el artículo 39.3 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, señale en cuál de estos supuestos se puede otorgar eficacia retroactiva a los actos administrativos:",
+   "opciones": [
+    "En cualquier caso, siempre que los supuestos de hecho necesarios existieran ya en la fecha a que se retrotraiga la eficacia del acto y ésta no lesione derechos o intereses legítimos de otras personas.",
+    "Cuando se dicten en sustitución de actos nulos, siempre que los supuestos de hecho necesarios existieran ya en la fecha a que se retrotraiga la eficacia del acto y ésta no lesione derechos o intereses legítimos de otras personas.",
+    "Cuando produzcan efectos favorables al interesado, siempre que los supuestos de hecho necesarios existieran ya en la fecha a que se retrotraiga la eficacia del acto y ésta no lesione derechos o intereses legítimos de otras personas.",
+    "Cuando se dicten en sustitución de actos anulados por un acto administrativo dictado por un órgano jerárquico superior."
+   ],
+   "bloque": "actos",
+   "precepto": "Art. 39.3 de la Ley 39/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. “En cualquier caso” es falso: la retroactividad es excepcional (**art. 39.3**) y solo cabe en los supuestos que la ley señala, además de cumplirse los límites de hecho y de no perjudicar a terceros.",
+    "No. La ley habla de actos que se dicten en sustitución de actos **anulados**, no de actos “nulos”. Cambian una palabra para pillarte.",
+    "Es esta. El **art. 39.3** permite eficacia retroactiva, excepcionalmente, cuando el acto produzca efectos favorables al interesado, siempre que los supuestos de hecho existieran ya en la fecha a la que se retrotrae y no se lesionen derechos o intereses legítimos de otras personas.",
+    "No. El **art. 39.3** no exige que el acto anulado lo fuera por un acto de un órgano jerárquico superior: esa condición se la inventa la opción. Además, olvida los requisitos de hecho y de no lesión a terceros."
+   ],
+   "ojo": "En el art. 39.3 hay dos supuestos: sustitución de actos anulados y efectos favorables. Y en ambos, requisitos de hecho y de no lesionar a terceros."
+  },
+  {
+   "n": 15,
+   "enunciado": "Conforme al artículo 53.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, indique cuál de las siguientes opciones, es un derecho del interesado en el procedimiento administrativo:",
+   "opciones": [
+    "A no presentar documentos exigidos por las normas aplicables al procedimiento que ya se encuentren en poder de las administraciones, salvo que hayan transcurrido más de cinco años desde su presentación.",
+    "A formular alegaciones, utilizar los medios de defensa admitidos por el Ordenamiento Jurídico, y a aportar documentos, solo durante el trámite de audiencia, que deberán ser tenidos en cuenta por el órgano competente al redactar la propuesta de resolución.",
+    "A identificar a las autoridades y al personal al servicio de las Administraciones Públicas bajo cuya responsabilidad se tramiten los procedimientos.",
+    "A no presentar documentos originales salvo que, debido a la naturaleza del procedimiento administrativo así lo disponga el órgano administrativo competente para resolver."
+   ],
+   "bloque": "iniciacion",
+   "precepto": "Art. 53.1.b) de la Ley 39/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. El derecho a no presentar documentos que ya estén en poder de las Administraciones (**art. 53.1.d**) no tiene ese límite de cinco años. La ley no pone plazo.",
+    "No. El derecho a alegar y a aportar documentos se puede ejercer “en cualquier fase del procedimiento anterior al trámite de audiencia” (**art. 53.1.e**), no solo durante el trámite de audiencia.",
+    "Es esta. El **art. 53.1.b)** reconoce a los interesados el derecho a identificar a las autoridades y al personal al servicio de las Administraciones bajo cuya responsabilidad se tramiten los procedimientos.",
+    "No. El **art. 53.1.c)** reconoce el derecho a no presentar documentos originales, salvo que de manera excepcional lo establezca la normativa reguladora aplicable. No lo decide el órgano que resuelve según la naturaleza del procedimiento."
+   ],
+   "ojo": "No confundas los derechos del art. 13 (personas ante la Administración) con los del art. 53 (interesados en un procedimiento)."
+  },
+  {
+   "n": 16,
+   "enunciado": "A tenor de lo dispuesto en el artículo 26.1 de la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa, en relación con la actividad administrativa impugnable, señale en qué caso la impugnación es admisible:",
+   "opciones": [
+    "Cuando la Administración no ejecute sus actos firmes podrán los afectados solicitar su ejecución, y si ésta no se produce en el plazo de diez días desde tal petición.",
+    "Cuando la Administración en virtud de un contrato esté obligada a realizar una prestación concreta en favor de una persona determinada, quienes tuvieren derecho a ella, si en el plazo de un mes desde la fecha de la reclamación, la Administración no hubiera dado cumplimiento a lo solicitado.",
+    "Respecto de los actos confirmatorios de actos consentidos por no haber sido recurridos en tiempo y forma.",
+    "La de los actos que se produzcan en aplicación de disposiciones de carácter general, fundada en que tales disposiciones no son conformes a Derecho."
+   ],
+   "bloque": "jca-proceso",
+   "precepto": "Art. 26.1 de la Ley 29/1998 (LJCA)",
+   "correcta": 3,
+   "justificaciones": [
+    "No. Si la Administración no ejecuta sus actos firmes, los afectados pueden solicitar su ejecución y, si no se produce en el plazo de **un mes**, recurrir (**art. 29.2 LJCA**). No son diez días, y además es otro supuesto, el de la inactividad.",
+    "No. Es la inactividad por prestación concreta (**art. 29.1 LJCA**), y el plazo es de **tres meses** desde la reclamación, no de un mes. Tampoco es el supuesto del art. 26.",
+    "No. Los actos que reproducen otros definitivos y firmes y los confirmatorios de actos consentidos por no haber sido recurridos a tiempo **no son recurribles** (**art. 28 LJCA**). La pregunta pide un caso en que la impugnación sí es admisible.",
+    "Es esta. El **art. 26.1 LJCA** admite, además de la impugnación directa de las disposiciones generales, la impugnación de los actos que se produzcan en aplicación de ellas, fundada en que esas disposiciones no son conformes a Derecho. Es la llamada impugnación indirecta."
+   ],
+   "ojo": "Esta pregunta junta cuatro artículos de la LJCA: 26 (impugnación indirecta), 28 (inadmisibilidad), 29.1 y 29.2 (inactividad, tres meses y un mes)."
+  },
+  {
+   "n": 17,
+   "enunciado": "De conformidad con el artículo 81.3 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, en el caso de reclamaciones en materia de responsabilidad patrimonial del Estado por el funcionamiento anormal de la Administración de Justicia:",
+   "opciones": [
+    "Será preceptivo el informe del Consejo de Estado y el plazo para dictar resolución quedará suspendido por un tiempo que no puede exceder de un mes entre la solicitud del informe y su recepción.",
+    "Cuando las indemnizaciones reclamadas sean de cuantía superior a 40.000 euros, será preceptivo solicitar dictamen del Consejo de Estado o, en su caso, del órgano consultivo de la Comunidad Autónoma.",
+    "El órgano instructor, en el plazo de quince días a contar desde la finalización del trámite de audiencia, remitirá al órgano competente para solicitar el dictamen una propuesta de resolución.",
+    "Será preceptivo el informe del Consejo General del Poder Judicial que será evacuado en el plazo máximo de dos meses."
+   ],
+   "bloque": "instruccion",
+   "precepto": "Art. 81.3 de la Ley 39/2015",
+   "correcta": 3,
+   "justificaciones": [
+    "No. En responsabilidad por el funcionamiento anormal de la Administración de Justicia el informe preceptivo es el del **Consejo General del Poder Judicial**, no el del Consejo de Estado (**art. 81.3**).",
+    "No. Es la regla general del **art. 81.2** (dictamen del Consejo de Estado), y la cuantía de hoy es de **50.000 euros** o más, no 40.000. Y no es la regla de la Administración de Justicia.",
+    "No. Esa remisión de la propuesta de resolución pertenece al **art. 81.2**, y el plazo es de **diez días** desde que termina la audiencia, no quince. Tampoco corresponde al caso de la Administración de Justicia.",
+    "Es esta. El **art. 81.3** exige informe del Consejo General del Poder Judicial, que se evacuará en el plazo máximo de dos meses, y el plazo para resolver queda suspendido entre la solicitud del informe y su recepción."
+   ],
+   "ojo": "Trampa doble: 50.000 euros (no 40.000) y diez días (no quince) son del art. 81.2. El 81.3 es el caso especial del CGPJ."
+  },
+  {
+   "n": 24,
+   "enunciado": "El artículo 31.2 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, establece la siguiente regla para el funcionamiento del registro electrónico:",
+   "opciones": [
+    "Permitirá la presentación de documentos solo los días hábiles del año, pero durante sus veinticuatro horas.",
+    "La presentación en un día inhábil se entenderá realizada en ese mismo momento.",
+    "Los documentos se considerarán presentados por el orden de hora efectiva en el que lo fueron en el día inhábil. Los documentos presentados en el día inhábil se reputarán anteriores, según el mismo orden, a los que lo fueran el primer día hábil posterior.",
+    "No será necesario comunicar a quien presentó el documento, la fecha y hora efectiva de inicio del cómputo de plazos que hayan de cumplir las Administraciones Públicas."
+   ],
+   "bloque": "plazos",
+   "precepto": "Art. 31.2 de la Ley 39/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. El registro electrónico permite presentar documentos **todos los días del año**, durante las veinticuatro horas (**art. 31.2.a**), no solo los hábiles.",
+    "No. Lo presentado en día inhábil se entiende realizado en la **primera hora del primer día hábil siguiente** (**art. 31.2.b**), salvo que una norma permita expresamente la recepción en día inhábil.",
+    "Es esta. Es la segunda regla del **art. 31.2.b)**: los documentos se consideran presentados por el orden de hora efectiva en que lo fueron en el día inhábil, y se reputan anteriores, según ese orden, a los presentados el primer día hábil posterior.",
+    "No. Al contrario: la fecha y hora efectiva de inicio del cómputo de plazos **debe ser comunicada** a quien presentó el documento (**art. 31.2.c**)."
+   ]
+  }
+ ]
+}

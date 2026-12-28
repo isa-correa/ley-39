@@ -21,6 +21,16 @@ for f in sorted(glob.glob("tools/refuerzo/*.json")):
         D["preguntas"].append({"id": pid, "origen": "refuerzo", "test": c["titulo"], "n": q["n"], "enunciado": q["enunciado"],
                                "opciones": q["opciones"], "caso": c["id"], **({"calendario": q["calendario"]} if q.get("calendario") else {})})
         R[pid] = {k: q[k] for k in ("bloque", "precepto", "correcta", "correctas", "justificaciones", "ojo", "revisar") if k in q}
+# Preguntas oficiales de otras administraciones (Madrid, Andalucía...). Cada archivo trae su oposición, su fuente y sus preguntas
+# con la respuesta razonada. Ids: ot-<id>-NNN. Salen en Examen con el origen «Otras administraciones» y llevan el rótulo de la oposición.
+# Las que ya estaban en Votaciones con su rótulo entre paréntesis no se repiten aquí.
+for f in sorted(glob.glob("tools/otras/*.json")):
+    x = json.load(open(f, encoding="utf8"))
+    for q in x["preguntas"]:
+        pid = f"ot-{x['id']}-{q['n']:03d}"
+        D["preguntas"].append({"id": pid, "origen": "otras", "oposicion": x["oposicion"], "test": x["test"], "n": q["n"],
+                               "enunciado": q["enunciado"], "opciones": q["opciones"]})
+        R[pid] = {k: q[k] for k in ("bloque", "precepto", "correcta", "justificaciones", "ojo", "revisar") if k in q}
 BLOQUES = [("fuentes", "Fuentes del Derecho"), ("interesados", "Interesados y representación (arts. 1 a 12)"),
            ("actividad", "Actividad de las Administraciones y silencio (arts. 13 a 28)"),
            ("plazos", "Términos y plazos (arts. 29 a 33)"), ("actos", "Actos y notificación (arts. 34 a 46)"),

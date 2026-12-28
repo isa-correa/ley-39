@@ -1,0 +1,264 @@
+{
+ "id": "and25a2",
+ "oposicion": "Junta de Andalucía · Gestión Administrativa A2 (promoción interna) · OEP 2024",
+ "test": "Junta de Andalucía, Cuerpo de Gestión Administrativa A2.1100, ejercicio de 21/9/2025 (parte teórica)",
+ "fuente": "Plantilla provisional, con la anulación de la pregunta 28 acordada por el tribunal.",
+ "url": "https://www.juntadeandalucia.es/",
+ "preguntas": [
+  {
+   "n": 42,
+   "enunciado": "Según lo recogido en el artículo 24.5 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público referente a la recusación, indique la afirmación correcta:",
+   "opciones": [
+    "Contra las resoluciones adoptadas en materia de recusación no cabe interponer recurso.",
+    "Si el recusado niega la causa de recusación, el superior resolverá en el plazo de cinco días.",
+    "La recusación solo podrá promoverse por los interesados en el inicio del procedimiento."
+   ],
+   "bloque": "organos",
+   "precepto": "Art. 24.5 de la Ley 40/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 24.5** dice que contra las resoluciones adoptadas en materia de recusación no cabe recurso, sin perjuicio de alegarla al recurrir el acto que ponga fin al procedimiento.",
+    "No. Si el recusado niega la causa, el superior resuelve en **tres días**, no en cinco (**art. 24.4**).",
+    "No. La recusación puede promoverse en **cualquier momento** de la tramitación, no solo al inicio (**art. 24.1**)."
+   ]
+  },
+  {
+   "n": 44,
+   "enunciado": "Según el artículo 21.3 de la Ley 39/2015 de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, cuando las normas reguladoras de los procedimientos no fijen el plazo máximo en el que debe notificarse la resolución expresa, este se contará:",
+   "opciones": [
+    "Desde la fecha de notificación del acuerdo de Inicio.",
+    "En los iniciados a solicitud del interesado desde la fecha de solicitud.",
+    "En los iniciados de oficio, desde la fecha del acuerdo de iniciación."
+   ],
+   "bloque": "actividad",
+   "precepto": "Art. 21.3 de la Ley 39/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. En los procedimientos de oficio el plazo se cuenta desde la fecha del **acuerdo de iniciación**, no desde su notificación (**art. 21.3.a**).",
+    "No. En los iniciados a solicitud el plazo se cuenta desde la fecha en que la solicitud **entra en el registro electrónico** del órgano competente (**art. 21.3.b**), no desde la fecha de la solicitud.",
+    "Es esta. El **art. 21.3.a)** dice que el plazo supletorio de tres meses se cuenta, en los procedimientos iniciados de oficio, desde la fecha del acuerdo de iniciación."
+   ]
+  },
+  {
+   "n": 46,
+   "enunciado": "Según el artículo 56.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, iniciado el procedimiento, las medidas provisionales que se estimen oportunas para asegurar la eficacia de la resolución que pudiera recaer, se adoptarán de acuerdo con los principios de:",
+   "opciones": [
+    "Proporcionalidad, efectividad y menor onerosidad.",
+    "Proporcionalidad, efectividad y simplificación.",
+    "Proporcionalidad, equidad y efectividad."
+   ],
+   "bloque": "iniciacion",
+   "precepto": "Art. 56.1 de la Ley 39/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 56.1** dice que las medidas provisionales se adoptan de acuerdo con los principios de proporcionalidad, efectividad y menor onerosidad.",
+    "No. “Simplificación” no es uno de los principios del **art. 56.1**: el tercero es la menor onerosidad.",
+    "No. “Equidad” no es uno de los principios del **art. 56.1**: los tres son proporcionalidad, efectividad y menor onerosidad."
+   ]
+  },
+  {
+   "n": 63,
+   "enunciado": "Quedan excluidos del ámbito de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014, según artículo 6.3 de la misma:",
+   "opciones": [
+    "Los contratos en los casos en que el contratista obtenga algún tipo de beneficio económico, ya sea de forma directa o indirecta, que celebren las Universidades Públicas.",
+    "Los contratos en los casos en que el contratista obtenga algún tipo de beneficio económico, ya sea de forma directa o indirecta, que celebren las Entidades Gestoras y los Servicios Comunes de la Seguridad Social.",
+    "Las encomiendas de gestión reguladas en la legislación vigente en materia de régimen jurídico del sector público."
+   ],
+   "bloque": "lcsp-general",
+   "precepto": "Art. 6.3 de la Ley 9/2017 (LCSP)",
+   "correcta": 2,
+   "justificaciones": [
+    "No. Si el contratista obtiene un beneficio económico, ya hay un contrato, y la exclusión del **art. 6.1** solo alcanza a convenios cuyo contenido no esté comprendido en el de los contratos de la ley.",
+    "No. Es el mismo error: un contrato con beneficio económico para el contratista no queda excluido por ser de las entidades gestoras de la Seguridad Social (**art. 6.1**).",
+    "Es esta. El **art. 6.3** excluye del ámbito de la ley las encomiendas de gestión reguladas en la legislación de régimen jurídico del sector público."
+   ]
+  },
+  {
+   "n": 64,
+   "enunciado": "De conformidad con el artículo 159.2 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014, en el procedimiento abierto simplificado:",
+   "opciones": [
+    "El anuncio de licitación del contrato únicamente precisará de publicación en el perfil de contratante del órgano de contratación. Toda la documentación necesaria para la presentación de la oferta tiene que estar disponible por medios electrónicos desde el día de la publicación del anuncio en dicho perfil de contratante.",
+    "El anuncio de licitación del contrato únicamente precisará de publicación en el perfil de contratante del órgano de contratación. Toda la documentación necesaria para la presentación de la oferta tiene que estar disponible por medios electrónicos desde el siguiente a la publicación en el perfil de contratante del anuncio de licitación.",
+    "El anuncio de licitación del contrato no precisará de publicación en el perfil de contratante del órgano de contratación."
+   ],
+   "bloque": "lcsp-adjudicacion",
+   "precepto": "Art. 159.2 de la Ley 9/2017 (LCSP)",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 159.2** dice que en el procedimiento abierto simplificado el anuncio solo se publica en el perfil de contratante, y que toda la documentación debe estar disponible por medios electrónicos desde el día de esa publicación.",
+    "No. La documentación debe estar disponible desde **el día de la publicación**, no desde el día siguiente (**art. 159.2**).",
+    "No. El anuncio **sí** se publica, en el perfil de contratante del órgano de contratación (**art. 159.2**)."
+   ]
+  },
+  {
+   "n": 65,
+   "enunciado": "En relación a las garantías exigibles en los contratos celebrados con las Administraciones Públicas, el artículo 107.3 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014, especifica que cuando el precio del contrato se formule en función de precios unitarios, el importe de la garantía a constituir se fijará atendiendo:",
+   "opciones": [
+    "Al importe de adjudicación, IVA incluido.",
+    "Al presupuesto base de licitación, IVA incluido.",
+    "Al presupuesto base de licitación, IVA excluido."
+   ],
+   "bloque": "lcsp-preparacion",
+   "precepto": "Art. 107.3 de la Ley 9/2017 (LCSP)",
+   "correcta": 2,
+   "justificaciones": [
+    "No. Cuando el precio se formula por precios unitarios, la garantía se fija sobre el presupuesto base de licitación, no sobre el importe de adjudicación (**art. 107.3**).",
+    "No. Es el presupuesto base de licitación, pero con el IVA **excluido**, no incluido (**art. 107.3**).",
+    "Es esta. El **art. 107.3** fija la garantía atendiendo al presupuesto base de licitación, IVA excluido."
+   ]
+  },
+  {
+   "n": 66,
+   "enunciado": "De conformidad con el artículo 63.3 a) de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014, en el caso de información relativa a los contratos de suministro por procedimiento abierto, deberá publicarse en el Perfil de contratante al menos:",
+   "opciones": [
+    "La memoria justificativa del contrato, el pliego de cláusulas administrativas particulares, el pliego de prescripciones técnicas y el documento de aprobación del expediente.",
+    "La memoria justificativa del contrato, el pliego de cláusulas administrativas particulares y el pliego de prescripciones técnicas.",
+    "La memoria justificativa del contrato, el pliego de cláusulas administrativas particulares, el pliego de prescripciones técnicas y el informe de insuficiencia de medios."
+   ],
+   "bloque": "lcsp-preparacion",
+   "precepto": "Art. 63.3.a) de la Ley 9/2017 (LCSP)",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 63.3.a)** exige publicar en el perfil de contratante, al menos, la memoria justificativa, los pliegos de cláusulas administrativas y de prescripciones técnicas y el documento de aprobación del expediente.",
+    "No. Le falta el documento de aprobación del expediente, que sí exige el **art. 63.3.a**.",
+    "No. El informe de insuficiencia de medios solo se publica en los contratos de **servicios** (**art. 63.3.a**). Aquí es un contrato de suministro."
+   ]
+  },
+  {
+   "n": 67,
+   "enunciado": "Exceptuando como causa de resolución de un contrato el impago, durante la ejecución del contrato, de los salarios por parte del contratista a los trabajadores que estuvieran participando en la misma, el artículo 212.1 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014, indica que la resolución de contrato se acordará por el órgano de contratación:",
+   "opciones": [
+    "Exclusivamente de oficio.",
+    "De oficio o a instancia del contratista.",
+    "Solamente a instancia del contratista."
+   ],
+   "bloque": "lcsp-ejecucion",
+   "precepto": "Art. 212.1 de la Ley 9/2017 (LCSP)",
+   "correcta": 1,
+   "justificaciones": [
+    "No. No es solo de oficio: también puede acordarse a instancia del contratista (**art. 212.1**).",
+    "Es esta. El **art. 212.1** dice que la resolución del contrato se acordará por el órgano de contratación de oficio o a instancia del contratista, en su caso.",
+    "No. No es solo a instancia del contratista: también de oficio (**art. 212.1**)."
+   ]
+  },
+  {
+   "n": 79,
+   "enunciado": "De conformidad con el artículo 159.3 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014, en el procedimiento abierto simplificado:",
+   "opciones": [
+    "El plazo para la presentación de proposiciones no podrá ser inferior a quince días a contar desde el siguiente a la publicación en el perfil de contratante del anuncio de licitación. En los contratos de obras el plazo será como mínimo de veinte días.",
+    "El plazo para la presentación de proposiciones no podrá ser inferior a diez días a contar desde el siguiente a la publicación en el perfil de contratante del anuncio de licitación. En los contratos de obras el plazo será como mínimo de quince días.",
+    "El plazo para la presentación de proposiciones no podrá ser inferior a diez días a contar desde el día de la publicación en el perfil de contratante del anuncio de licitación. En los contratos de obras el plazo será como mínimo de quince días."
+   ],
+   "bloque": "lcsp-adjudicacion",
+   "precepto": "Art. 159.3 de la Ley 9/2017 (LCSP)",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 159.3** fija un plazo mínimo de presentación de proposiciones de quince días desde el siguiente a la publicación del anuncio, y de veinte días en los contratos de obras.",
+    "No. Los mínimos son quince días (veinte en obras), no diez (quince en obras) (**art. 159.3**).",
+    "No. Los mínimos no son diez y quince días, sino quince y veinte. Además, el plazo se cuenta desde el **siguiente** a la publicación, no desde el mismo día (**art. 159.3**)."
+   ]
+  },
+  {
+   "n": 84,
+   "enunciado": "El artículo 112.3 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, establece que los recursos contra un acto administrativo que se funden únicamente en la nulidad de alguna disposición administrativa de carácter general:",
+   "opciones": [
+    "Sólo podrán interponerse en vía contencioso administrativa.",
+    "Podrán interponerse directamente ante el órgano que dictó dicha disposición.",
+    "Deberán interponerse únicamente ante el órgano superior jerárquico del que dictó dicha disposición."
+   ],
+   "bloque": "recursos",
+   "precepto": "Art. 112.3 de la Ley 39/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. Esos recursos pueden interponerse directamente ante el órgano que dictó la disposición (**art. 112.3**), no solo en vía contencioso-administrativa.",
+    "Es esta. El **art. 112.3** dice que los recursos contra un acto que se funden únicamente en la nulidad de una disposición general pueden interponerse directamente ante el órgano que dictó dicha disposición.",
+    "No. Se interponen ante el órgano que dictó la disposición, no ante su superior jerárquico (**art. 112.3**)."
+   ]
+  },
+  {
+   "n": 85,
+   "enunciado": "De acuerdo con lo establecido en el artículo 114.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, ponen fin a la vía administrativa:",
+   "opciones": [
+    "Los acuerdos, pactos, convenios o contratos que no tengan la consideración de finalizadores del procedimiento.",
+    "La resolución administrativa de los procedimientos de responsabilidad patrimonial, cualquiera que sea el tipo de relación, pública o privada, de que derive.",
+    "La resolución de los procedimientos en materia de subvenciones a los que se refiere el artículo 90.4 de dicha ley."
+   ],
+   "bloque": "recursos",
+   "precepto": "Art. 114.1.e) de la Ley 39/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. Ponen fin a la vía administrativa los acuerdos, pactos, convenios o contratos que **sí** tengan la consideración de finalizadores del procedimiento (**art. 114.1.d**).",
+    "Es esta. El **art. 114.1.e)** dice que ponen fin a la vía administrativa las resoluciones de los procedimientos de responsabilidad patrimonial, sea cual sea el tipo de relación, pública o privada, de que deriven.",
+    "No. La referencia al art. 90.4 es a los procedimientos complementarios en materia **sancionadora** (**art. 114.1.f**), no a las subvenciones."
+   ]
+  },
+  {
+   "n": 86,
+   "enunciado": "El artículo 126.2 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, establece que el órgano al que corresponde conocer del recurso extraordinario de revisión debe pronunciarse:",
+   "opciones": [
+    "Sólo sobre la procedencia del recurso interpuesto por el interesado.",
+    "No sólo sobre la procedencia del recurso, sino también, en su caso, sobre el fondo de la cuestión resuelta por el acto recurrido.",
+    "Sólo sobre el fondo de la cuestión resuelta por el acto recurrido."
+   ],
+   "bloque": "recursos",
+   "precepto": "Art. 126.2 de la Ley 39/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. El órgano debe pronunciarse también sobre el fondo (**art. 126.2**), no solo sobre la procedencia del recurso.",
+    "Es esta. El **art. 126.2** dice que el órgano que conoce del recurso extraordinario de revisión debe pronunciarse no solo sobre la procedencia del recurso, sino también, en su caso, sobre el fondo de la cuestión resuelta por el acto recurrido.",
+    "No. Debe pronunciarse sobre la procedencia **y**, en su caso, sobre el fondo (**art. 126.2**)."
+   ]
+  },
+  {
+   "n": 87,
+   "enunciado": "De acuerdo con lo establecido en el artículo 118.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, en relación a la audiencia de los interesados, cuando hayan de tenerse en cuenta nuevos hechos o documentos no recogidos en el expediente originario:",
+   "opciones": [
+    "Se pondrán de manifiesto a los interesados para que, en un plazo máximo de veinte días hábiles, formulen las alegaciones y presenten los documentos y justificantes que estimen procedentes.",
+    "Se pondrán de manifiesto a los interesados para que, en un plazo no inferior a diez días ni superior a quince, formulen las alegaciones y presenten los documentos y justificantes que estimen procedentes.",
+    "Se pondrán de manifiesto a los interesados para que en un plazo máximo de cinco días hábiles formulen las alegaciones."
+   ],
+   "bloque": "recursos",
+   "precepto": "Art. 118.1 de la Ley 39/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. El plazo no es de veinte días hábiles máximo: es no inferior a diez ni superior a quince (**art. 118.1**).",
+    "Es esta. El **art. 118.1** dice que, si en un recurso hay que tener en cuenta nuevos hechos o documentos no recogidos en el expediente originario, se ponen de manifiesto a los interesados para alegaciones en un plazo no inferior a diez días ni superior a quince.",
+    "No. No son cinco días hábiles: el plazo es de entre diez y quince días (**art. 118.1**)."
+   ]
+  },
+  {
+   "n": 93,
+   "enunciado": "De acuerdo con el artículo 25.2 de la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa, el recurso contra la inactividad de la Administración y contra sus actuaciones materiales que constituyan vía de hecho:",
+   "opciones": [
+    "Es admisible únicamente en relación con los actos presuntos que no pongan fin a la vía administrativa.",
+    "No se puede interponer.",
+    "Es admisible, en los términos establecidos en esta Ley."
+   ],
+   "bloque": "jca-proceso",
+   "precepto": "Art. 25.2 de la Ley 29/1998 (LJCA)",
+   "correcta": 2,
+   "justificaciones": [
+    "No. No se limita a los actos presuntos: el **art. 25.2** admite el recurso contra la inactividad de la Administración y contra las vías de hecho en los términos de la ley.",
+    "No. Sí se puede interponer: el **art. 25.2** lo admite expresamente.",
+    "Es esta. El **art. 25.2 LJCA** dice que también es admisible el recurso contra la inactividad de la Administración y contra sus actuaciones materiales que constituyan vía de hecho, en los términos establecidos en la ley."
+   ]
+  },
+  {
+   "n": 94,
+   "enunciado": "De acuerdo con el artículo 91.3 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, en los procedimientos en materia de responsabilidad patrimonial, ¿cuándo podrá entenderse que la resolución es contraria a la indemnización del particular?",
+   "opciones": [
+    "Transcurridos seis meses desde que se inició el procedimiento sin que haya recaído y se notifique resolución expresa o, en su caso, se haya formalizado el acuerdo.",
+    "En ningún caso dicha resolución podrá entenderse contraria a la indemnización del particular por el transcurso del plazo para resolver.",
+    "Transcurridos tres meses desde que se inició el procedimiento sin que haya recaído y se notifique resolución expresa o, en su caso, se haya formalizado el acuerdo."
+   ],
+   "bloque": "finalizacion",
+   "precepto": "Art. 91.3 de la Ley 39/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 91.3** dice que, pasados seis meses desde que se inició el procedimiento sin resolución expresa notificada (o acuerdo formalizado), podrá entenderse que la resolución es contraria a la indemnización.",
+    "No. Sí puede entenderse contraria a la indemnización por el transcurso del plazo: es el silencio desestimatorio del **art. 91.3**.",
+    "No. El plazo es de **seis** meses, no de tres (**art. 91.3**)."
+   ]
+  }
+ ]
+}

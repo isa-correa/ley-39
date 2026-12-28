@@ -1,0 +1,299 @@
+{
+ "id": "mad25pix",
+ "oposicion": "Comunidad de Madrid · Administrativo C1 (promoción interna) · 2026",
+ "test": "Comunidad de Madrid, Administrativo C1 promoción interna (Orden 1070/2025), llamamiento extraordinario",
+ "fuente": "Plantilla correctora provisional del tribunal. Respuestas contrastadas con el BOE.",
+ "url": "https://www.comunidad.madrid/",
+ "preguntas": [
+  {
+   "n": 7,
+   "enunciado": "Según el artículo 1.6 del Real Decreto de 24 de julio de 1889. por el que se publica el Código Civil:",
+   "opciones": [
+    "La jurisprudencia complementará el ordenamiento jurídico con la doctrina que, de modo reiterado, establezca el Tribunal Constitucional al interpretar y aplicar la ley, la costumbre y los principios generales del derecho.",
+    "La jurisprudencia complementará el ordenamiento jurídico con la doctrina que, de modo reiterado, establezca el Tribunal Supremo al interpretar y aplicar la ley, la costumbre y los principios generales del derecho.",
+    "La jurisprudencia complementará el ordenamiento jurídico con la doctrina que, de modo reiterado, establezca el Consejo General del Poder Judicial al interpretar y aplicar la ley, la costumbre y los principios generales del derecho."
+   ],
+   "bloque": "fuentes",
+   "precepto": "Art. 1.6 del Código Civil",
+   "correcta": 1,
+   "justificaciones": [
+    "No. La doctrina que complementa el ordenamiento es la del **Tribunal Supremo**, no la del Tribunal Constitucional (**art. 1.6 CC**).",
+    "Es esta. El **art. 1.6 del Código Civil** dice que la jurisprudencia complementará el ordenamiento jurídico con la doctrina que, de modo reiterado, establezca el Tribunal Supremo al interpretar y aplicar la ley, la costumbre y los principios generales del derecho.",
+    "No. El Consejo General del Poder Judicial es el órgano de gobierno de los jueces: no crea jurisprudencia (**art. 1.6 CC**)."
+   ]
+  },
+  {
+   "n": 8,
+   "enunciado": "De conformidad con el artículo 35.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, indique cuál de los siguientes actos NO será motivado:",
+   "opciones": [
+    "Los acuerdos de ampliación de plazos.",
+    "Los actos que se dicten en el ejercicio de potestades discrecionales.",
+    "Los actos favorables al interesado que mantengan el criterio seguido en actuaciones precedentes."
+   ],
+   "bloque": "actos",
+   "precepto": "Art. 35.1 de la Ley 39/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "Es verdadera, así que no se marca. Los acuerdos de ampliación de plazos se motivan (**art. 35.1.e**).",
+    "Es verdadera, así que no se marca. Los actos dictados en el ejercicio de potestades discrecionales se motivan (**art. 35.1.i**).",
+    "Esta es la falsa, y por eso es la que hay que marcar. El **art. 35.1.c)** obliga a motivar los actos que **se separen** del criterio seguido en actuaciones precedentes. Los que lo mantienen no están en la lista."
+   ]
+  },
+  {
+   "n": 9,
+   "enunciado": "De acuerdo con el artículo 49.2 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, señale la opción correcta, en relación con los límites a la extensión de la anulabilidad de los actos:",
+   "opciones": [
+    "La anulabilidad de un acto implicará la de los sucesivos en el procedimiento, aunque sean independientes del primero.",
+    "La realización de actuaciones administrativas fuera del tiempo establecido para ellas implicará la anulabilidad del acto, salvo cuando así lo imponga la naturaleza del término o plazo.",
+    "La anulabilidad en parte del acto administrativo no implicará la de las partes del mismo independientes de aquélla, salvo que la parte viciada sea de tal importancia que sin ella el acto administrativo no hubiera sido dictado."
+   ],
+   "bloque": "nulidad",
+   "precepto": "Art. 49.2 de la Ley 39/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. Al revés: la anulabilidad de un acto **no** implica la de los sucesivos que sean independientes del primero (**art. 49.1**).",
+    "No. Es del **art. 48.3**, y la regla es la contraria: la actuación fuera de tiempo solo implica anulabilidad cuando así lo imponga la naturaleza del término o plazo.",
+    "Es esta. El **art. 49.2** dice que la anulabilidad en parte de un acto no implica la de las partes independientes, salvo que la parte viciada sea de tal importancia que sin ella el acto no hubiera sido dictado."
+   ]
+  },
+  {
+   "n": 10,
+   "enunciado": "Conforme al artículo 5.4 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, es una forma de acreditar la representación ante las Administraciones Públicas:",
+   "opciones": [
+    "La realizada mediante apoderamiento apud acta efectuado por comparecencia electrónica en la correspondiente dirección electrónica.",
+    "La realizada mediante apoderamiento apud acta efectuado por comparecencia personal.",
+    "La realizada mediante inscripción de la representación en el Registro de Funcionarios Públicos Habilitados."
+   ],
+   "bloque": "interesados",
+   "precepto": "Art. 5.4 de la Ley 39/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. Casi: el apoderamiento apud acta por comparecencia electrónica se hace en la **sede electrónica** (**art. 5.4**), no en “la correspondiente dirección electrónica”. Es una palabra cambiada.",
+    "Es esta. El **art. 5.4** entiende acreditada la representación realizada mediante apoderamiento apud acta efectuado por comparecencia personal o por comparecencia electrónica en la sede electrónica, o mediante su inscripción en el registro electrónico de apoderamientos.",
+    "No. El **art. 5.4** habla del registro electrónico de **apoderamientos**, no de un “Registro de Funcionarios Públicos Habilitados”."
+   ]
+  },
+  {
+   "n": 11,
+   "enunciado": "Conforme al artículo 19.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común, la comparecencia de las personas ante las oficinas públicas, ya sea presencialmente o por medios electrónicos, solo será obligatoria:",
+   "opciones": [
+    "Cuando así esté previsto en una norma con rango de ley.",
+    "Cuando así esté previsto en la norma que regule el propio procedimiento.",
+    "Cuando así esté previsto por la Administración actuante."
+   ],
+   "bloque": "actividad",
+   "precepto": "Art. 19.1 de la Ley 39/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 19.1** dice que la comparecencia de las personas ante las oficinas públicas, presencial o electrónica, solo es obligatoria cuando así esté previsto en una norma con rango de ley.",
+    "No. No basta con la norma del propio procedimiento: tiene que ser una norma **con rango de ley** (**art. 19.1**).",
+    "No. La Administración no puede imponer la comparecencia por sí misma: hace falta una norma con rango de ley (**art. 19.1**)."
+   ]
+  },
+  {
+   "n": 12,
+   "enunciado": "Indique, de acuerdo con el artículo 70.4 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, cuáles de los siguientes documentos y actuaciones formarán parte de los expedientes administrativos:",
+   "opciones": [
+    "Todo aquello que tenga relación con el expediente y que sirva para su resolución, incluyendo todos los borradores, opiniones, resúmenes, comunicaciones e informes internos.",
+    "Informes, preceptivos y facultativos, solicitados antes de la resolución administrativa que ponga fin al procedimiento.",
+    "Únicamente las pruebas, informes facultativos, dictámenes y las notificaciones imprescindibles."
+   ],
+   "bloque": "instruccion",
+   "precepto": "Art. 70.4 de la Ley 39/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. Al revés: no forman parte del expediente los borradores, opiniones, resúmenes y comunicaciones e informes internos (**art. 70.4**).",
+    "Es esta. El **art. 70.4** deja entrar en el expediente los informes, preceptivos y facultativos, solicitados antes de la resolución que ponga fin al procedimiento.",
+    "No. La ley no limita el expediente a esa lista: lo forman los documentos, pruebas, dictámenes, informes, acuerdos y notificaciones que lo integren (**art. 70.2**), con las exclusiones del **art. 70.4**."
+   ]
+  },
+  {
+   "n": 13,
+   "enunciado": "De conformidad con el artículo 81.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, señale cuál de las respuestas siguientes es correcta, en relación con la solicitud de informes en los procedimientos de responsabilidad patrimonial:",
+   "opciones": [
+    "Cuando las indemnizaciones reclamadas sean de cuantía igual o superior a 30.000 euros, será preceptivo solicitar dictamen del Consejo de Estado o, en su caso, del órgano consultivo de la Comunidad Autónoma.",
+    "En el caso de reclamaciones por el funcionamiento anormal de la Administración de Justicia, será preceptivo el informe del Consejo General del Poder Judicial que será evacuado en el plazo máximo de tres meses.",
+    "Será preceptivo solicitar informe al servicio cuyo funcionamiento haya ocasionado la presunta lesión indemnizable, no pudiendo exceder de diez días el plazo de su emisión."
+   ],
+   "bloque": "instruccion",
+   "precepto": "Art. 81.1 de la Ley 39/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. El dictamen del Consejo de Estado es preceptivo a partir de **50.000 euros**, no de 30.000 (**art. 81.2**).",
+    "No. El informe del Consejo General del Poder Judicial se evacúa en el plazo máximo de **dos meses**, no de tres (**art. 81.3**).",
+    "Es esta. El **art. 81.1** dice que es preceptivo solicitar informe al servicio cuyo funcionamiento haya ocasionado la presunta lesión, sin que su emisión pueda exceder de diez días."
+   ]
+  },
+  {
+   "n": 14,
+   "enunciado": "Señale la respuesta correcta en relación con el recurso de alzada, según lo dispuesto en el artículo 122.2 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas:",
+   "opciones": [
+    "El plazo máximo para dictar y notificar la resolución será de tres meses. Transcurrido este plazo sin que recaiga resolución, se podrá entender estimado el recurso, salvo en el supuesto previsto en el artículo 24.1, tercer párrafo.",
+    "El plazo máximo para dictar y notificar la resolución será de tres meses. Transcurrido este plazo sin que recaiga resolución, se podrá entender desestimado el recurso, salvo en el supuesto previsto en el artículo 24.1, tercer párrafo.",
+    "El plazo máximo para dictar y notificar la resolución será de tres meses. Transcurrido este plazo sin que recaiga resolución, se podrá entender desistido el recurso, salvo en el supuesto previsto en el artículo 24.1, tercer párrafo."
+   ],
+   "bloque": "recursos",
+   "precepto": "Art. 122.2 de la Ley 39/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. En el recurso de alzada el silencio es **desestimatorio**, no estimatorio (**art. 122.2**), con la salvedad que cita el propio precepto.",
+    "Es esta. El **art. 122.2** dice que el plazo máximo para dictar y notificar la resolución del recurso de alzada es de tres meses, y que transcurrido sin resolución se puede entender desestimado, salvo en el supuesto del art. 24.1, párrafo tercero.",
+    "No. La falta de resolución no produce desistimiento: produce silencio, y en el recurso de alzada es desestimatorio (**art. 122.2**)."
+   ]
+  },
+  {
+   "n": 16,
+   "enunciado": "La exigencia de responsabilidad penal del personal al servicio de las Administraciones Públicas, de conformidad con el artículo 37.2 de la Ley 40/2015, de 1 de octubre de Régimen Jurídico del Sector Público:",
+   "opciones": [
+    "No podrá exigirse, si ya hubiese recaído previamente una resolución declaratoria de responsabilidad en vía administrativa.",
+    "Suspenderá los procedimientos de reconocimiento de responsabilidad patrimonial que se instruyan, incluso cuando la determinación de los hechos en el orden jurisdiccional penal sea necesaria para la fijación de la responsabilidad patrimonial.",
+    "No suspenderá los procedimientos de reconocimiento de responsabilidad patrimonial que se instruyan, salvo que la determinación de los hechos en el orden jurisdiccional penal sea necesaria para la fijación de la responsabilidad patrimonial."
+   ],
+   "bloque": "responsabilidad",
+   "precepto": "Art. 37.2 de la Ley 40/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. El **art. 37.2** no condiciona la responsabilidad penal a que no haya resolución previa en vía administrativa: lo que dice es que su exigencia no suspende los procedimientos de responsabilidad patrimonial.",
+    "No. La regla es la contraria: la responsabilidad penal **no suspende** los procedimientos de responsabilidad patrimonial, salvo que los hechos penales sean necesarios para fijarla (**art. 37.2**).",
+    "Es esta. El **art. 37.2** dice que la exigencia de responsabilidad penal al personal de las Administraciones no suspende los procedimientos de responsabilidad patrimonial, salvo que la determinación de los hechos en el orden penal sea necesaria para fijarla."
+   ]
+  },
+  {
+   "n": 17,
+   "enunciado": "De conformidad con el artículo 65.2 de la Ley 39/2015, de 1 de octubre, de Procedimiento Administrativo Común de las Administraciones Públicas, los procedimientos de responsabilidad patrimonial:",
+   "opciones": [
+    "Se iniciarán siempre de oficio por acuerdo del órgano competente y establecerán la debida separación entre la fase instructora y la sancionadora.",
+    "El procedimiento iniciado de oficio se instruirá, aunque los particulares presuntamente lesionados no se personen en el plazo establecido.",
+    "El acuerdo de iniciación del procedimiento se notificará a los particulares presuntamente lesionados, concediéndoles un plazo de veinte días para que formulen cuantas alegaciones estimen conveniente a su derecho."
+   ],
+   "bloque": "iniciacion",
+   "precepto": "Art. 65.2 de la Ley 39/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. La separación entre fase instructora y sancionadora es propia de los procedimientos sancionadores, no de los de responsabilidad patrimonial. Y estos pueden iniciarse de oficio **o** a solicitud.",
+    "Es esta. El **art. 65.2** dice que el procedimiento de responsabilidad patrimonial iniciado de oficio se instruirá aunque los particulares presuntamente lesionados no se personen en el plazo establecido.",
+    "No. El plazo que se da a los particulares es de **diez días**, no de veinte (**art. 65.2**)."
+   ]
+  },
+  {
+   "n": 18,
+   "enunciado": "Conforme al artículo 27.4 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, relativo al principio de tipicidad:",
+   "opciones": [
+    "Las disposiciones reglamentarias de desarrollo no podrán introducir especificaciones o graduaciones al cuadro de las infracciones o sanciones establecidas legalmente.",
+    "Las infracciones administrativas se clasificarán por la Ley en leves, graves y muy graves y serán susceptibles de aplicación analógica, cuando contribuyan a la más correcta identificación de las conductas o a la más precisa determinación de las sanciones correspondientes, sin constituir nuevas infracciones o sanciones, ni alterar la naturaleza o límites de las que la Ley contempla.",
+    "Las normas definidoras de infracciones y sanciones no serán susceptibles de aplicación analógica."
+   ],
+   "bloque": "responsabilidad",
+   "precepto": "Art. 27.4 de la Ley 40/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. Las disposiciones reglamentarias de desarrollo **sí** pueden introducir especificaciones o graduaciones al cuadro de infracciones y sanciones, con límites (**art. 27.3**).",
+    "No. Las infracciones se clasifican por la ley en leves, graves y muy graves (**art. 27.1**), pero las normas sancionadoras **no** admiten aplicación analógica (**art. 27.4**). Esta opción lo dice al revés.",
+    "Es esta. El **art. 27.4** dice que las normas definidoras de infracciones y sanciones no son susceptibles de aplicación analógica."
+   ]
+  },
+  {
+   "n": 19,
+   "enunciado": "De conformidad con artículo 64.1 de la Ley 39/2015, de 1 de octubre, de Procedimiento Administrativo Común de las Administraciones Públicas, relativo al acuerdo de iniciación en los procedimientos de naturaleza sancionadora:",
+   "opciones": [
+    "Se podrán iniciar nuevos procedimientos de carácter sancionador por hechos o conductas tipificadas como infracciones en cuya comisión el infractor persista de forma continuada, aunque no haya recaído una primera resolución sancionadora, con carácter ejecutivo.",
+    "Los procedimientos de naturaleza sancionadora se iniciarán siempre de oficio por denuncia, o a instancia de parte.",
+    "El acuerdo de iniciación se comunicará al instructor del procedimiento, con traslado de cuantas actuaciones existan al respecto, y se notificará a los interesados, entendiendo en todo caso por tal al inculpado."
+   ],
+   "bloque": "iniciacion",
+   "precepto": "Art. 64.1 de la Ley 39/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. Es lo contrario de lo que dice el **art. 63.3**: no se pueden iniciar nuevos procedimientos por conductas que el infractor mantiene de forma continuada mientras no haya recaído una primera resolución sancionadora ejecutiva.",
+    "No. Los procedimientos sancionadores se inician **siempre de oficio** (**art. 63.1**). La denuncia solo pone los hechos en conocimiento de la Administración.",
+    "Es esta. El **art. 64.1** dice que el acuerdo de iniciación se comunica al instructor, con traslado de las actuaciones, y se notifica a los interesados, entendiendo en todo caso por tal al inculpado."
+   ]
+  },
+  {
+   "n": 22,
+   "enunciado": "En atención a lo dispuesto al artículo 21.1 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014, están sujetos a regulación armonizada los contratos de suministro cuyo valor estimado sea igual o superior a las siguientes cantidades:",
+   "opciones": [
+    "140.000 euros, cuando los contratos hayan de ser adjudicados por la Administración General del Estado, sus Organismos Autónomos, o las Entidades Gestoras y Servicios Comunes de la Seguridad Social.",
+    "215.000 euros, cuando los contratos hayan de adjudicarse por entidades del sector público distintas a la Administración General del Estado, sus Organismos Autónomos o las Entidades Gestoras y Servicios Comunes de la Seguridad Social.",
+    "750.000 euros, cuando se trate de contratos que tengan por objeto los servicios sociales y otros servicios específicos enumerados en el anexo IV."
+   ],
+   "bloque": "lcsp-general",
+   "precepto": "Art. 21.1 de la Ley 9/2017 (LCSP)",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 21.1.a)** fija en 140.000 euros el umbral de regulación armonizada de los suministros adjudicados por la Administración General del Estado, sus organismos autónomos y las entidades gestoras y servicios comunes de la Seguridad Social.",
+    "No. Para el resto de entidades el umbral es de **216.000 euros**, no de 215.000 (**art. 21.1.b**).",
+    "No. Los 750.000 euros son el umbral de los servicios sociales y otros servicios específicos del anexo IV (**art. 22.1.c**), no de los suministros."
+   ],
+   "ojo": "Los umbrales europeos se revisan cada dos años. La pregunta se contesta con las cifras que recoge el texto de la ley: 140.000 y 216.000."
+  },
+  {
+   "n": 23,
+   "enunciado": "De conformidad con lo regulado en el artículo 71.1 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014, no podrán contratar con las entidades previstas en el artículo 3 de dicha Ley con los efectos establecidos en el artículo 73, las personas en quienes concurra la siguiente circunstancia:",
+   "opciones": [
+    "No hallarse al corriente en el cumplimiento de las obligaciones tributarias o de la Seguridad Social impuestas por las disposiciones vigentes, en los términos que reglamentariamente se determinen.",
+    "Haber sido sancionado con carácter firme por cualquier infracción en materia profesional que ponga en entredicho su integridad de disciplina de mercado, de falseamiento de la competencia, de integración laboral y de igualdad de oportunidades y no discriminación de las personas con discapacidad, o de extranjería, de conformidad con lo establecido en la normativa vigente.",
+    "Estar afectado por una prohibición de contratar impuesta en virtud de sanción administrativa no firme, con arreglo a lo previsto en la Ley 38/2003, de 17 de noviembre, General de Subvenciones, o en la Ley 58/2003, de 17 de diciembre, General Tributaria."
+   ],
+   "bloque": "lcsp-preparacion",
+   "precepto": "Art. 71.1.d) de la Ley 9/2017 (LCSP)",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 71.1.d)** impide contratar con el sector público a quien no esté al corriente en el cumplimiento de sus obligaciones tributarias o de Seguridad Social, en los términos que reglamentariamente se determinen.",
+    "No. Casi: el **art. 71.1.b)** habla de sanción firme por infracción **grave** en materia profesional, de disciplina de mercado y similares, no de “cualquier infracción”.",
+    "No. La prohibición del **art. 71.1.f)** exige una sanción administrativa **firme**, no una sanción no firme."
+   ]
+  },
+  {
+   "n": 56,
+   "enunciado": "Según indica el artículo 96.6 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, durante la tramitación de un procedimiento administrativo tramitado de manera simplificada, en los casos en que sea preceptivo, desde que se solicite el Dictamen del Consejo de Estado u órgano equivalente de la Comunidad Autónoma, hasta que éste sea emitido:",
+   "opciones": [
+    "Se podrá suspender el plazo para resolver, por el tiempo que medie entre la petición, que deberá comunicarse a los interesados, y la recepción del Dictamen. Este plazo de suspensión no podrá exceder en ningún caso de dos meses.",
+    "Se producirá la suspensión automática del plazo para resolver.",
+    "En caso de no recibirse el Dictamen en el plazo de treinta días, proseguirá el procedimiento."
+   ],
+   "bloque": "finalizacion",
+   "precepto": "Art. 96.6.g) de la Ley 39/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. No es una posibilidad: la suspensión es **automática** desde que se solicita el dictamen hasta que se emite (**art. 96.6.g**), y no se fija ese tope de dos meses.",
+    "Es esta. El **art. 96.6.g)** dice que, desde que se solicita el dictamen del Consejo de Estado u órgano equivalente hasta que se emite, se produce la suspensión automática del plazo para resolver.",
+    "No. La regla de que, si no se recibe el informe en el plazo, el procedimiento prosigue es de los informes preceptivos (**art. 22.1.d**, con tope de tres meses), no de la tramitación simplificada."
+   ]
+  },
+  {
+   "n": 58,
+   "enunciado": "Conforme el artículo 91.3 de la Ley 39/2015, de 1 de octubre, de Régimen Jurídico de las Administraciones Públicas, relativo a las especialidades de la resolución en los procedimientos en materia de responsabilidad patrimonial:",
+   "opciones": [
+    "Transcurridos seis meses desde que se inició el procedimiento sin que haya recaído y se notifique resolución expresa o, en su caso, se haya formalizado el acuerdo, podrá entenderse que la resolución es contraria a la indemnización del particular",
+    "Transcurridos tres meses desde que se inició el procedimiento sin que haya recaído y se notifique resolución expresa o, en su caso, se haya formalizado el acuerdo, podrá entenderse que la resolución es contraria a la indemnización del particular",
+    "Transcurridos nueve meses desde que se inició el procedimiento sin que haya recaído y se notifique resolución expresa o, en su caso, se haya formalizado el acuerdo, podrá entenderse que la resolución es contraria a la indemnización del particular"
+   ],
+   "bloque": "finalizacion",
+   "precepto": "Art. 91.3 de la Ley 39/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 91.3** dice que, pasados seis meses desde que se inició el procedimiento sin resolución expresa notificada (o acuerdo formalizado), podrá entenderse que la resolución es contraria a la indemnización del particular.",
+    "No. El plazo es de **seis** meses, no de tres (**art. 91.3**).",
+    "No. El plazo es de **seis** meses, no de nueve (**art. 91.3**)."
+   ]
+  },
+  {
+   "n": 59,
+   "enunciado": "Según el artículo 89 de la Ley 39/2015, de 1 de octubre, de Régimen Jurídico de las Administraciones Públicas, el órgano instructor resolverá la finalización del procedimiento, con archivo de las actuaciones, sin que sea necesaria la formulación de la propuesta de resolución, cuando en la instrucción procedimiento se ponga de manifiesto que concurre alguna de las siguientes circunstancias:",
+   "opciones": [
+    "Cuando no exista o no se haya podido identificar a la persona o personas responsables o bien aparezcan exentos de responsabilidad.",
+    "Cuando los hechos probados constituyan, de modo manifiesto, infracción administrativa.",
+    "Cuando se concluyera, en cualquier momento, que no ha prescrito la infracción."
+   ],
+   "bloque": "finalizacion",
+   "precepto": "Art. 89.1.d) de la Ley 39/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 89.1.d)** permite al instructor archivar sin propuesta de resolución cuando no exista o no se haya podido identificar a los responsables, o estos aparezcan exentos de responsabilidad.",
+    "No. Si los hechos probados constituyen de modo manifiesto infracción, sigue habiendo propuesta de resolución. Lo que permite archivar es que **no** la constituyan de modo manifiesto (**art. 89.1.c**).",
+    "No. Se archiva cuando se concluya que la infracción **ha prescrito** (**art. 89.1.e**), no que no haya prescrito."
+   ]
+  }
+ ]
+}
