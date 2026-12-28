@@ -1,0 +1,522 @@
+{
+ "id": "alic24",
+ "oposicion": "Diputación de Alicante · Técnico Medio de Gestión (A2) · 2024",
+ "test": "Diputación de Alicante, concurso-oposición turno libre de 7 plazas de Técnico Medio de Gestión, primer ejercicio de 16/3/2024",
+ "fuente": "Plantilla de respuestas correctas del propio cuestionario (la pregunta 50 se anuló).",
+ "url": "https://sede.diputacionalicante.es/",
+ "preguntas": [
+  {
+   "n": 3,
+   "enunciado": "Que el establecimiento de sanciones pecuniarias deba prever que la comisión de las infracciones tipificadas no resulte más beneficioso para el infractor que el cumplimiento de las normas infringidas, se corresponde con el siguiente principio de la potestad sancionadora:",
+   "opciones": [
+    "Principio de legalidad",
+    "Principio de proporcionalidad",
+    "Principio de tipicidad",
+    "No se corresponde con ningún principio de la potestad sancionadora."
+   ],
+   "bloque": "responsabilidad",
+   "precepto": "Art. 29.2 de la Ley 40/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. El principio de legalidad (**art. 25**) exige que las infracciones y sanciones estén previstas por ley. No habla de que el infractor no salga ganando.",
+    "Es esta. El **art. 29.2 de la Ley 40/2015**, dentro del principio de proporcionalidad, dice que las sanciones pecuniarias deben prever que cometer la infracción no resulte más beneficioso que cumplir la norma.",
+    "No. El principio de tipicidad (**art. 27**) exige que las infracciones estén previstas como tales por una ley y se clasifiquen en leves, graves y muy graves.",
+    "No. Sí se corresponde con uno: el de proporcionalidad (**art. 29.2**)."
+   ]
+  },
+  {
+   "n": 4,
+   "enunciado": "Según el artículo 90.4 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, cuando las conductas sancionadas hubieran causado daños o perjuicios a las Administraciones y la cuantía destinada a indemnizar estos daños no hubiera quedado determinada en el expediente, se fijará:",
+   "opciones": [
+    "Mediante un procedimiento complementario, cuya resolución será inmediatamente ejecutiva, y será susceptible de terminación convencional, poniendo esta resolución del procedimiento fin a la vía administrativa.",
+    "Mediante un procedimiento complementario, cuya resolución no será inmediatamente ejecutiva, al considerándose este acto de trámite.",
+    "Mediante un procedimiento complementario, cuya resolución será inmediatamente ejecutiva, siendo susceptible de terminación convencional, pero, en este supuesto, la aceptación convencional de la resolución por el infractor implicará el reconocimiento voluntario de su responsabilidad.",
+    "Siempre deben quedar determinadas en el expediente, no pudiéndose exigir indemnización en caso contrario."
+   ],
+   "bloque": "finalizacion",
+   "precepto": "Art. 90.4 de la Ley 39/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 90.4** dice que, si los daños a la Administración no quedaron fijados en el expediente, se fijan en un procedimiento complementario, con resolución inmediatamente ejecutiva, susceptible de terminación convencional, y que pone fin a la vía administrativa.",
+    "No. La resolución de ese procedimiento complementario **sí** es inmediatamente ejecutiva y no es un acto de trámite: pone fin a la vía administrativa (**art. 90.4** y **art. 114.1.f**).",
+    "No. La terminación convencional **no** supone reconocer voluntariamente la responsabilidad. Eso sería otro supuesto, el del **art. 85**.",
+    "No. La ley prevé justamente que la cuantía pueda quedar sin fijar en el expediente y se determine después (**art. 90.4**)."
+   ]
+  },
+  {
+   "n": 6,
+   "enunciado": "Según el artículo 65 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas,",
+   "opciones": [
+    "Cuando las Administraciones Públicas decidan iniciar de oficio un procedimiento de responsabilidad patrimonial será necesario que no haya prescrito el derecho a la reclamación del interesado.",
+    "El acuerdo de iniciación de oficio del procedimiento se notificará a los particulares presuntamente lesionados, concediéndoles un plazo de quince días para que aporten cuantas alegaciones, documentos o información estimen conveniente a su derecho y propongan cuantas pruebas sean pertinentes para el reconocimiento del mismo.",
+    "El procedimiento iniciado de oficio se instruirá cuando los particulares presuntamente lesionados se personen en el plazo establecido.",
+    "Las Administraciones públicas no pueden iniciar de oficio el procedimiento de responsabilidad patrimonial al corresponder la acción al interesado."
+   ],
+   "bloque": "iniciacion",
+   "precepto": "Art. 65 de la Ley 39/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 65.1** dice que, si la Administración inicia de oficio un procedimiento de responsabilidad patrimonial, tiene que ser que no haya prescrito el derecho a reclamar del interesado.",
+    "No. El plazo es de **diez días**, no de quince (**art. 65.2**).",
+    "No. El procedimiento iniciado de oficio **se instruye aunque** los particulares no se personen (**art. 65.2**). Aquí dicen que solo si se personan.",
+    "No. Las Administraciones **sí** pueden iniciarlo de oficio (**art. 65.1**)."
+   ]
+  },
+  {
+   "n": 7,
+   "enunciado": "Según el artículo 3 de la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa, no corresponden al orden jurisdiccional contencioso-administrativo, las cuestiones que se susciten en relación con:",
+   "opciones": [
+    "La protección jurisdiccional de los derechos fundamentales, los elementos reglados y la determinación de las indemnizaciones que fueran procedentes, todo ello en relación con los actos del Gobierno o de los Consejos de Gobierno de las Comunidades Autónomas, cualquiera que fuese la naturaleza de dichos actos.",
+    "Los actos administrativos de control o fiscalización dictados por la Administración concedente, respecto de los dictados por los concesionarios de los servicios públicos que impliquen el ejercicio de potestades administrativas conferidas a los mismos, así como los actos de los propios concesionarios cuando puedan ser recurridos directamente ante este orden jurisdiccional de conformidad con la legislación sectorial correspondiente.",
+    "La responsabilidad patrimonial de las Administraciones públicas, cualquiera que sea la naturaleza de la actividad o el tipo de relación de que derive, no pudiendo ser demandadas aquellas por este motivo ante los órdenes jurisdiccionales civil o social, aun cuando en la producción del daño concurran con particulares o cuenten con un seguro de responsabilidad.",
+    "Los conflictos de jurisdicción entre los Juzgados y Tribunales y la Administración pública y los conflictos de atribuciones entre órganos de una misma Administración."
+   ],
+   "bloque": "jca-ambito",
+   "precepto": "Art. 3 de la Ley 29/1998 (LJCA)",
+   "correcta": 3,
+   "justificaciones": [
+    "No. Esa protección de derechos fundamentales sobre actos del Gobierno sí corresponde al orden contencioso (**art. 2.a**). El **art. 3** es la lista de lo que queda fuera.",
+    "No. Los actos de control dictados por la Administración concedente sobre los concesionarios sí corresponden al orden contencioso (**art. 2.d**).",
+    "No. La responsabilidad patrimonial de las Administraciones, sea cual sea el tipo de relación de que derive, sí se tramita en el orden contencioso (**art. 2.e**).",
+    "Es esta. El **art. 3.c)** excluye del orden contencioso los conflictos de jurisdicción entre Juzgados y Tribunales y la Administración, y los conflictos de atribuciones entre órganos de una misma Administración."
+   ]
+  },
+  {
+   "n": 8,
+   "enunciado": "Según el artículo 4 de la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa, la competencia del orden jurisdiccional contencioso-administrativo se extiende:",
+   "opciones": [
+    "Al conocimiento y decisión de las cuestiones prejudiciales e incidentales sólo pertenecientes al orden administrativo, directamente relacionadas con un recurso contencioso-administrativo, y según lo dispuesto en los Tratados internacionales, no produciendo efectos la decisión fuera del proceso en que se dicte.",
+    "Al conocimiento y decisión de las cuestiones prejudiciales e incidentales pertenecientes al orden administrativo, directamente relacionadas con un recurso contencioso- administrativo, y según lo dispuesto en los Tratados internacionales, produciendo efectos la decisión fuera del proceso en que se dicte.",
+    "Al conocimiento y decisión de las cuestiones prejudiciales e incidentales no pertenecientes al orden administrativo, directamente relacionadas con un recurso contencioso-administrativo, salvo las de carácter constitucional y penal y lo dispuesto en los Tratados internacionales, no produciendo efectos la decisión fuera del proceso en que se dicte y no vinculará al orden jurisdiccional correspondiente.",
+    "Ninguna de las anteriores es correcta."
+   ],
+   "bloque": "jca-ambito",
+   "precepto": "Art. 4 de la Ley 29/1998 (LJCA)",
+   "correcta": 2,
+   "justificaciones": [
+    "No. Las cuestiones prejudiciales que decide el orden contencioso son las **no** pertenecientes al orden administrativo, no las administrativas (**art. 4.1**).",
+    "No. Además de tener el mismo error en el tipo de cuestiones, la decisión **no** produce efectos fuera del proceso (**art. 4.2**).",
+    "Es esta. El **art. 4** extiende la competencia del orden contencioso a las cuestiones prejudiciales e incidentales no administrativas relacionadas con el recurso, salvo las constitucionales y penales, y la decisión no produce efectos fuera del proceso ni vincula al orden competente.",
+    "No. Hay una correcta, la tercera."
+   ]
+  },
+  {
+   "n": 9,
+   "enunciado": "La Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común, en relación a la tramitación electrónica del procedimiento administrativo",
+   "opciones": [
+    "Modifica la Ley 11/2007, de 22 de junio, de acceso electrónico de los ciudadanos a los Servicios Públicos",
+    "Contiene una regulación adicional a la Ley 11/2007, de 22 de junio, de acceso electrónico de los ciudadanos a los Servicios Públicos",
+    "Deroga la Ley 11/2007, de 22 de junio, de acceso electrónico de los ciudadanos a los Servicios Públicos",
+    "No afecta a la Ley 11/2007, de 22 de junio, de acceso electrónico de los ciudadanos a los Servicios Públicos, que se mantiene vigente"
+   ],
+   "bloque": "actividad",
+   "precepto": "Disposición derogatoria única de la Ley 39/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. No modifica la Ley 11/2007: la **deroga**.",
+    "No. No es una regulación adicional: la Ley 39/2015 sustituye a la Ley 11/2007 de acceso electrónico y la deja sin vigor.",
+    "Es esta. La **disposición derogatoria única de la Ley 39/2015** deroga expresamente la Ley 11/2007, de acceso electrónico de los ciudadanos a los Servicios Públicos.",
+    "No. Esa ley **no** se mantiene vigente: está derogada."
+   ]
+  },
+  {
+   "n": 10,
+   "enunciado": "Son procedimientos especiales según el Título V de la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa",
+   "opciones": [
+    "El procedimiento en los casos de suspensión administrativa previa de acuerdos, el procedimiento para la protección de los derechos fundamentales de la persona, el procedimiento de deslinde de términos municipales, el procedimiento para la garantía de la unidad de mercado, y la cuestión de ilegalidad.",
+    "El procedimiento en los casos de suspensión administrativa previa de acuerdos, el procedimiento para la protección de los derechos fundamentales de la persona, el procedimiento para la declaración judicial de extinción de partidos políticos, el procedimiento para la garantía de la unidad de mercado, y la cuestión de ilegalidad.",
+    "El procedimiento para la ejecución de sentencias, el procedimiento para la protección de los derechos fundamentales de la persona, el procedimiento para la creación de partidos políticos, y la cuestión de ilegalidad.",
+    "Ninguna de las anteriores es correcta."
+   ],
+   "bloque": "jca-proceso",
+   "precepto": "Título V de la Ley 29/1998 (LJCA)",
+   "correcta": 1,
+   "justificaciones": [
+    "No. El procedimiento de deslinde de términos municipales no es uno de los especiales del Título V. En su lugar está el de declaración judicial de extinción de partidos políticos.",
+    "Es esta. El **Título V de la LJCA** recoge la suspensión administrativa previa de acuerdos, la protección de derechos fundamentales, la declaración judicial de extinción de partidos políticos, la garantía de la unidad de mercado y la cuestión de ilegalidad.",
+    "No. La ejecución de sentencias va en el **Título IV**, y lo que existe es la **extinción** de partidos políticos, no su creación.",
+    "No. Hay una correcta, la segunda."
+   ]
+  },
+  {
+   "n": 14,
+   "enunciado": "Según el artículo 84 de la Ley 39/2015, de 1 de octubre, pondrán fin al procedimiento, entre otras",
+   "opciones": [
+    "La imposibilidad material de continuarlo por causas sobrevenidas.",
+    "La renuncia al derecho en que se funde la solicitud, en cualquier caso.",
+    "La recusación del instructor del procedimiento",
+    "La incoación de diligencias penales por un juez de instrucción en relación al procedimiento."
+   ],
+   "bloque": "finalizacion",
+   "precepto": "Art. 84 de la Ley 39/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 84.2** pone fin al procedimiento la imposibilidad material de continuarlo por causas sobrevenidas.",
+    "No. La renuncia pone fin al procedimiento solo si no está prohibida por el ordenamiento (**art. 84.1**), no “en cualquier caso”.",
+    "No. La recusación del instructor no figura entre las causas de terminación del **art. 84**: afecta a quién instruye, no a que el procedimiento acabe.",
+    "No. Las diligencias penales no son causa de terminación del **art. 84**."
+   ]
+  },
+  {
+   "n": 27,
+   "enunciado": "Conforme al artículo 25 de la Ley 39/2015, de 1 de octubre, en los procedimientos sancionadores, el vencimiento del plazo máximo establecido sin que se haya dictado y notificado resolución expresa",
+   "opciones": [
+    "Supondrá la desestimación de las alegaciones que en su caso se hubieran formulado por el interesado",
+    "Producirá la caducidad del procedimiento",
+    "Supondrá la estimación, por silencio administrativo, de las alegaciones que se hubieran formulado por el interesado",
+    "Producirá la prescripción de la infracción"
+   ],
+   "bloque": "actividad",
+   "precepto": "Art. 25.1.b) de la Ley 39/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. El vencimiento del plazo en un sancionador no desestima nada: provoca la **caducidad** (**art. 25.1.b**).",
+    "Es esta. El **art. 25.1.b)** dice que, en los procedimientos sancionadores o de intervención, el vencimiento del plazo sin resolución expresa produce la caducidad.",
+    "No. El silencio no estima alegaciones en un procedimiento iniciado de oficio sancionador: caduca (**art. 25.1.b**).",
+    "No. La prescripción de la infracción es otra figura (**art. 30 de la Ley 40/2015**). El **art. 25.1.b** habla de caducidad."
+   ]
+  },
+  {
+   "n": 34,
+   "enunciado": "¿Contra las disposiciones administrativas de carácter general se puede interponer recurso administrativo?",
+   "opciones": [
+    "Sí, en el plazo de un mes desde la publicación en el diario oficial correspondiente.",
+    "No, procede el requerimiento previo.",
+    "Solo el recurso extraordinario de revisión.",
+    "No, sin perjuicio del denominado recurso indirecto (recurso contra un acto administrativo que se funde únicamente en la nulidad de alguna disposición administrativa)."
+   ],
+   "bloque": "recursos",
+   "precepto": "Art. 112.3 de la Ley 39/2015",
+   "correcta": 3,
+   "justificaciones": [
+    "No. Contra las disposiciones administrativas de carácter general **no cabe** recurso en vía administrativa (**art. 112.3**), así que no hay plazo de un mes.",
+    "No. El requerimiento previo es un trámite para acudir a la vía contenciosa entre Administraciones, no sustituye a este recurso (**art. 44 LJCA**).",
+    "No. El recurso extraordinario de revisión es contra actos firmes y por causas tasadas (**art. 125**), no contra disposiciones generales.",
+    "Es esta. El **art. 112.3** dice que contra las disposiciones generales no cabe recurso administrativo, sin perjuicio del recurso indirecto: el que se funda únicamente en la nulidad de una disposición general contra un acto."
+   ]
+  },
+  {
+   "n": 40,
+   "enunciado": "Según la Ley 9/2017 de contratos del sector Publico los contratos de obra:",
+   "opciones": [
+    "Tendrán un plazo máximo de duración de cinco años.",
+    "Se referirán a obra completa, si bien podrán celebrar contratos de obras sin referirse a una obra completa cuando su ejecución tenga un plazo superior a cinco años y sean susceptibles de utilización independiente, en el sentido del uso general o del servicio, o puedan ser sustancialmente definidas.",
+    "Podrán contratarse obras definidas mediante proyectos independientes relativos a cada una de las partes de una obra completa, siempre que estas sean susceptibles de utilización independiente, en el sentido del uso general o del servicio, o puedan ser sustancialmente definidas y preceda autorización administrativa del órgano de contratación que funde la conveniencia de la referida contratación",
+    "Las respuestas a y c son correctas"
+   ],
+   "bloque": "lcsp-general",
+   "precepto": "Art. 13.3 de la Ley 9/2017 (LCSP)",
+   "correcta": 2,
+   "justificaciones": [
+    "No. Los contratos de obras no tienen ese plazo máximo de cinco años: eso es de suministros y servicios de prestación sucesiva (**art. 29.4**).",
+    "No. Los contratos de obras se refieren a obra completa, pero hay excepciones del **art. 30.4**, no por un plazo superior a cinco años.",
+    "Es esta. El **art. 13.3** permite contratar obras definidas mediante proyectos independientes de cada parte de una obra completa, si son susceptibles de utilización independiente o pueden definirse sustancialmente, y previa autorización administrativa del órgano de contratación.",
+    "No. La primera es falsa, así que “a y c” no vale."
+   ]
+  },
+  {
+   "n": 43,
+   "enunciado": "Los contratos que celebren los poderes adjudicadores:",
+   "opciones": [
+    "A excepción de los contratos menores y, de los contratos basados en un acuerdo marco y contratos de servicios , se perfeccionan con su formalización",
+    "A excepción de los contratos menores y de los contratos basados en un acuerdo marco y los contratos específicos en el marco de un sistema dinámico de adquisición se perfeccionan con su formalización",
+    "Los contratos basados en un acuerdo marco y los contratos de concesión se perfeccionan con su formalización",
+    "Ninguna respuesta es cierta"
+   ],
+   "bloque": "lcsp-disposiciones",
+   "precepto": "Art. 36 de la Ley 9/2017 (LCSP)",
+   "correcta": 1,
+   "justificaciones": [
+    "No. Los contratos de servicios sí se perfeccionan con la formalización. Las excepciones del **art. 36** son los menores, los basados en un acuerdo marco y los específicos de un sistema dinámico de adquisición.",
+    "Es esta. El **art. 36.1** dice que los contratos de los poderes adjudicadores se perfeccionan con su formalización, salvo los menores, los basados en un acuerdo marco y los específicos en el marco de un sistema dinámico de adquisición.",
+    "No. Los basados en un acuerdo marco se perfeccionan con su adjudicación (**art. 36.3**), no con la formalización.",
+    "No. Hay una correcta, la segunda."
+   ]
+  },
+  {
+   "n": 46,
+   "enunciado": "En los contratos de suministro la solvencia técnica de los empresarios deberá acreditarse :",
+   "opciones": [
+    "Indicación del personal técnico o unidades técnicas, integradas o no en la empresa, de los que se disponga para la ejecución del contrato, especialmente los encargados del control de calidad",
+    "Muestras, descripciones y fotografías de los productos a suministrar, cuya autenticidad pueda certificarse a petición de la entidad contratante",
+    "Las respuestas a y b no son ciertas",
+    "Las respuestas a y b son ciertas"
+   ],
+   "bloque": "lcsp-preparacion",
+   "precepto": "Art. 89.1 de la Ley 9/2017 (LCSP)",
+   "correcta": 3,
+   "justificaciones": [
+    "No es la que se busca. Es verdadera (indicación del personal técnico, **art. 89.1.b**), pero también lo es la b, así que la respuesta es la que reúne las dos.",
+    "No es la que se busca. Es verdadera (muestras, descripciones y fotografías, **art. 89.1.d**), pero también lo es la a.",
+    "No. Dice que ninguna de las dos es cierta, y las dos están entre los medios del **art. 89.1**.",
+    "Es esta. El **art. 89.1** admite, a elección del órgano de contratación, tanto la indicación del personal técnico o unidades técnicas como las muestras, descripciones y fotografías de los productos."
+   ]
+  },
+  {
+   "n": 47,
+   "enunciado": "Es un contrato de suministros",
+   "opciones": [
+    "Los contratos relativos a propiedades incorporales o valores negociables.",
+    "Los que tengan por objeto la adquisición y el arrendamiento de equipos y sistemas de telecomunicaciones o para el tratamiento de la información, sus dispositivos y programas.",
+    "Los contratos de adquisición de programas de ordenador desarrollados a medida.",
+    "Las respuestas b y c son ciertas ."
+   ],
+   "bloque": "lcsp-general",
+   "precepto": "Art. 16.3.b) de la Ley 9/2017 (LCSP)",
+   "correcta": 1,
+   "justificaciones": [
+    "No. Los contratos relativos a propiedades incorporales o valores negociables **no** son de suministro (**art. 16.2**).",
+    "Es esta. El **art. 16.3.b)** considera de suministro la adquisición y el arrendamiento de equipos y sistemas de telecomunicaciones o de tratamiento de la información, sus dispositivos y programas.",
+    "No. Los programas de ordenador desarrollados a medida se consideran contratos de **servicios** (**art. 16.3.b**).",
+    "No. La c es falsa, así que “b y c” no vale."
+   ]
+  },
+  {
+   "n": 48,
+   "enunciado": "Los contratos de las Administraciones Públicas podrán modificarse durante su vigencia",
+   "opciones": [
+    "Cuando la alteración en su cuantía que no exceda, aislada o conjuntamente con otras modificaciones acordadas del 50 por ciento de su precio inicial, IVA excluido, cuando en los pliegos de cláusulas administrativas particulares se hubiere advertido expresamente de esta posibilidad.",
+    "Hasta un máximo del veinte por ciento del precio inicial cuando en los pliegos de cláusulas administrativas particulares se hubiere advertido expresamente de esta posibilidad.",
+    "Cuando la alteración en su cuantía que no exceda, aislada o conjuntamente con otras modificaciones acordadas del 20 por ciento de su precio inicial, IVA incluido.",
+    "Hasta un máximo del cincuenta por ciento del precio inicial cuando en los pliegos de cláusulas administrativas particulares se hubiere advertido expresamente de esta posibilidad"
+   ],
+   "bloque": "lcsp-ejecucion",
+   "precepto": "Art. 204.1 de la Ley 9/2017 (LCSP)",
+   "correcta": 1,
+   "justificaciones": [
+    "No. El límite es del **veinte por ciento**, no del cincuenta (**art. 204.1**).",
+    "Es esta. El **art. 204.1** permite modificar los contratos de las Administraciones, hasta un máximo del veinte por ciento del precio inicial, cuando el pliego lo haya advertido expresamente.",
+    "No. Falta la advertencia expresa en el pliego, y el precio se mide **IVA excluido**, no incluido (**art. 204.1**).",
+    "No. El máximo es el veinte por ciento, no el cincuenta (**art. 204.1**)."
+   ]
+  },
+  {
+   "n": 49,
+   "enunciado": "En los contratos del sector público:",
+   "opciones": [
+    "Podrán incluirse cualesquiera pactos, cláusulas y condiciones, siempre que no sean contrarios al interés público, y sean convenidos entre las partes .",
+    "No podrán incluirse condiciones",
+    "Podrán incluirse cualesquiera pactos, cláusulas y condiciones, siempre que no sean contrarios al interés público, al ordenamiento jurídico y a los principios de buena administración",
+    "Ninguna respuesta es correcta"
+   ],
+   "bloque": "lcsp-disposiciones",
+   "precepto": "Art. 34.1 de la Ley 9/2017 (LCSP)",
+   "correcta": 2,
+   "justificaciones": [
+    "No. Los pactos tienen que respetar además el ordenamiento jurídico y los principios de buena administración, no solo el interés público (**art. 34.1**).",
+    "No. Sí pueden incluirse pactos, cláusulas y condiciones (**art. 34.1**).",
+    "Es esta. El **art. 34.1** permite incluir cualesquiera pactos, cláusulas y condiciones siempre que no sean contrarios al interés público, al ordenamiento jurídico y a los principios de buena administración.",
+    "No. Hay una correcta, la tercera."
+   ]
+  },
+  {
+   "n": 51,
+   "enunciado": "Conforme a los artículos 41 y 43 de la Ley 39/2015 cuando la notificación por medios electrónicos sea de carácter obligatorio, o haya sido expresamente elegida por el interesado",
+   "opciones": [
+    "Se entenderá rechazada cuando hayan transcurrido diez días naturales desde la puesta a disposición de la notificación sin que se acceda a su contenido, entendiéndose efectuado el trámite.",
+    "Se entenderá recibida sólo cuando accedan a su contenido, procediendo la publicación en caso de acceder en el plazo de diez días.",
+    "Se entenderá rechazada cuando hayan transcurrido diez días naturales desde la puesta a disposición de la notificación sin que se acceda a su contenido, debiendo realizarse un segundo intento.",
+    "Se entenderá rechazada cuando hayan transcurrido diez días naturales desde la puesta a disposición de la notificación sin que se acceda a su contenido, debiendo realizarse un segundo intento de notificación en papel."
+   ],
+   "bloque": "actos",
+   "precepto": "Arts. 41.5 y 43.2 de la Ley 39/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. Cuando la notificación electrónica es obligatoria o fue elegida por el interesado, se entiende **rechazada** a los diez días naturales sin acceder al contenido, y se da por efectuado el trámite (**art. 43.2** y **art. 41.5**).",
+    "No. La notificación se entiende rechazada a los diez días **aunque no se acceda**: no hace falta que se acceda para que surta efecto (**art. 43.2**).",
+    "No. No hay que hacer un segundo intento: el trámite se entiende efectuado (**art. 41.5**).",
+    "No. Tampoco hay segundo intento en papel: la notificación electrónica rechazada da por efectuado el trámite (**art. 41.5**)."
+   ]
+  },
+  {
+   "n": 53,
+   "enunciado": "En procedimientos abiertos de adjudicación de contratos sujetos a regulación armonizada, el plazo de presentación de proposiciones:",
+   "opciones": [
+    "No será inferior a treinta y cinco días, para todos los contratos administrativos contados desde la fecha de envío del anuncio de licitación a la Oficina de Publicaciones de la Unión Europea",
+    "Si el órgano de contratación hubiese enviado un anuncio de información previa, el plazo general de presentación de proposiciones podrá reducirse a quince días.",
+    "No será inferior a treinta días , para todos los contratos contados desde la fecha de envío del anuncio de licitación a la Oficina de Publicaciones de la Unión Europea",
+    "Si el órgano de contratación hubiese enviado un anuncio de información previa, el plazo general de presentación de proposiciones podrá reducirse a diez días."
+   ],
+   "bloque": "lcsp-adjudicacion",
+   "precepto": "Art. 156.2 y 156.3.a) de la Ley 9/2017 (LCSP)",
+   "correcta": 1,
+   "justificaciones": [
+    "No. Los 35 días son para obras, suministros y servicios, y **treinta** para las concesiones. No es “para todos los contratos administrativos” (**art. 156.2**).",
+    "Es esta. El **art. 156.3.a)** dice que, si el órgano de contratación envió un anuncio de información previa, el plazo general puede reducirse a quince días.",
+    "No. El plazo general es de **treinta y cinco días** para obras, suministros y servicios, no de treinta (**art. 156.2**).",
+    "No. La reducción es a **quince** días, no a diez (**art. 156.3.a**)."
+   ]
+  },
+  {
+   "n": 54,
+   "enunciado": "Serán susceptibles de recurso especial en materia de contratación:",
+   "opciones": [
+    "Los contratos cuyo valor estimado sea superior a cien mil euros.",
+    "Las concesiones de obras o de servicios cuyo valor estimado supere los cinco millones de euros.",
+    "Contratos de obras cuyo valor estimado sea superior a tres millones de euros, y de suministro y servicios, que tenga un valor estimado superior a cien mil euros.",
+    "Las respuestas b y c son ciertas"
+   ],
+   "bloque": "lcsp-disposiciones",
+   "precepto": "Art. 44.1 de la Ley 9/2017 (LCSP)",
+   "correcta": 2,
+   "justificaciones": [
+    "No. El umbral de cien mil euros es solo para suministros y servicios. Los contratos de obras tienen que superar los **tres millones** (**art. 44.1.a**).",
+    "No. Las concesiones de obras o de servicios entran con un valor estimado superior a **tres millones**, no a cinco (**art. 44.1.c**).",
+    "Es esta. El **art. 44.1.a)** admite el recurso especial en contratos de obras de valor estimado superior a tres millones, y de suministros y servicios superior a cien mil euros.",
+    "No. La b es falsa, así que “b y c” no vale."
+   ]
+  },
+  {
+   "n": 56,
+   "enunciado": "En el cálculo del valor estimado deberán tenerse en cuenta,",
+   "opciones": [
+    "Cuando se haya previsto abonar primas o efectuar pagos a los candidatos o licitadores, la cuantía de los mismos, los gastos generales de estructura , excluido el beneficio industrial.",
+    "Las eventuales prórrogas del contrato",
+    "Las respuestas a y b son correctas",
+    "Los gastos generales de estructura y el beneficio industrial ,las eventuales prórrogas pero no las primas que se hay previsto pagar ."
+   ],
+   "bloque": "lcsp-preparacion",
+   "precepto": "Art. 101.2 de la Ley 9/2017 (LCSP)",
+   "correcta": 1,
+   "justificaciones": [
+    "No. En el valor estimado entran los gastos generales de estructura **y el beneficio industrial**, no solo los primeros (**art. 101.2**).",
+    "Es esta. El **art. 101.2.a)** manda tener en cuenta cualquier forma de opción eventual y las eventuales prórrogas del contrato.",
+    "No. La a es falsa, así que “a y b” no vale.",
+    "No. Las primas o pagos a los licitadores **sí** se cuentan (**art. 101.2.b**), así que la frase “pero no las primas” es falsa."
+   ]
+  },
+  {
+   "n": 62,
+   "enunciado": "Según el artículo 39 de la Ley 39/2015, de 1 de octubre, podrá otorgarse eficacia retroactiva a los actos, entre otros supuestos",
+   "opciones": [
+    "En cualquier caso, cuando no lesionen derechos o intereses legítimos de otras personas.",
+    "En cualquier caso, cuando produzcan efectos favorables a los interesados",
+    "Mediante dictamen favorable del Consejo de Estado o del órgano autonómico equivalente.",
+    "Excepcionalmente, cuando se dicten en sustitución de actos anulados"
+   ],
+   "bloque": "actos",
+   "precepto": "Art. 39.3 de la Ley 39/2015",
+   "correcta": 3,
+   "justificaciones": [
+    "No. No basta con no lesionar derechos de terceros: hace falta también que los supuestos de hecho ya existieran en la fecha a la que se retrotrae el acto (**art. 39.3**).",
+    "No. Los efectos favorables al interesado permiten retroactividad solo si los hechos ya existían y no se lesionan derechos de otros, no “en cualquier caso” (**art. 39.3**).",
+    "No. No se exige dictamen del Consejo de Estado para dar eficacia retroactiva.",
+    "Es esta. El **art. 39.3** permite, excepcionalmente, eficacia retroactiva a los actos que se dicten en sustitución de actos anulados."
+   ]
+  },
+  {
+   "n": 65,
+   "enunciado": "Según el artículo 98 de la Ley 39/2015, de 1 de octubre, los actos de las Administraciones Públicas sujetos al Derecho Administrativo serán inmediatamente ejecutivos salvo que, entre otros supuestos:",
+   "opciones": [
+    "Se puedan producir por su ejecución perjuicios de difícil o imposible reparación",
+    "Se trate de actos que incurren en nulidad de pleno derecho",
+    "Se trate de una resolución de un procedimiento de naturaleza sancionadora contra la que quepa algún recurso en vía administrativa, incluido el potestativo de reposición.",
+    "Existan errores materiales o de hecho o aritméticos"
+   ],
+   "bloque": "finalizacion",
+   "precepto": "Art. 98.1.b) de la Ley 39/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. Es una causa de suspensión que se pide por el interesado (**art. 117**), no una excepción directa a la ejecutividad del **art. 98**.",
+    "No. Los actos nulos de pleno derecho también son ejecutivos mientras no se declare su nulidad. No figuran como excepción en el **art. 98.1**.",
+    "Es esta. El **art. 98.1.b)** exceptúa de la ejecutividad inmediata las resoluciones de procedimientos sancionadores contra las que quepa algún recurso en vía administrativa, incluido el potestativo de reposición.",
+    "No. Los errores materiales se rectifican (**art. 109.2**), no impiden la ejecutividad."
+   ]
+  },
+  {
+   "n": 70,
+   "enunciado": "La revisión por la Administración de los actos administrativos favorables que puedan considerarse anulables, conforme el artículo 107 de la Ley 39/2015, de 1 de octubre requiere",
+   "opciones": [
+    "La impugnación ante el orden jurisdiccional contencioso-administrativo, previa su declaración de lesividad para el interés público por la Administración.",
+    "Previo dictamen favorable del Consejo de Estado u órgano consultivo equivalente de la Comunidad Autónoma.",
+    "Que no constituya dispensa o exención no permitida por las leyes, ni sea contraria al principio de igualdad, al interés público o al ordenamiento jurídico.",
+    "Que aparezcan documentos de valor esencial para la resolución del asunto que, aunque sean posteriores, evidencien el error del acto dictado."
+   ],
+   "bloque": "revision",
+   "precepto": "Art. 107 de la Ley 39/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 107.1** dice que, para revisar un acto favorable anulable, la Administración debe declararlo lesivo para el interés público y después impugnarlo ante el orden contencioso-administrativo.",
+    "No. El dictamen favorable del Consejo de Estado es para la **revisión de oficio de actos nulos** (**art. 106**), no para la lesividad.",
+    "No. Esa condición es de la **revocación** de actos de gravamen (**art. 109.1**).",
+    "No. Eso es una causa del recurso **extraordinario de revisión** (**art. 125.1.b**)."
+   ]
+  },
+  {
+   "n": 71,
+   "enunciado": "Según el artículo 29 de la Ley 38/2003, de 17 de noviembre, en materia de Subvenciones, si no se establece otra cosa, la actividad subvencionada que el beneficiario subcontrate con terceros no excederá del:",
+   "opciones": [
+    "40%",
+    "50%",
+    "60%",
+    "No se establece límite alguno."
+   ],
+   "bloque": "subvenciones",
+   "precepto": "Art. 29.2 de la Ley 38/2003 (LGS)",
+   "correcta": 1,
+   "justificaciones": [
+    "No. El límite por defecto es del **50 por ciento**, no del 40.",
+    "Es esta. El **art. 29.2** dice que, salvo que las bases reguladoras fijen otro porcentaje máximo, la actividad subcontratada con terceros no puede exceder del 50 por ciento del importe de la actividad subvencionada.",
+    "No. El límite por defecto es del **50 por ciento**, no del 60.",
+    "No. Sí hay límite: el 50 por ciento, salvo que las bases fijen otro (**art. 29.2**)."
+   ]
+  },
+  {
+   "n": 72,
+   "enunciado": "Según el artículo 38 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, las cantidades a reintegrar tendrán la consideración de ingresos de derecho público y el interés demora aplicable será:",
+   "opciones": [
+    "el interés legal del dinero incrementado en un 20 por 100, salvo que la Ley de Presupuestos Generales del Estado establezca otro diferente.",
+    "el interés legal del dinero incrementado en un 25 por 100, salvo que la Ley de Presupuestos Generales del Estado establezca otro diferente.",
+    "el interés legal del dinero incrementado en un 30 por 100.",
+    "el interés legal del dinero incrementado en un 25 por 100."
+   ],
+   "bloque": "subvenciones",
+   "precepto": "Art. 38.2 de la Ley 38/2003 (LGS)",
+   "correcta": 1,
+   "justificaciones": [
+    "No. El incremento es del **25 por ciento**, no del 20 (**art. 38.2**).",
+    "Es esta. El **art. 38.2** dice que el interés de demora es el interés legal del dinero incrementado en un 25 por ciento, salvo que la Ley de Presupuestos Generales del Estado establezca otro diferente.",
+    "No. El incremento es del **25 por ciento**, no del 30.",
+    "No. Es casi correcta, pero le falta la salvedad de que la Ley de Presupuestos pueda fijar otro interés (**art. 38.2**). La que incluye la salvedad es la segunda."
+   ]
+  },
+  {
+   "n": 79,
+   "enunciado": "Según el artículo 31 de la Ley 39/2015, de 1 de octubre, de Procedimiento Administrativo Común de las Administraciones Públicas, en el caso de presentación de un escrito en un registro electrónico en un día festivo nacional se entenderá (para el cómputo de plazos de días hábiles):",
+   "opciones": [
+    "Que lo realiza en la primera hora del primer día hábil siguiente, salvo que una norma permita expresamente la recepción en día inhábil.",
+    "Que lo realiza en esa hora y ese día ya que se permite la presentación todos los días del año durante las veinticuatro horas.",
+    "Que no lo ha presentado, debiendo reiterar su presentación en día hábil y horario habilitado.",
+    "Lo que se disponga en cada caso en la sede electrónica"
+   ],
+   "bloque": "plazos",
+   "precepto": "Art. 31.2.b) de la Ley 39/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 31.2.b)** dice que la presentación en un día inhábil se entiende realizada en la primera hora del primer día hábil siguiente, salvo que una norma permita expresamente la recepción en día inhábil.",
+    "No. El registro electrónico permite presentar todos los días, pero a efectos de plazos el día inhábil se traslada al siguiente hábil (**art. 31.2.b**).",
+    "No. No es que no se haya presentado: se entiende presentada el siguiente día hábil (**art. 31.2.b**).",
+    "No. La regla la fija la ley y no depende de lo que disponga cada sede."
+   ]
+  },
+  {
+   "n": 80,
+   "enunciado": "Según el artículo 5 de la Ley 39/2015, de 1 de octubre, los interesados que actúen por medio de representante deberá acreditar la representación",
+   "opciones": [
+    "En todo caso, aunque si no se aporta la acreditación deber requerirse la subsane subsanación dentro del plazo de diez días que deberá conceder al efecto el órgano administrativo",
+    "Sólo para formular recursos o renunciar a derechos.",
+    "Para formular solicitudes, presentar declaraciones responsables o comunicaciones, interponer recursos, desistir de acciones y renunciar a derechos en nombre de otra persona.",
+    "Para los actos y gestiones de mero trámite"
+   ],
+   "bloque": "interesados",
+   "precepto": "Art. 5.3 de la Ley 39/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. La representación no se acredita “en todo caso”: para los actos de mero trámite se presume (**art. 5.3**).",
+    "No. Hay más actos que recursos y renuncias: solicitudes, declaraciones responsables, comunicaciones y desistimientos (**art. 5.3**).",
+    "Es esta. El **art. 5.3** exige acreditar la representación para formular solicitudes, presentar declaraciones responsables o comunicaciones, interponer recursos, desistir de acciones y renunciar a derechos en nombre de otra persona.",
+    "No. Para los actos y gestiones de **mero trámite** no hace falta acreditarla: se presume (**art. 5.3**)."
+   ]
+  }
+ ]
+}

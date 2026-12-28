@@ -26,7 +26,7 @@ Preguntas oficiales de exámenes de otras administraciones (Comunidad de Madrid,
 
 Para añadir una convocatoria: se baja el cuestionario y la plantilla definitiva, se queda uno con las preguntas de nuestras normas, se comprueba que no estén ya (por opciones, no por enunciado: la fórmula «Ley 39/2015, de 1 de octubre, del Procedimiento…» se repite en todas), y se escribe el JSON. Las que ya estaban en Votaciones con su rótulo entre paréntesis, como «(Comunidad de Madrid C1 – 2026)», no se repiten.
 
-Hoy hay 90 preguntas: Madrid C1 2026 (7; la 18 y la 44 ya estaban en Votaciones), Madrid C1 promoción interna 2026 (15 del primer llamamiento y 17 del extraordinario), Madrid C1 2023 (5 y 2 del extraordinario), Andalucía C1 promoción interna OEP 2024 (29) y Andalucía Gestión Administrativa A2 promoción interna OEP 2024 (15). Las claves de Madrid son de la plantilla provisional del tribunal. Pendiente: las preguntas de Contratos que quedan en Andalucía C1, A1, y las diputaciones y ayuntamientos.
+Hoy hay 134 preguntas: Madrid C1 2026 (7), Madrid C1 promoción interna 2026 (15 y 17 del extraordinario), Madrid C1 2023 (5 y 2 del extraordinario), Andalucía C1 promoción interna OEP 2024 (29), Andalucía A2 promoción interna OEP 2024 (15), Andalucía A1 Administradores Generales promoción interna OEP 2024 (17) y Diputación de Alicante, Técnico Medio de Gestión 2024 (27). Las claves de Madrid son de la plantilla provisional del tribunal. Pendiente: Andalucía A1 de acceso libre, Madrid A1 2023, otras diputaciones y ayuntamientos.
 
 ## Estadísticas
 
