@@ -1,0 +1,47 @@
+{
+ "id": "mad25a1b",
+ "oposicion": "Comunidad de Madrid · Técnico Superior de Administración General A1",
+ "test": "Orden 1505/2023, test nº 1 (la pregunta 18 es de la rama jurídica y la 78 de la rama social; el resto del bloque jurídico es común a las ramas económica, jurídica y social)",
+ "fuente": "Plantilla de respuestas correctas publicada por la Comunidad de Madrid junto al cuestionario",
+ "url": "https://sede.comunidad.madrid/",
+ "preguntas": [
+  {
+   "n": 18,
+   "enunciado": "De las siguientes respuestas, señale la que NO recoge un límite a la potestad reglamentaria recogido en el artículo 128 de la Ley 39/2015, de Procedimiento Administrativo Común de las Administraciones Públicas:",
+   "opciones": [
+    "Los Reglamentos, no podrán vulnerar la Constitución o las leyes.",
+    "Los Reglamentos no podrán establecer cargas o prestaciones personales o patrimoniales de carácter privado.",
+    "Los Reglamentos no podrán tipificar delitos, faltas o infracciones administrativas.",
+    "Los Reglamentos no podrán regular aquellas materias que la Constitución o los Estatutos de Autonomía reconocen de la competencia de las Cortes Generales o de las Asambleas Legislativas de las Comunidades Autónomas."
+   ],
+   "bloque": "actos",
+   "precepto": "Art. 128.2 de la Ley 39/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. Sí es un límite: los reglamentos no pueden vulnerar la Constitución ni las leyes (**art. 128.2**).",
+    "Es esta. El **art. 128.2** prohíbe que los reglamentos establezcan cargas o prestaciones personales o patrimoniales **de carácter público**, no de carácter privado, así que esta opción no recoge un límite real.",
+    "No. Sí es un límite: sin perjuicio de su función de desarrollo o colaboración con la ley, no pueden tipificar delitos, faltas o infracciones administrativas (**art. 128.2**).",
+    "No. Sí es un límite: no pueden regular materias que la Constitución o los Estatutos reservan a las Cortes Generales o a las Asambleas autonómicas (**art. 128.2**)."
+   ]
+  },
+  {
+   "n": 78,
+   "enunciado": "¿Cuál es una de las funciones de las Conferencias Sectoriales según el artículo 148 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público?:",
+   "opciones": [
+    "Emitir sentencias judiciales.",
+    "Establecer planes específicos de cooperación entre Comunidades Autónomas.",
+    "Aprobar leyes orgánicas.",
+    "Designar a los miembros del Tribunal Constitucional."
+   ],
+   "bloque": "interadministrativas",
+   "precepto": "Art. 148.2.b de la Ley 40/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. Emitir sentencias es propio de jueces y tribunales. Las Conferencias Sectoriales son órganos de cooperación con funciones consultivas, decisorias o de coordinación (**art. 148.1**).",
+    "Es esta. Entre sus funciones está establecer planes específicos de cooperación entre Comunidades Autónomas en la materia sectorial, procurando evitar duplicidades (**art. 148.2.b**).",
+    "No. Aprobar leyes orgánicas es competencia de las Cortes Generales, no de las Conferencias Sectoriales (**art. 148**).",
+    "No. Designar a los miembros del Tribunal Constitucional corresponde a los órganos que fija la Constitución, no a las Conferencias Sectoriales (**art. 148**)."
+   ]
+  }
+ ]
+}
