@@ -1,0 +1,351 @@
+{
+ "id": "benip",
+ "oposicion": "Ayuntamiento de Beniparrell · Técnico de Administración General · oposición",
+ "test": "primera prueba, cuestionario tipo test de 100 preguntas",
+ "fuente": "Plantilla de examen corregida que publica el propio Ayuntamiento (respuesta correcta marcada en el cuestionario)",
+ "url": "https://www.beniparrell.es/",
+ "preguntas": [
+  {
+   "n": 22,
+   "enunciado": "De entre las siguientes alternativas, ¿quiénes tienen capacidad de obrar ante las Administraciones Públicas a efectos de la Ley de Procedimiento Administrativo Común?",
+   "opciones": [
+    "Las personas físicas o jurídicas que ostenten capacidad de obrar con arreglo a las normas civiles.",
+    "Los grupos de afectados, las uniones y entidades sin personalidad jurídica y los patrimonios independientes o autónomos cuando la ley así lo declara expresamente.",
+    "Los menores de edad para el ejercicio y defensa de aquellos de sus derechos e intereses cuya actuación esté permitida por el ordenamiento jurídico sin la asistencia de la persona que ejerza la patria potestad, tutela o curatela. Se exceptúa el supuesto de los menores incapacitados, cuando la extensión de la incapacitación afecte al ejercicio y defensa de los derechos o intereses de que se trate.",
+    "Todas las respuestas anteriores son ciertas."
+   ],
+   "bloque": "interesados",
+   "precepto": "Art. 3 de la Ley 39/2015",
+   "correcta": 3,
+   "justificaciones": [
+    "No. Es cierta, pero incompleta: las personas con capacidad civil son solo uno de los tres grupos del **art. 3**. La correcta es la que las recoge todas.",
+    "No. Es cierta, pero incompleta: grupos de afectados, uniones y entidades sin personalidad jurídica, cuando la ley lo declare (**art. 3.c**). La correcta es la que las recoge todas.",
+    "No. Es cierta, pero incompleta: los menores para los derechos que puedan ejercer sin asistencia, salvo los incapacitados (**art. 3.b**). La correcta es la que las recoge todas.",
+    "Es esta. Las tres opciones anteriores son supuestos de capacidad de obrar del **art. 3**."
+   ]
+  },
+  {
+   "n": 24,
+   "enunciado": "Respecto de la eficacia de los actos administrativos indique la respuesta correcta, de conformidad con la Ley 39/2015:",
+   "opciones": [
+    "Los actos de las Administraciones Públicas sujetos al Derecho Administrativo se presumirán válidos y producirán efectos desde la fecha en que se dicten, en todo caso.",
+    "Excepcionalmente, podrá otorgarse eficacia retroactiva, entre otros, a los actos cuando se dicten en sustitución de actos nulos.",
+    "La eficacia quedará demorada cuando así lo exija el contenido del acto o esté supeditada a su notificación, publicación o aprobación superior.",
+    "Excepcionalmente, podrá otorgarse eficacia retroactiva, entre otros, a los actos cuando produzcan efectos favorables al interesado, siempre que los supuestos de hecho necesarios existieran ya en la fecha a que se retrotraiga la eficacia del acto aunque esta lesione derechos o intereses legítimos de otras personas."
+   ],
+   "bloque": "actos",
+   "precepto": "Art. 39 de la Ley 39/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. Los actos producen efectos desde que se dictan **salvo que en ellos se disponga otra cosa**, no «en todo caso» (**art. 39.1**).",
+    "No. La eficacia retroactiva excepcional se da con actos dictados en sustitución de actos **anulados**, no de actos nulos (**art. 39.3**).",
+    "Es esta. La eficacia queda demorada cuando lo exige el contenido del acto o depende de notificación, publicación o aprobación superior (**art. 39.2**).",
+    "No. La retroactividad por efectos favorables exige que la eficacia **no lesione** derechos o intereses legítimos de otras personas (**art. 39.3**), no que sí los lesione."
+   ]
+  },
+  {
+   "n": 27,
+   "enunciado": "De conformidad con el artículo 68 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, las Administraciones Públicas si la solicitud de iniciación no reúna los requisitos que señala el artículo 66, y, en su caso, los que señala el artículo 67 u otros exigidos por la legislación específica aplicable, se requerirá al interesado para que, subsane la falta o acompañe los documentos:",
+   "opciones": [
+    "En el plazo de 10 días plazo que podrá ser ampliado prudencialmente hasta 3 días",
+    "En el plazo de 10 días plazo que podrá ser ampliado prudencialmente por otro plazo igual",
+    "En el plazo de 10 días plazo sin posibilidad de ampliación.",
+    "En el plazo de 10 días plazo que podrá ser ampliado prudencialmente hasta 5 días siempre que no se trate de procedimientos selectivos o de concurrencia competitiva."
+   ],
+   "bloque": "iniciacion",
+   "precepto": "Art. 68 de la Ley 39/2015",
+   "correcta": 3,
+   "justificaciones": [
+    "No. La ampliación es de hasta **cinco días**, no tres (**art. 68.2**).",
+    "No. La ampliación no es por otro plazo igual: es de hasta **cinco días** (**art. 68.2**).",
+    "No. Sí cabe ampliación, de hasta cinco días, cuando la aportación de documentos presente dificultades especiales (**art. 68.2**).",
+    "Es esta. El plazo es de diez días, ampliable prudencialmente hasta cinco más, salvo en procedimientos selectivos o de concurrencia competitiva (**art. 68.1 y 68.2**)."
+   ]
+  },
+  {
+   "n": 28,
+   "enunciado": "Según el artículo 33 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, las Administraciones Pública en relación con la tramitación de urgencia:",
+   "opciones": [
+    "Se reducirán a la mitad todos los plazos establecidos para el procedimiento ordinario.",
+    "Se reducirán a la mitad los plazos establecidos para el procedimiento ordinario, salvo los relativos a la presentación de solicitudes y recursos.",
+    "Se reducirá a la mitad solo el plazo de presentación de solicitudes.",
+    "Solo se podrá acordar de oficio."
+   ],
+   "bloque": "plazos",
+   "precepto": "Art. 33.1 de la Ley 39/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. La reducción a la mitad **no afecta** a los plazos de presentación de solicitudes y recursos (**art. 33.1**).",
+    "Es esta. La tramitación de urgencia reduce a la mitad los plazos del procedimiento ordinario, salvo los de presentación de solicitudes y recursos (**art. 33.1**).",
+    "No. Los plazos de solicitudes **no se reducen**: son justamente los exceptuados (**art. 33.1**).",
+    "No. Puede acordarse de oficio **o a petición del interesado** (**art. 33.1**)."
+   ]
+  },
+  {
+   "n": 30,
+   "enunciado": "La tramitación de asuntos de naturaleza homogénea siguiendo el orden riguroso de incoación puede alterarse:",
+   "opciones": [
+    "Por necesidades del servicio",
+    "Por orden motivada del titular de la unidad administrativa",
+    "Por orden del superior jerárquico",
+    "Por petición razonada de los interesados"
+   ],
+   "bloque": "instruccion",
+   "precepto": "Art. 71.2 de la Ley 39/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. No basta con «necesidades del servicio»: hace falta **orden motivada** del titular de la unidad administrativa (**art. 71.2**).",
+    "Es esta. El orden riguroso de incoación solo se altera por orden motivada del titular de la unidad administrativa, de la que quede constancia (**art. 71.2**).",
+    "No. La orden debe venir del **titular de la unidad administrativa**, no de cualquier superior jerárquico (**art. 71.2**).",
+    "No. Los interesados no pueden alterar el orden con una petición razonada: lo hace el titular de la unidad con orden motivada (**art. 71.2**)."
+   ]
+  },
+  {
+   "n": 31,
+   "enunciado": "La Ley de Procedimiento Administrativo Común señala en el artículo 23 que cabe la posibilidad de ampliar, excepcionalmente, el plazo máximo para resolver y notificar. ¿Cuál de las siguientes características es predicable de esta situación?",
+   "opciones": [
+    "Que no puede exceder el plazo establecido para la tramitación del procedimiento.",
+    "Que requiere haber agotado los medios personales y materiales disponibles del artículo 21.5 de la Ley de Procedimiento Administrativo Común.",
+    "Que requiere de acuerdo motivado a propuesta del órgano instructor o el superior jerárquico del órgano competente para resolver.",
+    "Todas las anteriores son ciertas"
+   ],
+   "bloque": "plazos",
+   "precepto": "Art. 23.1 de la Ley 39/2015",
+   "correcta": 3,
+   "justificaciones": [
+    "No. Es cierta (no puede ser superior al plazo de tramitación del procedimiento), pero también lo son las otras dos. La correcta es la que las recoge todas.",
+    "No. Es cierta (hay que haber agotado los medios del **art. 21.5**), pero también lo son las otras dos. La correcta es la que las recoge todas.",
+    "No. Es cierta (acuerdo motivado, a propuesta del instructor o del superior jerárquico), pero también lo son las otras dos. La correcta es la que las recoge todas.",
+    "Es esta. Las tres características figuran en el **art. 23.1**."
+   ]
+  },
+  {
+   "n": 32,
+   "enunciado": "De acuerdo con el artículo 35 de la Ley 39/2015, ¿qué actos deberán ser motivados, con sucinta referencia de hechos y fundamentos de derecho?",
+   "opciones": [
+    "Todos los actos administrativos.",
+    "Los actos que se dicten de acuerdo con el criterio seguido en actuaciones precedentes o con el dictamen de órganos consultivos.",
+    "Los actos que resuelvan procedimientos de revisión de oficio de disposiciones o actos administrativos, recursos administrativos y procedimientos de arbitraje y los que declaren su inadmisión.",
+    "Los actos que acepten pruebas propuestas por los interesados"
+   ],
+   "bloque": "actos",
+   "precepto": "Art. 35.1 de la Ley 39/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. No todos los actos se motivan con ese detalle: el **art. 35.1** enumera supuestos concretos.",
+    "No. Se motivan los actos que **se separen** del criterio de actuaciones precedentes o del dictamen de órganos consultivos, no los que lo siguen (**art. 35.1.c**).",
+    "Es esta. Se motivan los actos que resuelvan revisión de oficio, recursos administrativos y arbitraje, y los que declaren su inadmisión (**art. 35.1.b**).",
+    "No. Se motivan los actos que **rechacen** pruebas propuestas, no los que las acepten (**art. 35.1.f**)."
+   ]
+  },
+  {
+   "n": 34,
+   "enunciado": "Según la Ley 39/2015, de 1 de octubre, ¿qué consideración tiene la estimación por silencio administrativo?",
+   "opciones": [
+    "La de acto finalizador del procedimiento.",
+    "Los solos efectos de permitir a los interesados ejercer su derecho al recurso si resulta procedente.",
+    "La de acto que pone fin a la vía administrativa.",
+    "La de acto que agota la vía administrativa."
+   ],
+   "bloque": "plazos",
+   "precepto": "Art. 24.2 de la Ley 39/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. La estimación por silencio tiene a todos los efectos la consideración de acto administrativo finalizador del procedimiento (**art. 24.2**).",
+    "No. Eso es lo que ocurre con la **desestimación** por silencio, que solo permite recurrir (**art. 24.2**).",
+    "No. La ley la califica de acto finalizador del procedimiento, no usa la fórmula «pone fin a la vía administrativa» (**art. 24.2**).",
+    "No. La ley la califica de acto finalizador del procedimiento, no usa la fórmula «agota la vía administrativa» (**art. 24.2**)."
+   ]
+  },
+  {
+   "n": 35,
+   "enunciado": "Dentro de las facultades de revisión de que gozan las Administraciones Públicas, ¿qué actos pueden ser revocados por las mismas según la Ley 39/2015, de 1 de octubre?",
+   "opciones": [
+    "Los desfavorables o de gravamen en todo caso.",
+    "Los favorables a los interesados, que sean perjudiciales para el interés general.",
+    "Los no revocables.",
+    "Los de gravamen o desfavorables, con una serie de limitaciones."
+   ],
+   "bloque": "revision",
+   "precepto": "Art. 109.1 de la Ley 39/2015",
+   "correcta": 3,
+   "justificaciones": [
+    "No. Se pueden revocar los actos de gravamen o desfavorables, pero **no en todo caso**: no puede suponer dispensa no permitida, ni ir contra la igualdad, el interés público o el ordenamiento (**art. 109.1**).",
+    "No. Los actos favorables no se revocan: para dejarlos sin efecto hay que acudir a la declaración de lesividad (**art. 107**).",
+    "No. La ley no habla de actos «no revocables» como categoría que se pueda revocar: permite revocar los de gravamen o desfavorables (**art. 109.1**).",
+    "Es esta. Las Administraciones pueden revocar sus actos de gravamen o desfavorables, mientras no haya prescrito, con los límites del **art. 109.1**."
+   ]
+  },
+  {
+   "n": 36,
+   "enunciado": "Según la Ley 39/2015, de 1 de octubre, ¿ante qué órgano cabe interponer el recurso contra un acto administrativo de aplicación de una disposición de carácter general?",
+   "opciones": [
+    "Ante el superior jerárquico.",
+    "Ante el órgano que dictó dicha disposición, siempre y cuando se funde en la nulidad de tal disposición.",
+    "Ante el órgano que dictó dicha disposición, siempre y cuando se funde en la anulabilidad de tal disposición.",
+    "Las respuestas b) y c) son correctas."
+   ],
+   "bloque": "recursos",
+   "precepto": "Art. 112.3 de la Ley 39/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. No es ante el superior jerárquico: se interpone ante el órgano que dictó la disposición (**art. 112.3**).",
+    "Es esta. Si el recurso se funda únicamente en la **nulidad** de la disposición general, puede interponerse directamente ante el órgano que la dictó (**art. 112.3**).",
+    "No. El **art. 112.3** habla solo de nulidad de la disposición, no de anulabilidad.",
+    "No. Solo es correcta la opción b): la c) habla de anulabilidad, y la ley dice nulidad (**art. 112.3**)."
+   ]
+  },
+  {
+   "n": 37,
+   "enunciado": "Según la Ley 39/2015, de 1 de octubre, ¿podrá acordar el órgano competente para la revisión de oficio la inadmisión a trámite de las solicitudes formuladas por los interesados, sin necesidad de recabar dictamen de los órganos consultivos?",
+   "opciones": [
+    "Sí, en todo caso,",
+    "No, ya que siempre hay que recabar dictamen de los órganos consultivos.",
+    "Sí, debiendo informar sobre el mismo el órgano superior jerárquico.",
+    "Sí, pero motivadamente en los supuestos contemplados en la Ley."
+   ],
+   "bloque": "revision",
+   "precepto": "Art. 106.3 de la Ley 39/2015",
+   "correcta": 3,
+   "justificaciones": [
+    "No. No es posible en todo caso: solo en los supuestos que fija la ley (**art. 106.3**).",
+    "No. No siempre hay que pedir dictamen: la inadmisión motivada en los supuestos legales se acuerda sin él (**art. 106.3**).",
+    "No. La ley no exige informe del superior jerárquico: basta acuerdo motivado (**art. 106.3**).",
+    "Es esta. Puede acordar motivadamente la inadmisión a trámite, sin dictamen, cuando la solicitud no se base en causas de nulidad del art. 47.1 o carezca manifiestamente de fundamento, o ya se hayan desestimado otras iguales (**art. 106.3**)."
+   ]
+  },
+  {
+   "n": 38,
+   "enunciado": "¿Cómo corresponde actuar respecto del denunciante una vez se toma el acuerdo de iniciación en un procedimiento de naturaleza sancionadora según la Ley 39/2015, de 1 de octubre?",
+   "opciones": [
+    "Tal acuerdo se le comunicará, con traslado de cuantas actuaciones existan al respecto, y los plazos aplicables.",
+    "Tal acuerdo se le comunicará, junto con los datos del presunto inculpado.",
+    "Tal acuerdo se le comunicará cuando las normas reguladoras del procedimiento así lo prevean.",
+    "Tal acuerdo se le comunicará, junto con los datos del presunto inculpado, en un plazo no superior a diez días."
+   ],
+   "bloque": "iniciacion",
+   "precepto": "Art. 64.1 de la Ley 39/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. No se le traslada «cuantas actuaciones existan»: eso es para el instructor. Al denunciante se le comunica solo si lo prevén las normas (**art. 64.1**).",
+    "No. La ley no obliga a comunicarle los datos del inculpado: la incoación se le comunica cuando las normas lo prevean (**art. 64.1**).",
+    "Es esta. La incoación se comunica al denunciante cuando las normas reguladoras del procedimiento así lo prevean (**art. 64.1**).",
+    "No. No hay plazo de diez días ni comunicación de datos del inculpado: se comunica solo cuando las normas lo prevean (**art. 64.1**)."
+   ]
+  },
+  {
+   "n": 39,
+   "enunciado": "¿Cuál es el órgano de contratación de un Ayuntamiento que pretende celebrar un contrato administrativo especial cuya duración es de cinco años y cuyo valor estimado no excede del 10 por 100 de los recursos ordinarios del presupuesto?",
+   "opciones": [
+    "El Pleno.",
+    "El Alcalde.",
+    "La Junta de Gobierno Local.",
+    "La Mesa de Contratación."
+   ],
+   "bloque": "lcsp-general",
+   "precepto": "Disposición adicional segunda de la LCSP",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. Si la duración supera cuatro años, el contrato no es del Alcalde y corresponde al **Pleno** (**disposición adicional segunda**, apartados 1 y 2).",
+    "No. Al Alcalde le corresponden solo los contratos de hasta cuatro años y dentro de los límites de valor. Este dura cinco (**disposición adicional segunda.1**).",
+    "No. La Junta de Gobierno Local solo es órgano de contratación en los municipios de gran población (**disposición adicional segunda.4**).",
+    "No. La Mesa de contratación asiste al órgano de contratación, pero no es el órgano de contratación."
+   ]
+  },
+  {
+   "n": 40,
+   "enunciado": "Los contratos que celebran los poderes adjudicadores se perfeccionan, con carácter general:",
+   "opciones": [
+    "Cuando se adjudican.",
+    "Cuando se formalizan.",
+    "Cuando se publican en el Perfil de Contratante del poder adjudicador.",
+    "Ninguna de las anteriores respuestas es correcta."
+   ],
+   "bloque": "lcsp-adjudicacion",
+   "precepto": "Art. 36.1 de la LCSP",
+   "correcta": 1,
+   "justificaciones": [
+    "No. La adjudicación no perfecciona el contrato, salvo en los basados en acuerdo marco y específicos de un SDA (**art. 36.3**).",
+    "Es esta. Con carácter general, los contratos de los poderes adjudicadores se perfeccionan con su **formalización** (**art. 36.1**).",
+    "No. La publicación en el perfil de contratante no perfecciona el contrato.",
+    "No. La respuesta correcta es la b: se perfeccionan con la formalización (**art. 36.1**)."
+   ]
+  },
+  {
+   "n": 41,
+   "enunciado": "Según la Ley de Contratos del Sector Público, la adjudicación de los contratos:",
+   "opciones": [
+    "Debe ser notificada al adjudicatario del contrato, y publicarse en el Perfil de Contratante del poder adjudicador en el plazo de quince días.",
+    "Debe ser notificada al adjudicatario del contrato y al resto de candidatos y licitadores, y publicarse en el Perfil de Contratante del poder adjudicador en el plazo de quince días.",
+    "Debe ser notificada al adjudicatario del contrato, y publicarse en el Perfil de Contratante del poder adjudicador en el plazo de veinte días.",
+    "Debe ser notificada al adjudicatario del contrato y al resto de candidatos y licitadores, pero no es necesario que se publique en el Perfil de Contratante del poder adjudicador salvo que se trate de un contrato sujeto a regulación armonizada."
+   ],
+   "bloque": "lcsp-adjudicacion",
+   "precepto": "Art. 151.1 de la LCSP",
+   "correcta": 1,
+   "justificaciones": [
+    "No. Se notifica a los **candidatos y licitadores**, no solo al adjudicatario (**art. 151.1**).",
+    "Es esta. La resolución de adjudicación, motivada, se notifica a candidatos y licitadores y se publica en el perfil de contratante en **15 días** (**art. 151.1**).",
+    "No. El plazo es de **15 días**, no de veinte, y se notifica también a los demás licitadores (**art. 151.1**).",
+    "No. La publicación en el perfil de contratante es **obligatoria siempre**, no solo en contratos de regulación armonizada (**art. 151.1**)."
+   ]
+  },
+  {
+   "n": 42,
+   "enunciado": "En los casos en que concurran diversas causas de resolución de un contrato administrativo con diferentes efectos en cuanto a las consecuencias económicas de la extinción:",
+   "opciones": [
+    "Deberá atenderse a la que haya aparecido con prioridad en el tiempo.",
+    "Deberá atenderse a la más grave.",
+    "Deberá atenderse a la que menos efectos lesivos produzca al poder adjudicador.",
+    "Deberá atenderse a la que discrecionalmente, pero de forma motivada, decida el órgano de contratación."
+   ],
+   "bloque": "lcsp-ejecucion",
+   "precepto": "Art. 211.2 de la LCSP",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. Si concurren varias causas de resolución con efectos económicos distintos, se atiende a la que haya aparecido **antes en el tiempo** (**art. 211.2**).",
+    "No. No se atiende a la más grave, sino a la **primera en el tiempo** (**art. 211.2**).",
+    "No. No se elige la que menos perjudique al poder adjudicador: el criterio es la causa **anterior en el tiempo** (**art. 211.2**).",
+    "No. No hay elección discrecional: la ley fija el criterio de la causa más antigua (**art. 211.2**)."
+   ]
+  },
+  {
+   "n": 46,
+   "enunciado": "¿Cuál de las siguientes es especialidad atribuida por la Ley 39/2015, de 1 de octubre, a los procedimientos de responsabilidad patrimonial?",
+   "opciones": [
+    "Que si el inicio es de oficio será necesario que no haya prescrito el derecho el derecho a la reclamación del interesado a que hace referencia el artículo 67 de la Ley.",
+    "Que el acuerdo de iniciación del procedimiento se notificará a los particulares presuntamente lesionados, concediéndoles un plazo de diez días para que aporten cuantas alegaciones, documentos o información estimen conveniente a su derecho y propongan cuantas pruebas sean pertinentes para la resolución del mismo.",
+    "Que el procedimiento iniciado se instruirá, aunque los particulares presuntamente lesionados no se personen en el plazo establecido.",
+    "Todas las respuestas anteriores son ciertas."
+   ],
+   "bloque": "responsabilidad",
+   "precepto": "Art. 65 de la Ley 39/2015",
+   "correcta": 3,
+   "justificaciones": [
+    "No. Es cierta (si se inicia de oficio no debe haber prescrito el derecho a reclamar, **art. 65.1**), pero también lo son las otras. La correcta las recoge todas.",
+    "No. Es cierta (plazo de diez días para alegaciones, **art. 65.2**), pero también lo son las otras. La correcta las recoge todas.",
+    "No. Es cierta (el procedimiento se instruye aunque los lesionados no se personen, **art. 65.2**), pero también lo son las otras. La correcta las recoge todas.",
+    "Es esta. Las tres opciones anteriores son especialidades del inicio de oficio de la responsabilidad patrimonial (**art. 65**)."
+   ]
+  },
+  {
+   "n": 47,
+   "enunciado": "¿Cuándo podrán presentar los interesados la solicitud de inicio de un procedimiento de responsabilidad patrimonial?",
+   "opciones": [
+    "Cuando lo hagan telemáticamente en tiempo y forma.",
+    "Pueden hacerlo mientras no haya prescrito su derecho a reclamar.",
+    "Pueden presentarla mientras no haya caducado la lesión producida.",
+    "En tanto en cuanto la Administración responsable no estime la caducidad del procedimiento."
+   ],
+   "bloque": "responsabilidad",
+   "precepto": "Art. 67.1 de la Ley 39/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. Presentarla por medios electrónicos no es el requisito: lo que importa es que no haya prescrito el derecho a reclamar (**art. 67.1**).",
+    "Es esta. El interesado puede reclamar mientras no haya prescrito su derecho, es decir, hasta un año desde el hecho o desde la curación o la determinación de las secuelas (**art. 67.1**).",
+    "No. Lo que se mira es la **prescripción del derecho a reclamar**, no la caducidad de la lesión (**art. 67.1**).",
+    "No. La caducidad es del procedimiento, no del derecho de inicio: la solicitud depende de que no haya prescrito el derecho a reclamar (**art. 67.1**)."
+   ]
+  }
+ ]
+}
