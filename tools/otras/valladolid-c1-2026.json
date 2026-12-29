@@ -1,0 +1,332 @@
+{
+ "id": "valla26adm",
+ "oposicion": "Ayuntamiento de Valladolid · Administrativo C1 (promoción interna) · OEP 2022 y 2023",
+ "test": "primera parte del primer ejercicio, cuestionario de 22/5/2026",
+ "fuente": "Plantilla definitiva de 11/6/2026 (anulada la pregunta 19, sustituida por la reserva 53; también se anularon la 24 y la 36)",
+ "url": "https://www.valladolid.gob.es/",
+ "preguntas": [
+  {
+   "n": 1,
+   "enunciado": "Según lo establecido en el artículo 110 de la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las Administraciones Públicas, la facultad de revisión de los actos en vía administrativa no podrá ser ejercida en los siguientes supuestos:",
+   "opciones": [
+    "Por prescripción de acciones, por el tiempo transcurrido o por otras circunstancias, cuando su ejercicio resulte contrario a la equidad, a la buena fe, al derecho de los particulares o a las leyes.",
+    "Por prescripción de acciones, por el tiempo transcurrido o por otras circunstancias, cuando su ejercicio resulte contrario a la buena fe y a las leyes.",
+    "Por prescripción de acciones, por el tiempo transcurrido o por otras circunstancias, cuando su ejercicio resulte contrario a la equidad y a la buena fe.",
+    "Por prescripción de acciones y por el tiempo transcurrido, cuando su ejercicio resulte contrario a la equidad, a la buena fe, al derecho de los particulares o a las leyes."
+   ],
+   "bloque": "revision",
+   "precepto": "Art. 110 de la Ley 39/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El **art. 110** impide ejercer la revisión cuando, por prescripción de acciones, por el tiempo transcurrido o por otras circunstancias, resulte contraria a la equidad, a la buena fe, al derecho de los particulares o a las leyes.",
+    "No. Falta uno de los límites: el **art. 110** incluye también la equidad y el derecho de los particulares, no solo la buena fe y las leyes.",
+    "No. Está incompleta: el **art. 110** añade el derecho de los particulares y las leyes a la equidad y la buena fe.",
+    "No. Omite las «otras circunstancias»: el **art. 110** habla de prescripción de acciones, tiempo transcurrido **u otras circunstancias**."
+   ]
+  },
+  {
+   "n": 2,
+   "enunciado": "Según lo establecido en el artículo 120 de la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las Administraciones Públicas, cuando deban resolverse una pluralidad de recursos administrativos que traigan causa de un mismo acto administrativo y se hubiera interpuesto un recurso judicial contra una resolución administrativa o bien contra el correspondiente acto presunto desestimatorio, el órgano administrativo:",
+   "opciones": [
+    "Siempre acordará la suspensión del plazo para resolver hasta que recaiga pronunciamiento judicial.",
+    "Podrá acordar la suspensión del plazo para resolver hasta que recaiga pronunciamiento judicial.",
+    "No podrá acordar la suspensión del plazo para resolver en ningún caso al existir terceros interesado en el procedimiento del que trae causa.",
+    "Sólo se podrá acordar la suspensión del plazo para resolver si existiera autorización del órgano judicial que esté conociendo del asunto."
+   ],
+   "bloque": "recursos",
+   "precepto": "Art. 120.1 de la Ley 39/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. La suspensión no es automática: el órgano **podrá** acordarla (**art. 120.1**), no la acuerda siempre.",
+    "Es esta. Con una pluralidad de recursos y un recurso judicial sobre el mismo acto, el órgano administrativo **podrá acordar** la suspensión del plazo hasta que haya pronunciamiento judicial (**art. 120.1**).",
+    "No. La existencia de terceros interesados no lo impide: la ley permite la suspensión y el acuerdo se notifica a los interesados, que pueden recurrirlo (**art. 120.2**).",
+    "No. No hace falta autorización del órgano judicial: es una decisión del órgano administrativo (**art. 120.1**)."
+   ]
+  },
+  {
+   "n": 3,
+   "enunciado": "Tal y como se determina en el artículo 32.4 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico de las Administraciones Públicas, si la lesión a un particular es consecuencia de la aplicación de una norma con rango de ley declarada inconstitucional:",
+   "opciones": [
+    "Procederá su indemnización cuando el particular haya obtenido sentencia firme en segunda instancia y de carácter estimatoria de un recurso contra la actuación administrativa que ocasionó el daño, siempre que se hubiera alegado la inconstitucionalidad posteriormente declarada.",
+    "Procederá su indemnización cuando el particular haya obtenido, en segunda instancia, sentencia firme desestimatoria de un recurso contra la actuación administrativa que ocasionó el daño, siempre que se hubiera alegado la constitucionalidad posteriormente declarada.",
+    "Procederá su indemnización cuando el particular haya obtenido, en cualquier instancia, sentencia firme estimatoria de un recurso contra la actuación administrativa que ocasionó el daño, siempre que se hubiera alegado la inconstitucionalidad posteriormente declarada.",
+    "Procederá su indemnización cuando el particular haya obtenido, en cualquier instancia, sentencia firme desestimatoria de un recurso contra la actuación administrativa que ocasionó el daño, siempre que se hubiera alegado la inconstitucionalidad posteriormente declarada. 3"
+   ],
+   "bloque": "responsabilidad",
+   "precepto": "Art. 32.4 de la Ley 40/2015",
+   "correcta": 3,
+   "justificaciones": [
+    "No. La sentencia ha de ser **desestimatoria**, no estimatoria, y basta con que sea firme **en cualquier instancia**, no solo en segunda (**art. 32.4**).",
+    "No. Lo que se alega es la **inconstitucionalidad** de la norma, no su constitucionalidad, y vale cualquier instancia (**art. 32.4**).",
+    "No. La sentencia firme es **desestimatoria**, no estimatoria: el particular perdió su recurso contra la actuación administrativa (**art. 32.4**).",
+    "Es esta. Procede indemnizar si el particular obtuvo, en cualquier instancia, sentencia firme **desestimatoria** de su recurso contra la actuación administrativa y alegó la inconstitucionalidad posteriormente declarada (**art. 32.4**)."
+   ]
+  },
+  {
+   "n": 4,
+   "enunciado": "De conformidad con lo previsto en el artículo 30.2 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico de las Administraciones Públicas, en el caso de infracciones continuadas o permanentes el plazo de prescripción comenzará a computarse:",
+   "opciones": [
+    "Al mes de cometerse la infracción.",
+    "Al día siguiente de notificarse la resolución de inicio del expediente sancionador.",
+    "Desde que finalizó la conducta infractora.",
+    "Ninguna de las anteriores es correcta."
+   ],
+   "bloque": "responsabilidad",
+   "precepto": "Art. 30.2 de la Ley 40/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. No se cuenta desde un mes después: en las infracciones continuadas o permanentes el plazo corre desde que **finalizó la conducta infractora** (**art. 30.2**).",
+    "No. La resolución de inicio del expediente no marca el comienzo; antes bien, la iniciación del procedimiento sancionador **interrumpe** la prescripción (**art. 30.2**).",
+    "Es esta. En infracciones continuadas o permanentes el plazo de prescripción empieza a correr desde que finalizó la conducta infractora (**art. 30.2**).",
+    "No. La ley sí lo dice: desde que finalizó la conducta infractora (**art. 30.2**)."
+   ]
+  },
+  {
+   "n": 5,
+   "enunciado": "Según lo establecido en el artículo 49.1 de la Ley 29/1998, de 13 de julio, de la Jurisdicción Contencioso Administrativo, en los recursos judiciales contra las decisiones adoptadas por los órganos administrativos a los que corresponde resolver los recursos especiales y las reclamaciones en materia de contratación a que se refiere la legislación de Contratos del Sector Público, ¿Cuál es el plazo para que las personas puedan personarse como demandados, distintas del recurrente, que hubieren comparecido en el recurso administrativo?",
+   "opciones": [
+    "En el plazo de 9 días.",
+    "En el plazo de 10 días.",
+    "En el plazo de 5 días.",
+    "En el plazo de 20 días."
+   ],
+   "bloque": "jca-proceso",
+   "precepto": "Art. 49.1 de la LJCA",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. En los recursos contra decisiones de los órganos que resuelven los recursos especiales en materia de contratación, quienes comparecieron en el recurso administrativo pueden personarse como demandados en **nueve días** (**art. 49.1**).",
+    "No. El plazo es de **nueve días**, no de diez (**art. 49.1**).",
+    "No. El plazo es de **nueve días**, no de cinco (**art. 49.1**). Cinco días es el plazo para notificar la resolución que remite el expediente.",
+    "No. El plazo es de **nueve días**, no de veinte (**art. 49.1**)."
+   ]
+  },
+  {
+   "n": 7,
+   "enunciado": "Según el artículo 14 de la ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las Administraciones Públicas ¿Quiénes no están obligados a relacionarse electrónicamente con las administraciones públicas?",
+   "opciones": [
+    "Las personas jurídicas.",
+    "Las entidades sin personalidad jurídica.",
+    "Las personas físicas, salvo que estén obligadas a relacionarse a través de medios electrónicos con las Administraciones Públicas.",
+    "Quienes ejerzan una actividad profesional para la que se requiera colegiación obligatoria, para los trámites y actuaciones que realicen con las Administraciones Públicas en ejercicio de dicha actividad profesional. 4"
+   ],
+   "bloque": "actividad",
+   "precepto": "Art. 14 de la Ley 39/2015",
+   "correcta": 2,
+   "justificaciones": [
+    "No. Las personas jurídicas **sí están obligadas** a relacionarse electrónicamente (**art. 14.2.a**).",
+    "No. Las entidades sin personalidad jurídica **sí están obligadas** (**art. 14.2.b**).",
+    "Es esta. Las personas físicas pueden elegir si se comunican por medios electrónicos o no, salvo que estén obligadas a hacerlo (**art. 14.1**).",
+    "No. Quienes ejercen una actividad profesional con colegiación obligatoria **sí están obligados**, en los trámites propios de esa actividad (**art. 14.2.c**)."
+   ]
+  },
+  {
+   "n": 8,
+   "enunciado": "Según el artículo 129.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, en el ejercicio de la iniciativa legislativa y la potestad reglamentaria, las Administraciones Públicas actuarán de acuerdo con:",
+   "opciones": [
+    "Los principios de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia.",
+    "Los principios de eficacia, proporcionalidad, necesidad, seguridad jurídica, transparencia, eficiencia y obligación.",
+    "Los principios de eficacia, proporcionalidad, seguridad jurídica, transparencia, eficiencia y obligación.",
+    "Un Plan Normativo, que contendrá las iniciativas legales o reglamentarias que vayan a ser elevadas para su aprobación en los 15 días siguientes."
+   ],
+   "bloque": "iniciativa",
+   "precepto": "Art. 129.1 de la Ley 39/2015",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. Los principios de buena regulación son necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia (**art. 129.1**).",
+    "No. Añade un principio que no existe: la «obligación». La lista del **art. 129.1** son seis principios, sin ese.",
+    "No. Incluye la «obligación», que no es un principio de buena regulación, y omite la **necesidad** (**art. 129.1**).",
+    "No. El Plan Normativo es un instrumento anual (**art. 132**), no el criterio con el que actúan las Administraciones, que son los principios del **art. 129.1**."
+   ]
+  },
+  {
+   "n": 9,
+   "enunciado": "Según lo dispuesto en el artículo 33.1 de la Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas, la tramitación de urgencia se acordará:",
+   "opciones": [
+    "Siempre de oficio, reduciendo a la mitad los plazos establecidos en el procedimiento ordinario, salvo los relativos a la presentación de solicitudes y recursos.",
+    "De oficio o a petición del interesado, reduciendo a la mitad los plazos establecidos en el procedimiento ordinario, salvo los relativos a la presentación de solicitudes y recursos.",
+    "Únicamente a petición del interesado, reduciendo a la mitad los plazos establecidos en el procedimiento ordinario, salvo los relativos a la presentación de solicitudes y recursos.",
+    "A petición del interesado, manteniendo los plazos establecidos en el procedimiento ordinario, salvo los relativos a la presentación de solicitudes."
+   ],
+   "bloque": "plazos",
+   "precepto": "Art. 33.1 de la Ley 39/2015",
+   "correcta": 1,
+   "justificaciones": [
+    "No. No es solo de oficio: puede acordarse **de oficio o a petición del interesado** (**art. 33.1**).",
+    "Es esta. La tramitación de urgencia se acuerda de oficio o a petición del interesado y reduce a la mitad los plazos, salvo los de presentación de solicitudes y recursos (**art. 33.1**).",
+    "No. No es solo a petición del interesado: también puede acordarse **de oficio** (**art. 33.1**).",
+    "No. La urgencia **reduce a la mitad** los plazos, no los mantiene, y exceptúa los de solicitudes y recursos (**art. 33.1**)."
+   ]
+  },
+  {
+   "n": 10,
+   "enunciado": "De acuerdo con el artículo 79.1 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, la clasificación de las empresas se hará en función de su solvencia y determinará los contratos a cuya adjudicación puedan concurrir u optar por razón de su objeto y de su cuantía. A estos efectos, los contratos se dividirán en:",
+   "opciones": [
+    "Grupos generales y subgrupos, por su peculiar naturaleza, y dentro de estos por categorías, en función de su cuantía.",
+    "Categorías, por su peculiar naturaleza, y dentro de estos por grupos generales y subgrupos, en función de su cuantía.",
+    "Grupos generales, por su peculiar naturaleza, y dentro de estos por categorías y subcategorías, en función de su cuantía.",
+    "Categorías y subcategorías, por su peculiar naturaleza, y dentro de estos por grupos generales, en función de su cuantía. 5"
+   ],
+   "bloque": "lcsp-preparacion",
+   "precepto": "Art. 79.1 de la LCSP",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. Los contratos se dividen en grupos generales y subgrupos por su naturaleza y, dentro de estos, en categorías según su cuantía (**art. 79.1**).",
+    "No. Está invertido: los grupos y subgrupos van por naturaleza, y las categorías por cuantía (**art. 79.1**).",
+    "No. No existen «subcategorías»: son grupos generales y **subgrupos**, y dentro de ellos categorías (**art. 79.1**).",
+    "No. Está al revés y habla de subcategorías: la clasificación es en grupos y subgrupos por naturaleza, y categorías por cuantía (**art. 79.1**)."
+   ]
+  },
+  {
+   "n": 11,
+   "enunciado": "Según el artículo 109.3 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, cuando, como consecuencia de una modificación del contrato, experimente variación el precio del mismo, deberá reajustarse la garantía, para que guarde la debida proporción con el nuevo precio modificado:",
+   "opciones": [
+    "En el plazo de cinco días contados desde la fecha en que se notifique al empresario el acuerdo de modificación.",
+    "En el plazo de diez días contados desde la fecha en que se notifique al empresario el acuerdo de modificación.",
+    "En el plazo de quince días contados desde la fecha en que se notifique al empresario el acuerdo de modificación.",
+    "En el plazo de un mes contado desde la fecha en que se notifique al empresario el acuerdo de modificación."
+   ],
+   "bloque": "lcsp-ejecucion",
+   "precepto": "Art. 109.3 de la LCSP",
+   "correcta": 2,
+   "justificaciones": [
+    "No. El plazo es de **quince días**, no de cinco (**art. 109.3**).",
+    "No. El plazo es de **quince días**, no de diez (**art. 109.3**).",
+    "Es esta. Si la modificación varía el precio, la garantía se reajusta en **quince días** desde la notificación del acuerdo de modificación (**art. 109.3**).",
+    "No. El plazo es de **quince días**, no de un mes (**art. 109.3**)."
+   ]
+  },
+  {
+   "n": 12,
+   "enunciado": "Conforme al artículo 16.3 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, los contratos de adquisición de programas de ordenador desarrollados a medida tendrán la consideración de:",
+   "opciones": [
+    "Contrato mixto.",
+    "Contrato de servicios.",
+    "Contrato de suministro.",
+    "Contrato de consultoría y asistencia."
+   ],
+   "bloque": "lcsp-general",
+   "precepto": "Art. 16.3.b de la LCSP",
+   "correcta": 1,
+   "justificaciones": [
+    "No. No es un contrato mixto: la ley lo califica expresamente de **servicios** (**art. 16.3.b**).",
+    "Es esta. Los programas de ordenador desarrollados a medida se consideran contratos de **servicios**, por excepción a la regla de suministro de los equipos y programas (**art. 16.3.b**).",
+    "No. Es la excepción: los equipos y programas de tratamiento de la información son suministro, pero **no** los desarrollados a medida (**art. 16.3.b**).",
+    "No. La LCSP no tiene contrato de «consultoría y asistencia» como tipo: los desarrollos a medida son servicios (**art. 16.3.b**)."
+   ]
+  },
+  {
+   "n": 13,
+   "enunciado": "De conformidad con el artículo 193.3 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, en relación con la demora en la ejecución de los contratos, cuando el contratista, por causas imputables al mismo, hubiere incurrido en demora respecto al cumplimiento del plazo total, la Administración:",
+   "opciones": [
+    "Podrá́ optar, atendidas las circunstancias del caso, por la resolución del contrato o por la imposición de las penalidades diarias en la proporción de 0,60 euros por cada 1.000 euros del precio del contrato, IVA incluido.",
+    "Podrá optar, atendidas las circunstancias del caso, por la resolución del contrato o por la imposición de las penalidades diarias en la proporción de 0,90 euros por cada 1.000 euros del precio del contrato, IVA incluido.",
+    "Podrá optar, atendidas las circunstancias del caso, por la resolución del contrato o por la imposición de las penalidades semanales en la proporción de 0,90 euros por cada 1.000 euros del precio del contrato, IVA excluido",
+    "Podrá́ optar, atendidas las circunstancias del caso, por la resolución del contrato o por la imposición de las penalidades diarias en la proporción de 0,60 euros por cada 1.000 euros del precio del contrato, IVA excluido. 6"
+   ],
+   "bloque": "lcsp-ejecucion",
+   "precepto": "Art. 193.3 de la LCSP",
+   "correcta": 3,
+   "justificaciones": [
+    "No. Las penalidades son de 0,60 euros por cada 1.000 de precio, pero **IVA excluido**, no incluido (**art. 193.3**).",
+    "No. Son **0,60 euros**, no 0,90, y con **IVA excluido** (**art. 193.3**).",
+    "No. Las penalidades son **diarias**, no semanales, y de **0,60** euros, no 0,90 (**art. 193.3**).",
+    "Es esta. La Administración puede optar por resolver o por imponer penalidades diarias de 0,60 euros por cada 1.000 de precio, IVA excluido (**art. 193.3**)."
+   ]
+  },
+  {
+   "n": 14,
+   "enunciado": "Uno de los supuestos que eventualmente podrían justificar una modificación no prevista, siempre y cuando esta cumpla todos los requisitos recogidos en el artículo 205.2 de la Ley 9/2017, de 9 de noviembre, de Contratos del Sector Público, es aquel en que las modificaciones no sean sustanciales. En cualquier caso, una modificación se considerará sustancial cuando:",
+   "opciones": [
+    "La modificación introduzca condiciones que, de haber figurado en el procedimiento de contratación inicial, habrían permitido la selección de candidatos distintos de los seleccionados inicialmente.",
+    "La modificación introduzca condiciones que, de haber figurado en el procedimiento de contratación inicial, habrían atraído a más participantes en el procedimiento de contratación.",
+    "La modificación altere el equilibro económico del contrato en beneficio del contratista de una manera que no estaba prevista en el contrato inicial.",
+    "Todas las respuestas anteriores son correctas."
+   ],
+   "bloque": "lcsp-ejecucion",
+   "precepto": "Art. 205.2.c de la LCSP",
+   "correcta": 3,
+   "justificaciones": [
+    "No. Es cierta, pero no la única: introducir condiciones que habrían permitido seleccionar otros candidatos hace sustancial la modificación (**art. 205.2.c.1.º**), igual que las otras dos. La respuesta es la que las recoge todas.",
+    "No. Es cierta, pero no la única: introducir condiciones que habrían atraído a más participantes hace sustancial la modificación (**art. 205.2.c.1.º**), igual que las otras dos. La respuesta es la que las recoge todas.",
+    "No. Es cierta, pero no la única: alterar el equilibrio económico a favor del contratista hace sustancial la modificación (**art. 205.2.c.2.º**), igual que las otras dos. La respuesta es la que las recoge todas.",
+    "Es esta. Las tres opciones anteriores son supuestos en los que la modificación se considera sustancial (**art. 205.2.c**)."
+   ]
+  },
+  {
+   "n": 15,
+   "enunciado": "De conformidad con el artículo 42 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, ¿Cuál de las siguientes afirmaciones es correcta?:",
+   "opciones": [
+    "El procedimiento de reintegro de subvenciones se iniciará de oficio por acuerdo del órgano competente, bien por iniciativa propia, bien como consecuencia de orden superior, a petición razonada de otros órganos o por denuncia.",
+    "El plazo máximo para resolver y notificar la resolución del procedimiento de reintegro será de 6 meses desde la fecha del acuerdo de iniciación.",
+    "Si transcurre el plazo para resolver sin que se haya notificado resolución expresa, se producirá la caducidad del procedimiento, sin perjuicio de continuar las actuaciones hasta su terminación, considerándose interrumpida la prescripción por las actuaciones realizadas hasta la finalización del citado plazo.",
+    "La resolución del procedimiento de reintegro no pondrá fin a la vía administrativa."
+   ],
+   "bloque": "subvenciones",
+   "precepto": "Art. 42 de la Ley 38/2003",
+   "correcta": 0,
+   "justificaciones": [
+    "Es esta. El reintegro se inicia de oficio por acuerdo del órgano competente, por iniciativa propia, orden superior, petición razonada o denuncia (**art. 42.2**).",
+    "No. El plazo máximo es de **12 meses**, no de 6 (**art. 42.4**).",
+    "No. Pasado el plazo se produce la caducidad, pero **sin** que se considere interrumpida la prescripción por las actuaciones realizadas (**art. 42.4**).",
+    "No. La resolución del reintegro **sí pone fin a la vía administrativa** (**art. 42.5**)."
+   ]
+  },
+  {
+   "n": 16,
+   "enunciado": "De acuerdo con lo previsto en el artículo 44.4 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, el control financiero de subvenciones podrá consistir en:",
+   "opciones": [
+    "El examen de operaciones generales relacionadas o que pudieran afectar a las subvenciones solicitadas.",
+    "El examen de registros contables, cuentas o estados financieros y la documentación que los soporte, de beneficiarios y entidades colaboradoras.",
+    "La comprobación de aspectos generales y concretos de una serie de actos relacionados o que no pudieran afectar a las subvenciones concedidas.",
+    "Todas las respuestas anteriores son incorrectas."
+   ],
+   "bloque": "subvenciones",
+   "precepto": "Art. 44.4 de la Ley 38/2003",
+   "correcta": 1,
+   "justificaciones": [
+    "No. No son operaciones «generales»: el control examina operaciones **individualizadas y concretas** relacionadas con las subvenciones concedidas (**art. 44.4.b**).",
+    "Es esta. El control financiero puede consistir en el examen de registros contables, cuentas o estados financieros y su documentación, de beneficiarios y entidades colaboradoras (**art. 44.4.a**).",
+    "No. Se comprueban aspectos **parciales y concretos** de actos que **pudieran afectar** a las subvenciones concedidas, no generales (**art. 44.4.c**).",
+    "No. La opción b) sí recoge una forma de control financiero (**art. 44.4.a**)."
+   ]
+  },
+  {
+   "n": 17,
+   "enunciado": "No es causa de resolución del contrato, de conformidad con lo establecido en el artículo 211 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público:",
+   "opciones": [
+    "El mutuo acuerdo entre la Administración y el contratista.",
+    "La demora en el cumplimiento de los plazos por parte del contratista.",
+    "La declaración de concurso o la declaración de insolvencia en cualquier otro procedimiento.",
+    "El cumplimiento del contrato. 7"
+   ],
+   "bloque": "lcsp-ejecucion",
+   "precepto": "Art. 211.1 de la LCSP",
+   "correcta": 3,
+   "justificaciones": [
+    "No. El mutuo acuerdo **sí es** causa de resolución (**art. 211.1.c**).",
+    "No. La demora en el cumplimiento de los plazos **sí es** causa de resolución (**art. 211.1.d**).",
+    "No. La declaración de concurso o de insolvencia **sí es** causa de resolución (**art. 211.1.b**).",
+    "Es esta. El cumplimiento del contrato no es causa de resolución, sino la forma normal de extinguirse (**art. 210**), y no figura en el **art. 211.1**."
+   ]
+  },
+  {
+   "n": 18,
+   "enunciado": "Tal y como se determina en el artículo 204 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, en las modificaciones de los contratos previstas en el pliego de cláusulas administrativas particulares, es cierto que:",
+   "opciones": [
+    "Los órganos de contratación podrán prever en el pliego de cláusulas administrativas particulares modificaciones que alteren la naturaleza global del contrato inicial.",
+    "La cláusula de modificación podrá suponer el establecimiento de nuevos precios unitarios no previstos en el contrato.",
+    "Los órganos de contratación podrán prever en el pliego de cláusulas administrativas la modificación del tipo de contrato.",
+    "La cláusula de modificación deberá estar formulada de forma clara, precisa e inequívoca."
+   ],
+   "bloque": "lcsp-ejecucion",
+   "precepto": "Art. 204 de la LCSP",
+   "correcta": 3,
+   "justificaciones": [
+    "No. Los pliegos no pueden prever modificaciones que alteren la **naturaleza global** del contrato (**art. 204.2**).",
+    "No. La cláusula debe establecer, al revés, que la modificación **no** podrá suponer nuevos precios unitarios no previstos (**art. 204.1.b**).",
+    "No. Modificar el tipo de contrato altera la naturaleza global del contrato, y eso no puede preverse (**art. 204.2**).",
+    "Es esta. La cláusula de modificación debe estar formulada de forma clara, precisa e inequívoca (**art. 204.1.a**)."
+   ]
+  }
+ ]
+}
