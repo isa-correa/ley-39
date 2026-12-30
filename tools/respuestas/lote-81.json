@@ -1,7 +1,7 @@
 {
  "au-55-001": {
   "bloque": "social",
-  "precepto": "Disposición final de la Ley 3/2024",
+  "precepto": "Disposición final novena de la Ley 3/2024",
   "correcta": 0,
   "justificaciones": [
    "Es esta. La ley entró en vigor el **1 de noviembre de 2024**, el día siguiente al de su publicación en el BOE.",
@@ -56,7 +56,7 @@
  },
  "au-55-006": {
   "bloque": "social",
-  "precepto": "Art. 5 de la Ley 3/2024",
+  "precepto": "Art. 4 de la Ley 3/2024",
   "correcta": 1,
   "justificaciones": [
    "No. No es un mes.",
@@ -67,7 +67,7 @@
  },
  "au-55-007": {
   "bloque": "social",
-  "precepto": "Art. 5 de la Ley 3/2024",
+  "precepto": "Art. 4 de la Ley 3/2024",
   "correcta": 2,
   "justificaciones": [
    "No. No hay meses fijos.",
@@ -78,19 +78,18 @@
  },
  "au-55-008": {
   "bloque": "social",
-  "precepto": "Art. 6 de la Ley 3/2024",
+  "precepto": "Art. 5 de la Ley 3/2024",
   "correcta": 2,
   "justificaciones": [
    "No. Sí se reconoce un grado de dependencia.",
    "No. El grado no se valora en un mes: se reconoce desde el diagnóstico.",
-   "Es la que da el aula como correcta: la ley reconoce un grado de dependencia desde el diagnóstico, sin esperar a ninguna valoración. Ojo con el grado exacto: está marcada como dudosa.",
-   "No. El aula no da por buena esta opción."
-  ],
-  "revisar": "El aula da como correcta la opción c (Grado I desde el diagnóstico). Hay que comprobarlo en el texto de la Ley 3/2024, porque la ley reconoce el grado más alto a estas personas. Si el examen real lo pregunta, mejor contrastarlo con el BOE."
+   "Es esta. El **art. 5** dice que la resolución “otorgará un **Grado I** desde el diagnóstico” de la enfermedad.",
+   "No. El Grado III no se otorga desde el diagnóstico: se otorga el Grado I y se revisa después."
+  ]
  },
  "au-55-009": {
   "bloque": "social",
-  "precepto": "Art. 6 de la Ley 3/2024",
+  "precepto": "Art. 5 de la Ley 3/2024",
   "correcta": 2,
   "justificaciones": [
    "No. No es un año.",
@@ -101,7 +100,7 @@
  },
  "au-55-010": {
   "bloque": "social",
-  "precepto": "Art. 6 de la Ley 3/2024",
+  "precepto": "Art. 5 de la Ley 3/2024",
   "correcta": 0,
   "justificaciones": [
    "Es esta. La revisión del PIA y del grado de dependencia se hace en un máximo de **tres meses desde la solicitud**.",

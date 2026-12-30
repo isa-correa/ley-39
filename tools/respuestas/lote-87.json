@@ -1,117 +1,255 @@
 {
-"vo-24-001": {"bloque": "social", "precepto": "Art. 1.1 de la LO 1/2004", "correcta": 3, "justificaciones": [
- "No. Falta incluir a quienes “hayan sido” pareja, y se exige convivencia, que la ley no pide.",
- "No. La ley incluye a las parejas pasadas, pero **no exige convivencia**.",
- "No. Solo recoge a las parejas actuales, y la ley incluye también a las pasadas.",
- "Es esta. El **art. 1.1** abarca a quienes sean o hayan sido cónyuges o parejas, **aun sin convivencia**."]},
-"vo-24-005": {"bloque": "social", "precepto": "Art. 21 de la LO 1/2004", "correcta": 0, "justificaciones": [
- "Es esta. El derecho a la promoción profesional preferente no figura entre los del art. 21.",
- "Sí figura en el art. 21, así que no es la respuesta: la adaptación del puesto y los apoyos por discapacidad.",
- "Sí figura en el art. 21, así que no es la respuesta: reducir o reordenar el tiempo de trabajo.",
- "Sí figura en el art. 21, así que no es la respuesta: la movilidad geográfica."]},
-"vo-24-007": {"bloque": "social", "precepto": "Art. 2.7 de la Ley 39/2006", "correcta": 1, "justificaciones": [
- "No. El apoyo para la autonomía personal es otra figura.",
- "Es esta. La **asistencia personal** es el servicio de un asistente que colabora en las tareas de la vida cotidiana para fomentar la vida independiente.",
- "No. Los cuidados profesionales los presta una institución o profesional.",
- "No. Los cuidados no profesionales son los de la familia o el entorno."]},
-"vo-24-008": {"bloque": "social", "precepto": "Art. 9 de la Ley 39/2006", "correcta": 2, "justificaciones": [
- "No. Los Ayuntamientos no fijan el nivel mínimo.",
- "No. Los servicios de salud no lo fijan.",
- "Es esta. El nivel mínimo lo determina el **Gobierno**.",
- "No. Las Comunidades pueden añadir niveles, pero el mínimo lo fija el Gobierno."]},
-"vo-24-009": {"bloque": "social", "precepto": "Art. 15 de la Ley 39/2006", "correcta": 2, "justificaciones": [
- "Sí está en el catálogo, así que no es la respuesta: centro de día para menores de 65.",
- "Sí está en el catálogo, así que no es la respuesta: ayuda a domicilio.",
- "Es esta. Un centro médico de atención especializada no es un servicio del catálogo.",
- "Sí está en el catálogo, así que no es la respuesta: teleasistencia."]},
-"vo-24-011": {"bloque": "social", "precepto": "Art. 26 de la Ley 39/2006", "correcta": 0, "justificaciones": [
- "Es esta. Ayuda para varias actividades al menos una vez al día es el **Grado I, dependencia moderada**.",
- "No. No existe la dependencia leve.",
- "No. La severa es el Grado II y exige ayuda varias veces al día.",
- "No. La gran dependencia es el Grado III."]},
-"vo-24-013": {"bloque": "social", "precepto": "Art. 2 del RDL 1/2013", "correcta": 0, "justificaciones": [
- "Es esta. La **normalización** es vivir en igualdad de condiciones y acceder a los mismos lugares y servicios que cualquiera.",
- "No. La accesibilidad universal es la condición de entornos, productos y servicios.",
- "No. La inclusión social es el principio por el que la sociedad da oportunidades para participar plenamente.",
- "No. La transversalidad es que las políticas generales incluyan la discapacidad."]},
-"vo-24-015": {"bloque": "social", "precepto": "Art. 6.1 del RDL 1/2013", "correcta": 2, "justificaciones": [
- "No. El diseño universal es una forma de diseñar entornos y productos.",
- "No. La normalización es otro principio del art. 3.",
- "Es esta. El ejercicio de los derechos se hace conforme al principio de **libertad en la toma de decisiones**.",
- "No. La igualdad de oportunidades es otro principio, pero no es el del art. 6.1."]},
-"vo-24-016": {"bloque": "social", "precepto": "Art. 42 del RDL 1/2013", "correcta": 1, "justificaciones": [
- "No. El umbral no son 40 trabajadores.",
- "Es esta. Las empresas de **50 o más trabajadores** deben reservar al menos el **2 %** para personas con discapacidad.",
- "No. La obligación depende del número de trabajadores.",
- "No. El porcentaje no es el 3 %, y depende del tamaño."]},
-"vo-24-017": {"bloque": "social", "precepto": "Art. 5 del RDL 1/2013", "correcta": 3, "justificaciones": [
- "No. El Observatorio Estatal es un instrumento técnico de información.",
- "No. El Sistema para la Autonomía y Atención a la Dependencia es de la Ley 39/2006.",
- "No. Esa Comisión no es el órgano de la ley.",
- "Es esta. El **Consejo Nacional de la Discapacidad** es el órgano colegiado interministerial, consultivo, que institucionaliza esa colaboración."]},
-"vo-24-018": {"bloque": "social", "precepto": "Art. 43 del RDL 1/2013", "correcta": 0, "justificaciones": [
- "Es esta. En un centro especial de empleo, al menos el **70 %** de la plantilla son personas con discapacidad.",
- "No. El 60 % no llega al mínimo.",
- "No. El 80 % no es el mínimo.",
- "No. El 55 % no llega al mínimo."]},
-"vo-24-020": {"bloque": "social", "precepto": "Art. 6.1 de la Ley 15/2022", "correcta": 3, "justificaciones": [
- "No. Eso es la discriminación **múltiple**.",
- "No. Eso es el **acoso**.",
- "No. Eso es la discriminación **por asociación**.",
- "Es esta. La discriminación **por error** se funda en una apreciación incorrecta sobre las características de la persona."]},
-"vo-24-021": {"bloque": "social", "precepto": "Art. 6.3 de la Ley 15/2022", "correcta": 3, "justificaciones": [
- "No. Eso es el **acoso**.",
- "No. Eso es la discriminación **por error**.",
- "No. Eso es la discriminación **indirecta**.",
- "Es esta. La discriminación **interseccional** es la que se produce cuando concurren o interactúan varias causas, generando una forma específica de discriminación."]},
-"vo-24-022": {"bloque": "social", "precepto": "Art. 9 de la Ley 15/2022", "correcta": 0, "justificaciones": [
- "Es esta. Debe velar particularmente la **Inspección de Trabajo y Seguridad Social**.",
- "No. La Autoridad Independiente actúa de forma general, pero la ley cita a la Inspección en el empleo.",
- "No. El Ministerio Fiscal no es el órgano que cita el art. 9.",
- "No. El Consejo General del Sistema Nacional de Empleo no es el órgano que cita el art. 9."]},
-"vo-24-023": {"bloque": "social", "precepto": "Art. 33 de la Ley 15/2022", "correcta": 3, "justificaciones": [
- "No. El Plan Estratégico de Igualdad de Oportunidades es de la LO 3/2007.",
- "No. No es la “Estrategia Nacional de Igualdad”.",
- "No. No es una comisión negociadora.",
- "Es esta. Es la **Estrategia Estatal para la Igualdad de Trato y la No Discriminación**."]},
-"vo-24-024": {"bloque": "social", "precepto": "Art. 40 de la Ley 15/2022", "correcta": 0, "justificaciones": [
- "Es esta. Es la **Autoridad Independiente para la Igualdad de Trato y la No Discriminación**.",
- "No. No es ese Consejo.",
- "No. “Comisión de Igualdad” no es el nombre.",
- "No. El Instituto de las Mujeres tiene otra función."]},
-"vo-24-025": {"bloque": "social", "precepto": "Art. 3 de la Ley 4/2023", "correcta": 0, "justificaciones": [
- "Es esta. El acoso discriminatorio es cualquier conducta, por razón de una causa de discriminación, que atenta contra la dignidad y crea un entorno intimidatorio, hostil, degradante, humillante u ofensivo.",
- "No. Esa es la definición de **LGTBIfobia**.",
- "No. Esa es la definición de discriminación **directa**.",
- "No. Esa es la definición de **acción positiva**."]},
-"vo-24-027": {"bloque": "social", "precepto": "Art. 3 de la Ley 4/2023", "correcta": 2, "justificaciones": [
- "No. La expresión de género es la manifestación que cada persona hace de su identidad sexual.",
- "No. Una persona trans es quien tiene una identidad sexual distinta del sexo asignado al nacer.",
- "Es esta. La **identidad sexual** es la vivencia interna e individual del sexo, corresponda o no con el sexo asignado al nacer.",
- "No. La intersexualidad se refiere a características biológicas, no a la vivencia interna."]},
-"vo-24-030": {"bloque": "social", "precepto": "Ley 4/2023 (Consejo de Participación de las Personas LGTBI)", "correcta": 1, "justificaciones": [
- "No. No es cada dos meses.",
- "Es esta. Presenta una memoria cada **seis meses**.",
- "No. No es anual.",
- "No. No es cada tres meses."]},
-"vo-24-031": {"bloque": "social", "precepto": "Arts. 43 y 44 de la Ley 4/2023", "correcta": 3, "justificaciones": [
- "No. Puede solicitarla por sí misma quien tenga **más de 16 años**, no de 12.",
- "No. El plazo es de un mes desde la segunda comparecencia, no de seis meses.",
- "No. La tramita la persona encargada del Registro Civil, no el Ministro.",
- "Es esta. La rectificación tiene **efectos constitutivos a partir de su inscripción** en el Registro Civil."]},
-"vo-24-032": {"bloque": "social", "precepto": "Art. 56 de la Ley 4/2023", "correcta": 2, "justificaciones": [
- "No. El Consejo es un órgano de participación.",
- "No. No existe un “Consejo Estratégico para las personas trans”.",
- "Es esta. Es la **Estrategia Estatal para la inclusión social de las personas trans**.",
- "No. Esa es la estrategia general para las personas LGTBI."]},
-"vo-24-036": {"bloque": "social", "precepto": "Art. 2 de la Ley 3/2024", "correcta": 1, "justificaciones": [
- "No. Las enfermedades cardiovasculares no se incluyen.",
- "Es esta. Se incluyen otras enfermedades o procesos **neurológicos irreversibles y de alta complejidad** en su cuidado.",
- "No. No son todas las enfermedades neurológicas: solo las irreversibles y de alta complejidad.",
- "No. No es solo para la ELA: incluye otras enfermedades similares."]},
-"vo-24-037": {"bloque": "social", "precepto": "Art. 5 de la Ley 3/2024", "correcta": 2, "justificaciones": [
- "No. No es un mes.",
- "No. No son seis meses.",
- "Es esta. Se resuelve en un plazo máximo de **tres meses**.",
- "No. No es un año."]}
+ "vo-24-001": {
+  "bloque": "social",
+  "precepto": "Art. 1.1 de la LO 1/2004",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Falta incluir a quienes “hayan sido” pareja, y se exige convivencia, que la ley no pide.",
+   "No. La ley incluye a las parejas pasadas, pero **no exige convivencia**.",
+   "No. Solo recoge a las parejas actuales, y la ley incluye también a las pasadas.",
+   "Es esta. El **art. 1.1** abarca a quienes sean o hayan sido cónyuges o parejas, **aun sin convivencia**."
+  ]
+ },
+ "vo-24-005": {
+  "bloque": "social",
+  "precepto": "Art. 21 de la LO 1/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El derecho a la promoción profesional preferente no figura entre los del art. 21.",
+   "Sí figura en el art. 21, así que no es la respuesta: la adaptación del puesto y los apoyos por discapacidad.",
+   "Sí figura en el art. 21, así que no es la respuesta: reducir o reordenar el tiempo de trabajo.",
+   "Sí figura en el art. 21, así que no es la respuesta: la movilidad geográfica."
+  ]
+ },
+ "vo-24-007": {
+  "bloque": "social",
+  "precepto": "Art. 2.7 de la Ley 39/2006",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El apoyo para la autonomía personal es otra figura.",
+   "Es esta. La **asistencia personal** es el servicio de un asistente que colabora en las tareas de la vida cotidiana para fomentar la vida independiente.",
+   "No. Los cuidados profesionales los presta una institución o profesional.",
+   "No. Los cuidados no profesionales son los de la familia o el entorno."
+  ]
+ },
+ "vo-24-008": {
+  "bloque": "social",
+  "precepto": "Art. 9 de la Ley 39/2006",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los Ayuntamientos no fijan el nivel mínimo.",
+   "No. Los servicios de salud no lo fijan.",
+   "Es esta. El nivel mínimo lo determina el **Gobierno**.",
+   "No. Las Comunidades pueden añadir niveles, pero el mínimo lo fija el Gobierno."
+  ]
+ },
+ "vo-24-009": {
+  "bloque": "social",
+  "precepto": "Art. 15 de la Ley 39/2006",
+  "correcta": 2,
+  "justificaciones": [
+   "Sí está en el catálogo, así que no es la respuesta: centro de día para menores de 65.",
+   "Sí está en el catálogo, así que no es la respuesta: ayuda a domicilio.",
+   "Es esta. Un centro médico de atención especializada no es un servicio del catálogo.",
+   "Sí está en el catálogo, así que no es la respuesta: teleasistencia."
+  ]
+ },
+ "vo-24-011": {
+  "bloque": "social",
+  "precepto": "Art. 26 de la Ley 39/2006",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Ayuda para varias actividades al menos una vez al día es el **Grado I, dependencia moderada**.",
+   "No. No existe la dependencia leve.",
+   "No. La severa es el Grado II y exige ayuda varias veces al día.",
+   "No. La gran dependencia es el Grado III."
+  ]
+ },
+ "vo-24-013": {
+  "bloque": "social",
+  "precepto": "Art. 2 del RDL 1/2013",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La **normalización** es vivir en igualdad de condiciones y acceder a los mismos lugares y servicios que cualquiera.",
+   "No. La accesibilidad universal es la condición de entornos, productos y servicios.",
+   "No. La inclusión social es el principio por el que la sociedad da oportunidades para participar plenamente.",
+   "No. La transversalidad es que las políticas generales incluyan la discapacidad."
+  ]
+ },
+ "vo-24-015": {
+  "bloque": "social",
+  "precepto": "Art. 6.1 del RDL 1/2013",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El diseño universal es una forma de diseñar entornos y productos.",
+   "No. La normalización es otro principio del art. 3.",
+   "Es esta. El ejercicio de los derechos se hace conforme al principio de **libertad en la toma de decisiones**.",
+   "No. La igualdad de oportunidades es otro principio, pero no es el del art. 6.1."
+  ]
+ },
+ "vo-24-016": {
+  "bloque": "social",
+  "precepto": "Art. 42 del RDL 1/2013",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El umbral no son 40 trabajadores.",
+   "Es esta. Las empresas de **50 o más trabajadores** deben reservar al menos el **2 %** para personas con discapacidad.",
+   "No. La obligación depende del número de trabajadores.",
+   "No. El porcentaje no es el 3 %, y depende del tamaño."
+  ]
+ },
+ "vo-24-017": {
+  "bloque": "social",
+  "precepto": "Art. 5 del RDL 1/2013",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El Observatorio Estatal es un instrumento técnico de información.",
+   "No. El Sistema para la Autonomía y Atención a la Dependencia es de la Ley 39/2006.",
+   "No. Esa Comisión no es el órgano de la ley.",
+   "Es esta. El **Consejo Nacional de la Discapacidad** es el órgano colegiado interministerial, consultivo, que institucionaliza esa colaboración."
+  ]
+ },
+ "vo-24-018": {
+  "bloque": "social",
+  "precepto": "Art. 43 del RDL 1/2013",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. En un centro especial de empleo, al menos el **70 %** de la plantilla son personas con discapacidad.",
+   "No. El 60 % no llega al mínimo.",
+   "No. El 80 % no es el mínimo.",
+   "No. El 55 % no llega al mínimo."
+  ]
+ },
+ "vo-24-020": {
+  "bloque": "social",
+  "precepto": "Art. 6.1 de la Ley 15/2022",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Eso es la discriminación **múltiple**.",
+   "No. Eso es el **acoso**.",
+   "No. Eso es la discriminación **por asociación**.",
+   "Es esta. La discriminación **por error** se funda en una apreciación incorrecta sobre las características de la persona."
+  ]
+ },
+ "vo-24-021": {
+  "bloque": "social",
+  "precepto": "Art. 6.3 de la Ley 15/2022",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Eso es el **acoso**.",
+   "No. Eso es la discriminación **por error**.",
+   "No. Eso es la discriminación **indirecta**.",
+   "Es esta. La discriminación **interseccional** es la que se produce cuando concurren o interactúan varias causas, generando una forma específica de discriminación."
+  ]
+ },
+ "vo-24-022": {
+  "bloque": "social",
+  "precepto": "Art. 9 de la Ley 15/2022",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Debe velar particularmente la **Inspección de Trabajo y Seguridad Social**.",
+   "No. La Autoridad Independiente actúa de forma general, pero la ley cita a la Inspección en el empleo.",
+   "No. El Ministerio Fiscal no es el órgano que cita el art. 9.",
+   "No. El Consejo General del Sistema Nacional de Empleo no es el órgano que cita el art. 9."
+  ]
+ },
+ "vo-24-023": {
+  "bloque": "social",
+  "precepto": "Art. 33 de la Ley 15/2022",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El Plan Estratégico de Igualdad de Oportunidades es de la LO 3/2007.",
+   "No. No es la “Estrategia Nacional de Igualdad”.",
+   "No. No es una comisión negociadora.",
+   "Es esta. Es la **Estrategia Estatal para la Igualdad de Trato y la No Discriminación**."
+  ]
+ },
+ "vo-24-024": {
+  "bloque": "social",
+  "precepto": "Art. 40 de la Ley 15/2022",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es la **Autoridad Independiente para la Igualdad de Trato y la No Discriminación**.",
+   "No. No es ese Consejo.",
+   "No. “Comisión de Igualdad” no es el nombre.",
+   "No. El Instituto de las Mujeres tiene otra función."
+  ]
+ },
+ "vo-24-025": {
+  "bloque": "social",
+  "precepto": "Art. 3 de la Ley 4/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El acoso discriminatorio es cualquier conducta, por razón de una causa de discriminación, que atenta contra la dignidad y crea un entorno intimidatorio, hostil, degradante, humillante u ofensivo.",
+   "No. Esa es la definición de **LGTBIfobia**.",
+   "No. Esa es la definición de discriminación **directa**.",
+   "No. Esa es la definición de **acción positiva**."
+  ]
+ },
+ "vo-24-027": {
+  "bloque": "social",
+  "precepto": "Art. 3 de la Ley 4/2023",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La expresión de género es la manifestación que cada persona hace de su identidad sexual.",
+   "No. Una persona trans es quien tiene una identidad sexual distinta del sexo asignado al nacer.",
+   "Es esta. La **identidad sexual** es la vivencia interna e individual del sexo, corresponda o no con el sexo asignado al nacer.",
+   "No. La intersexualidad se refiere a características biológicas, no a la vivencia interna."
+  ]
+ },
+ "vo-24-030": {
+  "bloque": "social",
+  "precepto": "Ley 4/2023 (Consejo de Participación de las Personas LGTBI)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es cada dos meses.",
+   "Es esta. Presenta una memoria cada **seis meses**.",
+   "No. No es anual.",
+   "No. No es cada tres meses."
+  ]
+ },
+ "vo-24-031": {
+  "bloque": "social",
+  "precepto": "Arts. 43 y 44 de la Ley 4/2023",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Puede solicitarla por sí misma quien tenga **más de 16 años**, no de 12.",
+   "No. El plazo es de un mes desde la segunda comparecencia, no de seis meses.",
+   "No. La tramita la persona encargada del Registro Civil, no el Ministro.",
+   "Es esta. La rectificación tiene **efectos constitutivos a partir de su inscripción** en el Registro Civil."
+  ]
+ },
+ "vo-24-032": {
+  "bloque": "social",
+  "precepto": "Art. 56 de la Ley 4/2023",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El Consejo es un órgano de participación.",
+   "No. No existe un “Consejo Estratégico para las personas trans”.",
+   "Es esta. Es la **Estrategia Estatal para la inclusión social de las personas trans**.",
+   "No. Esa es la estrategia general para las personas LGTBI."
+  ]
+ },
+ "vo-24-036": {
+  "bloque": "social",
+  "precepto": "Art. 2 de la Ley 3/2024",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Las enfermedades cardiovasculares no se incluyen.",
+   "Es esta. Se incluyen otras enfermedades o procesos **neurológicos irreversibles y de alta complejidad** en su cuidado.",
+   "No. No son todas las enfermedades neurológicas: solo las irreversibles y de alta complejidad.",
+   "No. No es solo para la ELA: incluye otras enfermedades similares."
+  ]
+ },
+ "vo-24-037": {
+  "bloque": "social",
+  "precepto": "Art. 4.2 de la Ley 3/2024",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No es un mes.",
+   "No. No son seis meses.",
+   "Es esta. Se resuelve en un plazo máximo de **tres meses**.",
+   "No. No es un año."
+  ]
+ }
 }
