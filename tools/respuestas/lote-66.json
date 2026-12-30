@@ -1,127 +1,277 @@
 {
-"of-24-001": {"bloque": "social", "precepto": "Art. 3 de la LO 3/2007", "correcta": 2, "justificaciones": [
- "No. Si el tope fuera el 50 % solo cabría una división exacta. La ley no es tan estricta: permite hasta el 60 % de un sexo.",
- "No. El 70 % y el 30 % no aparecen en la **disposición adicional primera** de la LO 3/2007. Los márgenes son el 60 % y el 40 %.",
- "Es esta. La **disposición adicional primera** de la LO 3/2007 dice que hay composición equilibrada cuando cada sexo no supera el 60 % ni baja del 40 %. Regla fácil: 60 de máximo y 40 de mínimo.",
- "No. Los porcentajes no los fija un reglamento: ya están en la propia ley, en la **disposición adicional primera**."]},
-"of-24-002": {"bloque": "social", "precepto": "Art. 45 de la LO 3/2007", "correcta": 1, "justificaciones": [
- "No. La ley incorpora **dos directivas** comunitarias (2002/73/CE y 2004/113/CE), no dos reglamentos. Es el truco: directiva y reglamento no son lo mismo.",
- "Es esta. El **art. 45** impone a las empresas el deber de negociar medidas de igualdad, y los planes de igualdad son obligatorios a partir de **50 personas trabajadoras**.",
- "No. La ley no consagra ese permiso de 15 días. El permiso de paternidad que creó era de 13 días, y el supuesto de hijo con discapacidad no se resuelve así.",
- "No. La excedencia para cuidar de familiares no se amplía a un año: la ley la lleva hasta **dos años** de duración máxima."]},
-"of-24-003": {"bloque": "social", "precepto": "Disposición adicional primera de la LO 3/2007", "correcta": 0, "justificaciones": [
- "Es esta. La **disposición adicional primera** habla de presencia equilibrada cuando ningún sexo supera el 60 % ni queda por debajo del 40 %.",
- "No. Te cambian el tope: no es el 50 % sino el 60 % como máximo. El 40 % de mínimo sí es correcto.",
- "No. Falta la mitad de la regla: no basta con no pasar del 40 %, hay que mover entre el 40 % y el 60 %.",
- "No. Sí lo regula: lo hace la **disposición adicional primera** de la LO 3/2007."]},
-"of-24-004": {"bloque": "social", "precepto": "Art. 64.3 de la LO 3/2007", "correcta": 0, "justificaciones": [
- "Es esta. Según el **art. 64** el Consejo de Ministros evalúa el cumplimiento del Plan cada año.",
- "No. El Plan no lo aprueban las Asambleas Legislativas autonómicas: es un plan de la AGE y lo aprueba el Gobierno.",
- "No. Sí afecta a los organismos públicos vinculados o dependientes de la AGE: el propio título del plan los incluye.",
- "No. El Plan no se fija por reglamento ni cada dos años: lo aprueba el Gobierno **al inicio de cada legislatura**."]},
-"of-24-005": {"bloque": "social", "precepto": "Art. 13 de la LO 3/2007", "correcta": 0, "justificaciones": [
- "Es esta. El **art. 13** invierte la carga de la prueba: si el demandante aporta indicios de discriminación por sexo, la persona demandada debe probar que no la hubo y que sus medidas eran proporcionadas.",
- "No. Es justo al revés: quien tiene que probar es la parte demandada, no la actora.",
- "No. Valorar eso no es lo que dice el art. 13. La prueba sobre la ausencia de discriminación recae en la parte demandada.",
- "No. Fomentar la colaboración entre administraciones no es una función de los jueces. Y no tiene que ver con la carga de la prueba del art. 13."]},
-"of-24-006": {"bloque": "social", "precepto": "Art. 10 de la LO 3/2007", "correcta": 0, "justificaciones": [
- "Es esta. El **art. 10** dice que los actos y cláusulas que causen discriminación por razón de sexo son **nulos y sin efecto**, sin graduar la gravedad.",
- "No. No son anulables: la ley los declara nulos de pleno efecto.",
- "No. La ley no distingue entre discriminación muy grave o grave para decidir entre nulo y anulable. Siempre son nulos.",
- "No. No hay categoría de “irregulares pero no invalidantes”. Son nulos y sin efecto."]},
-"of-24-007": {"bloque": "social", "precepto": "Art. 6.1 de la LO 3/2007", "correcta": 2, "justificaciones": [
- "No. Una “disposición aparentemente neutra” que perjudica a un sexo es la **discriminación indirecta**, no la directa.",
- "No. Un “criterio aparentemente neutro” también describe la discriminación **indirecta** (art. 6.2).",
- "Es esta. El **art. 6.1** define la discriminación directa como tratar a alguien peor, por su sexo, que a otra persona en situación comparable.",
- "No. Una “práctica aparentemente neutra” que perjudica a un sexo es discriminación **indirecta**. Lo directo es el trato desfavorable por sexo."]},
-"of-24-008": {"bloque": "social", "precepto": "Art. 76 de la LO 3/2007", "correcta": 2, "justificaciones": [
- "No. El Instituto de las Mujeres es un organismo, no el órgano colegiado de coordinación de los Ministerios.",
- "No. El Observatorio sirve para estudiar y analizar la situación, no para coordinar las políticas de los Ministerios.",
- "Es esta. El **art. 76** crea la **Comisión Interministerial de Igualdad** para coordinar las políticas y medidas de los Ministerios.",
- "No. El Consejo de Participación de la Mujer es un órgano de participación de las mujeres, no de coordinación entre Ministerios."]},
-"of-24-009": {"bloque": "social", "precepto": "Art. 7.2 de la LO 3/2007", "correcta": 3, "justificaciones": [
- "No. La discriminación directa es tratar peor a alguien por su sexo, no crear un entorno intimidatorio.",
- "No. La indirecta nace de una disposición, criterio o práctica aparentemente neutros que perjudican a un sexo.",
- "No. El acoso sexual (art. 7.1) es un comportamiento de **naturaleza sexual**. Aquí el comportamiento se hace en función del sexo, no es sexual.",
- "Es esta. El **art. 7.2** define el acoso por razón de sexo: comportamiento en función del sexo con el propósito o efecto de atentar contra la dignidad y crear un entorno intimidatorio, degradante u ofensivo."]},
-"of-24-010": {"bloque": "social", "precepto": "Art. 6.2 de la LO 3/2007", "correcta": 1, "justificaciones": [
- "No. Esa es la definición de discriminación **directa**, no de la indirecta.",
- "Es esta. El **art. 6.2** llama discriminación indirecta a la disposición, criterio o práctica aparentemente neutros que ponen a un sexo en desventaja particular.",
- "No. El trato desfavorable por embarazo o maternidad es discriminación **directa** (art. 8), no indirecta.",
- "No. Es lo contrario: el **art. 6.3** considera discriminatoria toda orden de discriminar, directa o indirectamente."]},
-"of-24-011": {"bloque": "social", "precepto": "Art. 64.1 de la LO 3/2007", "correcta": 1, "justificaciones": [
- "No. La Mesa General de Negociación no aprueba el Plan. Lo aprueba el Gobierno.",
- "Es esta. El **art. 64** dice que el Gobierno aprobará al inicio de cada legislatura un Plan para la Igualdad entre mujeres y hombres en la AGE.",
- "No. El Congreso de los Diputados no aprueba el Plan: es una decisión del Gobierno.",
- "No. La Comisión Técnica no aprueba el Plan. La aprobación corresponde al Gobierno."]},
-"of-24-012": {"bloque": "social", "precepto": "Art. 64 de la LO 3/2007", "correcta": 2, "justificaciones": [
- "No. El I Plan es el anterior, de 2011.",
- "No. El II Plan no es el aprobado en 2020: es el que va entre el I y el III.",
- "Es esta. El Acuerdo del Consejo de Ministros de **9 de diciembre de 2020** aprobó el **III Plan** para la igualdad de género en la AGE.",
- "No. No hay un IV Plan en esa fecha: el de diciembre de 2020 es el III."]},
-"of-24-013": {"bloque": "social", "precepto": "Art. 49 de la LO 3/2007", "correcta": 2, "justificaciones": [
- "No. Para impulsar planes de igualdad voluntarios hablamos de medidas de **fomento**, no de “acción positiva”.",
- "No. Las empresas de 50 o más trabajadores ya tienen obligación de plan. El fomento va dirigido a las que no la tienen: **pequeñas y medianas**.",
- "Es esta. El **art. 49** dice que el Gobierno establecerá medidas de fomento, especialmente dirigidas a las pequeñas y medianas empresas, para impulsar la adopción voluntaria de planes.",
- "No. No son medidas de acción positiva ni se dirigen a cualquier empresa: el art. 49 pone el foco en las PYMES."]},
-"of-24-014": {"bloque": "social", "precepto": "Art. 6.1 de la LO 3/2007", "correcta": 2, "justificaciones": [
- "No. El acoso sexual es un comportamiento verbal o físico de naturaleza sexual (art. 7.1).",
- "No. El acoso por razón de sexo es un comportamiento que ataca la dignidad y crea un entorno intimidatorio (art. 7.2).",
- "Es esta. Tratar a alguien de manera menos favorable por su sexo que a otra persona comparable es la **discriminación directa** del **art. 6.1**.",
- "No. La indirecta exige una disposición, criterio o práctica aparentemente neutros que perjudica a un sexo."]},
-"of-24-015": {"bloque": "social", "precepto": "Art. 64 de la LO 3/2007", "correcta": 1, "justificaciones": [
- "No. El Ministerio de Igualdad propone y ejecuta, pero no aprueba el Plan.",
- "Es esta. El **art. 64** dice que el Gobierno aprobará, al inicio de cada legislatura, el Plan para la Igualdad en la AGE.",
- "No. El Congreso no aprueba el Plan. Es un acto del Gobierno.",
- "No. Hacienda y Función Pública no aprueba el Plan: lo hace el Gobierno."]},
-"of-24-016": {"bloque": "social", "precepto": "Art. 52 de la LO 3/2007", "correcta": 1, "justificaciones": [
- "No. Los órganos constitucionales no los nombra el Gobierno: el art. 52 se refiere a órganos de la AGE.",
- "Es esta. El **art. 52** pide presencia equilibrada de mujeres y hombres en los nombramientos de los órganos directivos de la AGE y de sus organismos públicos que le correspondan al Gobierno.",
- "No. Los consejos de administración de las sociedades cotizadas no los nombra el Gobierno: el art. 52 no habla de ellos.",
- "No. El art. 52 habla de **órganos directivos**. “Órganos superiores” es otra categoría de la AGE."]},
-"of-24-017": {"bloque": "social", "precepto": "Art. 7.2 de la LO 3/2007", "correcta": 1, "justificaciones": [
- "No. El acoso sexual es de **naturaleza sexual** (art. 7.1). Este comportamiento se hace en función del sexo.",
- "Es esta. El **art. 7.2** define acoso por razón de sexo con esa fórmula: propósito o efecto de atentar contra la dignidad y crear un entorno intimidatorio, degradante u ofensivo.",
- "No. La discriminación directa es un trato desfavorable por sexo, no un entorno intimidatorio.",
- "No. La indirecta se basa en una disposición, criterio o práctica aparentemente neutros."]},
-"of-24-018": {"bloque": "social", "precepto": "Art. 64.3 de la LO 3/2007", "correcta": 2, "justificaciones": [
- "No. No la evalúa el Ministerio de Igualdad ni al final de la legislatura.",
- "No. Evalúa el Consejo de Ministros, pero cada año, no cada dos.",
- "Es esta. El **art. 64.3** dice que el Consejo de Ministros evalúa el cumplimiento del Plan **anualmente**.",
- "No. No lo evalúa el Instituto de las Mujeres. La evaluación anual es del Consejo de Ministros."]},
-"of-24-019": {"bloque": "social", "precepto": "Art. 19 de la LO 3/2007", "correcta": 1, "justificaciones": [
- "No. No va a las Cortes Generales: el informe acompaña a los proyectos que se aprueban en el Consejo de Ministros.",
- "Es esta. El **art. 19** exige informe de impacto de género en los proyectos de disposiciones de carácter general y planes de especial relevancia económica, social, cultural y artística que se sometan al Consejo de Ministros.",
- "No. Falta lo esencial y sobra lo que añade: el informe no depende de que incluyan medidas de igualdad, sino de que se aprueben en el Consejo de Ministros.",
- "No. No es “únicamente” cuando incluyan medidas de igualdad. Se pide a los proyectos de especial relevancia que van al Consejo de Ministros."]},
-"of-24-020": {"bloque": "social", "precepto": "Art. 7.2 de la LO 3/2007", "correcta": 0, "justificaciones": [
- "Es esta. El **art. 7.2** define el acoso por razón de sexo como cualquier comportamiento en función del sexo con el propósito o efecto de atentar contra la dignidad y crear un entorno intimidatorio, degradante u ofensivo.",
- "No. Esa redacción no es la de acoso por razón de sexo: habla de comportamiento de naturaleza sexual y trato menos favorable.",
- "No. Es el acoso **sexual** (art. 7.1): comportamiento verbal o físico de naturaleza sexual.",
- "No. Esa es la definición de discriminación **directa** por razón de sexo (art. 6.1)."]},
-"of-24-021": {"bloque": "social", "precepto": "Art. 55 de la LO 3/2007", "correcta": 2, "justificaciones": [
- "No. La empleada tiene derecho a las vacaciones en otra fecha **aunque haya terminado el año natural**. La opción dice lo contrario.",
- "No. El Plan no se aprueba anualmente: se aprueba al inicio de cada legislatura (art. 64).",
- "Es esta. El **art. 55** exige que las convocatorias de pruebas selectivas para el empleo público vayan acompañadas de un informe de impacto de género, salvo urgencia.",
- "No. La preferencia en los cursos de formación dura **un año**, no dos."]},
-"of-24-022": {"bloque": "social", "precepto": "Art. 6.2 de la LO 3/2007", "correcta": 0, "justificaciones": [
- "Es esta. Una disposición, criterio o práctica aparentemente neutros que pone a un sexo en desventaja particular es **discriminación indirecta** (art. 6.2).",
- "No. El acoso por razón de sexo es un comportamiento que atenta contra la dignidad (art. 7.2).",
- "No. El acoso sexual es un comportamiento de naturaleza sexual (art. 7.1).",
- "No. La discriminación directa es el trato menos favorable por razón de sexo (art. 6.1)."]},
-"of-24-023": {"bloque": "social", "precepto": "Art. 6.1 de la LO 3/2007", "correcta": 1, "justificaciones": [
- "No. Esa descripción es la de discriminación **directa**, no de la indirecta.",
- "Es esta. Tratar a alguien de manera menos favorable por su sexo que a otra persona comparable es **discriminación directa** (art. 6.1).",
- "No. El acoso sexual es otra figura (art. 7.1): comportamiento de naturaleza sexual.",
- "No. El acoso por razón de sexo es otra figura (art. 7.2): comportamiento que ataca la dignidad."]},
-"of-24-024": {"bloque": "social", "precepto": "Art. 45 de la LO 3/2007", "correcta": 1, "justificaciones": [
- "No. 25 personas no es el umbral actual.",
- "Es esta. Tras la reforma de 2019 la obligación de elaborar y aplicar un plan de igualdad llega a las empresas de **50 o más personas trabajadoras** (art. 45).",
- "No. 200 no es el umbral. Antes de la reforma era de 250 personas, hoy es de 50.",
- "No. 100 es un umbral transitorio de la reforma, pero la regla actual es 50."]},
-"of-24-025": {"bloque": "social", "precepto": "Art. 64 de la LO 3/2007", "correcta": 2, "justificaciones": [
- "No. No es “cuando sea necesario”: la ley fija el momento.",
- "No. No se aprueba cada dos años. La ley lo vincula a la legislatura.",
- "Es esta. El **art. 64** dice que el Gobierno aprobará el Plan **al inicio de cada legislatura**.",
- "No. No es anual. Lo que sí es anual es la evaluación del cumplimiento del Plan."]}
+ "of-24-001": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 3 de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Si el tope fuera el 50 % solo cabría una división exacta. La ley no es tan estricta: permite hasta el 60 % de un sexo.",
+   "No. El 70 % y el 30 % no aparecen en la **disposición adicional primera** de la LO 3/2007. Los márgenes son el 60 % y el 40 %.",
+   "Es esta. La **disposición adicional primera** de la LO 3/2007 dice que hay composición equilibrada cuando cada sexo no supera el 60 % ni baja del 40 %. Regla fácil: 60 de máximo y 40 de mínimo.",
+   "No. Los porcentajes no los fija un reglamento: ya están en la propia ley, en la **disposición adicional primera**."
+  ]
+ },
+ "of-24-002": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 45 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La ley incorpora **dos directivas** comunitarias (2002/73/CE y 2004/113/CE), no dos reglamentos. Es el truco: directiva y reglamento no son lo mismo.",
+   "Es esta. El **art. 45** impone a las empresas el deber de negociar medidas de igualdad, y los planes de igualdad son obligatorios a partir de **50 personas trabajadoras**.",
+   "No. La ley no consagra ese permiso de 15 días. El permiso de paternidad que creó era de 13 días, y el supuesto de hijo con discapacidad no se resuelve así.",
+   "No. La excedencia para cuidar de familiares no se amplía a un año: la ley la lleva hasta **dos años** de duración máxima."
+  ]
+ },
+ "of-24-003": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Disposición adicional primera de la LO 3/2007",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La **disposición adicional primera** habla de presencia equilibrada cuando ningún sexo supera el 60 % ni queda por debajo del 40 %.",
+   "No. Te cambian el tope: no es el 50 % sino el 60 % como máximo. El 40 % de mínimo sí es correcto.",
+   "No. Falta la mitad de la regla: no basta con no pasar del 40 %, hay que mover entre el 40 % y el 60 %.",
+   "No. Sí lo regula: lo hace la **disposición adicional primera** de la LO 3/2007."
+  ]
+ },
+ "of-24-004": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 64.3 de la LO 3/2007",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Según el **art. 64** el Consejo de Ministros evalúa el cumplimiento del Plan cada año.",
+   "No. El Plan no lo aprueban las Asambleas Legislativas autonómicas: es un plan de la AGE y lo aprueba el Gobierno.",
+   "No. Sí afecta a los organismos públicos vinculados o dependientes de la AGE: el propio título del plan los incluye.",
+   "No. El Plan no se fija por reglamento ni cada dos años: lo aprueba el Gobierno **al inicio de cada legislatura**."
+  ]
+ },
+ "of-24-005": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 13 de la LO 3/2007",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **art. 13** invierte la carga de la prueba: si el demandante aporta indicios de discriminación por sexo, la persona demandada debe probar que no la hubo y que sus medidas eran proporcionadas.",
+   "No. Es justo al revés: quien tiene que probar es la parte demandada, no la actora.",
+   "No. Valorar eso no es lo que dice el art. 13. La prueba sobre la ausencia de discriminación recae en la parte demandada.",
+   "No. Fomentar la colaboración entre administraciones no es una función de los jueces. Y no tiene que ver con la carga de la prueba del art. 13."
+  ]
+ },
+ "of-24-006": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 10 de la LO 3/2007",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **art. 10** dice que los actos y cláusulas que causen discriminación por razón de sexo son **nulos y sin efecto**, sin graduar la gravedad.",
+   "No. No son anulables: la ley los declara nulos de pleno efecto.",
+   "No. La ley no distingue entre discriminación muy grave o grave para decidir entre nulo y anulable. Siempre son nulos.",
+   "No. No hay categoría de “irregulares pero no invalidantes”. Son nulos y sin efecto."
+  ]
+ },
+ "of-24-007": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 6.1 de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Una “disposición aparentemente neutra” que perjudica a un sexo es la **discriminación indirecta**, no la directa.",
+   "No. Un “criterio aparentemente neutro” también describe la discriminación **indirecta** (art. 6.2).",
+   "Es esta. El **art. 6.1** define la discriminación directa como tratar a alguien peor, por su sexo, que a otra persona en situación comparable.",
+   "No. Una “práctica aparentemente neutra” que perjudica a un sexo es discriminación **indirecta**. Lo directo es el trato desfavorable por sexo."
+  ]
+ },
+ "of-24-008": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 76 de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El Instituto de las Mujeres es un organismo, no el órgano colegiado de coordinación de los Ministerios.",
+   "No. El Observatorio sirve para estudiar y analizar la situación, no para coordinar las políticas de los Ministerios.",
+   "Es esta. El **art. 76** crea la **Comisión Interministerial de Igualdad** para coordinar las políticas y medidas de los Ministerios.",
+   "No. El Consejo de Participación de la Mujer es un órgano de participación de las mujeres, no de coordinación entre Ministerios."
+  ]
+ },
+ "of-24-009": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 7.2 de la LO 3/2007",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La discriminación directa es tratar peor a alguien por su sexo, no crear un entorno intimidatorio.",
+   "No. La indirecta nace de una disposición, criterio o práctica aparentemente neutros que perjudican a un sexo.",
+   "No. El acoso sexual (art. 7.1) es un comportamiento de **naturaleza sexual**. Aquí el comportamiento se hace en función del sexo, no es sexual.",
+   "Es esta. El **art. 7.2** define el acoso por razón de sexo: comportamiento en función del sexo con el propósito o efecto de atentar contra la dignidad y crear un entorno intimidatorio, degradante u ofensivo."
+  ]
+ },
+ "of-24-010": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 6.2 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Esa es la definición de discriminación **directa**, no de la indirecta.",
+   "Es esta. El **art. 6.2** llama discriminación indirecta a la disposición, criterio o práctica aparentemente neutros que ponen a un sexo en desventaja particular.",
+   "No. El trato desfavorable por embarazo o maternidad es discriminación **directa** (art. 8), no indirecta.",
+   "No. Es lo contrario: el **art. 6.3** considera discriminatoria toda orden de discriminar, directa o indirectamente."
+  ]
+ },
+ "of-24-011": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 64.1 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La Mesa General de Negociación no aprueba el Plan. Lo aprueba el Gobierno.",
+   "Es esta. El **art. 64** dice que el Gobierno aprobará al inicio de cada legislatura un Plan para la Igualdad entre mujeres y hombres en la AGE.",
+   "No. El Congreso de los Diputados no aprueba el Plan: es una decisión del Gobierno.",
+   "No. La Comisión Técnica no aprueba el Plan. La aprobación corresponde al Gobierno."
+  ]
+ },
+ "of-24-012": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 64 de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El I Plan es el anterior, de 2011.",
+   "No. El II Plan no es el aprobado en 2020: es el que va entre el I y el III.",
+   "Es esta. El Acuerdo del Consejo de Ministros de **9 de diciembre de 2020** aprobó el **III Plan** para la igualdad de género en la AGE.",
+   "No. No hay un IV Plan en esa fecha: el de diciembre de 2020 es el III."
+  ]
+ },
+ "of-24-013": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 49 de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Para impulsar planes de igualdad voluntarios hablamos de medidas de **fomento**, no de “acción positiva”.",
+   "No. Las empresas de 50 o más trabajadores ya tienen obligación de plan. El fomento va dirigido a las que no la tienen: **pequeñas y medianas**.",
+   "Es esta. El **art. 49** dice que el Gobierno establecerá medidas de fomento, especialmente dirigidas a las pequeñas y medianas empresas, para impulsar la adopción voluntaria de planes.",
+   "No. No son medidas de acción positiva ni se dirigen a cualquier empresa: el art. 49 pone el foco en las PYMES."
+  ]
+ },
+ "of-24-014": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 6.1 de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El acoso sexual es un comportamiento verbal o físico de naturaleza sexual (art. 7.1).",
+   "No. El acoso por razón de sexo es un comportamiento que ataca la dignidad y crea un entorno intimidatorio (art. 7.2).",
+   "Es esta. Tratar a alguien de manera menos favorable por su sexo que a otra persona comparable es la **discriminación directa** del **art. 6.1**.",
+   "No. La indirecta exige una disposición, criterio o práctica aparentemente neutros que perjudica a un sexo."
+  ]
+ },
+ "of-24-015": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 64 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El Ministerio de Igualdad propone y ejecuta, pero no aprueba el Plan.",
+   "Es esta. El **art. 64** dice que el Gobierno aprobará, al inicio de cada legislatura, el Plan para la Igualdad en la AGE.",
+   "No. El Congreso no aprueba el Plan. Es un acto del Gobierno.",
+   "No. Hacienda y Función Pública no aprueba el Plan: lo hace el Gobierno."
+  ]
+ },
+ "of-24-016": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 52 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Los órganos constitucionales no los nombra el Gobierno: el art. 52 se refiere a órganos de la AGE.",
+   "Es esta. El **art. 52** pide presencia equilibrada de mujeres y hombres en los nombramientos de los órganos directivos de la AGE y de sus organismos públicos que le correspondan al Gobierno.",
+   "No. Los consejos de administración de las sociedades cotizadas no los nombra el Gobierno: el art. 52 no habla de ellos.",
+   "No. El art. 52 habla de **órganos directivos**. “Órganos superiores” es otra categoría de la AGE."
+  ]
+ },
+ "of-24-017": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 7.2 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El acoso sexual es de **naturaleza sexual** (art. 7.1). Este comportamiento se hace en función del sexo.",
+   "Es esta. El **art. 7.2** define acoso por razón de sexo con esa fórmula: propósito o efecto de atentar contra la dignidad y crear un entorno intimidatorio, degradante u ofensivo.",
+   "No. La discriminación directa es un trato desfavorable por sexo, no un entorno intimidatorio.",
+   "No. La indirecta se basa en una disposición, criterio o práctica aparentemente neutros."
+  ]
+ },
+ "of-24-018": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 64.3 de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No la evalúa el Ministerio de Igualdad ni al final de la legislatura.",
+   "No. Evalúa el Consejo de Ministros, pero cada año, no cada dos.",
+   "Es esta. El **art. 64.3** dice que el Consejo de Ministros evalúa el cumplimiento del Plan **anualmente**.",
+   "No. No lo evalúa el Instituto de las Mujeres. La evaluación anual es del Consejo de Ministros."
+  ]
+ },
+ "of-24-019": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 19 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No va a las Cortes Generales: el informe acompaña a los proyectos que se aprueban en el Consejo de Ministros.",
+   "Es esta. El **art. 19** exige informe de impacto de género en los proyectos de disposiciones de carácter general y planes de especial relevancia económica, social, cultural y artística que se sometan al Consejo de Ministros.",
+   "No. Falta lo esencial y sobra lo que añade: el informe no depende de que incluyan medidas de igualdad, sino de que se aprueben en el Consejo de Ministros.",
+   "No. No es “únicamente” cuando incluyan medidas de igualdad. Se pide a los proyectos de especial relevancia que van al Consejo de Ministros."
+  ]
+ },
+ "of-24-020": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 7.2 de la LO 3/2007",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **art. 7.2** define el acoso por razón de sexo como cualquier comportamiento en función del sexo con el propósito o efecto de atentar contra la dignidad y crear un entorno intimidatorio, degradante u ofensivo.",
+   "No. Esa redacción no es la de acoso por razón de sexo: habla de comportamiento de naturaleza sexual y trato menos favorable.",
+   "No. Es el acoso **sexual** (art. 7.1): comportamiento verbal o físico de naturaleza sexual.",
+   "No. Esa es la definición de discriminación **directa** por razón de sexo (art. 6.1)."
+  ]
+ },
+ "of-24-021": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 55 de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La empleada tiene derecho a las vacaciones en otra fecha **aunque haya terminado el año natural**. La opción dice lo contrario.",
+   "No. El Plan no se aprueba anualmente: se aprueba al inicio de cada legislatura (art. 64).",
+   "Es esta. El **art. 55** exige que las convocatorias de pruebas selectivas para el empleo público vayan acompañadas de un informe de impacto de género, salvo urgencia.",
+   "No. La preferencia en los cursos de formación dura **un año**, no dos."
+  ]
+ },
+ "of-24-022": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 6.2 de la LO 3/2007",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Una disposición, criterio o práctica aparentemente neutros que pone a un sexo en desventaja particular es **discriminación indirecta** (art. 6.2).",
+   "No. El acoso por razón de sexo es un comportamiento que atenta contra la dignidad (art. 7.2).",
+   "No. El acoso sexual es un comportamiento de naturaleza sexual (art. 7.1).",
+   "No. La discriminación directa es el trato menos favorable por razón de sexo (art. 6.1)."
+  ]
+ },
+ "of-24-023": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 6.1 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Esa descripción es la de discriminación **directa**, no de la indirecta.",
+   "Es esta. Tratar a alguien de manera menos favorable por su sexo que a otra persona comparable es **discriminación directa** (art. 6.1).",
+   "No. El acoso sexual es otra figura (art. 7.1): comportamiento de naturaleza sexual.",
+   "No. El acoso por razón de sexo es otra figura (art. 7.2): comportamiento que ataca la dignidad."
+  ]
+ },
+ "of-24-024": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 45 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. 25 personas no es el umbral actual.",
+   "Es esta. Tras la reforma de 2019 la obligación de elaborar y aplicar un plan de igualdad llega a las empresas de **50 o más personas trabajadoras** (art. 45).",
+   "No. 200 no es el umbral. Antes de la reforma era de 250 personas, hoy es de 50.",
+   "No. 100 es un umbral transitorio de la reforma, pero la regla actual es 50."
+  ]
+ },
+ "of-24-025": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 64 de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No es “cuando sea necesario”: la ley fija el momento.",
+   "No. No se aprueba cada dos años. La ley lo vincula a la legislatura.",
+   "Es esta. El **art. 64** dice que el Gobierno aprobará el Plan **al inicio de cada legislatura**.",
+   "No. No es anual. Lo que sí es anual es la evaluación del cumplimiento del Plan."
+  ]
+ }
 }

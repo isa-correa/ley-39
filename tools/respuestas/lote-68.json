@@ -1,97 +1,211 @@
 {
-"of-26-001": {"bloque": "social", "precepto": "LO 1/2004 (Título V y arts. 12 y 13)", "correcta": 3, "justificaciones": [
- "Es verdadera, así que no se marca. La ley crea los Juzgados de Violencia sobre la Mujer (Título V).",
- "Es verdadera, así que no se marca. La ley incluye medidas educativas desde la educación infantil, como aprender a resolver los conflictos sin violencia.",
- "Es verdadera, así que no se marca. El **art. 10** considera ilícita la publicidad que utilice la imagen de la mujer con carácter vejatorio.",
- "Esta es la falsa, y por eso es la que hay que marcar. La ley no crea un “Consejo Sectorial de Mujeres Víctimas”. Crea la Delegación Especial del Gobierno, el Observatorio Estatal y los Juzgados, entre otros."]},
-"of-26-002": {"bloque": "social", "precepto": "LO 1/2004 (arts. 29, 30 y Título V)", "correcta": 3, "justificaciones": [
- "Es verdadera, así que no se marca. La ley crea la Delegación Especial del Gobierno contra la Violencia sobre la Mujer.",
- "Es verdadera, así que no se marca. La ley crea el Observatorio Estatal de Violencia sobre la Mujer.",
- "Es verdadera, así que no se marca. La ley crea los Juzgados de Violencia sobre la Mujer.",
- "Esta es la falsa, y por eso es la que hay que marcar. La ley no crea unas “Unidades Integradas de Asistencia a la Mujer”."]},
-"of-26-003": {"bloque": "social", "precepto": "Art. 12 de la LO 1/2004", "correcta": 0, "justificaciones": [
- "Es esta. El **art. 12** llama ilícita a la publicidad que utilice la imagen de la mujer con carácter vejatorio o discriminatorio.",
- "No. La publicidad engañosa es otra figura: la que induce a error al consumidor.",
- "No. La subliminal es la que actúa sin que el receptor se dé cuenta.",
- "No. La desleal es la que vulnera las normas de competencia entre empresas."]},
-"of-26-004": {"bloque": "social", "precepto": "Art. 24 de la LO 1/2004", "correcta": 0, "justificaciones": [
- "Es esta. Las funcionarias víctimas de violencia de género tienen derecho a reducir o reordenar el tiempo de trabajo, a la movilidad geográfica y a la excedencia por este motivo.",
- "No. Falta la reducción o reordenación del tiempo de trabajo, y la reserva del 3 % en promoción interna no es un derecho de este artículo.",
- "No. La reserva del 3 % en promoción interna no es uno de los tres derechos.",
- "No. La reserva del 2 % en promoción interna no es uno de los tres derechos."]},
-"of-26-005": {"bloque": "social", "precepto": "Art. 43 de la LO 1/2004", "correcta": 0, "justificaciones": [
- "Es esta. La ley prevé al menos un Juzgado de Violencia sobre la Mujer en **cada partido judicial**.",
- "No. No es uno por municipio: un partido judicial agrupa varios municipios.",
- "No. No es uno por provincia: hay muchos más partidos judiciales que provincias.",
- "No. No es uno por Comunidad Autónoma."]},
-"of-26-006": {"bloque": "social", "precepto": "Art. 24 de la LO 1/2004", "correcta": 0, "justificaciones": [
- "Es esta. Los tres derechos son: reducción o reordenación del tiempo de trabajo, movilidad geográfica del centro de trabajo y excedencia.",
- "No. La reserva de plazas en promoción interna no es uno de los tres derechos. Falta la reducción de jornada.",
- "No. Esa respuesta cambia la movilidad por la reserva de plazas, que no está en la ley.",
- "No. Falta la reducción o reordenación del tiempo de trabajo, que sí está entre los tres derechos."]},
-"of-26-007": {"bloque": "social", "precepto": "Art. 24 de la LO 1/2004", "correcta": 3, "justificaciones": [
- "No. La reducción de jornada se reconoce con disminución proporcional del salario, no “sin disminución de la retribución”.",
- "No. Las faltas de asistencia por esta causa se consideran **justificadas**, no leves.",
- "No. La reserva de plaza en promoción interna no es una medida de la ley para las funcionarias.",
- "Es esta. La excedencia por razón de violencia de género es una de las medidas de apoyo a la funcionaria."]},
-"of-26-008": {"bloque": "social", "precepto": "Arts. 43 a 58 de la LO 1/2004", "correcta": 3, "justificaciones": [
- "No. No solo es civil: también tienen competencias penales.",
- "No. No solo es penal: también tienen competencias civiles.",
- "No. No son competentes en lo contencioso-administrativo.",
- "Es esta. Los Juzgados de Violencia sobre la Mujer tienen competencias penales y civiles, para que un solo juez lleve los casos de la misma familia."]},
-"of-26-009": {"bloque": "social", "precepto": "Art. 21.3 de la LO 1/2004", "correcta": 0, "justificaciones": [
- "Es esta. El **art. 21.3** da una bonificación del **100 %** de las cuotas empresariales a la Seguridad Social por contingencias comunes en los contratos de interinidad que sustituyan a víctimas.",
- "No. No es el 50 %.",
- "No. No es el 75 %.",
- "No. No es el 80 %."]},
-"of-26-010": {"bloque": "social", "precepto": "Art. 29 de la LO 1/2004", "correcta": 2, "justificaciones": [
- "No. La Secretaría de Estado no es el órgano que la ley encarga de formular las políticas.",
- "No. El Consejo Asesor tiene función consultiva, no formula las políticas públicas.",
- "Es esta. El **art. 29** dice que corresponde a la **Delegación del Gobierno contra la Violencia de Género** formular las políticas públicas en esta materia.",
- "No. La ley no crea una “Agencia estatal contra la Violencia de Género”."]},
-"of-26-011": {"bloque": "social", "precepto": "LO 1/2004 (arts. 29 y 30 y Título V)", "correcta": 1, "justificaciones": [
- "No. El Instituto de las Mujeres es anterior a esta ley (se creó en 1983).",
- "Es esta. La LO 1/2004 crea la Delegación del Gobierno contra la Violencia de Género, los Juzgados de Violencia sobre la Mujer y el Observatorio Estatal.",
- "No. El Instituto de las Mujeres no lo crea esta ley, aunque el Observatorio sí.",
- "No. El Instituto de las Mujeres no lo crea esta ley, aunque la Delegación sí."]},
-"of-26-012": {"bloque": "social", "precepto": "Art. 1 y Título I de la LO 1/2004", "correcta": 1, "justificaciones": [
- "No. No se queda en lo transversal: es integral y multidisciplinar.",
- "Es esta. La ley aborda la violencia de género de forma **integral y multidisciplinar**, y arranca por el proceso de socialización y la educación.",
- "No. “Prioritaria y universal” no es la fórmula de la ley.",
- "No. No es individualizada: es un enfoque integral."]},
-"of-26-013": {"bloque": "social", "precepto": "Art. 13 de la LO 1/2004", "correcta": 2, "justificaciones": [
- "Sí está legitimado, así que no es la respuesta: el Ministerio Fiscal puede ejercer la acción de cesación.",
- "Sí está legitimada, así que no es la respuesta: la Delegación Especial del Gobierno puede ejercerla.",
- "Es esta. La Abogacía del Estado no figura entre los legitimados del **art. 13**.",
- "Sí está legitimado, así que no es la respuesta: el Instituto de la Mujer o su equivalente autonómico puede ejercerla."]},
-"of-26-014": {"bloque": "social", "precepto": "Art. 19 de la LO 1/2004", "correcta": 1, "justificaciones": [
- "No. También los menores tienen derecho a la asistencia social integral.",
- "Es esta. El **art. 19** reconoce el derecho a las mujeres víctimas y a los menores que se encuentren bajo su patria potestad o guarda y custodia.",
- "No. Los menores son los de la persona agredida, no los del agresor.",
- "No. No es solo para las mujeres: también incluye a los menores."]},
-"of-26-015": {"bloque": "social", "precepto": "Art. 29 de la LO 1/2004", "correcta": 2, "justificaciones": [
- "No. El Observatorio analiza y asesora, pero no elabora la Macroencuesta.",
- "No. Las Fuerzas y Cuerpos de Seguridad no elaboran la Macroencuesta.",
- "Es esta. Elaborar la Macroencuesta de Violencia contra las Mujeres es competencia de la **Delegación del Gobierno contra la Violencia de Género**.",
- "No. Los juzgados no hacen encuestas: resuelven casos."]},
-"of-26-016": {"bloque": "social", "precepto": "Art. 16 de la LO 1/2004", "correcta": 1, "justificaciones": [
- "No. El informe anual no se remite a las Cortes.",
- "Es esta. Según el **art. 16** la Comisión emite un informe anual que se remite al Observatorio Estatal de Violencia sobre la Mujer y al Pleno del Consejo Interterritorial.",
- "No. La Delegación del Gobierno no es destinataria del informe en la forma que dice la ley.",
- "No. No se remite al Ministerio Fiscal."]},
-"of-26-017": {"bloque": "social", "precepto": "Art. 1 de la LO 1/2004", "correcta": 3, "justificaciones": [
- "No. No hace falta convivir: la ley incluye a quien “haya sido” pareja.",
- "No. No es solo doméstica ni entre familiares. Lo esencial es la relación de pareja o expareja.",
- "No. No se exige sentencia previa para que la situación sea violencia de género.",
- "Es esta. El **art. 1** habla de violencia que se ejerce sobre la mujer por parte de quien sea o haya sido su cónyuge o esté o haya estado ligado a ella por relaciones similares de afectividad, aun sin convivencia."]},
-"of-26-018": {"bloque": "social", "precepto": "Art. 29 de la LO 1/2004", "correcta": 3, "justificaciones": [
- "No. No es Secretaría General.",
- "No. No es Secretaría de Estado.",
- "No. No es Subdirección General.",
- "Es esta. La Delegación del Gobierno contra la Violencia de Género tiene rango de **Dirección General**."]},
-"of-26-019": {"bloque": "social", "precepto": "Pacto de Estado contra la Violencia de Género", "correcta": 0, "justificaciones": [
- "Es esta. La renovación de 2025 pasa de 290 a 461 medidas.",
- "No. Esas cifras son muy pequeñas para un pacto de este alcance.",
- "No. Esa cifra no es la de la renovación.",
- "No. Esa cifra no es la de la renovación."]}
+ "of-26-001": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "LO 1/2004 (Título V y arts. 12 y 13)",
+  "correcta": 3,
+  "justificaciones": [
+   "Es verdadera, así que no se marca. La ley crea los Juzgados de Violencia sobre la Mujer (Título V).",
+   "Es verdadera, así que no se marca. La ley incluye medidas educativas desde la educación infantil, como aprender a resolver los conflictos sin violencia.",
+   "Es verdadera, así que no se marca. El **art. 10** considera ilícita la publicidad que utilice la imagen de la mujer con carácter vejatorio.",
+   "Esta es la falsa, y por eso es la que hay que marcar. La ley no crea un “Consejo Sectorial de Mujeres Víctimas”. Crea la Delegación Especial del Gobierno, el Observatorio Estatal y los Juzgados, entre otros."
+  ]
+ },
+ "of-26-002": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "LO 1/2004 (arts. 29, 30 y Título V)",
+  "correcta": 3,
+  "justificaciones": [
+   "Es verdadera, así que no se marca. La ley crea la Delegación Especial del Gobierno contra la Violencia sobre la Mujer.",
+   "Es verdadera, así que no se marca. La ley crea el Observatorio Estatal de Violencia sobre la Mujer.",
+   "Es verdadera, así que no se marca. La ley crea los Juzgados de Violencia sobre la Mujer.",
+   "Esta es la falsa, y por eso es la que hay que marcar. La ley no crea unas “Unidades Integradas de Asistencia a la Mujer”."
+  ]
+ },
+ "of-26-003": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 12 de la LO 1/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **art. 12** llama ilícita a la publicidad que utilice la imagen de la mujer con carácter vejatorio o discriminatorio.",
+   "No. La publicidad engañosa es otra figura: la que induce a error al consumidor.",
+   "No. La subliminal es la que actúa sin que el receptor se dé cuenta.",
+   "No. La desleal es la que vulnera las normas de competencia entre empresas."
+  ]
+ },
+ "of-26-004": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 24 de la LO 1/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Las funcionarias víctimas de violencia de género tienen derecho a reducir o reordenar el tiempo de trabajo, a la movilidad geográfica y a la excedencia por este motivo.",
+   "No. Falta la reducción o reordenación del tiempo de trabajo, y la reserva del 3 % en promoción interna no es un derecho de este artículo.",
+   "No. La reserva del 3 % en promoción interna no es uno de los tres derechos.",
+   "No. La reserva del 2 % en promoción interna no es uno de los tres derechos."
+  ]
+ },
+ "of-26-005": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 43 de la LO 1/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La ley prevé al menos un Juzgado de Violencia sobre la Mujer en **cada partido judicial**.",
+   "No. No es uno por municipio: un partido judicial agrupa varios municipios.",
+   "No. No es uno por provincia: hay muchos más partidos judiciales que provincias.",
+   "No. No es uno por Comunidad Autónoma."
+  ]
+ },
+ "of-26-006": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 24 de la LO 1/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los tres derechos son: reducción o reordenación del tiempo de trabajo, movilidad geográfica del centro de trabajo y excedencia.",
+   "No. La reserva de plazas en promoción interna no es uno de los tres derechos. Falta la reducción de jornada.",
+   "No. Esa respuesta cambia la movilidad por la reserva de plazas, que no está en la ley.",
+   "No. Falta la reducción o reordenación del tiempo de trabajo, que sí está entre los tres derechos."
+  ]
+ },
+ "of-26-007": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 24 de la LO 1/2004",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La reducción de jornada se reconoce con disminución proporcional del salario, no “sin disminución de la retribución”.",
+   "No. Las faltas de asistencia por esta causa se consideran **justificadas**, no leves.",
+   "No. La reserva de plaza en promoción interna no es una medida de la ley para las funcionarias.",
+   "Es esta. La excedencia por razón de violencia de género es una de las medidas de apoyo a la funcionaria."
+  ]
+ },
+ "of-26-008": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Arts. 43 a 58 de la LO 1/2004",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No solo es civil: también tienen competencias penales.",
+   "No. No solo es penal: también tienen competencias civiles.",
+   "No. No son competentes en lo contencioso-administrativo.",
+   "Es esta. Los Juzgados de Violencia sobre la Mujer tienen competencias penales y civiles, para que un solo juez lleve los casos de la misma familia."
+  ]
+ },
+ "of-26-009": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 21.3 de la LO 1/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **art. 21.3** da una bonificación del **100 %** de las cuotas empresariales a la Seguridad Social por contingencias comunes en los contratos de interinidad que sustituyan a víctimas.",
+   "No. No es el 50 %.",
+   "No. No es el 75 %.",
+   "No. No es el 80 %."
+  ]
+ },
+ "of-26-010": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 29 de la LO 1/2004",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La Secretaría de Estado no es el órgano que la ley encarga de formular las políticas.",
+   "No. El Consejo Asesor tiene función consultiva, no formula las políticas públicas.",
+   "Es esta. El **art. 29** dice que corresponde a la **Delegación del Gobierno contra la Violencia de Género** formular las políticas públicas en esta materia.",
+   "No. La ley no crea una “Agencia estatal contra la Violencia de Género”."
+  ]
+ },
+ "of-26-011": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "LO 1/2004 (arts. 29 y 30 y Título V)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El Instituto de las Mujeres es anterior a esta ley (se creó en 1983).",
+   "Es esta. La LO 1/2004 crea la Delegación del Gobierno contra la Violencia de Género, los Juzgados de Violencia sobre la Mujer y el Observatorio Estatal.",
+   "No. El Instituto de las Mujeres no lo crea esta ley, aunque el Observatorio sí.",
+   "No. El Instituto de las Mujeres no lo crea esta ley, aunque la Delegación sí."
+  ]
+ },
+ "of-26-012": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 1 y Título I de la LO 1/2004",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No se queda en lo transversal: es integral y multidisciplinar.",
+   "Es esta. La ley aborda la violencia de género de forma **integral y multidisciplinar**, y arranca por el proceso de socialización y la educación.",
+   "No. “Prioritaria y universal” no es la fórmula de la ley.",
+   "No. No es individualizada: es un enfoque integral."
+  ]
+ },
+ "of-26-013": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 13 de la LO 1/2004",
+  "correcta": 2,
+  "justificaciones": [
+   "Sí está legitimado, así que no es la respuesta: el Ministerio Fiscal puede ejercer la acción de cesación.",
+   "Sí está legitimada, así que no es la respuesta: la Delegación Especial del Gobierno puede ejercerla.",
+   "Es esta. La Abogacía del Estado no figura entre los legitimados del **art. 13**.",
+   "Sí está legitimado, así que no es la respuesta: el Instituto de la Mujer o su equivalente autonómico puede ejercerla."
+  ]
+ },
+ "of-26-014": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 19 de la LO 1/2004",
+  "correcta": 1,
+  "justificaciones": [
+   "No. También los menores tienen derecho a la asistencia social integral.",
+   "Es esta. El **art. 19** reconoce el derecho a las mujeres víctimas y a los menores que se encuentren bajo su patria potestad o guarda y custodia.",
+   "No. Los menores son los de la persona agredida, no los del agresor.",
+   "No. No es solo para las mujeres: también incluye a los menores."
+  ]
+ },
+ "of-26-015": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 29 de la LO 1/2004",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El Observatorio analiza y asesora, pero no elabora la Macroencuesta.",
+   "No. Las Fuerzas y Cuerpos de Seguridad no elaboran la Macroencuesta.",
+   "Es esta. Elaborar la Macroencuesta de Violencia contra las Mujeres es competencia de la **Delegación del Gobierno contra la Violencia de Género**.",
+   "No. Los juzgados no hacen encuestas: resuelven casos."
+  ]
+ },
+ "of-26-016": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 16 de la LO 1/2004",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El informe anual no se remite a las Cortes.",
+   "Es esta. Según el **art. 16** la Comisión emite un informe anual que se remite al Observatorio Estatal de Violencia sobre la Mujer y al Pleno del Consejo Interterritorial.",
+   "No. La Delegación del Gobierno no es destinataria del informe en la forma que dice la ley.",
+   "No. No se remite al Ministerio Fiscal."
+  ]
+ },
+ "of-26-017": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 1 de la LO 1/2004",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No hace falta convivir: la ley incluye a quien “haya sido” pareja.",
+   "No. No es solo doméstica ni entre familiares. Lo esencial es la relación de pareja o expareja.",
+   "No. No se exige sentencia previa para que la situación sea violencia de género.",
+   "Es esta. El **art. 1** habla de violencia que se ejerce sobre la mujer por parte de quien sea o haya sido su cónyuge o esté o haya estado ligado a ella por relaciones similares de afectividad, aun sin convivencia."
+  ]
+ },
+ "of-26-018": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 29 de la LO 1/2004",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No es Secretaría General.",
+   "No. No es Secretaría de Estado.",
+   "No. No es Subdirección General.",
+   "Es esta. La Delegación del Gobierno contra la Violencia de Género tiene rango de **Dirección General**."
+  ]
+ },
+ "of-26-019": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Pacto de Estado contra la Violencia de Género",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La renovación de 2025 pasa de 290 a 461 medidas.",
+   "No. Esas cifras son muy pequeñas para un pacto de este alcance.",
+   "No. Esa cifra no es la de la renovación.",
+   "No. Esa cifra no es la de la renovación."
+  ]
+ }
 }

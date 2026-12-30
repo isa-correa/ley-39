@@ -1,102 +1,222 @@
 {
-"au-45-001": {"bloque": "social", "precepto": "Art. 15 de la LO 3/2007", "correcta": 2, "justificaciones": [
- "No. “Sesgado” significa inclinado hacia un lado: lo contrario de lo que busca la ley.",
- "No. “General” se acerca, pero el término que usa la ley es **transversal**.",
- "Es esta. El **art. 15** dice que el principio de igualdad informa la actuación de todos los poderes públicos con **carácter transversal**.",
- "No. No es subsidiario: no se aplica solo cuando falta otra norma."]},
-"au-45-002": {"bloque": "social", "precepto": "Art. 8 de la LO 3/2007", "correcta": 2, "justificaciones": [
- "No. El acoso por razón de sexo es un comportamiento que atenta contra la dignidad (art. 7.2).",
- "No. “Discriminación sexual” no es una categoría de la ley.",
- "Es esta. El **art. 8** dice que la discriminación por embarazo o maternidad es **discriminación directa** por razón de sexo.",
- "No. La indirecta exige una norma o práctica aparentemente neutra. Aquí el trato desfavorable ya es directo."]},
-"au-45-003": {"bloque": "social", "precepto": "Art. 11 de la LO 3/2007", "correcta": 3, "justificaciones": [
- "No. “Acciones indirectas” no es el nombre de estas medidas.",
- "No. La socialización de género no es una medida correctora del art. 11.",
- "No. El mainstreaming es integrar la igualdad en todas las políticas, no corregir desigualdades concretas.",
- "Es esta. El **art. 11** habla de **acciones positivas**: medidas específicas a favor de las mujeres para corregir desigualdades patentes."]},
-"au-45-004": {"bloque": "social", "precepto": "Disposición adicional primera de la LO 3/2007", "correcta": 2, "justificaciones": [
- "No. El tope no es el 50 %.",
- "No. El tope no es el 70 %.",
- "Es esta. Cada sexo puede llegar a un máximo del **60 %** y no bajar del 40 %.",
- "No. El 40 % es el mínimo, no el máximo."]},
-"au-45-005": {"bloque": "social", "precepto": "Art. 10 de la LO 3/2007", "correcta": 1, "justificaciones": [
- "No. No son anulables: son nulos.",
- "Es esta. El **art. 10** dice que serán nulos y sin efecto, y darán lugar a responsabilidad.",
- "No. Sí dan lugar a responsabilidad.",
- "No. No son “inexistentes”: la ley dice nulos y sin efecto."]},
-"au-45-006": {"bloque": "social", "precepto": "Art. 19 de la LO 3/2007", "correcta": 3, "justificaciones": [
- "No. Los proyectos de ley no son lo que dice el artículo: habla de disposiciones de carácter general y planes.",
- "No. Los planes se someten al Consejo de Ministros, no al Congreso.",
- "No. La relevancia es económica, social, cultural y artística, no jurídica.",
- "Es esta. Llevan informe de impacto de género los planes de especial relevancia económica, social, cultural y artística que se sometan al Consejo de Ministros."]},
-"au-45-007": {"bloque": "social", "precepto": "Arts. 1 y 3 de la LO 3/2007", "correcta": 0, "justificaciones": [
- "Es esta. La ley fija criterios de actuación para todas las políticas públicas y presta especial atención al ámbito laboral.",
- "No. No afecta solo a las políticas estatales: vincula también a las demás Administraciones.",
- "No. La composición equilibrada no es el 50 / 50: es entre el 40 % y el 60 %.",
- "No. La discriminación por asociación se recoge en la Ley 15/2022, no en la LO 3/2007."]},
-"au-45-008": {"bloque": "social", "precepto": "Art. 7.4 de la LO 3/2007", "correcta": 2, "justificaciones": [
- "No. La ley actúa en el sector público y también en el privado.",
- "No. El principio de igualdad también se integra en la interpretación y aplicación de las normas (art. 4).",
- "Es esta. El **art. 7.4** considera discriminación condicionar un derecho a aceptar una situación de acoso sexual o por razón de sexo.",
- "No. Esa es la definición de discriminación **indirecta**, no de la directa."]},
-"au-45-009": {"bloque": "social", "precepto": "Art. 64 de la LO 3/2007", "correcta": 1, "justificaciones": [
- "No. No es cada dos años.",
- "Es esta. El **art. 64** dice que el Gobierno aprobará el Plan al inicio de cada legislatura.",
- "No. No es “periódicamente”: la ley fija el momento.",
- "No. No es cada tres años."]},
-"au-45-010": {"bloque": "social", "precepto": "Art. 17 de la LO 3/2007", "correcta": 3, "justificaciones": [
- "No. No es semestral.",
- "No. No es anual.",
- "No. No es bianual.",
- "Es esta. El **art. 17** dice que el Gobierno aprobará **periódicamente** un Plan Estratégico de Igualdad de Oportunidades."]},
-"au-45-011": {"bloque": "social", "precepto": "Art. 7.1 de la LO 3/2007", "correcta": 3, "justificaciones": [
- "No. Esa definición no es la de la ley: el acoso sexual es de naturaleza sexual.",
- "No. Esa es la definición de acoso **por razón de sexo** (art. 7.2).",
- "No. La ley no habla de comportamiento “en función de la sexualidad”.",
- "Es esta. El **art. 7.1** define el acoso sexual como un comportamiento verbal o físico de naturaleza sexual que atenta contra la dignidad, en particular cuando crea un entorno intimidatorio, degradante u ofensivo."]},
-"au-45-012": {"bloque": "social", "precepto": "Art. 2 de la LO 3/2007", "correcta": 3, "justificaciones": [
- "No. Sí se exige que la persona se encuentre o actúe en territorio español.",
- "No. No hace falta nacionalidad, domicilio ni residencia españoles.",
- "No. No es solo para personas físicas: también para las jurídicas.",
- "Es esta. El **art. 2** vincula a toda persona, física o jurídica, que se encuentre o actúe en territorio español, sea cual sea su nacionalidad, domicilio o residencia."]},
-"au-45-013": {"bloque": "social", "precepto": "Art. 3 de la LO 3/2007", "correcta": 1, "justificaciones": [
- "No. La norma más favorable no es lo que define el art. 3.",
- "Es esta. El **art. 3** dice que el principio de igualdad de trato supone la ausencia de toda discriminación, directa o indirecta, por razón de sexo.",
- "No. No es solo en el ámbito laboral, y se prohíbe también la discriminación indirecta.",
- "No. La ley habla de “sexo” y no de equiparar derechos y deberes entre géneros."]},
-"au-45-014": {"bloque": "social", "precepto": "Art. 7.1 de la LO 3/2007", "correcta": 0, "justificaciones": [
- "Es esta. Es la definición literal del acoso sexual del **art. 7.1**.",
- "No. Eso es discriminación directa por embarazo o maternidad (art. 8).",
- "No. Fuerza o violencia física contra las mujeres es violencia de género, no acoso sexual.",
- "No. Esa es la definición de acoso por razón de sexo."]},
-"au-45-015": {"bloque": "social", "precepto": "Art. 4 de la LO 3/2007", "correcta": 1, "justificaciones": [
- "No. No es “singular”.",
- "Es esta. El **art. 4** dice que es un principio **informador** del ordenamiento jurídico.",
- "No. No es “recurrente”.",
- "No. No es un principio “legislativo”."]},
-"au-45-016": {"bloque": "social", "precepto": "Arts. 7, 8 y 10 de la LO 3/2007", "correcta": 1, "justificaciones": [
- "No. Son **nulos y sin efecto** (art. 10).",
- "Es esta. El **art. 8** dice que todo trato desfavorable a las mujeres por embarazo o maternidad es discriminación directa.",
- "No. La ley se aplica a toda persona que esté o actúe en España, sea cual sea su nacionalidad o residencia.",
- "No. El **art. 7.3** dice que son siempre discriminatorios tanto el acoso sexual como el acoso por razón de sexo."]},
-"au-45-017": {"bloque": "social", "precepto": "Art. 12 de la LO 3/2007", "correcta": 2, "justificaciones": [
- "No. Solo la persona acosada es la legitimada en los litigios de acoso, no para toda tutela del derecho a la igualdad.",
- "No. No es solo para españolas.",
- "Es esta. El **art. 12.1** dice que cualquier persona podrá recabar de los tribunales la tutela del derecho a la igualdad.",
- "No. No es solo para españoles."]},
-"au-45-018": {"bloque": "social", "precepto": "Art. 11 de la LO 3/2007", "correcta": 2, "justificaciones": [
- "No. No hay un plazo máximo de veinticuatro meses.",
- "No. No hay un plazo máximo de dieciocho meses.",
- "Es esta. Las acciones positivas serán aplicables **en tanto subsistan** las situaciones de desigualdad que las justifican.",
- "No. No hay un plazo máximo de un año."]},
-"au-45-019": {"bloque": "social", "precepto": "Art. 78 de la LO 3/2007", "correcta": 1, "justificaciones": [
- "No. No se llama “Consejo de Colaboración”.",
- "Es esta. El **art. 78** crea el **Consejo de Participación de la Mujer**, órgano colegiado de consulta y asesoramiento.",
- "No. Las Unidades de Igualdad son órganos internos de los Ministerios.",
- "No. La Comisión Interministerial coordina las políticas de los Ministerios (art. 76)."]},
-"au-45-020": {"bloque": "social", "precepto": "Art. 13.1 de la LO 3/2007", "correcta": 3, "justificaciones": [
- "No. La persona demandada no tiene que probar la actuación discriminatoria, sino la **ausencia** de discriminación.",
- "No. La carga de la prueba se invierte y pasa a la persona demandada. La excepción de los procesos penales sí es cierta.",
- "No. No corresponde al demandante: se invierte la carga de la prueba.",
- "Es esta. El **art. 13.1** dice que la persona demandada debe probar la ausencia de discriminación y la proporcionalidad de sus medidas, salvo en los procesos penales."]}
+ "au-45-001": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 15 de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. “Sesgado” significa inclinado hacia un lado: lo contrario de lo que busca la ley.",
+   "No. “General” se acerca, pero el término que usa la ley es **transversal**.",
+   "Es esta. El **art. 15** dice que el principio de igualdad informa la actuación de todos los poderes públicos con **carácter transversal**.",
+   "No. No es subsidiario: no se aplica solo cuando falta otra norma."
+  ]
+ },
+ "au-45-002": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 8 de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El acoso por razón de sexo es un comportamiento que atenta contra la dignidad (art. 7.2).",
+   "No. “Discriminación sexual” no es una categoría de la ley.",
+   "Es esta. El **art. 8** dice que la discriminación por embarazo o maternidad es **discriminación directa** por razón de sexo.",
+   "No. La indirecta exige una norma o práctica aparentemente neutra. Aquí el trato desfavorable ya es directo."
+  ]
+ },
+ "au-45-003": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 11 de la LO 3/2007",
+  "correcta": 3,
+  "justificaciones": [
+   "No. “Acciones indirectas” no es el nombre de estas medidas.",
+   "No. La socialización de género no es una medida correctora del art. 11.",
+   "No. El mainstreaming es integrar la igualdad en todas las políticas, no corregir desigualdades concretas.",
+   "Es esta. El **art. 11** habla de **acciones positivas**: medidas específicas a favor de las mujeres para corregir desigualdades patentes."
+  ]
+ },
+ "au-45-004": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Disposición adicional primera de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El tope no es el 50 %.",
+   "No. El tope no es el 70 %.",
+   "Es esta. Cada sexo puede llegar a un máximo del **60 %** y no bajar del 40 %.",
+   "No. El 40 % es el mínimo, no el máximo."
+  ]
+ },
+ "au-45-005": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 10 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No son anulables: son nulos.",
+   "Es esta. El **art. 10** dice que serán nulos y sin efecto, y darán lugar a responsabilidad.",
+   "No. Sí dan lugar a responsabilidad.",
+   "No. No son “inexistentes”: la ley dice nulos y sin efecto."
+  ]
+ },
+ "au-45-006": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 19 de la LO 3/2007",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Los proyectos de ley no son lo que dice el artículo: habla de disposiciones de carácter general y planes.",
+   "No. Los planes se someten al Consejo de Ministros, no al Congreso.",
+   "No. La relevancia es económica, social, cultural y artística, no jurídica.",
+   "Es esta. Llevan informe de impacto de género los planes de especial relevancia económica, social, cultural y artística que se sometan al Consejo de Ministros."
+  ]
+ },
+ "au-45-007": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Arts. 1 y 3 de la LO 3/2007",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La ley fija criterios de actuación para todas las políticas públicas y presta especial atención al ámbito laboral.",
+   "No. No afecta solo a las políticas estatales: vincula también a las demás Administraciones.",
+   "No. La composición equilibrada no es el 50 / 50: es entre el 40 % y el 60 %.",
+   "No. La discriminación por asociación se recoge en la Ley 15/2022, no en la LO 3/2007."
+  ]
+ },
+ "au-45-008": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 7.4 de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La ley actúa en el sector público y también en el privado.",
+   "No. El principio de igualdad también se integra en la interpretación y aplicación de las normas (art. 4).",
+   "Es esta. El **art. 7.4** considera discriminación condicionar un derecho a aceptar una situación de acoso sexual o por razón de sexo.",
+   "No. Esa es la definición de discriminación **indirecta**, no de la directa."
+  ]
+ },
+ "au-45-009": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 64 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es cada dos años.",
+   "Es esta. El **art. 64** dice que el Gobierno aprobará el Plan al inicio de cada legislatura.",
+   "No. No es “periódicamente”: la ley fija el momento.",
+   "No. No es cada tres años."
+  ]
+ },
+ "au-45-010": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 17 de la LO 3/2007",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No es semestral.",
+   "No. No es anual.",
+   "No. No es bianual.",
+   "Es esta. El **art. 17** dice que el Gobierno aprobará **periódicamente** un Plan Estratégico de Igualdad de Oportunidades."
+  ]
+ },
+ "au-45-011": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 7.1 de la LO 3/2007",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Esa definición no es la de la ley: el acoso sexual es de naturaleza sexual.",
+   "No. Esa es la definición de acoso **por razón de sexo** (art. 7.2).",
+   "No. La ley no habla de comportamiento “en función de la sexualidad”.",
+   "Es esta. El **art. 7.1** define el acoso sexual como un comportamiento verbal o físico de naturaleza sexual que atenta contra la dignidad, en particular cuando crea un entorno intimidatorio, degradante u ofensivo."
+  ]
+ },
+ "au-45-012": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 2 de la LO 3/2007",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Sí se exige que la persona se encuentre o actúe en territorio español.",
+   "No. No hace falta nacionalidad, domicilio ni residencia españoles.",
+   "No. No es solo para personas físicas: también para las jurídicas.",
+   "Es esta. El **art. 2** vincula a toda persona, física o jurídica, que se encuentre o actúe en territorio español, sea cual sea su nacionalidad, domicilio o residencia."
+  ]
+ },
+ "au-45-013": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 3 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La norma más favorable no es lo que define el art. 3.",
+   "Es esta. El **art. 3** dice que el principio de igualdad de trato supone la ausencia de toda discriminación, directa o indirecta, por razón de sexo.",
+   "No. No es solo en el ámbito laboral, y se prohíbe también la discriminación indirecta.",
+   "No. La ley habla de “sexo” y no de equiparar derechos y deberes entre géneros."
+  ]
+ },
+ "au-45-014": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 7.1 de la LO 3/2007",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es la definición literal del acoso sexual del **art. 7.1**.",
+   "No. Eso es discriminación directa por embarazo o maternidad (art. 8).",
+   "No. Fuerza o violencia física contra las mujeres es violencia de género, no acoso sexual.",
+   "No. Esa es la definición de acoso por razón de sexo."
+  ]
+ },
+ "au-45-015": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 4 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es “singular”.",
+   "Es esta. El **art. 4** dice que es un principio **informador** del ordenamiento jurídico.",
+   "No. No es “recurrente”.",
+   "No. No es un principio “legislativo”."
+  ]
+ },
+ "au-45-016": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Arts. 7, 8 y 10 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son **nulos y sin efecto** (art. 10).",
+   "Es esta. El **art. 8** dice que todo trato desfavorable a las mujeres por embarazo o maternidad es discriminación directa.",
+   "No. La ley se aplica a toda persona que esté o actúe en España, sea cual sea su nacionalidad o residencia.",
+   "No. El **art. 7.3** dice que son siempre discriminatorios tanto el acoso sexual como el acoso por razón de sexo."
+  ]
+ },
+ "au-45-017": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 12 de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Solo la persona acosada es la legitimada en los litigios de acoso, no para toda tutela del derecho a la igualdad.",
+   "No. No es solo para españolas.",
+   "Es esta. El **art. 12.1** dice que cualquier persona podrá recabar de los tribunales la tutela del derecho a la igualdad.",
+   "No. No es solo para españoles."
+  ]
+ },
+ "au-45-018": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 11 de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No hay un plazo máximo de veinticuatro meses.",
+   "No. No hay un plazo máximo de dieciocho meses.",
+   "Es esta. Las acciones positivas serán aplicables **en tanto subsistan** las situaciones de desigualdad que las justifican.",
+   "No. No hay un plazo máximo de un año."
+  ]
+ },
+ "au-45-019": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 78 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No se llama “Consejo de Colaboración”.",
+   "Es esta. El **art. 78** crea el **Consejo de Participación de la Mujer**, órgano colegiado de consulta y asesoramiento.",
+   "No. Las Unidades de Igualdad son órganos internos de los Ministerios.",
+   "No. La Comisión Interministerial coordina las políticas de los Ministerios (art. 76)."
+  ]
+ },
+ "au-45-020": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 13.1 de la LO 3/2007",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La persona demandada no tiene que probar la actuación discriminatoria, sino la **ausencia** de discriminación.",
+   "No. La carga de la prueba se invierte y pasa a la persona demandada. La excepción de los procesos penales sí es cierta.",
+   "No. No corresponde al demandante: se invierte la carga de la prueba.",
+   "Es esta. El **art. 13.1** dice que la persona demandada debe probar la ausencia de discriminación y la proporcionalidad de sus medidas, salvo en los procesos penales."
+  ]
+ }
 }

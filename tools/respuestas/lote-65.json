@@ -1,6 +1,6 @@
 {
  "c11-i1-001": {
-  "bloque": "social",
+  "bloque": "igualdad-lo3-2007",
   "precepto": "Art. 9.2 CE",
   "correcta": 1,
   "justificaciones": [
@@ -10,7 +10,7 @@
   "ojo": "**Art. 14 CE**: igualdad ante la ley. **Art. 9.2 CE**: igualdad real y efectiva (obligación de los poderes públicos)."
  },
  "c11-i1-002": {
-  "bloque": "social",
+  "bloque": "igualdad-lo3-2007",
   "precepto": "Art. 50 LO 3/2007",
   "correcta": 0,
   "justificaciones": [
@@ -19,7 +19,7 @@
   ]
  },
  "c11-i1-003": {
-  "bloque": "social",
+  "bloque": "igualdad-lo3-2007",
   "precepto": "Art. 46 LO 3/2007",
   "correcta": 0,
   "justificaciones": [
@@ -28,7 +28,7 @@
   ]
  },
  "c11-i1-004": {
-  "bloque": "social",
+  "bloque": "igualdad-lo3-2007",
   "precepto": "Art. 11.2 LO 3/2007",
   "correcta": 0,
   "justificaciones": [
@@ -37,7 +37,7 @@
   ]
  },
  "c11-i1-005": {
-  "bloque": "social",
+  "bloque": "igualdad-lo3-2007",
   "precepto": "Arts. 18 y 31 LO 3/2007",
   "correcta": 1,
   "justificaciones": [
@@ -46,7 +46,7 @@
   ]
  },
  "c11-i1-006": {
-  "bloque": "social",
+  "bloque": "igualdad-lo3-2007",
   "precepto": "Arts. 64 y 73 LO 3/2007",
   "correcta": 1,
   "justificaciones": [
@@ -55,7 +55,7 @@
   ]
  },
  "c11-i1-007": {
-  "bloque": "social",
+  "bloque": "igualdad-lo1-2004",
   "precepto": "Art. 1.1 LO 1/2004",
   "correcta": 1,
   "justificaciones": [
@@ -64,7 +64,7 @@
   ]
  },
  "c11-i1-008": {
-  "bloque": "social",
+  "bloque": "igualdad-lo1-2004",
   "precepto": "Art. 3 LO 1/2004",
   "correcta": 1,
   "justificaciones": [
@@ -73,7 +73,7 @@
   ]
  },
  "c11-i1-009": {
-  "bloque": "social",
+  "bloque": "igualdad-lo1-2004",
   "precepto": "Art. 12 LO 1/2004",
   "correcta": 0,
   "justificaciones": [
@@ -82,7 +82,7 @@
   ]
  },
  "c11-i1-010": {
-  "bloque": "social",
+  "bloque": "igualdad-lo1-2004",
   "precepto": "Art. 21.4 LO 1/2004",
   "correcta": 1,
   "justificaciones": [
@@ -91,7 +91,7 @@
   ]
  },
  "c11-i1-011": {
-  "bloque": "social",
+  "bloque": "igualdad-ley39-2006",
   "precepto": "Art. 9 Ley 39/2006",
   "correcta": 1,
   "justificaciones": [
@@ -100,7 +100,7 @@
   ]
  },
  "c11-i1-012": {
-  "bloque": "social",
+  "bloque": "igualdad-ley39-2006",
   "precepto": "Art. 32.2 Ley 39/2006",
   "correcta": 0,
   "justificaciones": [
@@ -109,7 +109,7 @@
   ]
  },
  "c11-i1-013": {
-  "bloque": "social",
+  "bloque": "igualdad-ley39-2006",
   "precepto": "Arts. 8.2 y 10.3 Ley 39/2006",
   "correcta": 0,
   "justificaciones": [
@@ -119,7 +119,7 @@
   "ojo": "No memorices la lista de excepciones. Fíjate en quién la fija: **Consejo Territorial** y real decreto."
  },
  "c11-i1-014": {
-  "bloque": "social",
+  "bloque": "igualdad-ley3-2024",
   "precepto": "Ley 3/2024 (Grado III+)",
   "correcta": 0,
   "justificaciones": [
@@ -129,7 +129,7 @@
   "ojo": "Ley 3/2024 (ELA): no hay \"Grado IV\". Lo nuevo es el **Grado III+**."
  },
  "c11-i1-015": {
-  "bloque": "social",
+  "bloque": "igualdad-rdl1-2013",
   "precepto": "Arts. 4.3 y 37 RDL 1/2013",
   "correcta": 1,
   "justificaciones": [
@@ -138,7 +138,7 @@
   ]
  },
  "c11-i1-016": {
-  "bloque": "social",
+  "bloque": "igualdad-ley15-2022",
   "precepto": "Art. 9 Ley 15/2022",
   "correcta": 0,
   "justificaciones": [
@@ -147,7 +147,7 @@
   ]
  },
  "c11-i1-017": {
-  "bloque": "social",
+  "bloque": "igualdad-ley15-2022",
   "precepto": "Arts. 27 y 30 Ley 15/2022",
   "correcta": 1,
   "justificaciones": [
@@ -156,7 +156,7 @@
   ]
  },
  "c11-i1-018": {
-  "bloque": "social",
+  "bloque": "igualdad-ley4-2023",
   "precepto": "Ley 4/2023",
   "correcta": 1,
   "justificaciones": [
@@ -165,7 +165,7 @@
   ]
  },
  "c11-i1-019": {
-  "bloque": "social",
+  "bloque": "igualdad-ley4-2023",
   "precepto": "Art. 43 Ley 4/2023",
   "correcta": 0,
   "justificaciones": [
@@ -174,7 +174,7 @@
   ]
  },
  "c11-i1-020": {
-  "bloque": "social",
+  "bloque": "igualdad-ley3-2024",
   "precepto": "Ley 3/2024",
   "correcta": 0,
   "justificaciones": [
@@ -183,7 +183,7 @@
   ]
  },
  "c11-i2-001": {
-  "bloque": "social",
+  "bloque": "igualdad-ley39-2006",
   "precepto": "Art. 2.2 Ley 39/2006",
   "correcta": 2,
   "justificaciones": [
@@ -194,7 +194,7 @@
   ]
  },
  "c11-i2-002": {
-  "bloque": "social",
+  "bloque": "igualdad-lo3-2007",
   "precepto": "Art. 7.1 LO 3/2007",
   "correcta": 1,
   "justificaciones": [
@@ -205,7 +205,7 @@
   ]
  },
  "c11-i2-003": {
-  "bloque": "social",
+  "bloque": "igualdad-ley39-2006",
   "precepto": "Art. 2.6 Ley 39/2006",
   "correcta": 1,
   "justificaciones": [
@@ -216,7 +216,7 @@
   ]
  },
  "c11-i2-004": {
-  "bloque": "social",
+  "bloque": "igualdad-ley39-2006",
   "precepto": "Art. 26.1.b Ley 39/2006",
   "correcta": 2,
   "justificaciones": [
@@ -228,7 +228,7 @@
   "ojo": "**Grado I** moderada: **1 vez** al día. **Grado II** severa: **2 o 3 veces**. **Grado III** gran dependencia: **varias** veces y apoyo continuo."
  },
  "c11-i2-005": {
-  "bloque": "social",
+  "bloque": "igualdad-rdl1-2013",
   "precepto": "Art. 2.e RDL 1/2013",
   "correcta": 2,
   "justificaciones": [
@@ -239,7 +239,7 @@
   ]
  },
  "c11-i2-006": {
-  "bloque": "social",
+  "bloque": "igualdad-rdl1-2013",
   "precepto": "Art. 2.k RDL 1/2013",
   "correcta": 3,
   "justificaciones": [
@@ -250,7 +250,7 @@
   ]
  },
  "c11-i2-007": {
-  "bloque": "social",
+  "bloque": "igualdad-rdl1-2013",
   "precepto": "Art. 2 RDL 1/2013",
   "correcta": 2,
   "justificaciones": [
@@ -261,7 +261,7 @@
   ]
  },
  "c11-i2-008": {
-  "bloque": "social",
+  "bloque": "igualdad-ley15-2022",
   "precepto": "Art. 6.2 Ley 15/2022",
   "correcta": 0,
   "justificaciones": [
@@ -272,7 +272,7 @@
   ]
  },
  "c11-i2-009": {
-  "bloque": "social",
+  "bloque": "igualdad-ley15-2022",
   "precepto": "Art. 6 Ley 15/2022",
   "correcta": 2,
   "justificaciones": [
@@ -283,7 +283,7 @@
   ]
  },
  "c11-i2-010": {
-  "bloque": "social",
+  "bloque": "igualdad-ley15-2022",
   "precepto": "Art. 6.1.b Ley 15/2022",
   "correcta": 1,
   "justificaciones": [
@@ -294,7 +294,7 @@
   ]
  },
  "c11-i2-011": {
-  "bloque": "social",
+  "bloque": "igualdad-ley15-2022",
   "precepto": "Art. 6 Ley 15/2022",
   "correcta": 2,
   "justificaciones": [
@@ -305,7 +305,7 @@
   ]
  },
  "c11-i2-012": {
-  "bloque": "social",
+  "bloque": "igualdad-ley4-2023",
   "precepto": "Art. 3 Ley 4/2023",
   "correcta": 0,
   "justificaciones": [
@@ -316,7 +316,7 @@
   ]
  },
  "c11-i2-013": {
-  "bloque": "social",
+  "bloque": "igualdad-ley4-2023",
   "precepto": "Art. 3 Ley 4/2023",
   "correcta": 2,
   "justificaciones": [
@@ -328,7 +328,7 @@
   "ojo": "**Identidad** = lo que siento por dentro. **Expresión** = lo que muestro por fuera."
  },
  "c11-i2-014": {
-  "bloque": "social",
+  "bloque": "igualdad-ley4-2023",
   "precepto": "Art. 3 Ley 4/2023",
   "correcta": 3,
   "justificaciones": [
@@ -339,7 +339,7 @@
   ]
  },
  "c11-i2-015": {
-  "bloque": "social",
+  "bloque": "igualdad-ley4-2023",
   "precepto": "Art. 3 Ley 4/2023",
   "correcta": 0,
   "justificaciones": [
@@ -350,7 +350,7 @@
   ]
  },
  "c11-sup15-001": {
-  "bloque": "social",
+  "bloque": "igualdad-lo3-2007",
   "precepto": "Art. 3 LO 3/2007",
   "correcta": 1,
   "justificaciones": [
@@ -361,7 +361,7 @@
   ]
  },
  "c11-sup15-002": {
-  "bloque": "social",
+  "bloque": "igualdad-lo3-2007",
   "precepto": "Art. 8 LO 3/2007",
   "correcta": 2,
   "justificaciones": [
@@ -372,7 +372,7 @@
   ]
  },
  "c11-sup15-003": {
-  "bloque": "social",
+  "bloque": "igualdad-lo3-2007",
   "precepto": "Art. 7.1 LO 3/2007",
   "correcta": 1,
   "justificaciones": [
@@ -383,7 +383,7 @@
   ]
  },
  "c11-sup15-004": {
-  "bloque": "social",
+  "bloque": "igualdad-lo3-2007",
   "precepto": "Disp. adic. 1.ª LO 3/2007",
   "correcta": 1,
   "justificaciones": [
@@ -395,7 +395,7 @@
   "ojo": "Presencia equilibrada: **entre el 40 % y el 60 %** de cada sexo."
  },
  "c11-sup15-005": {
-  "bloque": "social",
+  "bloque": "igualdad-lo3-2007",
   "precepto": "Art. 19 LO 3/2007",
   "correcta": 2,
   "justificaciones": [
@@ -406,7 +406,7 @@
   ]
  },
  "c11-sup15-006": {
-  "bloque": "social",
+  "bloque": "igualdad-lo3-2007",
   "precepto": "LO 3/2007",
   "correcta": 2,
   "justificaciones": [
@@ -417,7 +417,7 @@
   ]
  },
  "c11-sup15-007": {
-  "bloque": "social",
+  "bloque": "igualdad-lo1-2004",
   "precepto": "Art. 24 LO 1/2004",
   "correcta": 1,
   "justificaciones": [
@@ -428,7 +428,7 @@
   ]
  },
  "c11-sup15-008": {
-  "bloque": "social",
+  "bloque": "igualdad-lo1-2004",
   "precepto": "Art. 25 LO 1/2004",
   "correcta": 2,
   "justificaciones": [
@@ -439,7 +439,7 @@
   ]
  },
  "c11-sup15-009": {
-  "bloque": "social",
+  "bloque": "igualdad-lo1-2004",
   "precepto": "Art. 23 LO 1/2004",
   "correcta": 1,
   "justificaciones": [
@@ -450,7 +450,7 @@
   ]
  },
  "c11-sup15-010": {
-  "bloque": "social",
+  "bloque": "igualdad-ley15-2022",
   "precepto": "Ley 15/2022",
   "correcta": 2,
   "justificaciones": [
@@ -461,7 +461,7 @@
   ]
  },
  "c11-sup15-011": {
-  "bloque": "social",
+  "bloque": "igualdad-ley15-2022",
   "precepto": "Art. 6 Ley 15/2022",
   "correcta": 1,
   "justificaciones": [
@@ -472,7 +472,7 @@
   ]
  },
  "c11-sup15-012": {
-  "bloque": "social",
+  "bloque": "igualdad-rdl1-2013",
   "precepto": "Art. 2.l RDL 1/2013",
   "correcta": 1,
   "justificaciones": [
@@ -484,7 +484,7 @@
   "ojo": "**Diseño universal** = se piensa para todos **desde el principio**. **Accesibilidad universal** = la **condición** que debe cumplirse."
  },
  "c11-sup15-013": {
-  "bloque": "social",
+  "bloque": "igualdad-ley39-2006",
   "precepto": "Art. 26.1.a Ley 39/2006",
   "correcta": 0,
   "justificaciones": [
@@ -495,7 +495,7 @@
   ]
  },
  "c11-sup15-014": {
-  "bloque": "social",
+  "bloque": "igualdad-ley39-2006",
   "precepto": "Art. 22 Ley 39/2006",
   "correcta": 1,
   "justificaciones": [
@@ -506,7 +506,7 @@
   ]
  },
  "c11-sup15-015": {
-  "bloque": "social",
+  "bloque": "igualdad-ley3-2024",
   "precepto": "Ley 3/2024",
   "correcta": 1,
   "justificaciones": [
@@ -517,7 +517,7 @@
   ]
  },
  "c11-i3-001": {
-  "bloque": "social",
+  "bloque": "igualdad-lo3-2007",
   "precepto": "Agenda 2030",
   "correcta": 1,
   "justificaciones": [
@@ -526,7 +526,7 @@
   ]
  },
  "c11-i3-002": {
-  "bloque": "social",
+  "bloque": "igualdad-lo3-2007",
   "precepto": "Art. 2.2 LO 3/2007",
   "correcta": 0,
   "justificaciones": [
@@ -535,7 +535,7 @@
   ]
  },
  "c11-i3-003": {
-  "bloque": "social",
+  "bloque": "igualdad-lo3-2007",
   "precepto": "Art. 3 LO 3/2007",
   "correcta": 1,
   "justificaciones": [
@@ -544,7 +544,7 @@
   ]
  },
  "c11-i3-004": {
-  "bloque": "social",
+  "bloque": "igualdad-lo3-2007",
   "precepto": "Art. 17 LO 3/2007",
   "correcta": 0,
   "justificaciones": [
@@ -553,7 +553,7 @@
   ]
  },
  "c11-i3-005": {
-  "bloque": "social",
+  "bloque": "igualdad-lo3-2007",
   "precepto": "Art. 60.1 LO 3/2007",
   "correcta": 0,
   "justificaciones": [
@@ -562,7 +562,7 @@
   ]
  },
  "c11-i3-006": {
-  "bloque": "social",
+  "bloque": "igualdad-lo3-2007",
   "precepto": "Art. 12.1 LO 3/2007",
   "correcta": 1,
   "justificaciones": [
@@ -571,7 +571,7 @@
   ]
  },
  "c11-i3-007": {
-  "bloque": "social",
+  "bloque": "igualdad-lo1-2004",
   "precepto": "Art. 3 LO 1/2004",
   "correcta": 1,
   "justificaciones": [
@@ -580,7 +580,7 @@
   ]
  },
  "c11-i3-008": {
-  "bloque": "social",
+  "bloque": "igualdad-lo1-2004",
   "precepto": "Art. 21.2 LO 1/2004",
   "correcta": 1,
   "justificaciones": [
@@ -589,7 +589,7 @@
   ]
  },
  "c11-i3-009": {
-  "bloque": "social",
+  "bloque": "igualdad-lo1-2004",
   "precepto": "Art. 1 LO 1/2004",
   "correcta": 0,
   "justificaciones": [
@@ -598,7 +598,7 @@
   ]
  },
  "c11-i3-010": {
-  "bloque": "social",
+  "bloque": "igualdad-lo1-2004",
   "precepto": "LO 1/2004",
   "correcta": 0,
   "justificaciones": [
@@ -607,7 +607,7 @@
   ]
  },
  "c11-i3-011": {
-  "bloque": "social",
+  "bloque": "igualdad-ley39-2006",
   "precepto": "Art. 8 Ley 39/2006",
   "correcta": 0,
   "justificaciones": [
@@ -616,7 +616,7 @@
   ]
  },
  "c11-i3-012": {
-  "bloque": "social",
+  "bloque": "igualdad-ley39-2006",
   "precepto": "Arts. 14.4, 17 y 18 Ley 39/2006",
   "correcta": 1,
   "justificaciones": [
@@ -625,7 +625,7 @@
   ]
  },
  "c11-i3-013": {
-  "bloque": "social",
+  "bloque": "igualdad-ley39-2006",
   "precepto": "Art. 8.2.c Ley 39/2006",
   "correcta": 0,
   "justificaciones": [
@@ -634,7 +634,7 @@
   ]
  },
  "c11-i3-014": {
-  "bloque": "social",
+  "bloque": "igualdad-ley39-2006",
   "precepto": "Art. 33 Ley 39/2006",
   "correcta": 1,
   "justificaciones": [
@@ -643,7 +643,7 @@
   ]
  },
  "c11-i3-015": {
-  "bloque": "social",
+  "bloque": "igualdad-rdl1-2013",
   "precepto": "Art. 42.2 RDL 1/2013",
   "correcta": 0,
   "justificaciones": [
@@ -652,7 +652,7 @@
   ]
  },
  "c11-i3-016": {
-  "bloque": "social",
+  "bloque": "igualdad-rdl1-2013",
   "precepto": " RDL 1/2013",
   "correcta": 1,
   "justificaciones": [
@@ -661,7 +661,7 @@
   ]
  },
  "c11-i3-017": {
-  "bloque": "social",
+  "bloque": "igualdad-ley15-2022",
   "precepto": "Art. 5 Ley 15/2022",
   "correcta": 1,
   "justificaciones": [
@@ -670,7 +670,7 @@
   ]
  },
  "c11-i3-018": {
-  "bloque": "social",
+  "bloque": "igualdad-ley15-2022",
   "precepto": "Art. 27 Ley 15/2022",
   "correcta": 0,
   "justificaciones": [
@@ -679,7 +679,7 @@
   ]
  },
  "c11-i3-019": {
-  "bloque": "social",
+  "bloque": "igualdad-ley4-2023",
   "precepto": "Ley 4/2023",
   "correcta": 0,
   "justificaciones": [
@@ -688,7 +688,7 @@
   ]
  },
  "c11-i3-020": {
-  "bloque": "social",
+  "bloque": "igualdad-ley4-2023",
   "precepto": "Art. 15 Ley 4/2023",
   "correcta": 1,
   "justificaciones": [
@@ -697,7 +697,7 @@
   ]
  },
  "c11-i3-021": {
-  "bloque": "social",
+  "bloque": "igualdad-ley4-2023",
   "precepto": "Art. 44.10 Ley 4/2023",
   "correcta": 1,
   "justificaciones": [
@@ -706,7 +706,7 @@
   ]
  },
  "c11-i3-022": {
-  "bloque": "social",
+  "bloque": "igualdad-ley4-2023",
   "precepto": "Ley 4/2023",
   "correcta": 0,
   "justificaciones": [
@@ -715,7 +715,7 @@
   ]
  },
  "c11-i3-023": {
-  "bloque": "social",
+  "bloque": "igualdad-ley4-2023",
   "precepto": "RD 1026/2024",
   "correcta": 0,
   "justificaciones": [
@@ -724,7 +724,7 @@
   ]
  },
  "c11-i3-024": {
-  "bloque": "social",
+  "bloque": "igualdad-ley3-2024",
   "precepto": "Ley 3/2024",
   "correcta": 0,
   "justificaciones": [
@@ -733,7 +733,7 @@
   ]
  },
  "c11-i3-025": {
-  "bloque": "social",
+  "bloque": "igualdad-ley3-2024",
   "precepto": "Ley 3/2024",
   "correcta": 1,
   "justificaciones": [
@@ -742,7 +742,7 @@
   ]
  },
  "c11-i4-001": {
-  "bloque": "social",
+  "bloque": "igualdad-lo3-2007",
   "precepto": "LO 3/2007",
   "correcta": 1,
   "justificaciones": [
@@ -753,7 +753,7 @@
   ]
  },
  "c11-i4-002": {
-  "bloque": "social",
+  "bloque": "igualdad-lo3-2007",
   "precepto": "LO 3/2007",
   "correcta": 0,
   "justificaciones": [
@@ -764,7 +764,7 @@
   ]
  },
  "c11-i4-003": {
-  "bloque": "social",
+  "bloque": "igualdad-lo1-2004",
   "precepto": "LO 1/2004",
   "correcta": 2,
   "justificaciones": [
@@ -775,7 +775,7 @@
   ]
  },
  "c11-i4-004": {
-  "bloque": "social",
+  "bloque": "igualdad-ley39-2006",
   "precepto": "Art. 8 Ley 39/2006",
   "correcta": 1,
   "justificaciones": [
@@ -786,7 +786,7 @@
   ]
  },
  "c11-i4-005": {
-  "bloque": "social",
+  "bloque": "igualdad-rdl1-2013",
   "precepto": "Art. 55 RDL 1/2013",
   "correcta": 2,
   "justificaciones": [
@@ -797,7 +797,7 @@
   ]
  },
  "c11-i4-006": {
-  "bloque": "social",
+  "bloque": "igualdad-rdl1-2013",
   "precepto": "Art. 54 RDL 1/2013",
   "correcta": 0,
   "justificaciones": [
@@ -808,7 +808,7 @@
   ]
  },
  "c11-i4-007": {
-  "bloque": "social",
+  "bloque": "igualdad-ley15-2022",
   "precepto": "Ley 15/2022",
   "correcta": 2,
   "justificaciones": [
@@ -819,7 +819,7 @@
   ]
  },
  "c11-i4-008": {
-  "bloque": "social",
+  "bloque": "igualdad-ley15-2022",
   "precepto": "Ley 15/2022",
   "correcta": 3,
   "justificaciones": [
@@ -830,7 +830,7 @@
   ]
  },
  "c11-i4-009": {
-  "bloque": "social",
+  "bloque": "igualdad-ley4-2023",
   "precepto": "Ley 4/2023",
   "correcta": 1,
   "justificaciones": [
@@ -841,7 +841,7 @@
   ]
  },
  "c11-i4-010": {
-  "bloque": "social",
+  "bloque": "igualdad-ley4-2023",
   "precepto": "Ley 4/2023",
   "correcta": 0,
   "justificaciones": [
@@ -852,7 +852,7 @@
   ]
  },
  "c11-i5-001": {
-  "bloque": "social",
+  "bloque": "igualdad-lo3-2007",
   "precepto": "Art. 17 LO 3/2007",
   "correcta": 3,
   "justificaciones": [
@@ -864,7 +864,7 @@
   "ojo": "**Plan Estratégico** (art. 17): periódicamente. **Plan de la AGE** (art. 64): al inicio de cada legislatura."
  },
  "c11-i5-002": {
-  "bloque": "social",
+  "bloque": "igualdad-lo3-2007",
   "precepto": "Art. 60.1 LO 3/2007",
   "correcta": 1,
   "justificaciones": [
@@ -875,7 +875,7 @@
   ]
  },
  "c11-i5-003": {
-  "bloque": "social",
+  "bloque": "igualdad-lo3-2007",
   "precepto": "Art. 60.2 LO 3/2007",
   "correcta": 3,
   "justificaciones": [
@@ -886,7 +886,7 @@
   ]
  },
  "c11-i5-004": {
-  "bloque": "social",
+  "bloque": "igualdad-lo3-2007",
   "precepto": "Art. 64 LO 3/2007",
   "correcta": 2,
   "justificaciones": [
@@ -897,7 +897,7 @@
   ]
  },
  "c11-i5-005": {
-  "bloque": "social",
+  "bloque": "igualdad-lo3-2007",
   "precepto": "Art. 64 LO 3/2007",
   "correcta": 0,
   "justificaciones": [
@@ -908,7 +908,7 @@
   ]
  },
  "c11-i5-006": {
-  "bloque": "social",
+  "bloque": "igualdad-lo1-2004",
   "precepto": "Art. 21.3 LO 1/2004",
   "correcta": 2,
   "justificaciones": [
@@ -919,7 +919,7 @@
   ]
  },
  "c11-i5-007": {
-  "bloque": "social",
+  "bloque": "igualdad-lo1-2004",
   "precepto": "Macroencuesta LO 1/2004",
   "correcta": 1,
   "justificaciones": [
@@ -930,7 +930,7 @@
   ]
  },
  "c11-i5-008": {
-  "bloque": "social",
+  "bloque": "igualdad-ley39-2006",
   "precepto": "Art. 26.1.a Ley 39/2006",
   "correcta": 2,
   "justificaciones": [
@@ -941,7 +941,7 @@
   ]
  },
  "c11-i5-009": {
-  "bloque": "social",
+  "bloque": "igualdad-ley39-2006",
   "precepto": "Art. 26.1.b Ley 39/2006",
   "correcta": 1,
   "justificaciones": [
@@ -952,7 +952,7 @@
   ]
  },
  "c11-i5-010": {
-  "bloque": "social",
+  "bloque": "igualdad-ley39-2006",
   "precepto": "Art. 26.1.c Ley 39/2006",
   "correcta": 0,
   "justificaciones": [
@@ -964,7 +964,7 @@
   "ojo": "Grados: **I** = 1 vez al día · **II** = 2 o 3 veces · **III** = varias veces y apoyo continuo."
  },
  "c11-i5-011": {
-  "bloque": "social",
+  "bloque": "igualdad-rdl1-2013",
   "precepto": "Art. 4.2 RDL 1/2013",
   "correcta": 2,
   "justificaciones": [
@@ -975,7 +975,7 @@
   ]
  },
  "c11-i5-012": {
-  "bloque": "social",
+  "bloque": "igualdad-rdl1-2013",
   "precepto": "Art. 43.2 RDL 1/2013",
   "correcta": 0,
   "justificaciones": [
@@ -986,7 +986,7 @@
   ]
  },
  "c11-i5-013": {
-  "bloque": "social",
+  "bloque": "igualdad-rdl1-2013",
   "precepto": "Art. 42.1 RDL 1/2013",
   "correcta": 3,
   "justificaciones": [
@@ -997,7 +997,7 @@
   ]
  },
  "c11-i5-014": {
-  "bloque": "social",
+  "bloque": "igualdad-ley15-2022",
   "precepto": "Art. 35 Ley 15/2022",
   "correcta": 2,
   "justificaciones": [
@@ -1008,7 +1008,7 @@
   ]
  },
  "c11-i5-015": {
-  "bloque": "social",
+  "bloque": "igualdad-ley4-2023",
   "precepto": "Ley 4/2023",
   "correcta": 2,
   "justificaciones": [
@@ -1019,7 +1019,7 @@
   ]
  },
  "c11-i5-016": {
-  "bloque": "social",
+  "bloque": "igualdad-ley4-2023",
   "precepto": "Ley 4/2023",
   "correcta": 2,
   "justificaciones": [
@@ -1030,7 +1030,7 @@
   ]
  },
  "c11-i5-017": {
-  "bloque": "social",
+  "bloque": "igualdad-ley4-2023",
   "precepto": "Art. 43 Ley 4/2023",
   "correcta": 3,
   "justificaciones": [
@@ -1042,7 +1042,7 @@
   "ojo": "De **14 a 16**: con sus representantes legales. **Desde 16**: por sí misma."
  },
  "c11-i5-018": {
-  "bloque": "social",
+  "bloque": "igualdad-ley4-2023",
   "precepto": "Art. 44.8 Ley 4/2023",
   "correcta": 2,
   "justificaciones": [
@@ -1053,7 +1053,7 @@
   ]
  },
  "c11-i5-019": {
-  "bloque": "social",
+  "bloque": "igualdad-ley4-2023",
   "precepto": "Art. 44.9 Ley 4/2023",
   "correcta": 3,
   "justificaciones": [
@@ -1064,7 +1064,7 @@
   ]
  },
  "c11-i5-020": {
-  "bloque": "social",
+  "bloque": "igualdad-ley4-2023",
   "precepto": "Art. 78 Ley 4/2023",
   "correcta": 1,
   "justificaciones": [
@@ -1075,7 +1075,7 @@
   ]
  },
  "c11-i5-021": {
-  "bloque": "social",
+  "bloque": "igualdad-ley3-2024",
   "precepto": "Ley 3/2024",
   "correcta": 2,
   "justificaciones": [
@@ -1086,7 +1086,7 @@
   ]
  },
  "c11-i5-022": {
-  "bloque": "social",
+  "bloque": "igualdad-ley3-2024",
   "precepto": "Ley 3/2024",
   "correcta": 1,
   "justificaciones": [
@@ -1097,7 +1097,7 @@
   ]
  },
  "c11-sup16-001": {
-  "bloque": "social",
+  "bloque": "igualdad-lo3-2007",
   "precepto": "Art. 51 LO 3/2007",
   "correcta": 3,
   "justificaciones": [
@@ -1108,7 +1108,7 @@
   ]
  },
  "c11-sup16-002": {
-  "bloque": "social",
+  "bloque": "igualdad-lo3-2007",
   "precepto": "Art. 53 LO 3/2007",
   "correcta": 0,
   "justificaciones": [
@@ -1119,7 +1119,7 @@
   ]
  },
  "c11-sup16-003": {
-  "bloque": "social",
+  "bloque": "igualdad-lo3-2007",
   "precepto": "Art. 11 LO 3/2007",
   "correcta": 1,
   "justificaciones": [
@@ -1130,7 +1130,7 @@
   ]
  },
  "c11-sup16-004": {
-  "bloque": "social",
+  "bloque": "igualdad-lo1-2004",
   "precepto": "Art. 17 LO 1/2004",
   "correcta": 1,
   "justificaciones": [
@@ -1141,7 +1141,7 @@
   ]
  },
  "c11-sup16-005": {
-  "bloque": "social",
+  "bloque": "igualdad-lo1-2004",
   "precepto": "Art. 24 LO 1/2004",
   "correcta": 0,
   "justificaciones": [
@@ -1152,7 +1152,7 @@
   ]
  },
  "c11-sup16-006": {
-  "bloque": "social",
+  "bloque": "igualdad-lo1-2004",
   "precepto": "Art. 20 LO 1/2004",
   "correcta": 0,
   "justificaciones": [
@@ -1163,7 +1163,7 @@
   ]
  },
  "c11-sup16-007": {
-  "bloque": "social",
+  "bloque": "igualdad-ley15-2022",
   "precepto": "Art. 2 Ley 15/2022",
   "correcta": 0,
   "justificaciones": [
@@ -1174,7 +1174,7 @@
   ]
  },
  "c11-sup16-008": {
-  "bloque": "social",
+  "bloque": "igualdad-ley15-2022",
   "precepto": "Art. 6 Ley 15/2022",
   "correcta": 0,
   "justificaciones": [
@@ -1185,7 +1185,7 @@
   ]
  },
  "c11-sup16-009": {
-  "bloque": "social",
+  "bloque": "igualdad-rdl1-2013",
   "precepto": "Art. 2.k RDL 1/2013",
   "correcta": 1,
   "justificaciones": [
@@ -1196,7 +1196,7 @@
   ]
  },
  "c11-sup16-010": {
-  "bloque": "social",
+  "bloque": "igualdad-ley15-2022",
   "precepto": "Ley 15/2022",
   "correcta": 1,
   "justificaciones": [
@@ -1207,7 +1207,7 @@
   ]
  },
  "c11-sup16-011": {
-  "bloque": "social",
+  "bloque": "igualdad-ley4-2023",
   "precepto": "Art. 44 Ley 4/2023",
   "correcta": 2,
   "justificaciones": [
@@ -1218,7 +1218,7 @@
   ]
  },
  "c11-sup16-012": {
-  "bloque": "social",
+  "bloque": "igualdad-ley4-2023",
   "precepto": "Ley 4/2023",
   "correcta": 1,
   "justificaciones": [
@@ -1229,7 +1229,7 @@
   ]
  },
  "c11-sup16-013": {
-  "bloque": "social",
+  "bloque": "igualdad-ley4-2023",
   "precepto": "Ley 4/2023",
   "correcta": 2,
   "justificaciones": [
@@ -1240,7 +1240,7 @@
   ]
  },
  "c11-sup16-014": {
-  "bloque": "social",
+  "bloque": "igualdad-ley3-2024",
   "precepto": "Ley 3/2024",
   "correcta": 1,
   "justificaciones": [
@@ -1251,7 +1251,7 @@
   ]
  },
  "c11-sup16-015": {
-  "bloque": "social",
+  "bloque": "igualdad-ley3-2024",
   "precepto": "Ley 3/2024",
   "correcta": 3,
   "justificaciones": [

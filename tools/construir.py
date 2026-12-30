@@ -56,7 +56,13 @@ BLOQUES_C = [("lcsp-general", "Contratos: objeto, ámbito y tipos (LCSP, arts. 1
              ("lcsp-otros", "Contratos: organización administrativa (LCSP, arts. 316 a 347)"),
              ("subvenciones", "Ley General de Subvenciones (Ley 38/2003)")]
 CASOS_C = {"caso-43"}  # Supuesto mixto de Ley 39 y Contratos: va con el tema de Contratos
-BLOQUES_I = [("social", "Discapacidad, dependencia e igualdad")]
+BLOQUES_I = [("igualdad-lo3-2007", "Igualdad efectiva de mujeres y hombres (LO 3/2007)"),
+             ("igualdad-lo1-2004", "Violencia de género (LO 1/2004)"),
+             ("igualdad-ley39-2006", "Dependencia (Ley 39/2006)"),
+             ("igualdad-rdl1-2013", "Discapacidad (RDL 1/2013)"),
+             ("igualdad-ley15-2022", "Igualdad de trato y no discriminación (Ley 15/2022)"),
+             ("igualdad-ley4-2023", "Personas trans y LGTBI (Ley 4/2023 y RD 1026/2024)"),
+             ("igualdad-ley3-2024", "ELA y enfermedades de alta complejidad (Ley 3/2024)")]
 validos = {b for b, _ in BLOQUES + BLOQUES_C + BLOQUES_I}
 norm = lambda x: re.sub(r"\W+", "", x.lower())
 clave = lambda p: norm(p["enunciado"]) + "|" + "|".join(sorted(map(norm, p["opciones"])))
@@ -213,7 +219,7 @@ def tema(id_, nombre, bloques, pred):
     return {"id": id_, "nombre": nombre, "bloques": [{"id": a, "nombre": b} for a, b in bloques],
             "calendarios": D["calendarios"], "clases": D.get("clases", {}), "casos": cs, "preguntas": ps}
 bc = {b for b, _ in BLOQUES_C}
-BIG = {"social"}  # Tema 7: igualdad, discapacidad y dependencia (tema propio y visible en Examen)
+BIG = {b for b, _ in BLOQUES_I}  # Tema 7: igualdad, discapacidad y dependencia (tema propio y visible en Examen)
 def es_ig(p):
     return not p.get("caso") and p["bloque"] in BIG
 def es_c(p):

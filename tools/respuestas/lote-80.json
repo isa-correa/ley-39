@@ -1,102 +1,222 @@
 {
-"au-54-001": {"bloque": "social", "precepto": "Art. 19 de la Ley 4/2023", "correcta": 0, "justificaciones": [
- "Es esta. Se prohíben las prácticas de modificación genital en **menores de 12 años**, salvo que las indicaciones médicas lo exijan para proteger la salud.",
- "No. No son los dieciséis años.",
- "No. Sí hay edad: doce años.",
- "No. No son los dieciocho años."]},
-"au-54-002": {"bloque": "social", "precepto": "Art. 44 de la Ley 4/2023", "correcta": 2, "justificaciones": [
- "No. La Autoridad Independiente no tramita el procedimiento.",
- "No. La Secretaría de Estado no tramita el procedimiento.",
- "Es esta. Tramita la persona encargada de la **Oficina del Registro Civil** en que se presentó la solicitud.",
- "No. El Ministro no interviene en la tramitación."]},
-"au-54-003": {"bloque": "social", "precepto": "Art. 44 de la Ley 4/2023", "correcta": 0, "justificaciones": [
- "Es esta. En la primera comparecencia se manifiesta la disconformidad con el sexo registrado y se elige un nuevo nombre.",
- "No. No hace falta informe médico ni psicológico.",
- "No. No hace falta autorización del servicio de salud.",
- "No. No hace falta haber comenzado ningún proceso de modificación corporal."]},
-"au-54-004": {"bloque": "social", "precepto": "Art. 44 de la Ley 4/2023", "correcta": 3, "justificaciones": [
- "No. No es a los seis meses de presentar la solicitud.",
- "No. No es a los dos meses.",
- "No. No es al dictarse la resolución.",
- "Es esta. La rectificación tiene efectos **constitutivos a partir de su inscripción** en el Registro Civil."]},
-"au-54-005": {"bloque": "social", "precepto": "Art. 43 de la Ley 4/2023", "correcta": 0, "justificaciones": [
- "Es esta. Puede solicitarlo por sí misma toda persona de **nacionalidad española mayor de dieciséis años**.",
- "No. No se llega con trece años.",
- "No. No basta residir en España: hace falta nacionalidad española.",
- "No. No hace falta ser mayor de dieciocho años."]},
-"au-54-006": {"bloque": "social", "precepto": "Art. 44 de la Ley 4/2023", "correcta": 0, "justificaciones": [
- "Es esta. Se cita a la segunda comparecencia en un **plazo máximo de tres meses** desde la comparecencia inicial.",
- "No. Los diez días no son el plazo de la ley.",
- "No. No son seis meses.",
- "No. No es un mes."]},
-"au-54-007": {"bloque": "social", "precepto": "Art. 44 de la Ley 4/2023", "correcta": 3, "justificaciones": [
- "No. Los tres meses son el plazo para citar a la segunda comparecencia.",
- "No. No se tarda un año.",
- "No. No son seis meses.",
- "Es esta. Se resuelve en el plazo máximo de **un mes** desde la segunda comparecencia."]},
-"au-54-008": {"bloque": "social", "precepto": "Art. 46 de la Ley 4/2023", "correcta": 0, "justificaciones": [
- "Es esta. Se expide un nuevo DNI ajustado a la inscripción rectificada, **conservando el mismo número**.",
- "No. El número del DNI no cambia.",
- "No. El carnet de conducir no es lo que se expide.",
- "No. No se modifica de oficio todo lo emitido: es a petición de la persona interesada."]},
-"au-54-009": {"bloque": "social", "precepto": "Art. 56 de la Ley 4/2023", "correcta": 2, "justificaciones": [
- "No. No es trimestral.",
- "No. No es anual.",
- "Es esta. La Estrategia tiene carácter **cuatrienal**.",
- "No. No es bianual."]},
-"au-54-010": {"bloque": "social", "precepto": "Art. 56 de la Ley 4/2023", "correcta": 2, "justificaciones": [
- "No. El Ministerio de Sanidad no la aprueba.",
- "No. El Ministerio de Igualdad la elabora, pero no la aprueba.",
- "Es esta. La aprueba el **Consejo de Ministros**.",
- "No. No la aprueba el Presidente por sí solo."]},
-"au-54-011": {"bloque": "social", "precepto": "Art. 56 de la Ley 4/2023", "correcta": 3, "justificaciones": [
- "No. El Ministerio de Sanidad no la elabora.",
- "No. El Consejo de Ministros la aprueba, no la elabora.",
- "No. El Consejo Estatal LGTBI no es el órgano.",
- "Es esta. La elabora, hace seguimiento y evalúa el **Ministerio de Igualdad**."]},
-"au-54-012": {"bloque": "social", "precepto": "Art. 12 de la Ley 4/2023", "correcta": 0, "justificaciones": [
- "Es esta. Las cláusulas que vulneren el derecho a la no discriminación serán **nulas y se tendrán por no puestas**.",
- "No. No son anulables: son nulas.",
- "No. No hace falta denunciar antes al Defensor del Pueblo.",
- "No. No las revisa un “Consejo de Igualdad”."]},
-"au-54-013": {"bloque": "social", "precepto": "Art. 63 de la Ley 4/2023", "correcta": 2, "justificaciones": [
- "No. Fomentar instrumentos no es función de los jueces en este precepto.",
- "No. La carga de la prueba no recae solo en la persona demandante.",
- "Es esta. Si hay indicios fundados, la persona demandada debe **justificar las medidas adoptadas y su proporcionalidad**.",
- "No. No corresponde a la Administración valorar si hubo o no discriminación."]},
-"au-54-014": {"bloque": "social", "precepto": "Art. 79 de la Ley 4/2023", "correcta": 2, "justificaciones": [
- "No. No es un mes.",
- "No. No es un año.",
- "Es esta. Los procedimientos sancionadores se resuelven en **seis meses**.",
- "No. No son tres meses."]},
-"au-54-015": {"bloque": "social", "precepto": "Art. 2 del RD 1026/2024", "correcta": 3, "justificaciones": [
- "No. El umbral no son 250.",
- "No. No se limita a las empresas públicas.",
- "No. No es para todas las empresas.",
- "Es esta. Se aplica a las empresas de **más de 50 personas trabajadoras**."]},
-"au-54-016": {"bloque": "social", "precepto": "Disposición transitoria del RD 1026/2024", "correcta": 0, "justificaciones": [
- "Es esta. Deben iniciar la negociación en un plazo máximo de **3 meses** desde la entrada en vigor.",
- "No. No es un año.",
- "No. No son seis meses.",
- "No. No es un mes."]},
-"au-54-017": {"bloque": "social", "precepto": "Art. 7 del RD 1026/2024", "correcta": 3, "justificaciones": [
- "No. No es solo para trabajadores indefinidos.",
- "No. No se excluye a los temporales.",
- "No. No es solo para el colectivo LGTBI.",
- "Es esta. Se aplica a **todas las personas que trabajan en la empresa**, sea cual sea su vínculo jurídico."]},
-"au-54-018": {"bloque": "social", "precepto": "Art. 5 del RD 1026/2024", "correcta": 2, "justificaciones": [
- "No. No tienen que contener cláusulas de contratación de personal LGTBI.",
- "No. No son solo medidas contra el acoso.",
- "Es esta. Deben contemplar **al menos** las medidas planificadas del anexo I.",
- "No. Esa es la estructura de un protocolo, no el contenido de los convenios."]},
-"au-54-019": {"bloque": "social", "precepto": "Art. 9 del RD 1026/2024", "correcta": 2, "justificaciones": [
- "No. La primera infracción no es una causa de revisión.",
- "No. No se revisan porque lo determine el colectivo.",
- "Es esta. Se revisan cuando se ponga de manifiesto su falta de adecuación a los requisitos legales tras la actuación de la **Inspección de Trabajo y Seguridad Social**.",
- "No. No hay revisión obligatoria cada tres años."]},
-"au-54-020": {"bloque": "social", "precepto": "Anexo II del RD 1026/2024", "correcta": 2, "justificaciones": [
- "No. Los permisos y beneficios sociales son otras medidas, no el contenido del protocolo.",
- "No. El procedimiento sancionador no forma parte del protocolo.",
- "Es esta. El protocolo incluye, como mínimo, el **procedimiento de actuación**.",
- "No. No se habla de “estatutos rectores”."]}
+ "au-54-001": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 19 de la Ley 4/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Se prohíben las prácticas de modificación genital en **menores de 12 años**, salvo que las indicaciones médicas lo exijan para proteger la salud.",
+   "No. No son los dieciséis años.",
+   "No. Sí hay edad: doce años.",
+   "No. No son los dieciocho años."
+  ]
+ },
+ "au-54-002": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 44 de la Ley 4/2023",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La Autoridad Independiente no tramita el procedimiento.",
+   "No. La Secretaría de Estado no tramita el procedimiento.",
+   "Es esta. Tramita la persona encargada de la **Oficina del Registro Civil** en que se presentó la solicitud.",
+   "No. El Ministro no interviene en la tramitación."
+  ]
+ },
+ "au-54-003": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 44 de la Ley 4/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. En la primera comparecencia se manifiesta la disconformidad con el sexo registrado y se elige un nuevo nombre.",
+   "No. No hace falta informe médico ni psicológico.",
+   "No. No hace falta autorización del servicio de salud.",
+   "No. No hace falta haber comenzado ningún proceso de modificación corporal."
+  ]
+ },
+ "au-54-004": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 44 de la Ley 4/2023",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No es a los seis meses de presentar la solicitud.",
+   "No. No es a los dos meses.",
+   "No. No es al dictarse la resolución.",
+   "Es esta. La rectificación tiene efectos **constitutivos a partir de su inscripción** en el Registro Civil."
+  ]
+ },
+ "au-54-005": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 43 de la Ley 4/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Puede solicitarlo por sí misma toda persona de **nacionalidad española mayor de dieciséis años**.",
+   "No. No se llega con trece años.",
+   "No. No basta residir en España: hace falta nacionalidad española.",
+   "No. No hace falta ser mayor de dieciocho años."
+  ]
+ },
+ "au-54-006": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 44 de la Ley 4/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Se cita a la segunda comparecencia en un **plazo máximo de tres meses** desde la comparecencia inicial.",
+   "No. Los diez días no son el plazo de la ley.",
+   "No. No son seis meses.",
+   "No. No es un mes."
+  ]
+ },
+ "au-54-007": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 44 de la Ley 4/2023",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Los tres meses son el plazo para citar a la segunda comparecencia.",
+   "No. No se tarda un año.",
+   "No. No son seis meses.",
+   "Es esta. Se resuelve en el plazo máximo de **un mes** desde la segunda comparecencia."
+  ]
+ },
+ "au-54-008": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 46 de la Ley 4/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Se expide un nuevo DNI ajustado a la inscripción rectificada, **conservando el mismo número**.",
+   "No. El número del DNI no cambia.",
+   "No. El carnet de conducir no es lo que se expide.",
+   "No. No se modifica de oficio todo lo emitido: es a petición de la persona interesada."
+  ]
+ },
+ "au-54-009": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 56 de la Ley 4/2023",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No es trimestral.",
+   "No. No es anual.",
+   "Es esta. La Estrategia tiene carácter **cuatrienal**.",
+   "No. No es bianual."
+  ]
+ },
+ "au-54-010": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 56 de la Ley 4/2023",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El Ministerio de Sanidad no la aprueba.",
+   "No. El Ministerio de Igualdad la elabora, pero no la aprueba.",
+   "Es esta. La aprueba el **Consejo de Ministros**.",
+   "No. No la aprueba el Presidente por sí solo."
+  ]
+ },
+ "au-54-011": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 56 de la Ley 4/2023",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El Ministerio de Sanidad no la elabora.",
+   "No. El Consejo de Ministros la aprueba, no la elabora.",
+   "No. El Consejo Estatal LGTBI no es el órgano.",
+   "Es esta. La elabora, hace seguimiento y evalúa el **Ministerio de Igualdad**."
+  ]
+ },
+ "au-54-012": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 12 de la Ley 4/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Las cláusulas que vulneren el derecho a la no discriminación serán **nulas y se tendrán por no puestas**.",
+   "No. No son anulables: son nulas.",
+   "No. No hace falta denunciar antes al Defensor del Pueblo.",
+   "No. No las revisa un “Consejo de Igualdad”."
+  ]
+ },
+ "au-54-013": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 63 de la Ley 4/2023",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Fomentar instrumentos no es función de los jueces en este precepto.",
+   "No. La carga de la prueba no recae solo en la persona demandante.",
+   "Es esta. Si hay indicios fundados, la persona demandada debe **justificar las medidas adoptadas y su proporcionalidad**.",
+   "No. No corresponde a la Administración valorar si hubo o no discriminación."
+  ]
+ },
+ "au-54-014": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 79 de la Ley 4/2023",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No es un mes.",
+   "No. No es un año.",
+   "Es esta. Los procedimientos sancionadores se resuelven en **seis meses**.",
+   "No. No son tres meses."
+  ]
+ },
+ "au-54-015": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 2 del RD 1026/2024",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El umbral no son 250.",
+   "No. No se limita a las empresas públicas.",
+   "No. No es para todas las empresas.",
+   "Es esta. Se aplica a las empresas de **más de 50 personas trabajadoras**."
+  ]
+ },
+ "au-54-016": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Disposición transitoria del RD 1026/2024",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Deben iniciar la negociación en un plazo máximo de **3 meses** desde la entrada en vigor.",
+   "No. No es un año.",
+   "No. No son seis meses.",
+   "No. No es un mes."
+  ]
+ },
+ "au-54-017": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 7 del RD 1026/2024",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No es solo para trabajadores indefinidos.",
+   "No. No se excluye a los temporales.",
+   "No. No es solo para el colectivo LGTBI.",
+   "Es esta. Se aplica a **todas las personas que trabajan en la empresa**, sea cual sea su vínculo jurídico."
+  ]
+ },
+ "au-54-018": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 5 del RD 1026/2024",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No tienen que contener cláusulas de contratación de personal LGTBI.",
+   "No. No son solo medidas contra el acoso.",
+   "Es esta. Deben contemplar **al menos** las medidas planificadas del anexo I.",
+   "No. Esa es la estructura de un protocolo, no el contenido de los convenios."
+  ]
+ },
+ "au-54-019": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 9 del RD 1026/2024",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La primera infracción no es una causa de revisión.",
+   "No. No se revisan porque lo determine el colectivo.",
+   "Es esta. Se revisan cuando se ponga de manifiesto su falta de adecuación a los requisitos legales tras la actuación de la **Inspección de Trabajo y Seguridad Social**.",
+   "No. No hay revisión obligatoria cada tres años."
+  ]
+ },
+ "au-54-020": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Anexo II del RD 1026/2024",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los permisos y beneficios sociales son otras medidas, no el contenido del protocolo.",
+   "No. El procedimiento sancionador no forma parte del protocolo.",
+   "Es esta. El protocolo incluye, como mínimo, el **procedimiento de actuación**.",
+   "No. No se habla de “estatutos rectores”."
+  ]
+ }
 }
