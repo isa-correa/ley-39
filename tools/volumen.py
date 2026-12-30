@@ -68,8 +68,9 @@ def main():
                 eid = "v%s-%d" % (sid.lstrip("b") if sid != "anexo" else "a", k)
                 im = Image.open(os.path.join(base, "paginas", img))
                 shutil.copyfile(os.path.join(base, "paginas", img), os.path.join(salida, eid + "-1.webp"))
+                # a1: artículos de la cabecera de la hoja (los que de verdad trata); a: todos los que cita, para el buscador
                 pagina = {"id": eid, "titulo": titulo, "w": im.width, "h": im.height, "a": compactar(nums),
-                          "practica": "test" in cls}
+                          "a1": compactar(numeros(texto[:260])), "practica": "test" in cls}
             paginas.append(pagina)
         bloques.append({"id": sid, "nombre": nombre, "arts": arts, "paginas": paginas})
     json.dump(bloques, open(os.path.join(RAIZ, "tools", "volumen.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
