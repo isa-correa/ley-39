@@ -1,6 +1,6 @@
 {
  "vo-24-001": {
-  "bloque": "social",
+  "bloque": "igualdad-lo1-2004",
   "precepto": "Art. 1.1 de la LO 1/2004",
   "correcta": 3,
   "justificaciones": [
@@ -11,7 +11,7 @@
   ]
  },
  "vo-24-005": {
-  "bloque": "social",
+  "bloque": "igualdad-lo1-2004",
   "precepto": "Art. 21 de la LO 1/2004",
   "correcta": 0,
   "justificaciones": [
@@ -22,7 +22,7 @@
   ]
  },
  "vo-24-007": {
-  "bloque": "social",
+  "bloque": "igualdad-ley39-2006",
   "precepto": "Art. 2.7 de la Ley 39/2006",
   "correcta": 1,
   "justificaciones": [
@@ -33,7 +33,7 @@
   ]
  },
  "vo-24-008": {
-  "bloque": "social",
+  "bloque": "igualdad-ley39-2006",
   "precepto": "Art. 9 de la Ley 39/2006",
   "correcta": 2,
   "justificaciones": [
@@ -44,7 +44,7 @@
   ]
  },
  "vo-24-009": {
-  "bloque": "social",
+  "bloque": "igualdad-ley39-2006",
   "precepto": "Art. 15 de la Ley 39/2006",
   "correcta": 2,
   "justificaciones": [
@@ -55,7 +55,7 @@
   ]
  },
  "vo-24-011": {
-  "bloque": "social",
+  "bloque": "igualdad-ley39-2006",
   "precepto": "Art. 26 de la Ley 39/2006",
   "correcta": 0,
   "justificaciones": [
@@ -66,7 +66,7 @@
   ]
  },
  "vo-24-013": {
-  "bloque": "social",
+  "bloque": "igualdad-rdl1-2013",
   "precepto": "Art. 2 del RDL 1/2013",
   "correcta": 0,
   "justificaciones": [
@@ -77,7 +77,7 @@
   ]
  },
  "vo-24-015": {
-  "bloque": "social",
+  "bloque": "igualdad-rdl1-2013",
   "precepto": "Art. 6.1 del RDL 1/2013",
   "correcta": 2,
   "justificaciones": [
@@ -88,7 +88,7 @@
   ]
  },
  "vo-24-016": {
-  "bloque": "social",
+  "bloque": "igualdad-rdl1-2013",
   "precepto": "Art. 42 del RDL 1/2013",
   "correcta": 1,
   "justificaciones": [
@@ -99,7 +99,7 @@
   ]
  },
  "vo-24-017": {
-  "bloque": "social",
+  "bloque": "igualdad-rdl1-2013",
   "precepto": "Art. 5 del RDL 1/2013",
   "correcta": 3,
   "justificaciones": [
@@ -110,7 +110,7 @@
   ]
  },
  "vo-24-018": {
-  "bloque": "social",
+  "bloque": "igualdad-rdl1-2013",
   "precepto": "Art. 43 del RDL 1/2013",
   "correcta": 0,
   "justificaciones": [
@@ -121,7 +121,7 @@
   ]
  },
  "vo-24-020": {
-  "bloque": "social",
+  "bloque": "igualdad-ley15-2022",
   "precepto": "Art. 6.1 de la Ley 15/2022",
   "correcta": 3,
   "justificaciones": [
@@ -132,7 +132,7 @@
   ]
  },
  "vo-24-021": {
-  "bloque": "social",
+  "bloque": "igualdad-ley15-2022",
   "precepto": "Art. 6.3 de la Ley 15/2022",
   "correcta": 3,
   "justificaciones": [
@@ -143,7 +143,7 @@
   ]
  },
  "vo-24-022": {
-  "bloque": "social",
+  "bloque": "igualdad-ley15-2022",
   "precepto": "Art. 9 de la Ley 15/2022",
   "correcta": 0,
   "justificaciones": [
@@ -154,7 +154,7 @@
   ]
  },
  "vo-24-023": {
-  "bloque": "social",
+  "bloque": "igualdad-ley15-2022",
   "precepto": "Art. 33 de la Ley 15/2022",
   "correcta": 3,
   "justificaciones": [
@@ -165,7 +165,7 @@
   ]
  },
  "vo-24-024": {
-  "bloque": "social",
+  "bloque": "igualdad-ley15-2022",
   "precepto": "Art. 40 de la Ley 15/2022",
   "correcta": 0,
   "justificaciones": [
@@ -176,7 +176,7 @@
   ]
  },
  "vo-24-025": {
-  "bloque": "social",
+  "bloque": "igualdad-ley4-2023",
   "precepto": "Art. 3 de la Ley 4/2023",
   "correcta": 0,
   "justificaciones": [
@@ -187,7 +187,7 @@
   ]
  },
  "vo-24-027": {
-  "bloque": "social",
+  "bloque": "igualdad-ley4-2023",
   "precepto": "Art. 3 de la Ley 4/2023",
   "correcta": 2,
   "justificaciones": [
@@ -198,7 +198,7 @@
   ]
  },
  "vo-24-030": {
-  "bloque": "social",
+  "bloque": "igualdad-ley4-2023",
   "precepto": "Ley 4/2023 (Consejo de Participación de las Personas LGTBI)",
   "correcta": 1,
   "justificaciones": [
@@ -209,7 +209,7 @@
   ]
  },
  "vo-24-031": {
-  "bloque": "social",
+  "bloque": "igualdad-ley4-2023",
   "precepto": "Arts. 43 y 44 de la Ley 4/2023",
   "correcta": 3,
   "justificaciones": [
@@ -220,7 +220,7 @@
   ]
  },
  "vo-24-032": {
-  "bloque": "social",
+  "bloque": "igualdad-ley4-2023",
   "precepto": "Art. 56 de la Ley 4/2023",
   "correcta": 2,
   "justificaciones": [
@@ -231,7 +231,7 @@
   ]
  },
  "vo-24-036": {
-  "bloque": "social",
+  "bloque": "igualdad-ley3-2024",
   "precepto": "Art. 2 de la Ley 3/2024",
   "correcta": 1,
   "justificaciones": [
@@ -242,7 +242,7 @@
   ]
  },
  "vo-24-037": {
-  "bloque": "social",
+  "bloque": "igualdad-ley3-2024",
   "precepto": "Art. 4.2 de la Ley 3/2024",
   "correcta": 2,
   "justificaciones": [
