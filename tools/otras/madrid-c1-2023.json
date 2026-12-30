@@ -6,44 +6,6 @@
  "url": "https://www.comunidad.madrid/",
  "preguntas": [
   {
-   "n": 7,
-   "enunciado": "De conformidad con lo dispuesto en el art. 29 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público:",
-   "opciones": [
-    "Cuando de la comisión de una infracción derive necesariamente la comisión de otra u otras, se deberá imponer la sanción correspondiente a la suma de las sanciones de las infracciones cometidas.",
-    "Cuando de la comisión de una infracción derive necesariamente la comisión de otra u otras, se deberá imponer únicamente la sanción correspondiente a la infracción más grave cometida.",
-    "El órgano sancionador elegirá entre las opciones A) y B) previa audiencia del infractor.",
-    "Ninguna de las opciones anteriores es correcta."
-   ],
-   "bloque": "responsabilidad",
-   "precepto": "Art. 29.5 de la Ley 40/2015",
-   "correcta": 1,
-   "justificaciones": [
-    "No. No se suman las sanciones: cuando una infracción lleva necesariamente a otra, se impone solo la sanción de la más grave (**art. 29.5**).",
-    "Es esta. El **art. 29.5** dice que, cuando de la comisión de una infracción derive necesariamente la comisión de otra u otras, se impone únicamente la sanción correspondiente a la infracción más grave cometida.",
-    "No. El órgano sancionador no elige: la ley fija una sola regla, que es imponer la sanción de la infracción más grave (**art. 29.5**).",
-    "No. Hay una opción correcta, la segunda, así que “ninguna” no vale."
-   ]
-  },
-  {
-   "n": 8,
-   "enunciado": "Según el art. 30 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público las infracciones y sanciones prescribirán según lo dispuesto en las leyes que las establezcan. Si éstas no fijan plazos de prescripción:",
-   "opciones": [
-    "Las infracciones muy graves prescribirán a los cinco años y las sanciones por infracciones muy graves prescribirán a los tres años.",
-    "Las infracciones graves prescribirán a los tres años y las sanciones por infracciones graves prescribirán a los dos años.",
-    "Las infracciones muy graves prescribirán a los tres años y las sanciones por infracciones muy graves prescribirán a los tres años.",
-    "Las infracciones leves prescribirán al año y las sanciones por infracciones leves prescribirán al año."
-   ],
-   "bloque": "responsabilidad",
-   "precepto": "Art. 30.1 de la Ley 40/2015",
-   "correcta": 2,
-   "justificaciones": [
-    "No. Las infracciones muy graves prescriben a los **tres años**, no a los cinco (**art. 30.1**).",
-    "No. Las infracciones graves prescriben a los **dos años**, no a los tres (**art. 30.1**).",
-    "Es esta. El **art. 30.1** dice que, si las leyes no fijan plazos, las infracciones muy graves prescriben a los tres años y las sanciones por faltas muy graves también a los tres años.",
-    "No. Las infracciones leves prescriben a los **seis meses**, no al año. Lo que prescribe al año son las sanciones leves (**art. 30.1**)."
-   ]
-  },
-  {
    "n": 13,
    "enunciado": "De acuerdo al artículo 106 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, cuando el procedimiento se hubiera iniciado a solicitud de interesado:",
    "opciones": [
@@ -79,25 +41,6 @@
     "No. Igual que la anterior: cuando el denunciante facilita elementos de prueba con valor añadido significativo, el órgano **deberá** reducir la sanción, no “podrá” (**art. 62.4**).",
     "Es esta. El **art. 62.5** dice que la presentación de una denuncia no confiere, por sí sola, la condición de interesado en el procedimiento.",
     "No. Hay una opción correcta, la tercera, así que “ninguna” no vale."
-   ]
-  },
-  {
-   "n": 37,
-   "enunciado": "Atendiendo a lo dispuesto en el artículo 16 la ley 9/2017 de 8 de noviembre, de contratos del sector público no tendrá la consideración de contrato de suministro:",
-   "opciones": [
-    "Los de fabricación, por los que la cosa o cosas que hayan de ser entregadas por el empresario deban ser elaboradas con arreglo a características peculiares fijadas previamente por la entidad contratante, aun cuando esta se obligue a aportar, total o parcialmente, los materiales precisos.",
-    "Los contratos de adquisición de programas de ordenador desarrollados a medida.",
-    "Aquellos en los que el empresario se obligue a entregar una pluralidad de bienes de forma sucesiva y por precio unitario sin que la cuantía total se defina con exactitud al tiempo de celebrar el contrato, por estar subordinadas las entregas a las necesidades del adquirente.",
-    "Los que tengan por objeto la adquisición de energía primaria o energía transformada."
-   ],
-   "bloque": "lcsp-general",
-   "precepto": "Art. 16.3.b) de la Ley 9/2017 (LCSP)",
-   "correcta": 1,
-   "justificaciones": [
-    "No. Los contratos de fabricación **sí** son contratos de suministro (**art. 16.3.c**).",
-    "Es esta. El **art. 16.3.b)** dice que los contratos de adquisición de programas de ordenador desarrollados a medida se consideran contratos de **servicios**, no de suministro.",
-    "No. Los contratos de entregas sucesivas por precio unitario **sí** son de suministro (**art. 16.3.a**).",
-    "No. La adquisición de energía primaria o transformada **sí** es contrato de suministro (**art. 16.3.d**)."
    ]
   }
  ]

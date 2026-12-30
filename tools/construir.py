@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Une preguntas y respuestas razonadas en data/ley39.js, ley40.js, fuentes.js y contratos.js.
+"""Une preguntas y respuestas razonadas en data/ley39.js.
 Solo entran las preguntas con respuesta. Si algo no cuadra, avisa y para.
 Uso (desde la raíz del proyecto): python3 tools/construir.py"""
 import glob, json, os, re, sys
@@ -241,9 +241,4 @@ def escribir(t, ruta):
         f.write("window.BANCO = window.BANCO || [];\nwindow.BANCO.push(" + json.dumps(t, ensure_ascii=False, separators=(",", ":")) + ");\n")
     print(len(t["preguntas"]), "preguntas ·", len(t["casos"]), "casos ·", ruta)
 escribir(tema("ley39", "Ley 39/2015, del Procedimiento Administrativo Común (LPAC)", [b for b in BLOQUES if b[0] not in B40 | BFU | BJC], es_39), "data/ley39.js")
-escribir(tema("ley40", "Ley 40/2015, de Régimen Jurídico del Sector Público (LRJSP)", [b for b in BLOQUES if b[0] in B40], es_40), "data/ley40.js")
-escribir(tema("jca", "Ley 29/1998, de la Jurisdicción Contencioso-administrativa (LJCA)", [b for b in BLOQUES if b[0] in BJC], es_jc), "data/jca.js")
-escribir(tema("fuentes", "Fuentes del Derecho", [b for b in BLOQUES if b[0] in BFU], es_fu), "data/fuentes.js")
-escribir(tema("igualdad", "Igualdad, discapacidad y dependencia (Tema 7)", BLOQUES_I, es_ig), "data/igualdad.js")
-escribir(tema("contratos", "Contratos y subvenciones", BLOQUES_C, es_c), "data/contratos.js")
 print(len(salida), "preguntas en la app de", len(D["preguntas"]), "·", len(casos), "casos")

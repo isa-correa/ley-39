@@ -1,6 +1,6 @@
 # Test de oposición C1 AGE: Ley 39/2015
 
-Exámenes tipo test con todas las respuestas explicadas. Cuatro acordeones: Ley 39/2015 (LPAC), Ley 40/2015 (LRJSP), Fuentes del Derecho y Contratos, subvenciones y políticas sociales (este último solo en Supuestos).
+Exámenes tipo test con todas las respuestas explicadas. Solo la Ley 39/2015 (LPAC). Ley 40/2015, Ley 29/1998, Fuentes del Derecho y el Tema 7 (igualdad, discapacidad y dependencia) están en el repo `resto-normativa`, y Contratos y subvenciones en `contratos-subvenciones`, como en el Bloque III del aula.
 
 Se publica tal cual en GitHub Pages: no necesita compilar nada. Solo hay que subir `index.html`, `css`, `js` y `data`.
 
@@ -8,7 +8,7 @@ Se publica tal cual en GitHub Pages: no necesita compilar nada. Solo hay que sub
 
 1. `tools/normalizar.py` limpia el JSON de origen y crea `tools/preguntas.json`.
 2. Las respuestas razonadas van en `tools/respuestas/*.json`, por id de pregunta (método en `tools/trabajo/INSTRUCCIONES.md`). Una pregunta repetida en otro test hereda la respuesta de la primera.
-3. `python3 tools/construir.py` valida y genera `data/ley39.js`, `data/ley40.js`, `data/jca.js`, `data/fuentes.js`, `data/igualdad.js` y `data/contratos.js`. Solo entran las preguntas con respuesta.
+3. `python3 tools/construir.py` valida y genera `data/ley39.js`. Solo entran las preguntas con respuesta.
 
 Sube el número `?v=` en `index.html` cuando cambien los datos, para que el móvil no use la versión antigua guardada.
 
