@@ -1,0 +1,168 @@
+{
+ "au-55-001": {
+  "bloque": "social",
+  "precepto": "Disposición final de la Ley 3/2024",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La ley entró en vigor el **1 de noviembre de 2024**, el día siguiente al de su publicación en el BOE.",
+   "No. El 30 de octubre es la fecha de la ley, no de su entrada en vigor.",
+   "No. No es a los veinte días de su publicación.",
+   "No. El 31 de octubre es el día de su publicación en el BOE."
+  ]
+ },
+ "au-55-002": {
+  "bloque": "social",
+  "precepto": "Art. 1 de la Ley 3/2024",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La ley no crea un tratamiento exclusivo: mejora la calidad de vida y el acceso a servicios.",
+   "No. No crea una red de hospitales especializados.",
+   "Es esta. Su finalidad es mejorar la calidad de vida y el acceso a servicios especializados de las personas con ELA y otras enfermedades de alta complejidad.",
+   "No. Los derechos laborales son solo una parte, no la finalidad principal."
+  ]
+ },
+ "au-55-003": {
+  "bloque": "social",
+  "precepto": "Art. 1 de la Ley 3/2024",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Fomentar la participación no es el objeto del art. 1.",
+   "Es esta. El objeto es establecer un marco jurídico que refleje el compromiso de la sociedad y, en particular, de las administraciones públicas con estas personas.",
+   "No. Eliminar la discriminación no es el objeto del art. 1.",
+   "No. Garantizar el acceso a la protección sanitaria no es el objeto del art. 1."
+  ]
+ },
+ "au-55-004": {
+  "bloque": "social",
+  "precepto": "Art. 2 de la Ley 3/2024",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La ley se aplica a personas con **enfermedades neurológicas irreversibles y de alta complejidad**.",
+   "No. No son solo los diagnosticados de ELA: incluye otras enfermedades.",
+   "No. No se exige un grado de discapacidad.",
+   "No. El cáncer no es el objeto de esta ley."
+  ]
+ },
+ "au-55-005": {
+  "bloque": "social",
+  "precepto": "Art. 2 de la Ley 3/2024",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Haber respondido de forma significativa al tratamiento no es un criterio: de hecho la ley pide lo contrario.",
+   "Sí es criterio, así que no es la respuesta: precisar cuidados sociales y sanitarios complejos.",
+   "Sí es criterio, así que no es la respuesta: ser una condición irreversible.",
+   "Sí es criterio, así que no es la respuesta: tener una rápida progresión."
+  ]
+ },
+ "au-55-006": {
+  "bloque": "social",
+  "precepto": "Art. 5 de la Ley 3/2024",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es un mes.",
+   "Es esta. El plazo máximo es de **tres meses**.",
+   "No. No son doce meses.",
+   "No. No son seis meses."
+  ]
+ },
+ "au-55-007": {
+  "bloque": "social",
+  "precepto": "Art. 5 de la Ley 3/2024",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No hay meses fijos.",
+   "No. No está limitado a un mes desde la entrada en vigor.",
+   "Es esta. Puede pedirse **en cualquier momento** a instancia de la persona interesada.",
+   "No. No se limita a una vez al año."
+  ]
+ },
+ "au-55-008": {
+  "bloque": "social",
+  "precepto": "Art. 6 de la Ley 3/2024",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sí se reconoce un grado de dependencia.",
+   "No. El grado no se valora en un mes: se reconoce desde el diagnóstico.",
+   "Es la que da el aula como correcta: la ley reconoce un grado de dependencia desde el diagnóstico, sin esperar a ninguna valoración. Ojo con el grado exacto: está marcada como dudosa.",
+   "No. El aula no da por buena esta opción."
+  ],
+  "revisar": "El aula da como correcta la opción c (Grado I desde el diagnóstico). Hay que comprobarlo en el texto de la Ley 3/2024, porque la ley reconoce el grado más alto a estas personas. Si el examen real lo pregunta, mejor contrastarlo con el BOE."
+ },
+ "au-55-009": {
+  "bloque": "social",
+  "precepto": "Art. 6 de la Ley 3/2024",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No es un año.",
+   "No. No son seis meses.",
+   "Es esta. El procedimiento se resuelve en **tres meses**.",
+   "No. No son doce meses."
+  ]
+ },
+ "au-55-010": {
+  "bloque": "social",
+  "precepto": "Art. 6 de la Ley 3/2024",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La revisión del PIA y del grado de dependencia se hace en un máximo de **tres meses desde la solicitud**.",
+   "No. No se cuenta desde la entrada en vigor de la ley.",
+   "No. No son nueve meses.",
+   "No. No son seis meses."
+  ]
+ },
+ "au-55-011": {
+  "bloque": "social",
+  "precepto": "Disposición adicional cuarta de la Ley 3/2024",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La ley no aprueba una prestación no contributiva para estas personas.",
+   "No. No impone abonar en todo caso los gastos de desplazamiento y alojamiento.",
+   "Es esta. En el plazo de 12 meses el Gobierno creará y regulará el **Registro Estatal de Enfermedades Neurodegenerativas**.",
+   "No. No es una Estrategia estatal específica de la ELA."
+  ]
+ },
+ "au-55-012": {
+  "bloque": "social",
+  "precepto": "Disposición adicional cuarta de la Ley 3/2024",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No se crea una red de hospitales exclusivos.",
+   "Es esta. Se crea el **Registro Estatal de Enfermedades Neurodegenerativas**.",
+   "No. No se crea ese Consejo en la disposición adicional cuarta.",
+   "No. No se crea un sistema de seguros privados."
+  ]
+ },
+ "au-55-013": {
+  "bloque": "social",
+  "precepto": "Disposición adicional cuarta de la Ley 3/2024",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No son dos años.",
+   "No. No son seis meses.",
+   "No. No son dieciocho meses.",
+   "Es esta. El plazo es de **doce meses**."
+  ]
+ },
+ "au-55-014": {
+  "bloque": "social",
+  "precepto": "Disposición adicional octava de la Ley 3/2024",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No son solo los ministerios.",
+   "No. No es el Gobierno con las entidades locales.",
+   "No. No son las administraciones locales y los centros de salud.",
+   "Es esta. Participan los ministerios competentes, las comunidades autónomas y las plataformas y asociaciones de personas afectadas."
+  ]
+ },
+ "au-55-015": {
+  "bloque": "social",
+  "precepto": "Disposición adicional octava de la Ley 3/2024",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No son cinco años.",
+   "No. No son tres años.",
+   "Es esta. El análisis se hace en un plazo máximo de **dos años**.",
+   "No. No es un año."
+  ]
+ }
+}

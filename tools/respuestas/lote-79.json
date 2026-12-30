@@ -1,0 +1,77 @@
+{
+"au-53-001": {"bloque": "social", "precepto": "Disposición final de la Ley 4/2023", "correcta": 3, "justificaciones": [
+ "No. El 1 de enero de 2023 es anterior a la publicación de la ley.",
+ "No. El 28 de febrero de 2023 es la fecha de la ley, no de su entrada en vigor.",
+ "No. El 1 de marzo es el día de su publicación en el BOE.",
+ "Es esta. La ley entró en vigor el **2 de marzo de 2023**, el día siguiente al de su publicación."]},
+"au-53-002": {"bloque": "social", "precepto": "Art. 1 de la Ley 4/2023", "correcta": 1, "justificaciones": [
+ "No. Falta el resto del colectivo: lesbianas, gais, bisexuales e intersexuales.",
+ "Es esta. El **art. 1** protege a las personas lesbianas, gais, trans, bisexuales e intersexuales y a sus familias.",
+ "No. No es solo para personas trans.",
+ "No. Faltan las familias."]},
+"au-53-003": {"bloque": "social", "precepto": "Art. 1 de la Ley 4/2023", "correcta": 0, "justificaciones": [
+ "Es esta. Uno de los objetivos es fomentar la participación de las personas LGTBI en todos los ámbitos de la vida social.",
+ "No. El acceso a la educación gratuita no es un objetivo del art. 1.",
+ "No. La igualdad entre mujeres y hombres es la LO 3/2007.",
+ "No. La adopción no es un objetivo del art. 1."]},
+"au-53-004": {"bloque": "social", "precepto": "Art. 1 de la Ley 4/2023", "correcta": 0, "justificaciones": [
+ "Es esta. Regula el procedimiento de **rectificación registral** relativa al sexo.",
+ "No. No regula el estado civil.",
+ "No. No es “cambio de sexo en menores de 12 años”.",
+ "No. No regula el cambio de documentos nacionales en general."]},
+"au-53-005": {"bloque": "social", "precepto": "Art. 2 de la Ley 4/2023", "correcta": 3, "justificaciones": [
+ "No. No es solo para españoles.",
+ "No. No es solo para el colectivo LGTBI: obliga a todos.",
+ "No. También se aplica a extranjeros y a personas jurídicas.",
+ "Es esta. Obliga a toda persona física o jurídica, pública o privada, que resida, se encuentre o actúe en territorio español."]},
+"au-53-006": {"bloque": "social", "precepto": "Art. 6 de la Ley 4/2023", "correcta": 0, "justificaciones": [
+ "Es esta. Es la **discriminación directa**.",
+ "No. La indirecta nace de una disposición o práctica aparentemente neutra.",
+ "No. La discriminación por asociación se da por la relación con una persona LGTBI.",
+ "No. El acoso discriminatorio es una conducta que ataca la dignidad."]},
+"au-53-007": {"bloque": "social", "precepto": "Art. 3 de la Ley 4/2023", "correcta": 0, "justificaciones": [
+ "Es esta. La **orientación sexual** es la atracción física, sexual o afectiva hacia una persona.",
+ "No. Eso es la **expresión de género**.",
+ "No. Eso es una **persona trans**.",
+ "No. Eso es la **identidad sexual**."]},
+"au-53-008": {"bloque": "social", "precepto": "Art. 3 de la Ley 4/2023", "correcta": 0, "justificaciones": [
+ "Es esta. Esa actitud, conducta o discurso de rechazo hacia las personas LGTBI es **LGTBIfobia**.",
+ "No. El acoso sexual es otra figura.",
+ "No. La bifobia es el rechazo específico a las personas bisexuales.",
+ "No. La transfobia es el rechazo específico a las personas trans."]},
+"au-53-009": {"bloque": "social", "precepto": "Art. 3 de la Ley 4/2023", "correcta": 2, "justificaciones": [
+ "No. Eso es la identidad sexual.",
+ "No. Eso es la bisexualidad.",
+ "Es esta. La **intersexualidad** es la condición de personas nacidas con características biológicas que no se corresponden con las nociones socialmente establecidas de los cuerpos masculinos o femeninos.",
+ "No. Eso es la heterosexualidad."]},
+"au-53-010": {"bloque": "social", "precepto": "Art. 3 de la Ley 4/2023", "correcta": 3, "justificaciones": [
+ "No. La bisexualidad es la atracción hacia personas de ambos sexos.",
+ "No. La homosexualidad es una orientación, no una identidad.",
+ "No. Las personas intersexuales tienen características biológicas distintas.",
+ "Es esta. Una **persona trans** es aquella cuya identidad sexual no se corresponde con el sexo asignado al nacer."]},
+"au-53-011": {"bloque": "social", "precepto": "Art. 5 de la Ley 4/2023", "correcta": 1, "justificaciones": [
+ "No. Es una estrategia, no un órgano de participación.",
+ "Es esta. El órgano de participación es el **Consejo de Participación de las Personas LGTBI**.",
+ "No. “Consejo Estatal LGTBI” no es el nombre de la ley.",
+ "No. Es una estrategia, no un órgano de participación."]},
+"au-53-012": {"bloque": "social", "precepto": "Art. 7 de la Ley 4/2023", "correcta": 2, "justificaciones": [
+ "No. Esa es la estrategia general de la Ley 15/2022, sin referirse a las personas LGTBI.",
+ "No. El Consejo es un órgano de participación, no el instrumento de colaboración.",
+ "Es esta. El instrumento principal es la **Estrategia estatal para la igualdad de trato y no discriminación de las personas LGTBI**.",
+ "No. Esa Comisión es de la LO 3/2007."]},
+"au-53-013": {"bloque": "social", "precepto": "Art. 7 de la Ley 4/2023", "correcta": 3, "justificaciones": [
+ "No. El Consejo de Ministros la aprueba, pero no la elabora.",
+ "No. No es el Ministerio de la Presidencia.",
+ "No. No es el Ministerio de Cultura y Deporte.",
+ "Es esta. La elabora el **Ministerio de Igualdad**."]},
+"au-53-014": {"bloque": "social", "precepto": "Art. 15 de la Ley 4/2023", "correcta": 0, "justificaciones": [
+ "Es esta. Las empresas de **más de cincuenta personas trabajadoras** deben tener el protocolo.",
+ "No. No se limita a las empresas públicas.",
+ "No. 250 no es el umbral.",
+ "No. No es para todas las empresas: depende del tamaño."]},
+"au-53-015": {"bloque": "social", "precepto": "Art. 17 de la Ley 4/2023", "correcta": 1, "justificaciones": [
+ "No. No están permitidas.",
+ "Es esta. Las terapias de conversión están **prohibidas**.",
+ "No. Ni siquiera con consentimiento están permitidas.",
+ "No. No hay excepción para la expresión de género."]}
+}

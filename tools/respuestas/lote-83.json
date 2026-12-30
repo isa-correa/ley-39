@@ -1,0 +1,277 @@
+{
+ "au-41-001": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 32 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El pago de la indemnización no espera a una sentencia firme: se reconoce en el procedimiento administrativo.",
+   "No. No responde primero la AGE: la responsabilidad concurrente se reparte según criterios (art. 33).",
+   "Es esta. El **art. 32.2** exige que el daño sea **efectivo, evaluable económicamente e individualizado** respecto de una persona o grupo.",
+   "No. No es “siempre”: solo si el daño es antijurídico, es decir, no hay deber de soportarlo."
+  ]
+ },
+ "au-41-002": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 34.4 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La indemnización puede sustituirse por una compensación en especie o abonarse en pagos periódicos, pero **solo si hay acuerdo con el interesado**.",
+   "No. No es siempre en efectivo: la ley admite la compensación en especie con acuerdo.",
+   "No. Tampoco es siempre en efectivo y en pago único.",
+   "No. Hace falta acuerdo con el interesado: no basta el interés público."
+  ]
+ },
+ "au-41-003": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 33.1 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Las Administraciones que actúan mediante fórmulas conjuntas responden frente al particular **de forma solidaria**.",
+   "No. No es mancomunada.",
+   "No. “Equitativa” no es un tipo de responsabilidad de la ley.",
+   "No. No es subsidiaria."
+  ]
+ },
+ "au-41-004": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 32.3 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No basta con que lo establezca una norma legal o reglamentaria: debe decirlo el propio acto legislativo.",
+   "No. No se deja al criterio de la Administración.",
+   "Es esta. Se indemniza cuando lo establezcan **los propios actos legislativos** y en los términos que especifiquen.",
+   "No. No es en todo caso."
+  ]
+ },
+ "au-41-005": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 34.3 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los intereses de demora no son el sistema de actualización del art. 34.3.",
+   "No. No se usa el IPC.",
+   "Es esta. Se actualiza con el **Índice de Garantía de la Competitividad**, hasta que se ponga fin al procedimiento.",
+   "No. No se usa el interés legal del dinero."
+  ]
+ },
+ "au-41-006": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 36.1 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No se reclama a quien hizo el nombramiento del causante.",
+   "No. No se reclama directamente al empleado o autoridad.",
+   "Es esta. Se exige **directamente a la Administración** de la que dependan las autoridades y el personal.",
+   "No. No es indirectamente: es directa."
+  ]
+ },
+ "au-41-007": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 32.5 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Hace falta lo contrario: haber recurrido y obtenido una sentencia firme.",
+   "No. La sentencia firme debe ser **desestimatoria** de un recurso, siempre que se alegara la infracción, no estimatoria.",
+   "No. No depende de cuantías de los Presupuestos.",
+   "Es esta. Uno de los requisitos es que el incumplimiento del Derecho de la Unión esté **suficientemente caracterizado**."
+  ]
+ },
+ "au-41-008": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 34.1 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No son cuatro años.",
+   "No. No son cuatro años ni se cuenta desde la notificación.",
+   "Es esta. Son indemnizables los daños producidos en los **cinco años anteriores** a la fecha de **publicación** de la sentencia.",
+   "No. Se cuenta desde la publicación, no desde la notificación."
+  ]
+ },
+ "au-41-009": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 36.4 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Las alegaciones duran quince días, no diez.",
+   "No. La práctica de pruebas dura quince días, no diez.",
+   "No. La propuesta de resolución se formula en cinco días.",
+   "Es esta. La **audiencia** dura **diez días**."
+  ]
+ },
+ "au-41-010": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 35 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La Administración sí responde por los daños de sus entidades de derecho privado.",
+   "Es esta. Se exige conforme a las reglas de la **Ley 40/2015** (art. 35).",
+   "No. No se exige por el derecho privado, sino por la Ley 40/2015.",
+   "No. Se exige precisamente de conformidad con la Ley 40/2015."
+  ]
+ },
+ "au-41-011": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 34.1 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No se indemniza todo daño: solo los que el particular no tiene el deber jurídico de soportar.",
+   "No. No se limita a lo imprevisible.",
+   "No. La regla del estado de la ciencia es una exclusión concreta, no el criterio general.",
+   "Es esta. Solo son indemnizables las lesiones por daños que el particular **no tenga el deber jurídico de soportar**."
+  ]
+ },
+ "au-41-012": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 34.3 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los pagos periódicos exigen acuerdo con el interesado.",
+   "No. Sí puede sustituirse por una compensación en especie, con acuerdo.",
+   "Es esta. La cuantía se calcula con referencia al **día en que la lesión efectivamente se produjo**, y se actualiza hasta que se ponga fin al procedimiento.",
+   "No. No se calcula con referencia al día de resolución del procedimiento."
+  ]
+ },
+ "au-41-013": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 37 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Hay un caso en que sí se suspende.",
+   "Es esta. Se suspende **solo cuando** la determinación de los hechos en el orden penal sea necesaria para fijar la responsabilidad patrimonial.",
+   "No. Sí se puede exigir responsabilidad penal al personal público.",
+   "No. No se suspende en todo caso."
+  ]
+ },
+ "au-41-014": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 36.4 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Las alegaciones duran quince días.",
+   "No. La resolución se dicta en cinco días.",
+   "No. La práctica de pruebas dura quince días.",
+   "Es esta. La **audiencia** es el trámite de **diez días**."
+  ]
+ },
+ "au-41-015": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 32.7 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El importe de las indemnizaciones lo fija el **Consejo de Ministros**.",
+   "No. No lo fija el Tribunal Supremo.",
+   "No. No lo fija el CGPJ.",
+   "No. No lo fija el propio Tribunal Constitucional."
+  ]
+ },
+ "au-41-016": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 32.1 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La responsabilidad es por el funcionamiento normal **o** anormal.",
+   "Es esta. Se indemniza la lesión consecuencia del funcionamiento **normal o anormal** de los servicios públicos.",
+   "No. También se indemniza el funcionamiento anormal.",
+   "No. La responsabilidad es objetiva: no exige dolo ni imprudencia."
+  ]
+ },
+ "au-41-017": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 106.2 de la CE",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Sí hay una excepción.",
+   "Es esta. El **art. 106.2 CE** exceptúa los casos de **fuerza mayor**.",
+   "No. La Administración de Justicia tiene su propia regulación, pero no es la excepción del art. 106.2.",
+   "No. El funcionamiento normal de los servicios públicos sí genera derecho a indemnización."
+  ]
+ },
+ "au-41-018": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 33.3 de la Ley 40/2015",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No decide el particular al dirigir la reclamación.",
+   "No. No decide quien inicia antes el procedimiento.",
+   "Es esta. Será competente la Administración con **mayor participación en la financiación** del servicio.",
+   "No. El criterio es la financiación, no la gestión."
+  ]
+ },
+ "au-41-019": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 32.4 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Sí puede proceder.",
+   "No. La sentencia ha de ser desestimatoria, no una sentencia sin más.",
+   "No. La sentencia es **desestimatoria**, no estimatoria.",
+   "Es esta. Se necesita sentencia **firme desestimatoria** de un recurso contra la actuación que causó el daño, siempre que se hubiera alegado la inconstitucionalidad después declarada."
+  ]
+ },
+ "au-41-020": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 36.4 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La resolución se dicta en **cinco días**.",
+   "No. La audiencia dura diez días.",
+   "No. Las alegaciones duran quince días, no diez.",
+   "No. No todas son correctas."
+  ]
+ },
+ "au-41-021": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 32.7 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La responsabilidad por el funcionamiento de la Administración de Justicia se rige por la **LO 6/1985, del Poder Judicial**.",
+   "No. La Constitución recoge el principio, pero no es la norma reguladora.",
+   "No. No se rige por la Ley 40/2015.",
+   "No. No se rige por la Ley 39/2015."
+  ]
+ },
+ "au-41-022": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 33 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No son diez días.",
+   "No. No son dos meses.",
+   "No. No es un mes.",
+   "Es esta. Las demás Administraciones tienen **quince días** para exponer lo que consideren procedente."
+  ]
+ },
+ "au-41-023": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 33.2 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es solidaria en todo caso: primero se atiende a criterios.",
+   "Es esta. Si no se puede determinar la responsabilidad por **competencia, interés público tutelado e intensidad de la intervención**, la responsabilidad es **solidaria**.",
+   "No. No es mancomunada.",
+   "No. Se fija por esos criterios, salvo que no sea posible, y entonces es solidaria."
+  ]
+ },
+ "au-41-024": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 36.4 de la Ley 40/2015",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La práctica de pruebas dura **quince días**.",
+   "No. La audiencia dura diez días.",
+   "No. Las alegaciones duran quince días.",
+   "No. La propuesta de resolución se formula en cinco días."
+  ]
+ },
+ "au-41-025": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 34.1 de la Ley 40/2015",
+  "correcta": 3,
+  "justificaciones": [
+   "No es la que hay que marcar. La fuerza mayor es verdad que excluye la indemnización, pero la **d** recoge esta y la **c** a la vez.",
+   "No. El caso fortuito no excluye la indemnización.",
+   "No es la que hay que marcar. El deber jurídico de soportar es verdad que excluye la indemnización, pero la **d** recoge esta y la **a** a la vez.",
+   "Es esta. Son correctas la **a** (fuerza mayor) y la **c** (deber jurídico de soportar)."
+  ]
+ }
+}

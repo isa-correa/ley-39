@@ -1,0 +1,102 @@
+{
+"au-44-001": {"bloque": "responsabilidad", "precepto": "Art. 25.1 de la Ley 40/2015", "correcta": 1, "justificaciones": [
+ "No. Una norma reglamentaria no basta: se exige rango de ley.",
+ "Es esta. La potestad sancionadora solo se ejerce cuando haya sido **expresamente reconocida por una norma con rango de ley**.",
+ "No. Una instrucción u orden de servicio no reconoce potestades sancionadoras.",
+ "No. Sí dice algo: es el principio de legalidad del art. 25."]},
+"au-44-002": {"bloque": "responsabilidad", "precepto": "Art. 27.1 de la Ley 40/2015", "correcta": 3, "justificaciones": [
+ "No. Faltan las leves.",
+ "No. Faltan las muy graves.",
+ "No. Los delitos no son infracciones administrativas.",
+ "Es esta. Las infracciones administrativas se clasifican en **leves, graves y muy graves**."]},
+"au-44-003": {"bloque": "responsabilidad", "precepto": "Art. 27.2 de la Ley 40/2015", "correcta": 1, "justificaciones": [
+ "No. Las sanciones las delimita la ley, no un reglamento.",
+ "Es esta. Las sanciones estarán delimitadas **por la ley**.",
+ "No. Las órdenes de servicio no delimitan sanciones.",
+ "No. Las instrucciones de servicio no delimitan sanciones."]},
+"au-44-004": {"bloque": "responsabilidad", "precepto": "Art. 29.5 de la Ley 40/2015", "correcta": 1, "justificaciones": [
+ "No. Se impone la más grave, no la menos grave.",
+ "Es esta. Se impone **únicamente la sanción de la infracción más grave**.",
+ "No. No se suman las sanciones.",
+ "No. La ley da una regla clara, no depende del tipo."]},
+"au-44-005": {"bloque": "responsabilidad", "precepto": "Art. 30.1 de la Ley 40/2015", "correcta": 1, "justificaciones": [
+ "No. Las sanciones leves prescriben al año, no a los seis meses.",
+ "Es esta. Sanciones: muy graves **3 años**, graves **2 años**, leves **1 año**.",
+ "No. Las graves prescriben a los dos años, no a uno.",
+ "No. Sí existe plazo general si la ley no fija otro."]},
+"au-44-006": {"bloque": "responsabilidad", "precepto": "Art. 30.2 de la Ley 40/2015", "correcta": 3, "justificaciones": [
+ "No. Es un mes, pero por causa **no imputable** al presunto responsable.",
+ "No. No son dos meses.",
+ "No. No son dos meses ni imputable al responsable.",
+ "Es esta. El plazo se reinicia si el expediente está paralizado **más de un mes por causa no imputable** al presunto responsable."]},
+"au-44-007": {"bloque": "responsabilidad", "precepto": "Art. 30.1 de la Ley 40/2015", "correcta": 3, "justificaciones": [
+ "No. Seis meses es el plazo de las infracciones leves.",
+ "No. Un año es el plazo de las sanciones leves.",
+ "No. Tres años son las muy graves.",
+ "Es esta. Las sanciones graves prescriben a los **2 años**."]},
+"au-44-008": {"bloque": "responsabilidad", "precepto": "Art. 29.3 de la Ley 40/2015", "correcta": 1, "justificaciones": [
+ "No. La responsabilidad es otro principio (art. 28).",
+ "Es esta. La idoneidad, necesidad y adecuación a la gravedad del hecho son el principio de **proporcionalidad**.",
+ "No. La tipicidad exige que la infracción esté prevista por ley.",
+ "No. La legalidad exige que la potestad esté reconocida por ley."]},
+"au-44-009": {"bloque": "responsabilidad", "precepto": "Art. 30.2 de la Ley 40/2015", "correcta": 3, "justificaciones": [
+ "No. No son tres meses ni por causa de la Administración.",
+ "No. No son tres meses.",
+ "No. No son tres meses.",
+ "Es esta. Vuelve a correr el plazo si está paralizado **más de un mes por causa no imputable al infractor**."]},
+"au-44-010": {"bloque": "responsabilidad", "precepto": "Art. 29.5 de la Ley 40/2015", "correcta": 2, "justificaciones": [
+ "No. No se imponen todas.",
+ "No. La ley no dice “se podrá”: dice “se deberá”.",
+ "Es esta. Se **deberá** imponer únicamente la sanción de la infracción más grave.",
+ "No. No se imponen todas."]},
+"au-44-011": {"bloque": "responsabilidad", "precepto": "Art. 25.3 de la CE", "correcta": 3, "justificaciones": [
+ "No. Tampoco subsidiariamente.",
+ "No. Ni directa ni subsidiariamente.",
+ "No. No puede ni directa ni subsidiariamente.",
+ "Es esta. El **art. 25.3 CE** dice que la Administración civil **no podrá imponer sanciones** que impliquen privación de libertad, directa o subsidiariamente."]},
+"au-44-012": {"bloque": "responsabilidad", "precepto": "Art. 30.3 de la Ley 40/2015", "correcta": 0, "justificaciones": [
+ "Es esta. Si el recurso de alzada se desestima por silencio, la prescripción empieza **al día siguiente a aquel en que finaliza el plazo para resolver el recurso**.",
+ "No. No es desde el día siguiente al plazo de un mes para recurrir.",
+ "No. Eso es una causa de reinicio del cómputo, no el inicio del plazo.",
+ "No. No es desde que finalizó la conducta infractora (eso es la prescripción de la infracción)."]},
+"au-44-013": {"bloque": "responsabilidad", "precepto": "Art. 27.4 de la Ley 40/2015", "correcta": 1, "justificaciones": [
+ "No. La legalidad exige reconocimiento por ley.",
+ "Es esta. La prohibición de analogía es del **principio de tipicidad**.",
+ "No. La proporcionalidad se refiere a la graduación de la sanción.",
+ "No. La responsabilidad se refiere a quién responde."]},
+"au-44-014": {"bloque": "responsabilidad", "precepto": "Art. 29.3 de la Ley 40/2015", "correcta": 3, "justificaciones": [
+ "No. La prescripción no es criterio de graduación.",
+ "No. La capacidad económica no está entre los criterios que cita el art. 29.3.",
+ "No. El beneficio económico de la Administración no es criterio.",
+ "Es esta. Se consideran, entre otros, el grado de culpabilidad, la continuidad o persistencia y **la naturaleza de los perjuicios causados**."]},
+"au-44-015": {"bloque": "responsabilidad", "precepto": "Art. 29.1 de la Ley 40/2015", "correcta": 1, "justificaciones": [
+ "No. La legalidad se refiere al reconocimiento por ley.",
+ "Es esta. La prohibición de sanciones con privación de libertad está en el **art. 29**, el principio de **proporcionalidad**.",
+ "No. La responsabilidad se refiere a quién responde.",
+ "No. La tipicidad se refiere a que la infracción esté prevista por ley."]},
+"au-44-016": {"bloque": "responsabilidad", "precepto": "Art. 29.3 de la Ley 40/2015", "correcta": 3, "justificaciones": [
+ "No. Ninguna sanción puede implicar privación de libertad.",
+ "No. Ni siquiera subsidiariamente.",
+ "No. Es lo contrario: la infracción no puede resultar más beneficiosa que cumplir la norma.",
+ "Es esta. Para graduar la sanción se considera la **continuidad o persistencia** en la conducta infractora."]},
+"au-44-017": {"bloque": "responsabilidad", "precepto": "Art. 30.1 de la Ley 40/2015", "correcta": 0, "justificaciones": [
+ "Es esta. Infracciones: muy graves **3 años**, graves **2 años**, leves **6 meses**.",
+ "No. Estos son plazos de las infracciones, pero en las sanciones los leves prescriben al año.",
+ "No. Las infracciones leves prescriben a los seis meses, no al año.",
+ "No. Los plazos de sanciones no son esos."]},
+"au-44-018": {"bloque": "responsabilidad", "precepto": "Art. 30.1 de la Ley 40/2015", "correcta": 3, "justificaciones": [
+ "No. Las infracciones muy graves prescriben a los tres años.",
+ "No. Las infracciones graves prescriben a los dos años.",
+ "No. Las sanciones leves prescriben al año.",
+ "Es esta. Ninguna de las anteriores es correcta."]},
+"au-44-019": {"bloque": "responsabilidad", "precepto": "Art. 30.1 de la Ley 40/2015", "correcta": 3, "justificaciones": [
+ "No. Las muy graves prescriben a los tres años.",
+ "No. Las graves prescriben a los dos años.",
+ "No. Las sanciones leves prescriben al año, no a los seis meses.",
+ "Es esta. Las sanciones por faltas leves prescriben **al año**."]},
+"au-44-020": {"bloque": "responsabilidad", "precepto": "Art. 30.1 de la Ley 40/2015", "correcta": 2, "justificaciones": [
+ "No. Las infracciones muy graves prescriben a los tres años.",
+ "No. Las sanciones leves prescriben al año.",
+ "Es esta. Las sanciones por faltas graves prescriben a los **dos años**.",
+ "No. Las infracciones leves prescriben a los seis meses."]}
+}

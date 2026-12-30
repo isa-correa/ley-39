@@ -1,0 +1,182 @@
+{
+"vo-25-001": {"bloque": "social", "precepto": "Art. 1.3 de la LO 1/2004", "correcta": 2, "justificaciones": [
+ "No. Deja fuera las amenazas, coacciones y privación arbitraria de libertad, que sí están incluidas.",
+ "No. Deja fuera las agresiones a la libertad sexual, que sí están incluidas.",
+ "Es esta. Comprende todo acto de violencia física y psicológica, incluidas las agresiones a la libertad sexual, las amenazas, las coacciones y la privación arbitraria de libertad.",
+ "No. La privación arbitraria de libertad **sí** está incluida."]},
+"vo-25-002": {"bloque": "social", "precepto": "Art. 1.1 de la LO 1/2004", "correcta": 0, "justificaciones": [
+ "Es esta. Incluye a quienes sean o hayan sido cónyuges o parejas, **aun sin convivencia**.",
+ "No. No se exige convivencia.",
+ "No. La relación no es de amistad, sino de afectividad similar a la del cónyuge.",
+ "No. Las relaciones son “similares” de afectividad, no “no similares”."]},
+"vo-25-003": {"bloque": "social", "precepto": "Art. 3 de la LO 1/2004", "correcta": 0, "justificaciones": [
+ "Esta es la incorrecta, y por eso es la que hay que marcar. El Plan Estatal de Sensibilización y Prevención tiene carácter **permanente**, no trienal.",
+ "Es verdadera, así que no se marca. Los poderes públicos impulsan campañas de información y sensibilización específicas.",
+ "Es verdadera, así que no se marca. La Delegación elabora el informe anual de evaluación y lo remite a las Cortes Generales.",
+ "Es verdadera, así que no se marca. Las campañas deben ser accesibles a las personas con discapacidad."]},
+"vo-25-004": {"bloque": "social", "precepto": "Art. 13 de la LO 1/2004", "correcta": 2, "justificaciones": [
+ "Sí está legitimado, así que no es la respuesta: el Ministerio Fiscal.",
+ "Sí está legitimado, así que no es la respuesta: el Instituto de la Mujer.",
+ "Es esta. El Observatorio Estatal de Violencia sobre la Mujer no está entre los legitimados para ejercitar la acción de cesación.",
+ "Sí están legitimadas, así que no es la respuesta: las asociaciones que tengan la defensa de los intereses de la mujer como objetivo."]},
+"vo-25-005": {"bloque": "social", "precepto": "Art. 23 de la LO 1/2004", "correcta": 1, "justificaciones": [
+ "Sí acredita, así que no es la respuesta: el informe del Ministerio Fiscal con indicios de violencia.",
+ "Es esta. La denuncia **por sí sola** no figura como medio de acreditación del art. 23.",
+ "Sí acredita, así que no es la respuesta: el informe de servicios sociales, especializados o de acogida.",
+ "Sí acredita, así que no es la respuesta: los documentos sanitarios en el caso de víctimas menores de edad."]},
+"vo-25-006": {"bloque": "social", "precepto": "Art. 24 de la LO 1/2004", "correcta": 1, "justificaciones": [
+ "Es un derecho real, así que no se marca: la movilidad geográfica de centro de trabajo.",
+ "Esta es la incorrecta, y por eso es la que hay que marcar. La funcionaria no tiene derecho a una indemnización de la Administración donde preste servicios por este motivo.",
+ "Es un derecho real, así que no se marca: reducir o reordenar el tiempo de trabajo.",
+ "Es un derecho real, así que no se marca: la excedencia."]},
+"vo-25-007": {"bloque": "social", "precepto": "Art. 30 de la LO 1/2004", "correcta": 1, "justificaciones": [
+ "No. La Delegación no elabora la “Estrategia contra la Violencia contra las Mujeres” según el texto que recoge este artículo.",
+ "Es esta. El Observatorio remite al Gobierno y a las Comunidades un informe **anual** sobre la evolución de la violencia.",
+ "No. Las unidades especializadas en las Fuerzas y Cuerpos de Seguridad están reguladas en otro artículo, con matices en la redacción.",
+ "No. Esa descripción no es la de la tutela institucional del art. 30."]},
+"vo-25-008": {"bloque": "social", "precepto": "Art. 20 de la LO 1/2004", "correcta": 0, "justificaciones": [
+ "Es esta. Tienen derecho a asesoramiento jurídico gratuito **inmediatamente antes de interponer la denuncia**.",
+ "No. No hay derecho a retrotraer actuaciones para personarse como acusación particular.",
+ "No. La extinción del contrato da lugar a situación legal de **desempleo**, no de empleo.",
+ "No. La bonificación a la empresa por la interinidad es del **100 %**, no del 50 %."]},
+"vo-25-009": {"bloque": "social", "precepto": "Art. 1 de la Ley 39/2006", "correcta": 2, "justificaciones": [
+ "No. La ley regula las condiciones **básicas**, no “máximas”.",
+ "No. No crea “Servicios Sociales para la Autonomía y Adaptación a la Dependencia”: crea el Sistema para la Autonomía y Atención a la Dependencia.",
+ "Es esta. El Sistema responde a una acción coordinada y cooperativa de la AGE y las Comunidades Autónomas, con las Entidades Locales en su caso.",
+ "No. Eso es el objeto de la LO 1/2004 sobre violencia de género."]},
+"vo-25-010": {"bloque": "social", "precepto": "Art. 2.8 de la Ley 39/2006", "correcta": 0, "justificaciones": [
+ "Es esta. Es el **tercer sector**: organizaciones privadas de iniciativa social, de interés general y sin ánimo de lucro.",
+ "No. Eso es la **asistencia personal**.",
+ "No. Eso son las **necesidades de apoyo para la autonomía personal**.",
+ "No. Eso son los **cuidados no profesionales**."]},
+"vo-25-011": {"bloque": "social", "precepto": "Art. 5 de la Ley 39/2006", "correcta": 2, "justificaciones": [
+ "No. Son cinco años, no cuatro.",
+ "No. La residencia es en territorio español, no europeo.",
+ "Es esta. Residir en España y haberlo hecho **cinco años**, dos de ellos inmediatamente anteriores a la solicitud.",
+ "No. Son cinco años, no cuatro."]},
+"vo-25-012": {"bloque": "social", "precepto": "Art. 26 de la Ley 39/2006", "correcta": 3, "justificaciones": [
+ "No. Eso describe el Grado II, no el Grado I.",
+ "No. El Grado III+ es para los casos más intensos, no para ayuda una vez al día.",
+ "No. El Grado II es la dependencia **severa**, no moderada.",
+ "Es esta. Grado II, dependencia severa: ayuda dos o tres veces al día sin apoyo permanente, o apoyo extenso."]},
+"vo-25-013": {"bloque": "social", "precepto": "Art. 14 de la Ley 39/2006", "correcta": 2, "justificaciones": [
+ "No. Los servicios son prioritarios, pero no se prestan solo por la red de las Entidades Locales.",
+ "No. El orden es al revés: primero el grado y, a igual grado, la capacidad económica.",
+ "Es esta. Las prestaciones se destinan a promover la autonomía personal y atender las necesidades de quienes tienen dificultades para las actividades básicas de la vida diaria.",
+ "No. La prestación económica es para cuidados **no profesionales**."]},
+"vo-25-014": {"bloque": "social", "precepto": "Art. 15 de la Ley 39/2006", "correcta": 1, "justificaciones": [
+ "Sí forma parte, así que no es la respuesta: centro de día para mayores.",
+ "Es esta. El catálogo habla de centro de día para **menores** de 65 años, no “para mayores de 65 años” como servicio aparte.",
+ "Sí forma parte, así que no es la respuesta: centro de día de atención especializada.",
+ "Sí forma parte, así que no es la respuesta: centro de noche."]},
+"vo-25-015": {"bloque": "social", "precepto": "Art. 25 bis de la Ley 39/2006", "correcta": 0, "justificaciones": [
+ "Es esta. Son incompatibles entre sí y con los servicios del catálogo, salvo con **prevención, promoción de la autonomía personal y teleasistencia**.",
+ "No. La ayuda a domicilio no es una excepción: la excepción es la teleasistencia.",
+ "No. Son incompatibles con los servicios, no “entre sí, a excepción de…”, y la ayuda a domicilio y la residencial no son excepciones.",
+ "No. No son compatibles entre sí."]},
+"vo-25-016": {"bloque": "social", "precepto": "Art. 2 del RDL 1/2013", "correcta": 2, "justificaciones": [
+ "No. Eso es la estrategia de **transversalidad**... en concreto, la definición de la accesibilidad no habla de estrategias.",
+ "No. Eso es el **diseño universal**.",
+ "Es esta. La **accesibilidad universal** es la condición que deben cumplir entornos, procesos, bienes, productos y servicios para ser comprensibles, utilizables y practicables por todos.",
+ "No. Eso son los **ajustes razonables**."]},
+"vo-25-017": {"bloque": "social", "precepto": "Art. 2 del RDL 1/2013", "correcta": 0, "justificaciones": [
+ "Esta es la incorrecta, y por eso es la que hay que marcar. La vida independiente es la situación en la que la persona **sí ejerce** el poder de decisión sobre su propia existencia.",
+ "Es correcta, así que no se marca. El diálogo civil es el principio por el que las organizaciones representativas participan.",
+ "Es correcta, así que no se marca. Es la definición de discriminación directa.",
+ "Es correcta, así que no se marca. Es la definición de discriminación por asociación."]},
+"vo-25-018": {"bloque": "social", "precepto": "Art. 2 del RDL 1/2013", "correcta": 0, "justificaciones": [
+ "Es esta. La **normalización** es vivir en igualdad de condiciones y acceder a los mismos lugares y servicios que cualquiera.",
+ "No. Eso es el **acoso**.",
+ "No. Eso es la **igualdad de oportunidades**.",
+ "No. Eso es la **discapacidad**."]},
+"vo-25-019": {"bloque": "social", "precepto": "Art. 8 del RDL 1/2013", "correcta": 1, "justificaciones": [
+ "Sí está, así que no es la respuesta: asistencia sanitaria y prestación farmacéutica.",
+ "Es esta. El subsidio es de **movilidad y compensación por gastos de transporte**, no de alojamiento.",
+ "Sí está, así que no es la respuesta: recuperación profesional.",
+ "Sí está, así que no es la respuesta: rehabilitación y habilitación profesionales."]},
+"vo-25-020": {"bloque": "social", "precepto": "Art. 42 del RDL 1/2013", "correcta": 3, "justificaciones": [
+ "No. La cuota no es del 7 %: el 7 % es la reserva de plazas en ofertas de empleo público.",
+ "No. El umbral no es de 250 trabajadores.",
+ "No. Es de 50 **o más**, no de 50 o menos.",
+ "Es esta. Empresas de **50 o más trabajadores**, con al menos un **2 %** de personas con discapacidad."]},
+"vo-25-021": {"bloque": "social", "precepto": "Art. 73 del RDL 1/2013", "correcta": 2, "justificaciones": [
+ "No. El órgano colegiado interministerial consultivo es el Consejo Nacional de la Discapacidad.",
+ "No. No existe una “Autoridad Independiente para la Discapacidad” en el RDL 1/2013.",
+ "Es esta. El **Observatorio Estatal de la Discapacidad** es un instrumento técnico de la AGE.",
+ "No. El Comité Consultivo es de la Ley 39/2006, no del RDL 1/2013."]},
+"vo-25-022": {"bloque": "social", "precepto": "Art. 6.3 de la Ley 15/2022", "correcta": 0, "justificaciones": [
+ "Es esta. La discriminación **interseccional** se produce cuando concurren o interactúan varias causas, generando una forma específica de discriminación.",
+ "No. Eso es la discriminación **por error**.",
+ "No. Eso es la discriminación **múltiple**.",
+ "No. Eso es la discriminación **por asociación**."]},
+"vo-25-023": {"bloque": "social", "precepto": "Art. 6 de la Ley 15/2022", "correcta": 2, "justificaciones": [
+ "Es correcta, así que no se marca. Es la definición de discriminación por error.",
+ "Es correcta, así que no se marca. Es la definición de discriminación por asociación.",
+ "Esta es la incorrecta, y por eso es la que hay que marcar. Ser discriminado por dos o más causas es la discriminación **múltiple**, no la directa.",
+ "Es correcta, así que no se marca. Es la definición de discriminación interseccional."]},
+"vo-25-024": {"bloque": "social", "precepto": "Art. 6.2 de la Ley 15/2022", "correcta": 1, "justificaciones": [
+ "No. La ley dice “eficaz”, no “eficiente”.",
+ "Es esta. Es discriminatoria **toda** inducción, orden o instrucción de discriminar, y la inducción ha de ser concreta, directa y **eficaz**.",
+ "No. No es “alguna”: es **toda**.",
+ "No. No es “algunas de las causas”: es **cualquiera** de las causas."]},
+"vo-25-025": {"bloque": "social", "precepto": "Art. 2 de la Ley 15/2022", "correcta": 0, "justificaciones": [
+ "Es esta. El derecho se reconoce a toda persona **con independencia** de su nacionalidad, de su edad y de si tiene o no residencia legal.",
+ "No. No hay excepciones generales: las diferencias de trato solo se admiten con una finalidad legítima.",
+ "No. Las obligaciones alcanzan al sector público y a los privados.",
+ "No. No se exigen cinco años de residencia."]},
+"vo-25-026": {"bloque": "social", "precepto": "Art. 9 de la Ley 15/2022", "correcta": 0, "justificaciones": [
+ "Es esta. El empleador no puede preguntar por la salud del aspirante.",
+ "No. Esa publicación se podrá exigir por **vía reglamentaria**, no por norma con rango de ley.",
+ "No. La limitación no se refiere al “subsidio por cuenta ajena”: se refiere al acceso al empleo.",
+ "No. No se pueden establecer limitaciones en la formación para el empleo."]},
+"vo-25-027": {"bloque": "social", "precepto": "Art. 34 de la Ley 15/2022", "correcta": 3, "justificaciones": [
+ "No. No es anual.",
+ "No. No es bianual.",
+ "No. No es trienal.",
+ "Es esta. La Estrategia Estatal tiene carácter **cuatrienal**."]},
+"vo-25-028": {"bloque": "social", "precepto": "Art. 1 de la Ley 4/2023", "correcta": 2, "justificaciones": [
+ "No. Regula la rectificación registral relativa al **sexo**, no al género.",
+ "No. Incluye a las familias.",
+ "Es esta. La ley establece los principios de actuación de los poderes públicos.",
+ "No. La opción no recoge el texto exacto del art. 1, que habla de medidas específicas para la erradicación de la discriminación en la forma que fija la ley."]},
+"vo-25-029": {"bloque": "social", "precepto": "Art. 3 de la Ley 4/2023", "correcta": 2, "justificaciones": [
+ "No. Esa es la definición de **expresión de género**.",
+ "No. Esa es la definición de **identidad sexual**.",
+ "Es esta. La **transfobia** es el rechazo, repudio o discriminación hacia las personas trans por serlo.",
+ "No. Esa es la definición de **LGTBIfobia**."]},
+"vo-25-030": {"bloque": "social", "precepto": "Art. 56 de la Ley 4/2023", "correcta": 3, "justificaciones": [
+ "No. El Consejo es de participación en derechos y **libertades**.",
+ "No. La Estrategia la elabora el Ministerio de **Igualdad**.",
+ "No. El plazo para tener el conjunto de medidas es de **doce meses** a partir de la entrada en vigor del RD, y el texto de la opción mezcla ambos.",
+ "Es esta. La Estrategia Estatal para la inclusión social de las personas trans es **cuatrienal**."]},
+"vo-25-031": {"bloque": "social", "precepto": "Art. 44 de la Ley 4/2023", "correcta": 1, "justificaciones": [
+ "No. No son dos meses.",
+ "Es esta. La resolución se dicta en el plazo máximo de **un mes**.",
+ "No. No son tres meses: esos son para citar a la segunda comparecencia.",
+ "No. No son seis meses."]},
+"vo-25-032": {"bloque": "social", "precepto": "Art. 49 de la Ley 4/2023", "correcta": 0, "justificaciones": [
+ "Es esta. Se expide un nuevo DNI y, en su caso, pasaporte ajustados a la inscripción rectificada, **conservando el número**.",
+ "No. El número del DNI se conserva.",
+ "No. Se ajustan a la inscripción **rectificada**, no a la anterior.",
+ "No. Se ajustan a la rectificada y se conserva el número."]},
+"vo-25-033": {"bloque": "social", "precepto": "Art. 78 de la Ley 4/2023", "correcta": 0, "justificaciones": [
+ "Es esta. El plazo máximo para notificar la resolución sancionadora es de **seis meses**.",
+ "No. No son tres meses.",
+ "No. No son dos meses.",
+ "No. No es un mes."]},
+"vo-25-034": {"bloque": "social", "precepto": "Art. 4 de la Ley 3/2024", "correcta": 3, "justificaciones": [
+ "Es correcta, así que no se marca. Se considera discapacidad del 33 % a quien tenga una pensión de incapacidad permanente total, absoluta o gran invalidez.",
+ "Es correcta, así que no se marca. También a quien tenga reconocida la dependencia.",
+ "Es correcta, así que no se marca. También a pensionistas de clases pasivas con pensión de jubilación o retiro por incapacidad permanente.",
+ "Esta es la incorrecta, y por eso es la que hay que marcar. La incapacidad temporal no da ese reconocimiento, y además habla de personas “excluidas” del ámbito de la ley."]},
+"vo-25-035": {"bloque": "social", "precepto": "Art. 5 de la Ley 3/2024", "correcta": 1, "justificaciones": [
+ "No. No se cuenta desde la primera resolución.",
+ "Es esta. El plazo máximo es de **tres meses** desde la solicitud de revisión.",
+ "No. No son seis meses.",
+ "No. Sí hay plazo máximo, y se solicita, no es de oficio."]},
+"vo-25-036": {"bloque": "social", "precepto": "Disposición adicional octava de la Ley 3/2024", "correcta": 1, "justificaciones": [
+ "No. No es un año.",
+ "Es esta. El plazo es de **dos años** desde la publicación de la ley en el BOE.",
+ "No. No son tres años.",
+ "No. No son seis meses."]}
+}
