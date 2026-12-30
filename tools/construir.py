@@ -54,10 +54,10 @@ BLOQUES_C = [("lcsp-general", "Contratos: objeto, ámbito y tipos (LCSP, arts. 1
              ("lcsp-ejecucion", "Contratos: efectos, ejecución y extinción (LCSP, arts. 188 a 230)"),
              ("lcsp-tipos", "Contratos: obras, concesiones, suministros y servicios (LCSP, arts. 231 a 315)"),
              ("lcsp-otros", "Contratos: organización administrativa (LCSP, arts. 316 a 347)"),
-             ("subvenciones", "Ley General de Subvenciones (Ley 38/2003)"),
-             ("social", "Discapacidad, dependencia e igualdad")]
+             ("subvenciones", "Ley General de Subvenciones (Ley 38/2003)")]
 CASOS_C = {"caso-43"}  # Supuesto mixto de Ley 39 y Contratos: va con el tema de Contratos
-validos = {b for b, _ in BLOQUES + BLOQUES_C}
+BLOQUES_I = [("social", "Discapacidad, dependencia e igualdad")]
+validos = {b for b, _ in BLOQUES + BLOQUES_C + BLOQUES_I}
 norm = lambda x: re.sub(r"\W+", "", x.lower())
 clave = lambda p: norm(p["enunciado"]) + "|" + "|".join(sorted(map(norm, p["opciones"])))
 # Una pregunta repetida en otro test hereda la respuesta de la primera que se respondió.
@@ -213,6 +213,9 @@ def tema(id_, nombre, bloques, pred):
     return {"id": id_, "nombre": nombre, "bloques": [{"id": a, "nombre": b} for a, b in bloques],
             "calendarios": D["calendarios"], "clases": D.get("clases", {}), "casos": cs, "preguntas": ps}
 bc = {b for b, _ in BLOQUES_C}
+BIG = {"social"}  # Tema 7: igualdad, discapacidad y dependencia (tema propio y visible en Examen)
+def es_ig(p):
+    return not p.get("caso") and p["bloque"] in BIG
 def es_c(p):
     return p["caso"] in CASOS_C if p.get("caso") else p["bloque"] in bc
 # Ley 39, Ley 40 y Fuentes del Derecho son tres temas (tres acordeones). Los supuestos prácticos van con la Ley 39.
@@ -226,7 +229,7 @@ def es_40(p):
 def es_jc(p):
     return not p.get("caso") and p["bloque"] in BJC
 def es_39(p):
-    return not es_c(p) and not es_fu(p) and not es_40(p) and not es_jc(p)
+    return not es_c(p) and not es_fu(p) and not es_40(p) and not es_jc(p) and not es_ig(p)
 def escribir(t, ruta):
     with open(ruta, "w", encoding="utf8") as f:
         f.write("window.BANCO = window.BANCO || [];\nwindow.BANCO.push(" + json.dumps(t, ensure_ascii=False, separators=(",", ":")) + ");\n")
@@ -235,5 +238,6 @@ escribir(tema("ley39", "Ley 39/2015, del Procedimiento Administrativo Común (LP
 escribir(tema("ley40", "Ley 40/2015, de Régimen Jurídico del Sector Público (LRJSP)", [b for b in BLOQUES if b[0] in B40], es_40), "data/ley40.js")
 escribir(tema("jca", "Ley 29/1998, de la Jurisdicción Contencioso-administrativa (LJCA)", [b for b in BLOQUES if b[0] in BJC], es_jc), "data/jca.js")
 escribir(tema("fuentes", "Fuentes del Derecho", [b for b in BLOQUES if b[0] in BFU], es_fu), "data/fuentes.js")
-escribir(tema("contratos", "Contratos, subvenciones y políticas sociales", BLOQUES_C, es_c), "data/contratos.js")
+escribir(tema("igualdad", "Igualdad, discapacidad y dependencia (Tema 7)", BLOQUES_I, es_ig), "data/igualdad.js")
+escribir(tema("contratos", "Contratos y subvenciones", BLOQUES_C, es_c), "data/contratos.js")
 print(len(salida), "preguntas en la app de", len(D["preguntas"]), "·", len(casos), "casos")
