@@ -11,31 +11,6 @@
   ],
   "ojo": "Lesividad: cuatro años para declararla, seis meses para tramitarla, sin recurso, y luego el recurso contencioso lo interpone la propia Administración."
  },
- "pr-39-017": {
-  "bloque": "organos",
-  "precepto": "Art. 19.2.f) de la Ley 40/2015",
-  "correcta": 2,
-  "justificaciones": [
-   "No. Velar por la legalidad formal y material de las actuaciones es función del **Secretario** (**art. 16.2**). Al Presidente le toca “asegurar el cumplimiento de las leyes” (art. 19.2.e), que es otra cosa.",
-   "No. La antelación mínima para recibir la convocatoria es de **dos días**, no de tres (**art. 19.3.a**).",
-   "Es esta. El **art. 19.2.f** dice que corresponde al Presidente visar las actas y certificaciones de los acuerdos del órgano.",
-   "No. El acta puede aprobarse en la misma reunión o en la **inmediata siguiente** (**art. 18.2**), no necesariamente al terminar cada sesión."
-  ],
-  "ojo": "El Secretario redacta el acta y certifica, el Presidente la visa. Y dos días de antelación, no tres.",
-  "revisar": "La opción a se parece a la función del Presidente de asegurar el cumplimiento de las leyes (art. 19.2.e), pero el “velar por la legalidad” literal es del Secretario (art. 16.2). Se marca la c, que es literal."
- },
- "pr-39-018": {
-  "bloque": "responsabilidad",
-  "precepto": "Art. 36.4 de la Ley 40/2015",
-  "correcta": 1,
-  "justificaciones": [
-   "No. Las pruebas duran **quince días**, no siete (**art. 36.4.b**).",
-   "Es esta. La audiencia dura **diez días** (**art. 36.4.c**).",
-   "No. Las alegaciones duran **quince días**, no cinco (**art. 36.4.a**).",
-   "No. La propuesta de resolución se formula en **cinco días** desde que acaba la audiencia, no en quince (**art. 36.4.d**)."
-  ],
-  "ojo": "Orden y plazos: alegaciones 15, pruebas 15, audiencia 10, propuesta 5, resolución 5."
- },
  "pr-39-019": {
   "bloque": "finalizacion",
   "precepto": "Arts. 100 y 101 de la Ley 39/2015",
@@ -107,62 +82,6 @@
    "No. Falla en las dos cosas: solo de oficio, y con dictamen favorable obligatorio (**art. 106.2**)."
   ],
   "ojo": "Actos nulos: de oficio o a solicitud. Disposiciones nulas: solo de oficio. En ambos casos, dictamen favorable. En clase: diferencia clave. Un acto nulo se revisa de oficio o a solicitud del interesado. Un reglamento nulo, solo de oficio: el interesado no puede pedírselo a la Administración, y si no está de acuerdo puede impugnarlo en la vía judicial."
- },
- "pr-39-025": {
-  "bloque": "responsabilidad",
-  "precepto": "Art. 30.1 de la Ley 40/2015",
-  "correcta": 2,
-  "justificaciones": [
-   "No. Un mes es el plazo que cuenta para reanudar la prescripción si el expediente se paraliza (art. 30.2), no el de prescripción de las leves.",
-   "No. Tres meses no aparece en el **art. 30.1**. Los plazos son tres años, dos años y seis meses.",
-   "Es esta. Si la ley sancionadora no fija plazos, las leves prescriben a los **seis meses** (**art. 30.1**).",
-   "No. Un año es el plazo de prescripción de las **sanciones** impuestas por faltas leves, no de las infracciones leves (**art. 30.1**)."
-  ],
-  "ojo": "Infracciones: 3 años, 2 años, 6 meses (muy graves, graves, leves). Sanciones: 3 años, 2 años, 1 año."
- },
- "pr-39-026": {
-  "bloque": "fuentes",
-  "precepto": "Art. 2.1 del Código Civil",
-  "correcta": 1,
-  "justificaciones": [
-   "No. Quince días no es el plazo del **art. 2.1 CC**.",
-   "Es esta. El **art. 2.1 del Código Civil** dice que, si la ley no dispone otra cosa, entra en vigor a los **veinte días** de su completa publicación en el BOE.",
-   "No. Treinta días no es el plazo del **art. 2.1 CC**.",
-   "No. Entrar en vigor al día siguiente solo ocurre si la propia ley lo dice. La regla general es de veinte días (**art. 2.1 CC**)."
-  ]
- },
- "pr-39-027": {
-  "bloque": "responsabilidad",
-  "precepto": "Art. 32.8 de la Ley 40/2015",
-  "correcta": 1,
-  "justificaciones": [
-   "No. El Ministerio de Justicia tramita el procedimiento, pero no fija el importe (**art. 32.8**, párrafo segundo).",
-   "Es esta. El **art. 32.8** dice que el **Consejo de Ministros** fija el importe de las indemnizaciones.",
-   "No. El Consejo de Estado solo es oído en el procedimiento (**art. 32.8**), no decide el importe.",
-   "No. El Tribunal Constitucional declara el funcionamiento anormal, pero no fija la indemnización (**art. 32.8**)."
-  ]
- },
- "pr-39-028": {
-  "bloque": "fuentes",
-  "precepto": "Art. 24.1.d) de la Ley 50/1997",
-  "correcta": 3,
-  "justificaciones": [
-   "No. Las “Órdenes” son la forma de las disposiciones de los Ministros (**art. 24.1.f**) y de los acuerdos de las Comisiones Delegadas.",
-   "No. “Resoluciones del Consejo de Ministros” no es una forma que recoja el **art. 24.1**.",
-   "No. “Reglamentos del Consejo de Ministros” no existe como forma: los reglamentos del Consejo de Ministros adoptan la forma de Real Decreto (**art. 24.1.c**).",
-   "Es esta. El **art. 24.1.d** dice que las decisiones del Consejo de Ministros que no deban adoptar la forma de Real Decreto son **Acuerdos** del Consejo de Ministros."
-  ]
- },
- "pr-39-029": {
-  "bloque": "fuentes",
-  "precepto": "Art. 1.5 del Código Civil",
-  "correcta": 1,
-  "justificaciones": [
-   "No. Adoptarlo no basta. Según el **art. 1.5 CC**, las normas jurídicas de los tratados no son de aplicación directa hasta que pasan a formar parte del ordenamiento interno por su publicación.",
-   "Es esta. El **art. 1.5 CC** dice que los tratados internacionales válidamente celebrados, una vez publicados oficialmente en España, forman parte del ordenamiento interno. La publicación es en el BOE.",
-   "No. La ratificación o autorización por las Cortes puede ser necesaria para celebrarlo, pero lo que lo incorpora al ordenamiento interno es la **publicación** (**art. 1.5 CC**).",
-   "No. El Boletín Oficial de las Cortes Generales no es el medio. El tratado se publica en el **Boletín Oficial del Estado** (**art. 1.5 CC**)."
-  ]
  },
  "pr-39-030": {
   "bloque": "recursos",

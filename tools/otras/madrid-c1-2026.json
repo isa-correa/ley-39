@@ -6,26 +6,6 @@
  "url": "https://www.comunidad.madrid/servicios/empleo/administrativos-c1-2025",
  "preguntas": [
   {
-   "n": 12,
-   "enunciado": "De conformidad con el artículo 18 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, señale cuál de estas opciones es la correcta en relación con los órganos colegiados:",
-   "opciones": [
-    "Podrán grabarse las sesiones que celebre, sólo si el órgano lo acuerda previamente y deberá conservarse de forma que se garantice la integridad y autenticidad de los ficheros. Solo tendrá acceso el Presidente y el Secretario del órgano colegiado.",
-    "Podrán grabarse las sesiones que celebre y deberán conservarse de forma que se garantice la integridad y autenticidad de los ficheros y el acceso a los mismos por parte de los miembros del órgano colegiado.",
-    "Podrán grabarse las sesiones que celebre y deberá conservarse de forma que se garantice la integridad y autenticidad de los ficheros. Solo tendrá acceso el Presidente y el Secretario del órgano colegiado.",
-    "Podrán grabarse las sesiones que celebre sólo si el órgano lo acuerda previamente y deberá conservarse de forma que se garantice la integridad y autenticidad de los ficheros y el acceso a los mismos por parte de los miembros del órgano colegiado."
-   ],
-   "bloque": "organos",
-   "precepto": "Art. 18 de la Ley 40/2015",
-   "correcta": 1,
-   "justificaciones": [
-    "No. Falla en dos cosas: el **art. 18** no pide un acuerdo previo del órgano para grabar (simplemente “podrán grabarse”), y el acceso a los ficheros no es solo del Presidente y del Secretario, sino de los miembros del órgano colegiado.",
-    "Es esta. El **art. 18 de la Ley 40/2015** dice que las sesiones podrán grabarse y que los ficheros deben conservarse de forma que se garantice su integridad y autenticidad y el acceso a ellos por parte de los miembros del órgano colegiado.",
-    "No. La grabación y la integridad están bien dichas, pero el acceso no queda reservado al Presidente y al Secretario: lo tienen los miembros del órgano colegiado (**art. 18**).",
-    "No. Es casi la correcta, pero añade que la grabación solo procede “si el órgano lo acuerda previamente”. Esa condición no aparece en el **art. 18**: basta con que “podrán grabarse”. Es la trampa de la pregunta."
-   ],
-   "ojo": "Las cuatro opciones se parecen mucho. Se distinguen por dos detalles: si hace falta acuerdo previo para grabar (no) y quién accede a los ficheros (los miembros del órgano)."
-  },
-  {
    "n": 13,
    "enunciado": "Según el artículo 22 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, indique en cuál de los siguientes casos, el transcurso del plazo máximo legal para resolver un procedimiento y notificar la resolución se podrá suspender:",
    "opciones": [
@@ -85,26 +65,6 @@
     "No. El **art. 53.1.c)** reconoce el derecho a no presentar documentos originales, salvo que de manera excepcional lo establezca la normativa reguladora aplicable. No lo decide el órgano que resuelve según la naturaleza del procedimiento."
    ],
    "ojo": "No confundas los derechos del art. 13 (personas ante la Administración) con los del art. 53 (interesados en un procedimiento)."
-  },
-  {
-   "n": 16,
-   "enunciado": "A tenor de lo dispuesto en el artículo 26.1 de la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa, en relación con la actividad administrativa impugnable, señale en qué caso la impugnación es admisible:",
-   "opciones": [
-    "Cuando la Administración no ejecute sus actos firmes podrán los afectados solicitar su ejecución, y si ésta no se produce en el plazo de diez días desde tal petición.",
-    "Cuando la Administración en virtud de un contrato esté obligada a realizar una prestación concreta en favor de una persona determinada, quienes tuvieren derecho a ella, si en el plazo de un mes desde la fecha de la reclamación, la Administración no hubiera dado cumplimiento a lo solicitado.",
-    "Respecto de los actos confirmatorios de actos consentidos por no haber sido recurridos en tiempo y forma.",
-    "La de los actos que se produzcan en aplicación de disposiciones de carácter general, fundada en que tales disposiciones no son conformes a Derecho."
-   ],
-   "bloque": "jca-proceso",
-   "precepto": "Art. 26.1 de la Ley 29/1998 (LJCA)",
-   "correcta": 3,
-   "justificaciones": [
-    "No. Si la Administración no ejecuta sus actos firmes, los afectados pueden solicitar su ejecución y, si no se produce en el plazo de **un mes**, recurrir (**art. 29.2 LJCA**). No son diez días, y además es otro supuesto, el de la inactividad.",
-    "No. Es la inactividad por prestación concreta (**art. 29.1 LJCA**), y el plazo es de **tres meses** desde la reclamación, no de un mes. Tampoco es el supuesto del art. 26.",
-    "No. Los actos que reproducen otros definitivos y firmes y los confirmatorios de actos consentidos por no haber sido recurridos a tiempo **no son recurribles** (**art. 28 LJCA**). La pregunta pide un caso en que la impugnación sí es admisible.",
-    "Es esta. El **art. 26.1 LJCA** admite, además de la impugnación directa de las disposiciones generales, la impugnación de los actos que se produzcan en aplicación de ellas, fundada en que esas disposiciones no son conformes a Derecho. Es la llamada impugnación indirecta."
-   ],
-   "ojo": "Esta pregunta junta cuatro artículos de la LJCA: 26 (impugnación indirecta), 28 (inadmisibilidad), 29.1 y 29.2 (inactividad, tres meses y un mes)."
   },
   {
    "n": 17,

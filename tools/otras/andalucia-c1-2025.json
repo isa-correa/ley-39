@@ -24,23 +24,6 @@
    "ojo": "El art. 40.2 pide una notificación completa (recursos, órgano, plazo, vía administrativa). El 40.4 baja el listón solo para entender cumplido el plazo de resolver."
   },
   {
-   "n": 6,
-   "enunciado": "El artículo 1.2 del Código Civil establece que carecerán de validez las disposiciones:",
-   "opciones": [
-    "Que contradigan otra de rango superior.",
-    "No sancionadas.",
-    "Que contradigan otra disposición legal."
-   ],
-   "bloque": "fuentes",
-   "precepto": "Art. 1.2 del Código Civil",
-   "correcta": 0,
-   "justificaciones": [
-    "Es esta. El **art. 1.2 del Código Civil** dice que carecerán de validez las disposiciones que contradigan otra de rango superior.",
-    "No. “No sancionadas” no es criterio del **art. 1.2 CC**. La validez depende del rango de la norma, no de que haya sido sancionada o no.",
-    "No. No basta con contradecir cualquier otra disposición: tiene que ser **de rango superior** (**art. 1.2 CC**). Entre normas del mismo rango no hay invalidez: la posterior deroga a la anterior (**art. 2.2 CC**)."
-   ]
-  },
-  {
    "n": 7,
    "enunciado": "Sobre el ejercicio de la potestad reglamentaria, establece el artículo 128.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, que corresponde:",
    "opciones": [
@@ -92,23 +75,6 @@
    ]
   },
   {
-   "n": 16,
-   "enunciado": "Según lo dispuesto en el artículo 1 del Código civil, las normas jurídicas contenidas en los tratados internacionales no serán de aplicación directa en España en tanto:",
-   "opciones": [
-    "Su aprobación en el Congreso.",
-    "Su aprobación en el Congreso y en el Senado.",
-    "No hayan pasado a formar parte del ordenamiento interno mediante su publicación íntegra en el Boletín Oficial del Estado."
-   ],
-   "bloque": "fuentes",
-   "precepto": "Art. 1.5 del Código Civil",
-   "correcta": 2,
-   "justificaciones": [
-    "No. La aprobación en el Congreso es un trámite previo, pero lo que hace que un tratado sea de aplicación directa en España es su publicación íntegra en el BOE (**art. 1.5 CC**).",
-    "No. La aprobación en el Congreso y en el Senado no sustituye a la publicación: el **art. 1.5 CC** exige que el tratado haya pasado a formar parte del ordenamiento interno mediante su publicación íntegra en el BOE.",
-    "Es esta. El **art. 1.5 del Código Civil** dice que los tratados internacionales no son de aplicación directa en España en tanto no hayan pasado a formar parte del ordenamiento interno mediante su publicación íntegra en el BOE. Lo mismo recoge el **art. 96.1 de la Constitución**."
-   ]
-  },
-  {
    "n": 17,
    "enunciado": "Según el artículo 40 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, toda notificación de un acto administrativo deberá ser cursada:",
    "opciones": [
@@ -127,23 +93,6 @@
    "ojo": "La clave se queda con la literalidad del art. 40.2. Es una pregunta de memoria del texto del artículo."
   },
   {
-   "n": 19,
-   "enunciado": "Según se establece en el artículo 34 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, en materia de responsabilidad patrimonial la cuantía de la indemnización procedente podrá sustituirse por una compensación en especie:",
-   "opciones": [
-    "En ningún caso.",
-    "Sólo cuando resulte más adecuado para lograr la reparación debida y convenga al interés público y el interesado así lo solicite.",
-    "Cuando resulte más adecuado para lograr la reparación debida y convenga al interés público, siempre que exista acuerdo con el interesado."
-   ],
-   "bloque": "responsabilidad",
-   "precepto": "Art. 34.4 de la Ley 40/2015",
-   "correcta": 2,
-   "justificaciones": [
-    "No. “En ningún caso” es falso: el **art. 34.4** permite sustituir la indemnización por una compensación en especie.",
-    "No. Casi: el **art. 34.4** exige que sea más adecuado para lograr la reparación debida, que convenga al interés público y que **exista acuerdo con el interesado**. No basta con que el interesado lo solicite.",
-    "Es esta. El **art. 34.4** permite sustituir la indemnización por una compensación en especie, o abonarla en pagos periódicos, cuando resulte más adecuado para lograr la reparación debida y convenga al interés público, siempre que exista acuerdo con el interesado."
-   ]
-  },
-  {
    "n": 20,
    "enunciado": "La notificaciones se practicarán preferentemente, según establece el artículo 41.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas:",
    "opciones": [
@@ -158,23 +107,6 @@
     "Es esta. El **art. 41.1** dice que las notificaciones se practicarán preferentemente por medios electrónicos y, en todo caso, cuando el interesado esté obligado a recibirlas así.",
     "No. El domicilio ya no es el medio preferente. Las notificaciones no electrónicas solo caben en supuestos concretos (**art. 41.1**, letras a y b).",
     "No. La notificación personal, por entrega directa, es una excepción para casos concretos (comparecencia espontánea o necesidad de asegurar la eficacia de la actuación), no la regla (**art. 41.1**)."
-   ]
-  },
-  {
-   "n": 26,
-   "enunciado": "¿A qué figura jurídica hace referencia el artículo 10.1 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, cuando un órgano administrativo superior reclama para sí el conocimiento de un asunto cuya resolución corresponda ordinariamente o por delegación a sus órganos administrativos dependientes?:",
-   "opciones": [
-    "Suplencia.",
-    "Avocación.",
-    "Revocación."
-   ],
-   "bloque": "organos",
-   "precepto": "Art. 10 de la Ley 40/2015",
-   "correcta": 1,
-   "justificaciones": [
-    "No. La suplencia (**art. 13**) es la sustitución temporal del titular de un órgano por ausencia, vacante o enfermedad. No hay un órgano superior que reclame un asunto.",
-    "Es esta. El **art. 10.1** llama avocación a que un órgano superior reclame para sí el conocimiento de un asunto cuya resolución corresponda ordinariamente o por delegación a sus órganos dependientes.",
-    "No. La revocación es retirar un acto por la propia Administración (**art. 109 de la Ley 39/2015**). Aquí no se retira nada, sino que un órgano superior asume un asunto."
    ]
   },
   {
@@ -229,58 +161,6 @@
    ]
   },
   {
-   "n": 39,
-   "enunciado": "Cuando la Administración tenga que actuar de manera inmediata a causa de acontecimientos catastróficos, de situaciones que supongan grave peligro o de necesidades que afecten a la defensa nacional, conforme al artículo 120 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público:",
-   "opciones": [
-    "Acordada la apertura del procedimiento de adjudicación, los plazos establecidos en la Ley de Contratos del Sector Público se reducirán a la mitad.",
-    "El plazo de inicio de la ejecución de las prestaciones no podrá ser superior a un mes desde la adopción del acuerdo.",
-    "Los expedientes se tramitarán siguiendo el mismo procedimiento que los ordinarios, pero con las especialidades para estos casos establecidas durante toda la ejecución del contrato."
-   ],
-   "bloque": "lcsp-preparacion",
-   "precepto": "Art. 120.1 de la Ley 9/2017 (LCSP)",
-   "correcta": 1,
-   "justificaciones": [
-    "No. La reducción de plazos a la mitad es de la tramitación **urgente** (**art. 119 LCSP**), no de la de emergencia.",
-    "Es esta. En la tramitación de emergencia (**art. 120 LCSP**), el plazo de inicio de la ejecución de las prestaciones no podrá ser superior a un mes desde la adopción del acuerdo. Si se supera, hay que tramitar un procedimiento ordinario.",
-    "No. En la emergencia no se sigue el procedimiento ordinario: se puede ejecutar lo necesario o contratar libremente, sin obligación de tramitar expediente de contratación ni sujetarse a requisitos formales (**art. 120 LCSP**)."
-   ],
-   "ojo": "No confundas emergencia (art. 120) con urgencia (art. 119): la urgencia reduce plazos a la mitad, la emergencia permite actuar sin expediente."
-  },
-  {
-   "n": 42,
-   "enunciado": "Según establece el artículo 24.1 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, ¿en qué momento podrá promoverse la recusación por parte de los interesados?:",
-   "opciones": [
-    "En cualquier momento de la tramitación del procedimiento.",
-    "En cualquier momento antes del trámite de audiencia.",
-    "En cualquier momento antes de la resolución del procedimiento."
-   ],
-   "bloque": "organos",
-   "precepto": "Art. 24.1 de la Ley 40/2015",
-   "correcta": 0,
-   "justificaciones": [
-    "Es esta. El **art. 24.1** dice que la recusación puede promoverse por los interesados en cualquier momento de la tramitación del procedimiento.",
-    "No. La ley no limita la recusación a antes del trámite de audiencia: se puede promover en cualquier momento de la tramitación (**art. 24.1**).",
-    "No. El **art. 24.1** no la limita a “antes de la resolución”: dice “en cualquier momento de la tramitación del procedimiento”. Parece lo mismo, pero la clave oficial se queda con el texto literal."
-   ]
-  },
-  {
-   "n": 46,
-   "enunciado": "Contra las resoluciones adoptadas en materia de recusación, el artículo 24.5 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, establece que:",
-   "opciones": [
-    "Cabrá recurso de revisión.",
-    "Cabrá recurso de reposición.",
-    "No cabrá recurso, sin perjuicio de la posibilidad de alegar la recusación al interponer el recurso que proceda contra el acto que ponga fin al procedimiento."
-   ],
-   "bloque": "organos",
-   "precepto": "Art. 24.5 de la Ley 40/2015",
-   "correcta": 2,
-   "justificaciones": [
-    "No. Contra las resoluciones en materia de recusación no cabe ningún recurso, tampoco el de revisión (**art. 24.5**).",
-    "No. No cabe recurso de reposición contra esas resoluciones (**art. 24.5**).",
-    "Es esta. El **art. 24.5** dice que no cabrá recurso, sin perjuicio de poder alegar la recusación al interponer el recurso que proceda contra el acto que ponga fin al procedimiento."
-   ]
-  },
-  {
    "n": 48,
    "enunciado": "Según se establece en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, cuando en una solicitud, escrito o comunicación figuren varios interesados, las actuaciones a que den lugar se efectuarán con:",
    "opciones": [
@@ -295,23 +175,6 @@
     "Es esta. El **art. 7** dice que, cuando en una solicitud figuren varios interesados, las actuaciones se efectuarán con el representante o el interesado que expresamente hayan señalado y, en su defecto, con el que figure en primer término.",
     "No. No vale “cualquiera”: la Administración se dirige al representante o interesado señalado expresamente (**art. 7**).",
     "No. Ir al que figure en primer lugar es solo la regla subsidiaria, cuando no se haya señalado a nadie expresamente (**art. 7**)."
-   ]
-  },
-  {
-   "n": 49,
-   "enunciado": "La dirección electrónica, disponible para los ciudadanos a través de redes de telecomunicaciones, cuya titularidad corresponde a una Administración Pública, o bien a una o varios organismos públicos o entidades de Derecho Público en el ejercicio de sus competencias, según el artículo 38.1 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, se denomina:",
-   "opciones": [
-    "Registro electrónico.",
-    "Sede electrónica.",
-    "Portal electrónico."
-   ],
-   "bloque": "organos",
-   "precepto": "Art. 38.1 de la Ley 40/2015",
-   "correcta": 1,
-   "justificaciones": [
-    "No. El registro electrónico sirve para presentar documentos, no es la dirección electrónica de titularidad administrativa a la que se refiere el **art. 38.1**.",
-    "Es esta. El **art. 38.1** define la sede electrónica como la dirección electrónica, disponible para los ciudadanos a través de redes de telecomunicaciones, cuya titularidad corresponde a una Administración Pública o a organismos públicos o entidades de Derecho Público en el ejercicio de sus competencias.",
-    "No. “Portal electrónico” no es la figura que define el **art. 38.1**."
    ]
   },
   {
@@ -483,23 +346,6 @@
     "No. La capacidad de obrar es un requisito para actuar ante la Administración (**art. 3**), pero no define quién es interesado (**art. 4.1**).",
     "No. Presentar un escrito en un registro no convierte a nadie en interesado: lo es quien tiene derechos o intereses legítimos en juego (**art. 4.1**).",
     "Es esta. El **art. 4.1.a)** considera interesados a quienes promuevan el procedimiento como titulares de derechos o intereses legítimos, individuales o colectivos."
-   ]
-  },
-  {
-   "n": 100,
-   "enunciado": "Según establece el artículo 32.2 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, para ser indemnizado por las Administraciones Públicas, el daño alegado por un particular deberá ser:",
-   "opciones": [
-    "Efectivo, doloso y culposo.",
-    "Efectivo, evaluable económicamente e individualizado con relación a una persona o grupo de personas.",
-    "Efectivo, referido a una persona concreta y ratificado por un Juzgado."
-   ],
-   "bloque": "responsabilidad",
-   "precepto": "Art. 32.2 de la Ley 40/2015",
-   "correcta": 1,
-   "justificaciones": [
-    "No. El daño no tiene que ser doloso ni culposo: la responsabilidad patrimonial es objetiva y se exige un daño efectivo, evaluable económicamente e individualizado (**art. 32.2**).",
-    "Es esta. El **art. 32.2** exige que el daño alegado sea efectivo, evaluable económicamente e individualizado con relación a una persona o grupo de personas.",
-    "No. No hace falta que un Juzgado ratifique nada: el daño debe ser efectivo, evaluable económicamente e individualizado (**art. 32.2**)."
    ]
   }
  ]

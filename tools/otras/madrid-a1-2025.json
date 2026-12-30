@@ -6,63 +6,6 @@
  "url": "https://sede.comunidad.madrid/",
  "preguntas": [
   {
-   "n": 19,
-   "enunciado": "Conforme a lo dispuesto en la Ley 40/2015, de Régimen Jurídico del Sector Público, las disposiciones previstas en la misma, relativas a los órganos colegiados NO serán de aplicación:",
-   "opciones": [
-    "A los órganos colegiados de gobierno de las Entidades Locales.",
-    "A los órganos colegiados del Gobierno de la Nación.",
-    "A los órganos colegiados de gobierno de las Comunidades Autónomas.",
-    "Todas las respuestas son correctas."
-   ],
-   "bloque": "organos",
-   "precepto": "Disposición adicional vigesimoprimera de la Ley 40/2015",
-   "correcta": 3,
-   "justificaciones": [
-    "No. Es cierta (**disposición adicional vigesimoprimera**), pero también lo son las otras dos, así que la respuesta correcta es la que las recoge todas.",
-    "No. Es cierta (**disposición adicional vigesimoprimera**), pero también lo son las otras dos, así que la respuesta correcta es la que las recoge todas.",
-    "No. Es cierta (**disposición adicional vigesimoprimera**), pero también lo son las otras dos, así que la respuesta correcta es la que las recoge todas.",
-    "Es esta. La **disposición adicional vigesimoprimera** excluye de las normas de órganos colegiados a los del Gobierno de la Nación, a los de gobierno de las Comunidades Autónomas y a los de gobierno de las Entidades Locales."
-   ]
-  },
-  {
-   "n": 20,
-   "enunciado": "De acuerdo con lo establecido en el artículo 5 de la Ley 40/2015, de Régimen Jurídico del Sector Público, podrán crearse nuevos órganos que supongan duplicación de otros ya existentes:",
-   "opciones": [
-    "Si se dotan de los créditos necesarios para su puesta en marcha y funcionamiento.",
-    "Si se delimitan, en su respectivo ámbito competencial, las unidades administrativas que configuran los órganos administrativos propios de las especialidades derivadas de su organización.",
-    "Si se determina su forma de integración en la Administración Pública de que se trate y su dependencia jerárquica.",
-    "Si al mismo tiempo de su creación se suprime o restringe debidamente la competencia de los otros órganos ya existentes."
-   ],
-   "bloque": "organos",
-   "precepto": "Art. 5.4 de la Ley 40/2015",
-   "correcta": 3,
-   "justificaciones": [
-    "No. Dotar los créditos necesarios es uno de los requisitos para **crear cualquier órgano** (**art. 5.3.c**), pero no basta para crear uno que duplique a otro.",
-    "No. Delimitar las unidades administrativas es una competencia de cada Administración (**art. 5.2**) y no autoriza la duplicidad.",
-    "No. Determinar la forma de integración y la dependencia jerárquica es otro requisito general de creación (**art. 5.3.a**), no una excepción a la duplicidad.",
-    "Es esta. El **art. 5.4** prohíbe crear órganos que dupliquen a otros si al mismo tiempo no se suprime o se restringe debidamente la competencia de los ya existentes."
-   ]
-  },
-  {
-   "n": 21,
-   "enunciado": "A tenor del artículo 140 de la Ley 40/2015, de Régimen Jurídico del Sector Público, que regula los principios generales de las relaciones interadministrativas, señale el principio correctamente definido:",
-   "opciones": [
-    "Colaboración, cuando dos o más Administraciones Públicas, de manera voluntaria y en ejercicio de sus competencias, asumen compromisos específicos en aras de una acción común.",
-    "Coordinación en la gestión de los recursos públicos, compartiendo el uso de recursos comunes, salvo que no resulte posible o se justifique en términos de su mejor aprovechamiento.",
-    "Cooperación, entendido como el deber de actuar con el resto de Administraciones Públicas para el logro de fines comunes.",
-    "Adecuación al orden de distribución de competencias establecido en la Constitución y en los Estatutos de Autonomía y en la normativa del régimen local."
-   ],
-   "bloque": "interadministrativas",
-   "precepto": "Art. 140.1 de la Ley 40/2015",
-   "correcta": 3,
-   "justificaciones": [
-    "No. Esa es la definición de **cooperación** (**art. 140.1.d**), no de colaboración.",
-    "No. Compartir el uso de recursos comunes es la definición de **eficiencia en la gestión de los recursos públicos** (**art. 140.1.f**), no de coordinación.",
-    "No. Actuar con el resto de Administraciones para lograr fines comunes es la definición de **colaboración** (**art. 140.1.c**), no de cooperación.",
-    "Es esta. El **art. 140.1.b** define así la adecuación al orden de distribución de competencias de la Constitución, los Estatutos y el régimen local."
-   ]
-  },
-  {
    "n": 22,
    "enunciado": "De conformidad con el artículo 9.4 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, la aceptación de alguno de los sistemas de identificación electrónica, por la Administración General del Estado, servirá para acreditar la identificación electrónica de los interesados en el procedimiento administrativo, frente:",
    "opciones": [
@@ -158,44 +101,6 @@
    ]
   },
   {
-   "n": 28,
-   "enunciado": "El artículo 19 de la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa, establece que, están legitimados ante el orden jurisdiccional contencioso-administrativo:",
-   "opciones": [
-    "La Autoridad Independiente para la Igualdad de Trato y la No Discriminación, en los litigios sobre acoso sexual y acoso discriminatorio.",
-    "Los sindicatos para actuar, en nombre de los intereses del personal funcionario y estatutario de la Administración del Estado y de las Comunidades Autónomas y de los Organismos públicos vinculados a éstas, así como los de las Entidades locales.",
-    "Cualquier ciudadano, en ejercicio de la acción popular, en los casos expresamente previstos por las Leyes.",
-    "En los litigios sobre acoso discriminatorio por razón de orientación e identidad sexual, expresión de género o características sexuales, en relación con las personas afiliadas o asociadas a los mismos, los partidos políticos, los sindicatos, las asociaciones profesionales de trabajadores autónomos, las organizaciones de personas consumidoras y usuarias y las asociaciones y organizaciones legalmente constituidas que tengan entre sus fines la defensa y promoción de los derechos humanos."
-   ],
-   "bloque": "jca-partes",
-   "precepto": "Art. 19.1.h de la LJCA",
-   "correcta": 2,
-   "justificaciones": [
-    "No. En los litigios sobre acoso sexual y acoso discriminatorio la **única legitimada** es la persona acosada (**art. 19.1.i**), no la Autoridad Independiente.",
-    "No. Los sindicatos solo pueden actuar en nombre del personal funcionario y estatutario **afiliado a ellos que así lo autorice**, y para defender sus derechos individuales (**art. 19.1.k**), no de todo el personal.",
-    "Es esta. Está legitimado cualquier ciudadano en ejercicio de la **acción popular**, en los casos expresamente previstos por las leyes (**art. 19.1.h**).",
-    "No. En los litigios sobre acoso discriminatorio la **única legitimada** es la persona acosada (**art. 19.1.i**). Las organizaciones que cita la opción tienen legitimación en otros supuestos."
-   ]
-  },
-  {
-   "n": 29,
-   "enunciado": "La Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso- administrativa, en su artículo 69, establece que, la sentencia declarará la inadmisibilidad del recurso o de alguna de las pretensiones en los siguientes casos:",
-   "opciones": [
-    "Cuando se ajusten a Derecho la disposición, acto o actuación impugnados.",
-    "Cuando la disposición, la actuación o el acto incurrieran en cualquier infracción del ordenamiento jurídico, incluso la desviación de poder.",
-    "Que se hubiera interpuesto por persona incapaz, no debidamente representada o no legitimada.",
-    "Cuando se trate de autorizaciones para la entrada en domicilios y otros lugares constitucionalmente protegidos, que haya sido acordada por la Administración Tributaria."
-   ],
-   "bloque": "jca-proceso",
-   "precepto": "Art. 69 de la LJCA",
-   "correcta": 2,
-   "justificaciones": [
-    "No. Si el acto se ajusta a Derecho, la sentencia **desestima** el recurso (**art. 70.1**); no lo declara inadmisible.",
-    "No. Si hay cualquier infracción del ordenamiento, incluida la desviación de poder, la sentencia **estima** el recurso (**art. 70.2**); no es causa de inadmisibilidad.",
-    "Es esta. La interposición por persona incapaz, mal representada o no legitimada es causa de **inadmisibilidad** (**art. 69.b**).",
-    "No. La autorización de entrada en domicilios y otros lugares protegidos es una competencia de los juzgados (**art. 8.6**), no una causa de inadmisibilidad del **art. 69**."
-   ]
-  },
-  {
    "n": 55,
    "enunciado": "A los efectos previstos en la Ley 39/2015, de Procedimiento Administrativo Común, tendrán capacidad de obrar ante las Administraciones Públicas:",
    "opciones": [
@@ -212,44 +117,6 @@
     "No. No vale **cualquier** menor para **cualquier** cosa: solo para los derechos e intereses cuya actuación permita el ordenamiento sin asistencia, y con la excepción de los menores incapacitados (**art. 3.b**).",
     "Es esta. Las uniones y entidades sin personalidad jurídica tienen capacidad de obrar cuando la ley lo declare expresamente (**art. 3.c**).",
     "No. La opción c es correcta, así que no puede ser cierto que ninguna lo sea."
-   ]
-  },
-  {
-   "n": 60,
-   "enunciado": "La Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, dispone en su artículo 11.1 que, la realización de actividades de carácter material o técnico, competencia de los órganos administrativos o de las Entidades de Derecho Público, por otros órganos o Entidades de Derecho Público de la misma o de distinta Administración, siempre que entre sus competencias estén esas actividades, por razones de eficacia o cuando no se posean los medios técnicos idóneos para su desempeño, se realizará a través de:",
-   "opciones": [
-    "Delegación de Competencias.",
-    "Delegación de Firma.",
-    "Encomiendas de gestión.",
-    "Avocación."
-   ],
-   "bloque": "organos",
-   "precepto": "Art. 11.1 de la Ley 40/2015",
-   "correcta": 2,
-   "justificaciones": [
-    "No. La delegación de competencias se regula en el **art. 9** y es otra figura: transfiere el ejercicio de competencias, no actividades materiales o técnicas.",
-    "No. La delegación de firma (**art. 12**) solo permite firmar resoluciones y actos, sin cambiar la competencia.",
-    "Es esta. La realización de actividades **materiales o técnicas** por otros órganos o Entidades de Derecho Público, por eficacia o falta de medios, se hace por **encomienda de gestión** (**art. 11.1**).",
-    "No. La avocación (**art. 10**) es cuando un órgano superior recoge para sí una competencia, no una forma de encargar actividades materiales."
-   ]
-  },
-  {
-   "n": 61,
-   "enunciado": "El artículo 140 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, establece que, las diferentes Administraciones Públicas actúan y se relacionan con otras Administraciones y entidades u organismos vinculados o dependientes de éstas, de acuerdo con uno de los siguientes principios:",
-   "opciones": [
-    "Legalidad.",
-    "Lealtad institucional.",
-    "Transparencia en su gestión.",
-    "Estabilidad presupuestaria y sostenibilidad."
-   ],
-   "bloque": "interadministrativas",
-   "precepto": "Art. 140.1.a de la Ley 40/2015",
-   "correcta": 1,
-   "justificaciones": [
-    "No. La legalidad no figura en la lista de principios de las relaciones interadministrativas del **art. 140.1**.",
-    "Es esta. La **lealtad institucional** es el primer principio de las relaciones interadministrativas (**art. 140.1.a**).",
-    "No. La transparencia en la gestión no aparece entre los principios del **art. 140.1**.",
-    "No. La estabilidad presupuestaria y la sostenibilidad no están en el **art. 140.1**."
    ]
   },
   {
@@ -288,82 +155,6 @@
     "No. El porcentaje no es del 10% hasta el 20%: es **al menos el 20%**, y acumulables entre sí (**art. 85.3**).",
     "No. Las reducciones **sí se acumulan** entre sí (**art. 85.3**), no son excluyentes.",
     "Es esta. El órgano aplicará reducciones de **al menos el 20%** sobre la sanción propuesta, acumulables entre sí (**art. 85.3**)."
-   ]
-  },
-  {
-   "n": 66,
-   "enunciado": "El artículo 123.1 de la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa, dispone que la cuestión de ilegalidad, la planteará:",
-   "opciones": [
-    "El ministerio fiscal.",
-    "Cualquiera de las partes.",
-    "El juez o tribunal.",
-    "El juez o tribunal y cualquiera de las partes."
-   ],
-   "bloque": "jca-proceso",
-   "precepto": "Art. 123.1 de la LJCA",
-   "correcta": 2,
-   "justificaciones": [
-    "No. El Ministerio Fiscal no la plantea: la plantea el juez o tribunal (**art. 123.1**).",
-    "No. Las partes no la plantean. Lo hace el juez o tribunal mediante auto (**art. 123.1**).",
-    "Es esta. La cuestión de ilegalidad la plantea el **juez o tribunal**, mediante auto, dentro de los cinco días siguientes a la firmeza de la sentencia (**art. 123.1**).",
-    "No. Solo la plantea el juez o tribunal. Las partes son emplazadas después, para alegar (**art. 123.2**)."
-   ]
-  },
-  {
-   "n": 72,
-   "enunciado": "El artículo 167 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, dispone que los órganos de contratación podrán adjudicar contratos de obras, suministros, servicios, concesión de obras y concesión de servicios, cuando la prestación objeto del contrato incluya un proyecto o soluciones innovadoras, utilizando el procedimiento:",
-   "opciones": [
-    "Abierto simplificado.",
-    "Negociado sin publicidad.",
-    "Licitación con negociación.",
-    "Restringido."
-   ],
-   "bloque": "lcsp-adjudicacion",
-   "precepto": "Art. 167.b de la LCSP",
-   "correcta": 2,
-   "justificaciones": [
-    "No. El procedimiento abierto simplificado es para contratos de importe y complejidad reducidos (**art. 159**), no el previsto para soluciones innovadoras.",
-    "No. El procedimiento negociado sin publicidad es excepcional (**art. 168**) y no se prevé para esta situación.",
-    "Es esta. Cuando la prestación incluya un proyecto o soluciones innovadoras, se puede adjudicar por **licitación con negociación** (**art. 167.b**).",
-    "No. El procedimiento restringido no es el que la ley prevé para soluciones innovadoras. Ese supuesto es de **licitación con negociación** (**art. 167.b**)."
-   ]
-  },
-  {
-   "n": 73,
-   "enunciado": "El artículo 239.2 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, indica que, en la ejecución del contrato de obras, entre otros, tendrán la consideración de fuerza mayor:",
-   "opciones": [
-    "Los robos tumultuosos.",
-    "Las huelgas legales.",
-    "Las enfermedades graves.",
-    "Los accidentes de tráfico."
-   ],
-   "bloque": "lcsp-ejecucion",
-   "precepto": "Art. 239.2.c de la LCSP",
-   "correcta": 0,
-   "justificaciones": [
-    "Es esta. Entre los casos de fuerza mayor del **art. 239.2.c** están los destrozos violentos en tiempo de guerra, los **robos tumultuosos** y las alteraciones graves del orden público.",
-    "No. Las huelgas legales no figuran entre los casos de fuerza mayor del **art. 239.2**.",
-    "No. Las enfermedades graves no son fuerza mayor en el **art. 239.2**.",
-    "No. Los accidentes de tráfico no aparecen en la lista del **art. 239.2**."
-   ]
-  },
-  {
-   "n": 102,
-   "enunciado": "El artículo 106.2 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, indica que, en los casos en que el órgano de contratación haya acordado la exigencia de garantía provisional, en los pliegos de cláusulas administrativas particulares se determinará el importe de la misma, que:",
-   "opciones": [
-    "Se fijará a tanto alzado por la Administración Pública, sin que pueda superar el 3 por 100 del valor de adjudicación del contrato, excluido el Impuesto sobre el Valor Añadido.",
-    "No podrá ser superior a un 3 por 100 del presupuesto base de licitación del contrato, excluido el Impuesto sobre el Valor Añadido.",
-    "De un 5 por 100 del precio final ofertado por los licitadores, excluido el Impuesto sobre el Valor Añadido.",
-    "De hasta un 5 por 100 del precio final ofertado por el licitador, excluido el Impuesto sobre el Valor Añadido, pudiendo alcanzar la garantía total un 10 por 100 del citado precio."
-   ],
-   "bloque": "lcsp-preparacion",
-   "precepto": "Art. 106.2 de la LCSP",
-   "correcta": 1,
-   "justificaciones": [
-    "No. El tanto alzado y el valor de adjudicación no son lo que dice la ley. Solo en acuerdos marco y sistemas dinámicos se fija a tanto alzado, con límite del 3% del **valor estimado** (**art. 106.2**).",
-    "Es esta. La garantía provisional no puede superar el **3%** del presupuesto base de licitación, sin IVA (**art. 106.2**).",
-    "No. El límite es del **3%**, no del 5%, y se calcula sobre el presupuesto base de licitación, no sobre el precio ofertado (**art. 106.2**).",
-    "No. El límite es del **3%** del presupuesto base de licitación; no hay un 5% ni una garantía total del 10% (**art. 106.2**)."
    ]
   }
  ]

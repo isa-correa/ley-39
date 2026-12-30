@@ -1,16 +1,4 @@
 {
- "pr-39-001": {
-  "bloque": "organos",
-  "precepto": "Arts. 8 y 11.2 de la Ley 40/2015",
-  "correcta": 3,
-  "justificaciones": [
-   "No. Te quitan la excepción. El **art. 8.1** dice que la competencia es irrenunciable y la ejercen los órganos que la tienen como propia, **salvo** los casos de delegación o avocación. Con “en todo caso” no habría delegación posible.",
-   "No. Es justo lo contrario. El **art. 8.1** dice que la delegación no supone alteración de la titularidad de la competencia, aunque sí de los elementos que determinan su ejercicio.",
-   "No. Te cambian la palabra. El **art. 8.2** habla de competencias **desconcentradas** en órganos jerárquicamente dependientes. “Descentralizar” es otra cosa: es pasar funciones a una entidad con personalidad propia.",
-   "Es esta. El **art. 11.2** dice que la encomienda de gestión no supone cesión de la titularidad de la competencia ni de los elementos sustantivos de su ejercicio. Quien encomienda sigue siendo el titular y dicta los actos jurídicos que dan soporte a la actividad."
-  ],
-  "ojo": "Desconcentrar es repartir hacia abajo dentro del mismo organismo (órganos dependientes). Descentralizar es salir a otra entidad. Es una trampa muy típica."
- },
  "pr-39-002": {
   "bloque": "revision",
   "precepto": "Art. 106.1 de la Ley 39/2015",
@@ -96,17 +84,6 @@
   "ojo": "El art. 22.1 enumera suspensiones facultativas (“se podrá suspender”) y el 22.2 las obligatorias (“se suspenderá”): requerimiento a otra Administración, actuaciones complementarias y recusación.",
   "revisar": "Las cuatro opciones están en el art. 22. La respuesta se apoya en que el enunciado dice “se suspenderá” y solo la opción b es de las facultativas (22.1.g)."
  },
- "pr-39-009": {
-  "bloque": "fuentes",
-  "precepto": "Art. 1.1 del Código Civil",
-  "correcta": 3,
-  "justificaciones": [
-   "No. La jurisprudencia no es fuente del ordenamiento: solo lo **complementa** (art. 1.6 CC). Y falta la mención a los principios generales.",
-   "No. Se cuela la jurisprudencia, que el **art. 1.1** no cita como fuente. Complementa el ordenamiento, pero no lo forma.",
-   "No. La Constitución es norma suprema, pero el **art. 1.1 CC** enumera tres fuentes: ley, costumbre y principios generales del derecho. Le faltan dos.",
-   "Es esta. El **art. 1.1 del Código Civil** dice: las fuentes del ordenamiento jurídico español son la ley, la costumbre y los principios generales del derecho."
-  ]
- },
  "pr-39-010": {
   "bloque": "nulidad",
   "precepto": "Art. 48.2 de la Ley 39/2015",
@@ -153,28 +130,5 @@
    "Es esta. El **art. 76.2** dice que los interesados pueden alegar los defectos de tramitación **en todo momento**, en especial los de paralización, incumplimiento de plazos u omisión de trámites subsanables."
   ],
   "ojo": "Alegaciones y documentos: antes de la audiencia (76.1). Defectos de tramitación: en todo momento (76.2)."
- },
- "pr-39-014": {
-  "bloque": "organos",
-  "precepto": "Art. 9.1 de la Ley 40/2015",
-  "correcta": 2,
-  "justificaciones": [
-   "No. Para órganos no relacionados jerárquicamente, la aprobación no la da el superior del delegante en todo caso. Depende de si son del mismo Ministerio o de distintos (**art. 9.1**).",
-   "No. Lo del superior del órgano delegado solo vale cuando pertenecen a **distintos** Ministerios. Si son del mismo, aprueba el superior común.",
-   "Es esta. El **art. 9.1** dice que se necesita la aprobación previa del **superior común** si ambos son del mismo Ministerio, o del órgano superior de quien dependa el **delegado** si son de distintos Ministerios.",
-   "No. Acierta con el superior común, pero se equivoca en el segundo caso: si son de distintos Ministerios, aprueba el superior del órgano **delegado**, no del delegante (**art. 9.1**)."
-  ]
- },
- "pr-39-015": {
-  "bloque": "fuentes",
-  "precepto": "Art. 24.2 de la Ley 50/1997",
-  "correcta": 0,
-  "justificaciones": [
-   "Es esta. El **art. 24.2** de la Ley del Gobierno ordena los reglamentos en dos niveles: primero, los aprobados por Real Decreto del Presidente del Gobierno o acordados en Consejo de Ministros; segundo, los aprobados por Orden Ministerial.",
-   "No. Separa en dos niveles distintos el Real Decreto del Presidente y los acordados en Consejo de Ministros. El **art. 24.2** los pone en el mismo primer nivel.",
-   "No. Igual que la anterior, parte en dos lo que la ley junta en un único primer nivel (**art. 24.2**), y además inventa un orden entre ellos.",
-   "No. Sí hay jerarquía. Las disposiciones de Real Decreto están por encima de las Órdenes Ministeriales (**art. 24.2**)."
-  ],
-  "ojo": "Solo hay dos peldaños: Real Decreto (del Presidente o del Consejo de Ministros) y, debajo, Orden Ministerial."
  }
 }
