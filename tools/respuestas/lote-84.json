@@ -1,0 +1,102 @@
+{
+"au-42-001": {"bloque": "responsabilidad", "precepto": "Art. 32.1 de la Ley 40/2015", "correcta": 3, "justificaciones": [
+ "No. El umbral de 5.000 euros no es el de la ley.",
+ "No. El procedimiento no caduca al año: el plazo para resolver es de **seis meses**, y pasado ese plazo se entiende desestimado.",
+ "No. En la AGE resuelve normalmente el Ministro respectivo, y el Consejo de Ministros solo en casos concretos.",
+ "Es esta. El **art. 32.1** dice que la anulación de un acto, en vía administrativa o judicial, **no presupone por sí misma** derecho a indemnización."]},
+"au-42-002": {"bloque": "responsabilidad", "precepto": "Art. 33.1 de la Ley 40/2015", "correcta": 0, "justificaciones": [
+ "Es esta. En las fórmulas conjuntas de actuación responden frente al particular **en todo caso de forma solidaria**.",
+ "No. No decide la Administración con más financiación: eso es otra regla (cuando hay concurrencia sin fórmula conjunta).",
+ "No. Los criterios de competencia e interés público se usan en la concurrencia de varias Administraciones, no en las fórmulas conjuntas.",
+ "No. La intensidad de la intervención también es un criterio de la concurrencia, no de las fórmulas conjuntas."]},
+"au-42-003": {"bloque": "responsabilidad", "precepto": "Art. 32.1 de la Ley 40/2015", "correcta": 2, "justificaciones": [
+ "No. El caso fortuito no excluye la indemnización: solo la fuerza mayor.",
+ "No. El caso fortuito no está en la lista de exclusiones.",
+ "Es esta. No hay derecho a indemnización en los casos de **fuerza mayor** o de daños que el particular **tenga el deber jurídico de soportar**.",
+ "No. Falta el deber jurídico de soportar, y el caso fortuito no excluye."]},
+"au-42-004": {"bloque": "responsabilidad", "precepto": "Art. 91.3 de la Ley 39/2015", "correcta": 3, "justificaciones": [
+ "No. El silencio no es estimatorio.",
+ "No. Tampoco en el procedimiento simplificado.",
+ "No. No se entiende estimada la indemnización.",
+ "Es esta. Pasados **seis meses** sin resolución expresa, se entiende que la resolución es **contraria a la indemnización** (silencio negativo)."]},
+"au-42-005": {"bloque": "responsabilidad", "precepto": "Art. 36.4 de la Ley 40/2015", "correcta": 3, "justificaciones": [
+ "No. Las alegaciones duran quince días, no diez.",
+ "No. Las alegaciones duran quince días y la audiencia diez, no al revés.",
+ "No. La audiencia dura diez días, no quince.",
+ "Es esta. **Alegaciones, quince días; audiencia, diez días.**"]},
+"au-42-006": {"bloque": "responsabilidad", "precepto": "Art. 32.2 de la Ley 40/2015", "correcta": 0, "justificaciones": [
+ "Es esta. El daño ha de ser **individualizado** con relación a una persona o grupo de personas.",
+ "No. Se indemniza el funcionamiento normal **o** anormal.",
+ "No. El daño debe ser efectivo **y** evaluable económicamente.",
+ "No. Se indemniza el funcionamiento normal o anormal."]},
+"au-42-007": {"bloque": "responsabilidad", "precepto": "Art. 33.1 de la Ley 40/2015", "correcta": 1, "justificaciones": [
+ "No. No lo determina el Consejo de Estado.",
+ "Es esta. Responden **de forma solidaria**.",
+ "No. No es mancomunada.",
+ "No. Sí responden."]},
+"au-42-008": {"bloque": "responsabilidad", "precepto": "Art. 34.2 de la Ley 40/2015", "correcta": 0, "justificaciones": [
+ "Es esta. Para calcular la indemnización se ponderan, en su caso, las **valoraciones predominantes en el mercado**.",
+ "No. La fuerza mayor excluye la indemnización.",
+ "No. La compensación en especie exige acuerdo con el interesado.",
+ "No. Se calcula con referencia al día en que la lesión se produjo."]},
+"au-42-009": {"bloque": "responsabilidad", "precepto": "Art. 32.3 de la Ley 40/2015", "correcta": 3, "justificaciones": [
+ "No. El CGPJ no resuelve el procedimiento del Estado legislador.",
+ "No. El Tribunal Constitucional no lo resuelve.",
+ "No. No es el Ministro respectivo.",
+ "Es esta. Resuelve el **Consejo de Ministros**."]},
+"au-42-010": {"bloque": "responsabilidad", "precepto": "Art. 91.3 de la Ley 39/2015", "correcta": 1, "justificaciones": [
+ "No. El silencio no es estimatorio en responsabilidad patrimonial.",
+ "Es esta. El vencimiento del plazo sin resolución legitima para entender la reclamación **desestimada por silencio administrativo**.",
+ "No. No se habla de caducidad en este caso.",
+ "No. No es una “desestimación por prescripción”."]},
+"au-42-011": {"bloque": "responsabilidad", "precepto": "Art. 32.2 de la Ley 40/2015", "correcta": 1, "justificaciones": [
+ "No. La ley no habla de “observable”: habla de **evaluable económicamente**.",
+ "Es esta. El daño ha de ser **efectivo, evaluable económicamente e individualizado**.",
+ "No. Debe ser evaluable económicamente, no jurídicamente.",
+ "No. Falta “individualizado” y “personal” no es el término de la ley."]},
+"au-42-012": {"bloque": "responsabilidad", "precepto": "Arts. 65 y 81 de la Ley 39/2015", "correcta": 3, "justificaciones": [
+ "No. Con 50.000 euros o más sí es preceptivo el dictamen del Consejo de Estado.",
+ "No. El plazo es de **un año**, no de tres.",
+ "No. No los resuelven los Juzgados de Primera Instancia: resuelve la Administración.",
+ "Es esta. Se inician de oficio o por reclamación de los interesados."]},
+"au-42-013": {"bloque": "responsabilidad", "precepto": "Art. 35 de la Ley 39/2015", "correcta": 0, "justificaciones": [
+ "Es esta. El **art. 35** exige motivar los actos que resuelvan procedimientos de responsabilidad patrimonial.",
+ "No. No se regula solo en la Ley 39/2015: también en la Ley 40/2015.",
+ "No. El silencio es desestimatorio.",
+ "No. La responsabilidad es **objetiva**, no subjetiva."]},
+"au-42-014": {"bloque": "responsabilidad", "precepto": "Arts. 32 y 34 de la Ley 40/2015", "correcta": 3, "justificaciones": [
+ "Es verdad, pero hay más casos: son todas correctas.",
+ "Es verdad, pero hay más casos: son todas correctas.",
+ "Es verdad, pero hay más casos: son todas correctas.",
+ "Es esta. No hay indemnización cuando hay deber jurídico de soportar, cuando el daño es hipotético o cuando el hecho no pudo evitarse según el estado de la ciencia o de la técnica."]},
+"au-42-015": {"bloque": "responsabilidad", "precepto": "Art. 67.1 de la Ley 39/2015", "correcta": 0, "justificaciones": [
+ "Es esta. El derecho a reclamar prescribe **al año**.",
+ "No. Sí prescribe.",
+ "No. No son dos años.",
+ "No. No son seis meses."]},
+"au-42-016": {"bloque": "responsabilidad", "precepto": "Art. 33.2 de la Ley 40/2015", "correcta": 2, "justificaciones": [
+ "No. No es solidaria en todo caso: primero se atiende a criterios.",
+ "No. No es subsidiaria.",
+ "Es esta. Se fija por los criterios de **competencia, interés público tutelado e intensidad de la intervención**.",
+ "No. No es “individualizada en todo caso”: si no se puede determinar, es solidaria."]},
+"au-42-017": {"bloque": "responsabilidad", "precepto": "Art. 86.5 de la Ley 39/2015", "correcta": 1, "justificaciones": [
+ "No. Los términos del acuerdo no son totalmente libres: tienen que respetar los límites de la ley.",
+ "Es esta. El acuerdo debe fijar la **cuantía y el modo de indemnización**.",
+ "No. El acuerdo no versa sobre la relación de causalidad, sino sobre la cuantía y el modo.",
+ "No. Sí pueden terminar de forma convencional."]},
+"au-42-018": {"bloque": "responsabilidad", "precepto": "Art. 36.4 de la Ley 40/2015", "correcta": 0, "justificaciones": [
+ "Es esta. La práctica de pruebas dura **quince días**.",
+ "No. La audiencia dura diez días.",
+ "No. La propuesta de resolución se formula en cinco días.",
+ "No. Las alegaciones duran quince días."]},
+"au-42-019": {"bloque": "responsabilidad", "precepto": "Art. 34.3 de la Ley 40/2015", "correcta": 0, "justificaciones": [
+ "Es esta. Se calcula con referencia al **día en que la lesión efectivamente se produjo**.",
+ "No. No es la fecha de inicio del procedimiento.",
+ "No. La fecha en que se pone fin al procedimiento sirve para actualizar la cuantía, no para calcularla.",
+ "No. No es la fecha de notificación de la resolución."]},
+"au-42-020": {"bloque": "responsabilidad", "precepto": "Art. 35 de la Ley 40/2015", "correcta": 0, "justificaciones": [
+ "Es esta. Se exige conforme a la **Ley 40/2015**.",
+ "No. No se rige por el Código de Comercio.",
+ "No. No se rige por el Código Civil.",
+ "No. No se rige por la Ley de Contratos del Sector Público."]}
+}

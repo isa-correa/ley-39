@@ -1,0 +1,92 @@
+{
+"au-40-001": {"bloque": "responsabilidad", "precepto": "Art. 81.2 de la Ley 39/2015", "correcta": 1, "justificaciones": [
+ "No. No es preceptivo en todo caso: depende de la cuantía.",
+ "Es esta. Es preceptivo el dictamen del Consejo de Estado cuando la indemnización reclamada es de **50.000 euros o más**.",
+ "No. 6.000 euros no es el umbral.",
+ "No. 60.000 euros no es el umbral."]},
+"au-40-003": {"bloque": "responsabilidad", "precepto": "Art. 65 de la Ley 39/2015", "correcta": 2, "justificaciones": [
+ "No. Hace falta ser interesado: no vale cualquier persona.",
+ "No. También puede iniciarse por reclamación de los interesados.",
+ "Es esta. Se inicia **de oficio** o **por reclamación del interesado**.",
+ "No. También puede iniciarse de oficio."]},
+"au-40-004": {"bloque": "responsabilidad", "precepto": "Art. 67.1 de la Ley 39/2015", "correcta": 1, "justificaciones": [
+ "No. El derecho a reclamar **prescribe**, no caduca.",
+ "Es esta. El derecho a reclamar **prescribe al año** de producirse el hecho o de manifestarse su efecto lesivo.",
+ "No. No son seis meses.",
+ "No. No caduca, y no son seis meses."]},
+"au-40-006": {"bloque": "responsabilidad", "precepto": "Art. 92 de la Ley 39/2015", "correcta": 2, "justificaciones": [
+ "No. El Subsecretario de la Presidencia no resuelve estos procedimientos.",
+ "No. No lo resuelve el superior jerárquico de quien causó el daño.",
+ "Es esta. En la AGE resuelve el **Ministro respectivo** o el **Consejo de Ministros** en los casos que establece la ley.",
+ "No. No lo resuelve el órgano que causó el daño."]},
+"au-40-007": {"bloque": "responsabilidad", "precepto": "Art. 81.1 de la Ley 39/2015", "correcta": 3, "justificaciones": [
+ "No. El informe del servicio es preceptivo, no facultativo.",
+ "No. Es preceptivo y de diez días, no de veinte.",
+ "No. Es preceptivo, pero el plazo es de diez días.",
+ "Es esta. Es **preceptivo** el informe del servicio y no puede exceder de **diez días**."]},
+"au-40-008": {"bloque": "responsabilidad", "precepto": "Art. 65 de la Ley 39/2015", "correcta": 0, "justificaciones": [
+ "Es esta. Se inicia de oficio por la Administración o a solicitud del interesado.",
+ "No. No se habla de “denuncia de los interesados”.",
+ "No. No es siempre de oficio.",
+ "No. No es siempre a solicitud del interesado."]},
+"au-40-009": {"bloque": "responsabilidad", "precepto": "Art. 81.3 de la Ley 39/2015", "correcta": 2, "justificaciones": [
+ "No. En el caso de la Administración de Justicia el informe es del CGPJ, no del Consejo de Estado.",
+ "No. El informe es del CGPJ, pero el plazo es de dos meses.",
+ "Es esta. Es preceptivo el informe del **Consejo General del Poder Judicial**, en un plazo máximo de **dos meses**.",
+ "No. El informe no es del Consejo de Estado."]},
+"au-40-010": {"bloque": "responsabilidad", "precepto": "Art. 65.2 de la Ley 39/2015", "correcta": 0, "justificaciones": [
+ "Es esta. El acuerdo de iniciación se notifica a los presuntamente lesionados, que tienen **diez días** para alegar y proponer prueba.",
+ "No. Sí se tienen en cuenta los documentos aportados.",
+ "No. El procedimiento se instruye aunque no se personen.",
+ "No. No puede iniciarse si ya ha prescrito el derecho a reclamar."]},
+"au-40-011": {"bloque": "responsabilidad", "precepto": "Arts. 65 y 67 de la Ley 39/2015", "correcta": 2, "justificaciones": [
+ "No. No es un procedimiento especial regulado en la Ley 40/2015: sus reglas de procedimiento están en la Ley 39/2015.",
+ "No. No es un procedimiento extraordinario.",
+ "Es esta. Se integra como **especialidad** dentro del procedimiento administrativo común (Ley 39/2015).",
+ "No. No se regula por reglamento."]},
+"au-40-012": {"bloque": "responsabilidad", "precepto": "Art. 67.2 de la Ley 39/2015", "correcta": 1, "justificaciones": [
+ "Sí debe incluirse, así que no es la respuesta: la firma del solicitante o acreditación de su voluntad.",
+ "Es esta. No hay que identificar al presunto autor o responsable: lo hace la Administración.",
+ "Sí debe incluirse, así que no es la respuesta: la presunta relación de causalidad.",
+ "Sí debe incluirse, así que no es la respuesta: el momento en que se produjo la lesión."]},
+"au-40-013": {"bloque": "responsabilidad", "precepto": "Arts. 114 y 123 de la Ley 39/2015", "correcta": 3, "justificaciones": [
+ "No. Al poner fin a la vía administrativa no cabe alzada.",
+ "No. Cabe reposición, pero no alzada.",
+ "No. No es solo la vía contenciosa: también cabe reposición.",
+ "Es esta. Pone fin a la vía administrativa: cabe **reposición** potestativa o acudir directamente a la vía **contencioso-administrativa**."]},
+"au-40-014": {"bloque": "responsabilidad", "precepto": "Art. 67.1 de la Ley 39/2015", "correcta": 0, "justificaciones": [
+ "Es esta. En daños físicos o psíquicos el plazo se cuenta **desde la curación o la determinación del alcance de las secuelas**.",
+ "No. Esa es la regla general, no la de los daños a las personas.",
+ "No. Esa es la regla general, no la de los daños a las personas.",
+ "No. La primera asistencia sanitaria no marca el inicio del plazo."]},
+"au-40-015": {"bloque": "responsabilidad", "precepto": "Art. 81.2 de la Ley 39/2015", "correcta": 3, "justificaciones": [
+ "No. No son tres meses.",
+ "No. No es un mes.",
+ "No. No son veinte días.",
+ "Es esta. El dictamen se emite en el plazo de **dos meses**."]},
+"au-40-016": {"bloque": "responsabilidad", "precepto": "Art. 91.3 de la Ley 39/2015", "correcta": 0, "justificaciones": [
+ "Es esta. Transcurridos **seis meses** desde que se inició sin resolución expresa, se entiende desestimada (silencio negativo).",
+ "No. No son doce meses.",
+ "No. No son tres meses.",
+ "No. No son dos meses."]},
+"au-40-017": {"bloque": "responsabilidad", "precepto": "Art. 67.1 de la Ley 39/2015", "correcta": 2, "justificaciones": [
+ "No. Se cuenta desde la **publicación en el BOE**, no desde la notificación.",
+ "No. Sí prescribe, al año.",
+ "Es esta. El derecho prescribe **al año de la publicación en el BOE** de la sentencia que declare la inconstitucionalidad.",
+ "No. Se cuenta desde la publicación, no desde que se dicte."]},
+"au-40-018": {"bloque": "responsabilidad", "precepto": "Art. 61.4 de la Ley 39/2015", "correcta": 2, "justificaciones": [
+ "Sí debe individualizarse, así que no es la respuesta: la evaluación económica de la lesión, si fuera posible.",
+ "Sí debe individualizarse, así que no es la respuesta: el momento en que se produjo la lesión.",
+ "Es esta. Las consecuencias físicas, psicológicas y profesionales no figuran entre los extremos que debe individualizar la petición.",
+ "Sí debe individualizarse, así que no es la respuesta: la relación de causalidad."]},
+"au-40-019": {"bloque": "responsabilidad", "precepto": "Art. 65.2 de la Ley 39/2015", "correcta": 2, "justificaciones": [
+ "No. No se entiende que renuncien.",
+ "No. No se les tiene por desistidos.",
+ "Es esta. El procedimiento se **instruye de todos modos**.",
+ "No. No se archiva."]},
+"au-40-020": {"bloque": "responsabilidad", "precepto": "Art. 96.4 de la Ley 39/2015", "correcta": 3, "justificaciones": [
+ "No. Es una de las circunstancias, pero no la única: hacen falta todas.",
+ "No. Es una de las circunstancias, pero no la única.",
+ "No. Es una de las circunstancias, pero no la única.",
+ "Es esta. Hace falta que concurran **todas**: relación de causalidad, valoración del daño y cuantía inequívocas."]}
+}

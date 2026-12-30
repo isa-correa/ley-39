@@ -1,0 +1,127 @@
+{
+"au-43-001": {"bloque": "responsabilidad", "precepto": "Art. 35.1 de la Ley 39/2015", "correcta": 3, "justificaciones": [
+ "No. El requerimiento de subsanación no figura entre los actos que hay que motivar.",
+ "No. Hay que motivar los actos que **se separen** del criterio seguido antes, no los que no se separan.",
+ "No. Se motivan los actos que **rechacen** pruebas, no los que las admiten.",
+ "Es esta. El **art. 35.1.h** exige motivar las propuestas de resolución en los procedimientos sancionadores."]},
+"au-43-002": {"bloque": "responsabilidad", "precepto": "Art. 63.1 de la Ley 39/2015", "correcta": 3, "justificaciones": [
+ "No. Los sancionadores se inician **siempre de oficio**, nunca a instancia de parte.",
+ "No. No se puede imponer una sanción antes de tramitar el procedimiento.",
+ "No. El pliego de cargos no existe como trámite de inicio en la Ley 39/2015.",
+ "Es esta. Debe haber separación entre la fase **instructora y la sancionadora**, encomendadas a órganos distintos."]},
+"au-43-003": {"bloque": "responsabilidad", "precepto": "Art. 90.2 de la Ley 39/2015", "correcta": 2, "justificaciones": [
+ "No. No son siete días.",
+ "No. No son diez días.",
+ "Es esta. Se notifica al inculpado para que alegue en **quince días**.",
+ "No. No son veinte días."]},
+"au-43-004": {"bloque": "responsabilidad", "precepto": "Art. 77.4 de la Ley 39/2015", "correcta": 2, "justificaciones": [
+ "No. Una resolución administrativa sancionadora previa no vincula a la Administración en los hechos.",
+ "No. Las resoluciones de la jurisdicción contencioso-administrativa no son las que cita el art. 77.4.",
+ "Es esta. Vinculan los hechos declarados probados por **resoluciones judiciales penales firmes**.",
+ "No. Hace falta que sea firme y penal."]},
+"au-43-005": {"bloque": "responsabilidad", "precepto": "Art. 63.2 de la Ley 39/2015", "correcta": 1, "justificaciones": [
+ "No. Se inician siempre de oficio. La denuncia solo puede provocar que se inicie.",
+ "Es esta. **En ningún caso** se puede imponer una sanción sin tramitar el procedimiento.",
+ "No. El acuerdo de iniciación se comunica al instructor y se notifica a los interesados, y al denunciante solo si lo prevén las normas.",
+ "No. En las infracciones continuadas no se tramitan varios procedimientos a la vez contra el mismo infractor."]},
+"au-43-006": {"bloque": "responsabilidad", "precepto": "Art. 89.1 de la Ley 39/2015", "correcta": 2, "justificaciones": [
+ "No. Si los hechos constituyen infracción de modo manifiesto, se sigue el procedimiento: no se archiva.",
+ "No. El carácter pecuniario de la sanción no permite el archivo sin propuesta.",
+ "Es esta. Cuando se concluya, en cualquier momento, que **ha prescrito la infracción**, el instructor archiva sin propuesta de resolución.",
+ "No. Reconocer la responsabilidad no lleva al archivo: lleva a la terminación del art. 85."]},
+"au-43-007": {"bloque": "responsabilidad", "precepto": "Art. 53.2 de la Ley 39/2015", "correcta": 2, "justificaciones": [
+ "No. Pueden actuar asistidos de asesor en cualquier caso.",
+ "No. El pago por medios electrónicos no se limita a tarjeta de crédito y débito.",
+ "Es esta. Tienen derecho a la **presunción de no existencia de responsabilidad** mientras no se demuestre lo contrario.",
+ "No. La tramitación simplificada se aplica a infracciones **leves**, no a las graves."]},
+"au-43-008": {"bloque": "responsabilidad", "precepto": "Art. 85.2 de la Ley 39/2015", "correcta": 0, "justificaciones": [
+ "Es esta. El pago voluntario termina el procedimiento, **salvo** en lo relativo a la reposición de la situación alterada y a la indemnización por los daños.",
+ "No. La reposición de la situación alterada continúa, no termina.",
+ "No. La indemnización por los daños continúa, no termina.",
+ "No. No se impone la sanción: el pago voluntario termina el procedimiento."]},
+"au-43-009": {"bloque": "responsabilidad", "precepto": "Art. 96.5 de la Ley 39/2015", "correcta": 1, "justificaciones": [
+ "No. Las muy graves no se tramitan de forma simplificada.",
+ "Es esta. Se puede tramitar de forma simplificada cuando se califique la infracción como **leve**.",
+ "No. Las graves no se incluyen.",
+ "No. Ni las graves ni las muy graves."]},
+"au-43-010": {"bloque": "responsabilidad", "precepto": "Art. 90.3 de la Ley 39/2015", "correcta": 0, "justificaciones": [
+ "Es esta. La resolución es ejecutiva cuando **no cabe contra ella ningún recurso ordinario en vía administrativa**.",
+ "No. No hay excepción para la reposición: cuenta como recurso ordinario.",
+ "No. No es ejecutiva desde que se dicta.",
+ "No. No hay que esperar al plazo del contencioso."]},
+"au-43-011": {"bloque": "responsabilidad", "precepto": "Art. 25.1.b de la Ley 39/2015", "correcta": 1, "justificaciones": [
+ "No. En los procedimientos de oficio sancionadores el silencio no beneficia al interesado.",
+ "Es esta. La falta de resolución en plazo produce la **caducidad** del procedimiento sancionador.",
+ "No. No se aplica silencio negativo: se declara la caducidad.",
+ "No. La caducidad no es lo mismo que la prescripción de la infracción."]},
+"au-43-012": {"bloque": "responsabilidad", "precepto": "Art. 63.1 de la Ley 39/2015", "correcta": 0, "justificaciones": [
+ "Es esta. Se inician **siempre de oficio**, por acuerdo del órgano competente.",
+ "No. La orden superior es una forma de iniciar de oficio, no la regla general.",
+ "No. Los sancionadores no se inician por denuncia directamente.",
+ "No. La petición razonada de otros órganos es una forma de iniciación de oficio, no la regla general."]},
+"au-43-013": {"bloque": "responsabilidad", "precepto": "Art. 98.1 de la Ley 39/2015", "correcta": 1, "justificaciones": [
+ "No. Recurrir no suspende la ejecución del acto.",
+ "Es esta. Una resolución sancionadora contra la que cabe algún recurso ordinario en vía administrativa **no es ejecutiva** todavía.",
+ "No. Un informe preceptivo no suspende la ejecutividad.",
+ "No. La autorización de un órgano colegiado no es una excepción de este artículo."]},
+"au-43-014": {"bloque": "responsabilidad", "precepto": "Art. 64.1 de la Ley 39/2015", "correcta": 1, "justificaciones": [
+ "No. No se comunica en todo caso.",
+ "Es esta. Se comunica al denunciante **cuando las normas reguladoras del procedimiento lo prevean**.",
+ "No. A veces sí se comunica.",
+ "No. No depende de que invoque un perjuicio patrimonial."]},
+"au-43-015": {"bloque": "responsabilidad", "precepto": "Art. 35.1 de la Ley 39/2015", "correcta": 3, "justificaciones": [
+ "No. Hay que motivar los actos que rechacen pruebas **propuestas por los interesados**, no por cualquier familiar.",
+ "No. La motivación es de las propuestas de resolución sancionadoras, pero la opción las mezcla con las de responsabilidad patrimonial. La opción correcta es la que habla de los actos que resuelven.",
+ "No. Hay que motivar el desistimiento por la **Administración** en procedimientos iniciados de oficio, no los iniciados por el interesado.",
+ "Es esta. Hay que motivar los actos que resuelvan procedimientos de carácter sancionador."]},
+"au-43-016": {"bloque": "responsabilidad", "precepto": "Art. 62.5 de la Ley 39/2015", "correcta": 1, "justificaciones": [
+ "No. La denuncia no da, por sí sola, la condición de interesado.",
+ "Es esta. La denuncia **no confiere por sí sola** la condición de interesado.",
+ "No. Tampoco en los sancionadores.",
+ "No. Tampoco en los de responsabilidad patrimonial."]},
+"au-43-017": {"bloque": "responsabilidad", "precepto": "Art. 89.1 de la Ley 39/2015", "correcta": 3, "justificaciones": [
+ "Es un caso de archivo, así que no es la respuesta: hechos no acreditados.",
+ "Es un caso de archivo, así que no es la respuesta: no se ha identificado al responsable.",
+ "Es un caso de archivo, así que no es la respuesta: hechos que no son infracción de modo manifiesto.",
+ "Es esta. El reconocimiento voluntario de la responsabilidad no es un caso de archivo: termina el procedimiento por la vía del art. 85."]},
+"au-43-018": {"bloque": "responsabilidad", "precepto": "Art. 64.2 de la Ley 39/2015", "correcta": 1, "justificaciones": [
+ "Sí lo contiene, así que no es la respuesta: hechos, calificación y sanciones.",
+ "Es esta. La valoración de las pruebas practicadas corresponde a la **propuesta de resolución**, no al acuerdo de iniciación.",
+ "Sí lo contiene, así que no es la respuesta: indicación del derecho a alegar y a la audiencia.",
+ "Sí lo contiene, así que no es la respuesta: identificación de los presuntos responsables."]},
+"au-43-019": {"bloque": "responsabilidad", "precepto": "Art. 1.2 de la Ley 39/2015", "correcta": 0, "justificaciones": [
+ "Es esta. Entre sus objetos está regular los principios de la iniciativa legislativa y la potestad reglamentaria.",
+ "No. Los requisitos de economía y eficiencia no son un objeto del art. 1.",
+ "No. La responsabilidad patrimonial se regula en la Ley 40/2015.",
+ "No. La potestad sancionadora se regula en la Ley 40/2015."]},
+"au-43-020": {"bloque": "responsabilidad", "precepto": "Art. 114.1 de la Ley 39/2015", "correcta": 2, "justificaciones": [
+ "No. Los acuerdos de iniciación no ponen fin a la vía administrativa.",
+ "No. La propuesta de resolución no pone fin a la vía administrativa.",
+ "Es esta. Ponen fin a la vía administrativa las resoluciones de los procedimientos complementarios en materia sancionadora del **art. 90.4**.",
+ "No. Las resoluciones definitivas sancionadoras ponen fin a la vía solo si no cabe recurso ordinario, y no es la opción que cita la ley."]},
+"au-43-021": {"bloque": "responsabilidad", "precepto": "Art. 95 de la Ley 39/2015", "correcta": 1, "justificaciones": [
+ "No. La caducidad no produce por sí sola la prescripción.",
+ "Es esta. Los procedimientos caducados **no interrumpen** el plazo de prescripción.",
+ "No. La caducidad no se excluye por el interés particular de la Administración: se excluye cuando afecta al interés general.",
+ "No. Contra la resolución que declara la caducidad cabe recurso."]},
+"au-43-022": {"bloque": "responsabilidad", "precepto": "Art. 90.3 de la Ley 39/2015", "correcta": 1, "justificaciones": [
+ "No. No es ejecutiva siempre.",
+ "Es esta. Es ejecutiva cuando **no cabe contra ella ningún recurso ordinario en vía administrativa**.",
+ "No. El recurso contencioso no impide la ejecutividad.",
+ "No. No hay que esperar a que acabe el proceso contencioso."]},
+"au-43-023": {"bloque": "responsabilidad", "precepto": "Art. 56.1 de la Ley 39/2015", "correcta": 3, "justificaciones": [
+ "No. Una vez iniciado el procedimiento, las medidas las adopta el órgano que resuelve.",
+ "No. No es el que inicia.",
+ "No. No es el que instruye.",
+ "Es esta. Una vez iniciado el procedimiento, adopta las medidas provisionales el órgano competente **para resolver**."]},
+"au-43-024": {"bloque": "responsabilidad", "precepto": "Art. 56.2 de la Ley 39/2015", "correcta": 0, "justificaciones": [
+ "Es esta. Antes de la iniciación, las adopta el órgano competente **para iniciar o instruir**, de oficio o a instancia de parte.",
+ "No. No es el que resuelve ni solo de oficio.",
+ "No. Antes de la iniciación no es el órgano que resuelve.",
+ "No. Sí pueden adoptarse antes de iniciar el procedimiento."]},
+"au-43-025": {"bloque": "responsabilidad", "precepto": "Art. 95.3 de la Ley 39/2015", "correcta": 0, "justificaciones": [
+ "Es esta. En el nuevo procedimiento se cumplen siempre los trámites de **alegaciones, proposición de prueba y audiencia**.",
+ "No. Los informes no son un trámite obligatorio en este caso.",
+ "No. Las actuaciones complementarias no son un trámite obligatorio.",
+ "No. El dictamen del Consejo de Estado no es un trámite obligatorio."]}
+}
